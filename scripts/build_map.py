@@ -215,16 +215,15 @@ def main():
     cell_area = np.cos(np.radians(np.linspace(BOX[3] - RES / 2, BOX[1] + RES / 2, shape[0])))[:, None] * np.ones(shape)
     area_original = float((cell_area * ((orig_cat == 1) & scope)).sum() / (cell_area * scope).sum())
 
-    # the README figure: the two headline numbers above the map, the categories as the only legend
-    fig = plt.figure(figsize=(10, 13))
-    grid = fig.add_gridspec(2, 1, height_ratios=[1.6, 6], hspace=0.0)
-    top = fig.add_subplot(grid[0])
-    top.set_axis_off()
-    top.text(0.0, 1.0, "Main source of drinking water in Europe", fontsize=24, fontweight="bold", va="top")
-    for x, share, label in [(0.0, area_original, "of the surface"), (0.5, grid_original, "of the population")]:
-        top.text(x, 0.28, f"{share:.0%}", fontsize=78, fontweight="bold", color="#26547c", va="baseline")
-        top.text(x, 0.02, f"{label}\nwith a sourced value", fontsize=17, color="#333333", va="bottom")
-    ax = fig.add_subplot(grid[1])
+    # the README figure: the two headline numbers stacked in the Atlantic, top left of the map, the categories as the
+    # only legend
+    fig, ax = plt.subplots(figsize=(10, 11))
+    ax.set_title("Main source of drinking water in Europe", fontsize=24, fontweight="bold", loc="left", pad=12)
+    # placed so that no text touches land: between Jan Mayen (71 N) and Shetland (60.9 N), west of Norway
+    for lat, share, label in [(70.5, area_original, "of the surface"), (65.3, grid_original, "of the population")]:
+        ax.text(-11.6, lat, f"{share:.0%}", fontsize=36, fontweight="bold", color="#26547c", va="top", zorder=5)
+        ax.text(-11.6, lat - 2.75, f"{label}\nwith a sourced value", fontsize=11, color="#333333", va="top",
+                linespacing=1.15, zorder=5)
     ax.imshow(img, extent=(BOX[0], BOX[2], BOX[1], BOX[3]), interpolation="nearest", origin="upper")
     ne.boundary.plot(ax=ax, color="#8a8a8a", linewidth=0.3)
     ax.set_xlim(BOX[0], BOX[2])
