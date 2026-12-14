@@ -1,0 +1,213 @@
+lau_id,municipality,population
+001,Ajdovščina,19704.0
+002,Beltinci,8068.0
+003,Bled,8217.0
+004,Bohinj,5611.0
+005,Borovnica,4664.0
+006,Bovec,3245.0
+007,Brda,5639.0
+008,Brezovica,12785.0
+009,Brežice,24419.0
+010,Tišina,3965.0
+011,Celje,49007.0
+012,Cerklje na Gorenjskem,7859.0
+013,Cerknica,11691.0
+014,Cerkno,4547.0
+015,Črenšovci,3972.0
+016,Črna na Koroškem,3252.0
+017,Črnomelj,14308.0
+018,Destrnik,2647.0
+019,Divača,4334.0
+020,Dobrepolje,3882.0
+021,Dobrova - Polhov Gradec,7843.0
+022,Dol pri Ljubljani,6378.0
+023,Domžale,36683.0
+024,Dornava,2896.0
+025,Dravograd,8844.0
+026,Duplek,6959.0
+027,Gorenja vas - Poljane,7665.0
+028,Gorišnica,4161.0
+029,Gornja Radgona,8474.0
+030,Gornji Grad,2480.0
+031,Gornji Petrovci,2040.0
+032,Grosuplje,21398.0
+033,Šalovci,1388.0
+034,Hrastnik,9058.0
+035,Hrpelje - Kozina,4851.0
+036,Idrija,11735.0
+037,Ig,7656.0
+038,Ilirska Bistrica,13379.0
+039,Ivančna Gorica,17538.0
+040,Izola/Isola,16737.0
+041,Jesenice,21679.0
+042,Juršinci,2421.0
+043,Kamnik,29989.0
+044,Kanal,5289.0
+045,Kidričevo,6539.0
+046,Kobarid,4032.0
+047,Kobilje,540.0
+048,Kočevje,15644.0
+049,Komen,3655.0
+050,Koper/Capodistria,53292.0
+051,Kozje,3030.0
+052,Kranj,57185.0
+053,Kranjska Gora,7522.0
+054,Krško,25904.0
+055,Kungota,4844.0
+056,Kuzma,1624.0
+057,Laško,13123.0
+058,Lenart,8512.0
+059,Lendava/Lendva,10486.0
+060,Litija,15743.0
+061,Ljubljana,294464.0
+062,Ljubno,2576.0
+063,Ljutomer,11233.0
+064,Logatec,14681.0
+065,Loška dolina,3703.0
+066,Loški Potok,1816.0
+067,Luče,1454.0
+068,Lukovica,5888.0
+069,Majšperk,4060.0
+070,Maribor,113778.0
+071,Medvode,16811.0
+072,Mengeš,8411.0
+073,Metlika,8480.0
+074,Mežica,3598.0
+075,Miren - Kostanjevica,5029.0
+076,Mislinja,4520.0
+077,Moravče,5469.0
+078,Moravske Toplice,5958.0
+079,Mozirje,4244.0
+080,Murska Sobota,18622.0
+081,Muta,3417.0
+082,Naklo,5431.0
+083,Nazarje,2611.0
+084,Nova Gorica,31845.0
+085,Novo mesto,37398.0
+086,Odranci,1619.0
+087,Ormož,11886.0
+088,Osilnica,327.0
+089,Pesnica,7508.0
+090,Piran/Pirano,18457.0
+091,Pivka,6190.0
+092,Podčetrtek,3614.0
+093,Podvelka,2365.0
+094,Postojna,16675.0
+095,Preddvor,3780.0
+096,Ptuj,23611.0
+097,Puconci,5904.0
+098,Rače - Fram,7623.0
+099,Radeče,4164.0
+100,Radenci,5098.0
+101,Radlje ob Dravi,6164.0
+102,Radovljica,19195.0
+103,Ravne na Koroškem,11289.0
+104,Ribnica,9644.0
+105,Rogašovci,3114.0
+106,Rogaška Slatina,11323.0
+107,Rogatec,3138.0
+108,Ruše,7055.0
+109,Semič,3887.0
+110,Sevnica,17639.0
+111,Sežana,13802.0
+112,Slovenj Gradec,16595.0
+113,Slovenska Bistrica,25949.0
+114,Slovenske Konjice,15263.0
+115,Starše,4081.0
+116,Sveti Jurij ob Ščavnici,2834.0
+117,Šenčur,8829.0
+118,Šentilj,8375.0
+119,Šentjernej,7225.0
+120,Šentjur,19378.0
+121,Škocjan,3429.0
+122,Škofja Loka,23462.0
+123,Škofljica,11657.0
+124,Šmarje pri Jelšah,10375.0
+125,Šmartno ob Paki,3278.0
+126,Šoštanj,8847.0
+127,Štore,4477.0
+128,Tolmin,11018.0
+129,Trbovlje,16024.0
+130,Trebnje,13310.0
+131,Tržič,15054.0
+132,Turnišče,3190.0
+133,Velenje,33715.0
+134,Velike Lašče,4520.0
+135,Videm,5684.0
+136,Vipava,5767.0
+137,Vitanje,2267.0
+138,Vodice,4983.0
+139,Vojnik,9009.0
+140,Vrhnika,17613.0
+141,Vuzenica,2649.0
+142,Zagorje ob Savi,16379.0
+143,Zavrč,1527.0
+144,Zreče,6600.0
+146,Železniki,6699.0
+147,Žiri,4981.0
+148,Benedikt,2614.0
+149,Bistrica ob Sotli,1356.0
+150,Bloke,1616.0
+151,Braslovče,5656.0
+152,Cankova,1753.0
+153,Cerkvenjak,2171.0
+154,Dobje,934.0
+155,Dobrna,2250.0
+156,Dobrovnik/Dobronak,1293.0
+157,Dolenjske Toplice,3593.0
+158,Grad,2087.0
+159,Hajdina,3938.0
+160,Hoče - Slivnica,11720.0
+161,Hodoš/Hodos,369.0
+162,Horjul,2985.0
+163,Jezersko,666.0
+164,Komenda,6444.0
+165,Kostel,691.0
+166,Križevci,3549.0
+167,Lovrenc na Pohorju,2988.0
+168,Markovci,4025.0
+169,Miklavž na Dravskem polju,6996.0
+170,Mirna Peč,3034.0
+171,Oplotnica,4154.0
+172,Podlehnik,1853.0
+173,Polzela,6321.0
+174,Prebold,5210.0
+175,Prevalje,6800.0
+176,Razkrižje,1265.0
+177,Ribnica na Pohorju,1142.0
+178,Selnica ob Dravi,4562.0
+179,Sodražica,2249.0
+180,Solčava,529.0
+181,Sveta Ana,2323.0
+182,Sveti Andraž v Slov. goricah,1203.0
+183,Šempeter - Vrtojba,6292.0
+184,Tabor,1670.0
+185,Trnovska vas,1374.0
+186,Trzin,3925.0
+187,Velika Polana,1380.0
+188,Veržej,1344.0
+189,Vransko,2646.0
+190,Žalec,21528.0
+191,Žetale,1303.0
+192,Žirovnica,4465.0
+193,Žužemberk,4741.0
+194,Šmartno pri Litiji,5661.0
+195,Apače,3556.0
+196,Cirkulane,2378.0
+197,Kostanjevica na Krki,2446.0
+198,Makole,2051.0
+199,Mokronog - Trebelno,3164.0
+200,Poljčane,4467.0
+201,Renče - Vogrsko,4383.0
+202,Središče ob Dravi,1919.0
+203,Straža,3881.0
+204,Sveta Trojica v Slov. goricah,2193.0
+205,Sveti Tomaž,2007.0
+206,Šmarješke Toplice,3521.0
+207,Gorje,2769.0
+208,Log - Dragomer,3620.0
+209,Rečica ob Savinji,2355.0
+210,Sveti Jurij v Slov. goricah,2114.0
+211,Šentrupert,2898.0
+212,Mirna,2683.0
+213,Ankaran,3261.0

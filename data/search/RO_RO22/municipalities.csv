@@ -1,0 +1,391 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021,county_code,county
+RO,60419,Municipiul Constanţa,308119.0,RO223,Constanţa
+RO,75098,Municipiul Galaţi,304985.0,RO224,Galaţi
+RO,42682,Municipiul Brăila,196969.0,RO221,Brăila
+RO,44818,Municipiul Buzău,129085.0,RO222,Buzău
+RO,174744,Municipiul Focşani,90446.0,RO226,Vrancea
+RO,159614,Municipiul Tulcea,84128.0,RO225,Tulcea
+RO,75203,Municipiul Tecuci,46897.0,RO224,Galaţi
+RO,60847,Municipiul Medgidia,44156.0,RO223,Constanţa
+RO,60507,Oraş Năvodari,42843.0,RO223,Constanţa
+RO,60482,Municipiul Mangalia,39916.0,RO223,Constanţa
+RO,44845,Municipiul Râmnicu Sărat,38723.0,RO222,Buzău
+RO,174860,Municipiul Adjud,19875.0,RO226,Vrancea
+RO,60776,Oraş Cernavoda,18417.0,RO223,Constanţa
+RO,63125,Valu Lui Traian,17008.0,RO223,Constanţa
+RO,60687,Oraş Ovidiu,16001.0,RO223,Constanţa
+RO,61620,Cumpăna,15663.0,RO223,Constanţa
+RO,174922,Oraş Mărăşeşti,13267.0,RO226,Vrancea
+RO,76692,Matca,12242.0,RO224,Galaţi
+RO,63152,Lumina,11654.0,RO223,Constanţa
+RO,76969,Pechea,11024.0,RO224,Galaţi
+RO,62360,Oraş Murfatlar,11019.0,RO223,Constanţa
+RO,60455,Oraş Eforie,10953.0,RO223,Constanţa
+RO,60801,Oraş Hârşova,10927.0,RO223,Constanţa
+RO,76674,Lieşti,10773.0,RO224,Galaţi
+RO,43331,Oraş Ianca,10514.0,RO221,Brăila
+RO,47916,Oraş Nehoiu,10492.0,RO222,Buzău
+RO,159650,Oraş Babadag,10365.0,RO225,Tulcea
+RO,159730,Oraş Măcin,10342.0,RO225,Tulcea
+RO,76601,Iveşti,10099.0,RO224,Galaţi
+RO,62191,Mihail Kogălniceanu,10017.0,RO223,Constanţa
+RO,75766,Brăhăşeşti,9994.0,RO224,Galaţi
+RO,49956,Vadu Paşii,9884.0,RO222,Buzău
+RO,175019,Oraş Odobeşti,9573.0,RO226,Vrancea
+RO,61318,Cobadin,9436.0,RO223,Constanţa
+RO,47373,Mărăcineni,9186.0,RO222,Buzău
+RO,50102,Verneşti,9125.0,RO222,Buzău
+RO,177655,Slobozia Bradului,9074.0,RO226,Vrancea
+RO,175055,Oraş Panciu,9055.0,RO226,Vrancea
+RO,60570,Agigea,8867.0,RO223,Constanţa
+RO,178821,Vulturu,8381.0,RO226,Vrancea
+RO,45101,Berca,8361.0,RO222,Buzău
+RO,60534,Oraş Techirghiol,8292.0,RO223,Constanţa
+RO,176445,Homocea,7836.0,RO226,Vrancea
+RO,75258,Munteni,7615.0,RO224,Galaţi
+RO,77331,Tuluceşti,7598.0,RO224,Galaţi
+RO,75953,Corod,7400.0,RO224,Galaţi
+RO,48325,Oraş Patârlagele,7319.0,RO222,Buzău
+RO,76157,Cudalbi,7293.0,RO224,Galaţi
+RO,60721,Tuzla,7230.0,RO223,Constanţa
+RO,75472,Oraş Târgu Bujor,7196.0,RO224,Galaţi
+RO,178377,Vidra,7117.0,RO226,Vrancea
+RO,48744,Oraş Pogoanele,7103.0,RO222,Buzău
+RO,77402,Umbrăreşti,7012.0,RO224,Galaţi
+RO,76406,Ghidigeni,6942.0,RO224,Galaţi
+RO,178607,Vânători,6837.0,RO226,Vrancea
+RO,43411,Oraş Însurăţei,6826.0,RO221,Brăila
+RO,60632,Limanu,6811.0,RO223,Constanţa
+RO,75221,Drăgăneşti,6691.0,RO224,Galaţi
+RO,75150,Vânatori,6569.0,RO224,Galaţi
+RO,47453,Merei,6568.0,RO222,Buzău
+RO,161179,Sarichioi,6561.0,RO225,Tulcea
+RO,176301,Gugeşti,6554.0,RO226,Vrancea
+RO,76040,Cosmeşti,6542.0,RO224,Galaţi
+RO,42708,Chişcani,6455.0,RO221,Brăila
+RO,61513,Corbu,6446.0,RO223,Constanţa
+RO,177236,Păuneşti,6433.0,RO226,Vrancea
+RO,75515,Barcea,6428.0,RO224,Galaţi
+RO,49545,Smeeni,6426.0,RO222,Buzău
+RO,44505,Viziru,6335.0,RO221,Brăila
+RO,63072,Topraisar,6290.0,RO223,Constanţa
+RO,48771,Poşta Câlnău,6048.0,RO222,Buzău
+RO,77224,Smârdan,5879.0,RO224,Galaţi
+RO,177842,Suraia,5855.0,RO226,Vrancea
+RO,62761,Poarta Albă,5842.0,RO223,Constanţa
+RO,60598,23 August,5758.0,RO223,Constanţa
+RO,61069,Băneasa,5744.0,RO223,Constanţa
+RO,62397,Oraş Negru Vodă,5648.0,RO223,Constanţa
+RO,61121,Castelu,5620.0,RO223,Constanţa
+RO,76175,Drăguşeni,5619.0,RO224,Galaţi
+RO,62440,Nicolae Bălcescu,5521.0,RO223,Constanţa
+RO,62280,Mircea Vodă,5423.0,RO223,Constanţa
+RO,50022,Valea Râmnicului,5418.0,RO222,Buzău
+RO,160617,Jijila,5381.0,RO225,Tulcea
+RO,48557,Pârscov,5370.0,RO222,Buzău
+RO,61372,Cogealac,5349.0,RO223,Constanţa
+RO,76317,Frumuşiţa,5332.0,RO224,Galaţi
+RO,75114,Şendreni,5286.0,RO224,Galaţi
+RO,47006,Grebănu,5277.0,RO222,Buzău
+RO,46377,Cochirleanca,5170.0,RO222,Buzău
+RO,159687,Oraş Isaccea,5159.0,RO225,Tulcea
+RO,177600,Sihlea,5139.0,RO226,Vrancea
+RO,161302,Somova,5104.0,RO225,Tulcea
+RO,48968,Râmnicelu,5062.0,RO222,Buzău
+RO,77313,Tudor Vladimirescu,5015.0,RO224,Galaţi
+RO,178180,Ţifeşti,5014.0,RO226,Vrancea
+RO,76255,Fârţăneşti,5009.0,RO224,Galaţi
+RO,160430,Greci,5006.0,RO225,Tulcea
+RO,44300,Tufeşti,4884.0,RO221,Brăila
+RO,50415,Zărneşti,4878.0,RO222,Buzău
+RO,46484,Costeşti,4857.0,RO222,Buzău
+RO,175885,Coteşti,4823.0,RO226,Vrancea
+RO,176212,Garoafa,4786.0,RO226,Vrancea
+RO,62538,Ostrov,4749.0,RO223,Constanţa
+RO,174824,Goleşti,4729.0,RO226,Vrancea
+RO,76996,Piscu,4728.0,RO224,Galaţi
+RO,45753,Calvini,4675.0,RO222,Buzău
+RO,175368,Boloteşti,4670.0,RO226,Vrancea
+RO,76718,Măstăcani,4652.0,RO224,Galaţi
+RO,63300,Cuza Voda,4644.0,RO223,Constanţa
+RO,46313,Cislău,4615.0,RO222,Buzău
+RO,76585,Independenţa,4590.0,RO224,Galaţi
+RO,176944,Nereju,4544.0,RO226,Vrancea
+RO,161035,Niculiţel,4538.0,RO225,Tulcea
+RO,159785,Baia,4520.0,RO225,Tulcea
+RO,49849,Ţinteşti,4500.0,RO222,Buzău
+RO,49073,Săgeata,4465.0,RO222,Buzău
+RO,161384,Topolog,4451.0,RO225,Tulcea
+RO,75711,Braniştea,4437.0,RO224,Galaţi
+RO,175938,Dumbrăveni,4406.0,RO226,Vrancea
+RO,176613,Măicăneşti,4388.0,RO226,Vrancea
+RO,44140,Şuţeşti,4388.0,RO221,Brăila
+RO,177986,Tătăranu,4374.0,RO226,Vrancea
+RO,49643,Tisău,4343.0,RO222,Buzău
+RO,175983,Dumitreşti,4319.0,RO226,Vrancea
+RO,174780,Câmpineanca,4297.0,RO226,Vrancea
+RO,46769,Gălbinaşi,4277.0,RO222,Buzău
+RO,160644,Jurilovca,4273.0,RO225,Tulcea
+RO,49769,Topliceni,4237.0,RO222,Buzău
+RO,177352,Pufeşti,4183.0,RO226,Vrancea
+RO,176506,Jariştea,4158.0,RO226,Vrancea
+RO,77180,Slobozia Conachi,4155.0,RO224,Galaţi
+RO,45003,Beceni,4144.0,RO222,Buzău
+RO,178117,Tulnici,4141.0,RO226,Vrancea
+RO,160680,Luncaviţa,4139.0,RO225,Tulcea
+RO,177557,Rugineşti,4124.0,RO226,Vrancea
+RO,43652,Movila Miresii,4095.0,RO221,Brăila
+RO,50479,Ziduri,4091.0,RO222,Buzău
+RO,44391,Vădeni,4036.0,RO221,Brăila
+RO,176686,Mera,4014.0,RO226,Vrancea
+RO,76807,Nicoreşti,4005.0,RO224,Galaţi
+RO,46867,Glodeanu Sărat,3923.0,RO222,Buzău
+RO,178545,Vizantea-Livezi,3887.0,RO226,Vrancea
+RO,77153,Schela,3865.0,RO224,Galaţi
+RO,60945,Albeşti,3819.0,RO223,Constanţa
+RO,42753,Oraş Făurei,3818.0,RO221,Brăila
+RO,61737,Dobromir,3769.0,RO223,Constanţa
+RO,176793,Moviliţa,3759.0,RO226,Vrancea
+RO,159767,Oraş Sulina,3757.0,RO225,Tulcea
+RO,44560,Cazasu,3752.0,RO221,Brăila
+RO,62798,Rasova,3743.0,RO223,Constanţa
+RO,62253,Mihai Viteazu,3736.0,RO223,Constanţa
+RO,76353,Fundeni,3733.0,RO224,Galaţi
+RO,48138,Padina,3721.0,RO222,Buzău
+RO,76558,Griviţa,3704.0,RO224,Galaţi
+RO,175670,Câmpuri,3664.0,RO226,Vrancea
+RO,160127,Cerna,3618.0,RO225,Tulcea
+RO,44177,Tichileşti,3601.0,RO221,Brăila
+RO,44435,Victoria,3590.0,RO221,Brăila
+RO,61256,Ciobanu,3575.0,RO223,Constanţa
+RO,77475,Valea Mărului,3567.0,RO224,Galaţi
+RO,62707,Peştera,3566.0,RO223,Constanţa
+RO,176748,Milcovul,3556.0,RO226,Vrancea
+RO,49046,Ruşeţu,3533.0,RO222,Buzău
+RO,178689,Vârteşcoiu,3526.0,RO226,Vrancea
+RO,46019,Cernăteşti,3519.0,RO222,Buzău
+RO,47186,Lopătari,3508.0,RO222,Buzău
+RO,177799,Străoane,3494.0,RO226,Vrancea
+RO,160387,Frecăţei,3478.0,RO225,Tulcea
+RO,43073,Dudeşti,3469.0,RO221,Brăila
+RO,44328,Ulmu,3451.0,RO221,Brăila
+RO,49206,Săpoca,3446.0,RO222,Buzău
+RO,62672,Pecineaga,3441.0,RO223,Constanţa
+RO,48842,Puieşti,3430.0,RO222,Buzău
+RO,160911,Murighiol,3424.0,RO225,Tulcea
+RO,75356,Bereşti-Meria,3410.0,RO224,Galaţi
+RO,161482,Valea Nucarilor,3393.0,RO225,Tulcea
+RO,50326,Vipereşti,3392.0,RO222,Buzău
+RO,63286,Costineşti,3385.0,RO223,Constanţa
+RO,45815,C.A. Rosetti,3369.0,RO222,Buzău
+RO,46910,Glodeanu-Siliştea,3361.0,RO222,Buzău
+RO,76745,Movileni,3309.0,RO224,Galaţi
+RO,43313,Gropeni,3308.0,RO221,Brăila
+RO,178046,Tâmboeşti,3295.0,RO226,Vrancea
+RO,44060,Stăncuţa,3270.0,RO221,Brăila
+RO,43563,Măxineni,3248.0,RO221,Brăila
+RO,47079,Gura Teghii,3247.0,RO222,Buzău
+RO,76497,Gohor,3235.0,RO224,Galaţi
+RO,161464,Turcoaia,3235.0,RO225,Tulcea
+RO,49153,Săhăteni,3234.0,RO222,Buzău
+RO,44202,Traian,3231.0,RO221,Brăila
+RO,61210,Chirnogeni,3223.0,RO223,Constanţa
+RO,46803,Gherăseni,3223.0,RO222,Buzău
+RO,46180,Chiojdu,3206.0,RO222,Buzău
+RO,49484,Siriu,3151.0,RO222,Buzău
+RO,178894,Ploscuţeni,3148.0,RO226,Vrancea
+RO,160877,Mihail Kogălniceanu,3147.0,RO225,Tulcea
+RO,61283,Ciocârlia,3142.0,RO223,Constanţa
+RO,76282,Folteşti,3133.0,RO224,Galaţi
+RO,48487,Pietroasele,3102.0,RO222,Buzău
+RO,49625,Stâlpu,3098.0,RO222,Buzău
+RO,75338,Oraş Bereşti,3092.0,RO224,Galaţi
+RO,48682,Podgoria,3088.0,RO222,Buzău
+RO,43625,Mircea Voda,3084.0,RO221,Brăila
+RO,177405,Răcoasa,3083.0,RO226,Vrancea
+RO,49894,Ulmeni,3067.0,RO222,Buzău
+RO,44532,Zăvoaia,3060.0,RO221,Brăila
+RO,43180,Galbenu,3035.0,RO221,Brăila
+RO,61559,Crucea,3033.0,RO223,Constanţa
+RO,62057,Lipniţa,3024.0,RO223,Constanţa
+RO,42842,Berteştii de Jos,3013.0,RO221,Brăila
+RO,175732,Cârligele,3002.0,RO226,Vrancea
+RO,43466,Jirlău,2991.0,RO221,Brăila
+RO,178938,Gologanu,2969.0,RO226,Vrancea
+RO,42824,Bărăganul,2957.0,RO221,Brăila
+RO,61871,Independenţa,2923.0,RO223,Constanţa
+RO,178901,Popeşti,2911.0,RO226,Vrancea
+RO,45673,Buda,2901.0,RO222,Buzău
+RO,63198,Amzacea,2898.0,RO223,Constanţa
+RO,159963,Casimcea,2840.0,RO225,Tulcea
+RO,159945,Carcaliu,2821.0,RO225,Tulcea
+RO,75864,Cavadineşti,2818.0,RO224,Galaţi
+RO,43019,Cireşu,2792.0,RO221,Brăila
+RO,175590,Ciorăşti,2777.0,RO226,Vrancea
+RO,61005,Aliman,2773.0,RO223,Constanţa
+RO,161053,Nufăru,2755.0,RO225,Tulcea
+RO,160993,Nalbant,2746.0,RO225,Tulcea
+RO,50228,Vintilă Vodă,2735.0,RO222,Buzău
+RO,76111,Costache Negri,2721.0,RO224,Galaţi
+RO,178279,Urecheşti,2699.0,RO226,Vrancea
+RO,77595,Cuza Voda,2664.0,RO224,Galaţi
+RO,178750,Vrâncioaia,2659.0,RO226,Vrancea
+RO,47300,Luciu,2644.0,RO222,Buzău
+RO,160831,Mihai Bravu,2639.0,RO225,Tulcea
+RO,61826,Ghindăreşti,2633.0,RO223,Constanţa
+RO,177263,Poiana Cristei,2606.0,RO226,Vrancea
+RO,43493,Măraşu,2604.0,RO221,Brăila
+RO,77579,Negrilesti,2578.0,RO224,Galaţi
+RO,160724,Mahmudia,2537.0,RO225,Tulcea
+RO,49313,Scorţoasa,2533.0,RO222,Buzău
+RO,77536,Vlădeşti,2526.0,RO224,Galaţi
+RO,62486,Oltina,2521.0,RO223,Constanţa
+RO,176338,Gura Caliţei,2509.0,RO226,Vrancea
+RO,45245,Bisoca,2505.0,RO222,Buzău
+RO,62020,Istria,2499.0,RO223,Constanţa
+RO,176150,Fitioneşti,2496.0,RO226,Vrancea
+RO,45619,Breaza,2495.0,RO222,Buzău
+RO,43812,Roşiori,2477.0,RO221,Brăila
+RO,42913,Bordei Verde,2459.0,RO221,Brăila
+RO,62137,Mereni,2452.0,RO223,Constanţa
+RO,47774,Movila Banului,2449.0,RO222,Buzău
+RO,178929,Bilieşti,2444.0,RO226,Vrancea
+RO,160092,Ceamurlia de Jos,2433.0,RO225,Tulcea
+RO,44355,Unirea,2430.0,RO221,Brăila
+RO,43867,Salcia Tudor,2424.0,RO221,Brăila
+RO,175509,Chiojdeni,2420.0,RO226,Vrancea
+RO,42968,Ciocile,2416.0,RO221,Brăila
+RO,75819,Buciumeni,2410.0,RO224,Galaţi
+RO,61675,Deleni,2409.0,RO223,Constanţa
+RO,62878,Săcele,2398.0,RO223,Constanţa
+RO,77126,Scânteieşti,2378.0,RO224,Galaţi
+RO,178956,Răstoaca,2375.0,RO226,Vrancea
+RO,63318,Saligny,2359.0,RO223,Constanţa
+RO,77377,Ţepu,2350.0,RO224,Galaţi
+RO,45959,Cătina,2331.0,RO222,Buzău
+RO,45496,Brădeanu,2327.0,RO222,Buzău
+RO,44462,Vişani,2325.0,RO221,Brăila
+RO,44113,Surdila-Găiseanca,2319.0,RO221,Brăila
+RO,75917,Cerţeşti,2308.0,RO224,Galaţi
+RO,44934,Balta Albă,2307.0,RO222,Buzău
+RO,175466,Broşteni,2299.0,RO226,Vrancea
+RO,60883,Adamclisi,2296.0,RO223,Constanţa
+RO,45539,Braesti,2288.0,RO222,Buzău
+RO,50549,Unguriu,2219.0,RO222,Buzău
+RO,75668,Băleni,2218.0,RO224,Galaţi
+RO,47630,Mânzăleşti,2216.0,RO222,Buzău
+RO,48227,Pănătău,2212.0,RO222,Buzău
+RO,44863,Amaru,2206.0,RO222,Buzău
+RO,75613,Bălăşeşti,2197.0,RO224,Galaţi
+RO,176855,Năneşti,2195.0,RO226,Vrancea
+RO,161259,Slava Cercheză,2182.0,RO225,Tulcea
+RO,62903,Seimeni,2160.0,RO223,Constanţa
+RO,46830,Ghergheasa,2154.0,RO222,Buzău
+RO,45361,Boldu,2152.0,RO222,Buzău
+RO,63294,Bărăganu,2148.0,RO223,Constanţa
+RO,47337,Măgura,2141.0,RO222,Buzău
+RO,161543,Văcăreni,2138.0,RO225,Tulcea
+RO,160225,Ciucurova,2135.0,RO225,Tulcea
+RO,177469,Reghiu,2124.0,RO226,Vrancea
+RO,47578,Mihăileşti,2106.0,RO222,Buzău
+RO,77028,Priponeşti,2100.0,RO224,Galaţi
+RO,76004,Corni,2087.0,RO224,Galaţi
+RO,76139,Cuca,2081.0,RO224,Galaţi
+RO,177003,Nistoreşti,2078.0,RO226,Vrancea
+RO,43279,Gradiştea,2074.0,RO221,Brăila
+RO,44257,Tudor Vladimirescu,2070.0,RO221,Brăila
+RO,61452,Comana,2062.0,RO223,Constanţa
+RO,49439,Scutelnici,2041.0,RO222,Buzău
+RO,177879,Tănăsoaia,2037.0,RO226,Vrancea
+RO,177762,Soveja,2034.0,RO226,Vrancea
+RO,75686,Băneasa,2029.0,RO224,Galaţi
+RO,61951,Ion Corvin,2021.0,RO223,Constanţa
+RO,76763,Nămoloasa,2015.0,RO224,Galaţi
+RO,77082,Rediu,1979.0,RO224,Galaţi
+RO,177726,Slobozia Ciorăşti,1976.0,RO226,Vrancea
+RO,160564,Izvoarele,1973.0,RO225,Tulcea
+RO,77509,Vârlezi,1965.0,RO224,Galaţi
+RO,177101,Paltin,1952.0,RO226,Vrancea
+RO,160305,Dăeni,1942.0,RO225,Tulcea
+RO,160172,Chilia Veche,1938.0,RO225,Tulcea
+RO,178313,Valea Sării,1932.0,RO226,Vrancea
+RO,161106,Ostrov,1927.0,RO225,Tulcea
+RO,43732,Râmnicelu,1925.0,RO221,Brăila
+RO,178475,Vintileasca,1913.0,RO226,Vrancea
+RO,75542,Bălăbăneşti,1911.0,RO224,Galaţi
+RO,176891,Năruja,1902.0,RO226,Vrancea
+RO,62609,Pantelimon,1889.0,RO223,Constanţa
+RO,63189,Tortoman,1888.0,RO223,Constanţa
+RO,175206,Băleşti,1880.0,RO226,Vrancea
+RO,46251,Cilibia,1866.0,RO222,Buzău
+RO,178910,Pauleşti,1833.0,RO226,Vrancea
+RO,43992,Siliştea,1833.0,RO221,Brăila
+RO,46554,Cozieni,1807.0,RO222,Buzău
+RO,161552,Bestepe,1774.0,RO225,Tulcea
+RO,76638,Jorăşti,1768.0,RO224,Galaţi
+RO,43242,Gemenele,1748.0,RO221,Brăila
+RO,43787,Romanu,1744.0,RO221,Brăila
+RO,77587,Poiana,1732.0,RO224,Galaţi
+RO,175787,Corbiţa,1724.0,RO226,Vrancea
+RO,76932,Oancea,1718.0,RO224,Galaţi
+RO,63045,Topalu,1693.0,RO223,Constanţa
+RO,175126,Andreiaşu de Jos,1689.0,RO226,Vrancea
+RO,161151,Peceneaga,1666.0,RO225,Tulcea
+RO,175439,Bordeşti,1655.0,RO226,Vrancea
+RO,47854,Năeni,1637.0,RO222,Buzău
+RO,178885,Negrileşti,1612.0,RO226,Vrancea
+RO,63334,Fântânele,1610.0,RO223,Constanţa
+RO,159847,Beidaud,1606.0,RO225,Tulcea
+RO,178947,Obrejiţa,1601.0,RO226,Vrancea
+RO,77288,Suceveni,1588.0,RO224,Galaţi
+RO,62985,Târguşor,1582.0,RO223,Constanţa
+RO,61808,Gârliciu,1579.0,RO223,Constanţa
+RO,176551,Jitia,1556.0,RO226,Vrancea
+RO,44989,Bălăceanu,1550.0,RO222,Buzău
+RO,161348,Stejaru,1516.0,RO225,Tulcea
+RO,62949,Siliştea,1497.0,RO223,Constanţa
+RO,161561,Valea Teilor,1496.0,RO225,Tulcea
+RO,47159,Largu,1467.0,RO222,Buzău
+RO,175260,Bogheşti,1453.0,RO226,Vrancea
+RO,77561,Rădesti,1445.0,RO224,Galaţi
+RO,42771,Surdila-Greci,1392.0,RO221,Brăila
+RO,77601,Suhurului,1382.0,RO224,Galaţi
+RO,50399,Vâlcelele,1381.0,RO222,Buzău
+RO,77260,Smulţi,1380.0,RO224,Galaţi
+RO,160528,Horia,1376.0,RO225,Tulcea
+RO,160323,Dorobanţu,1358.0,RO225,Tulcea
+RO,175224,Bârseşti,1347.0,RO226,Vrancea
+RO,61167,Cerchezu,1347.0,RO223,Constanţa
+RO,43117,Frecăţei,1343.0,RO221,Brăila
+RO,160458,Grindu,1314.0,RO225,Tulcea
+RO,160476,Hamcearca,1298.0,RO225,Tulcea
+RO,178965,Spulber,1296.0,RO226,Vrancea
+RO,62823,Saraiu,1270.0,RO223,Constanţa
+RO,43929,Scorţaru Nou,1264.0,RO221,Brăila
+RO,49233,Săruleşti,1254.0,RO222,Buzău
+RO,48922,Racoviţeni,1213.0,RO222,Buzău
+RO,50564,Florica,1204.0,RO222,Buzău
+RO,161525,I.C.Brătianu,1127.0,RO225,Tulcea
+RO,160261,Crişan,1119.0,RO225,Tulcea
+RO,63278,Horia,1099.0,RO223,Constanţa
+RO,161286,Smârdan,1095.0,RO225,Tulcea
+RO,63326,Grădina,1088.0,RO223,Constanţa
+RO,49019,Robeasca,1047.0,RO222,Buzău
+RO,43698,Racoviţa,1008.0,RO221,Brăila
+RO,45334,Blăjani,942.0,RO222,Buzău
+RO,45389,Bozioru,936.0,RO222,Buzău
+RO,46439,Colţi,898.0,RO222,Buzău
+RO,160779,Maliuc,866.0,RO225,Tulcea
+RO,47818,Murgeşti,836.0,RO222,Buzău
+RO,161231,Sfântu Gheorghe,770.0,RO225,Tulcea
+RO,159883,C.A. Rosetti,733.0,RO225,Tulcea
+RO,63170,Vulturu,725.0,RO223,Constanţa
+RO,160047,Ceatalchioi,713.0,RO225,Tulcea
+RO,48021,Odăile,700.0,RO222,Buzău
+RO,45888,Căneşti,678.0,RO222,Buzău
+RO,50068,Valea Salciei,655.0,RO222,Buzău
+RO,161133,Pardina,581.0,RO225,Tulcea
+RO,47417,Mărgăriteşti,549.0,RO222,Buzău
+RO,63161,Dumbrăveni,531.0,RO223,Constanţa
+RO,46108,Chiliile,487.0,RO222,Buzău
+RO,48165,Pardoşi,347.0,RO222,Buzău

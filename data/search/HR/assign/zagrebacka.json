@@ -1,0 +1,342 @@
+{
+ "03808": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„podsustav „Samobor i Sv. Nedjelja“ temelji se vecim dijelom na korištenju vode crpilišta „Strmec“ … Visinske zone ovog podsustava na podrucju Grada Samobora opskrbljuju se putem izvorišta „Slapnica“ i „Lipovec“, a povremeno se koristi i crpilište „Bregana“.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Wells plus springs."
+ },
+ "04367": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„podsustav „Samobor i Sv. Nedjelja“ temelji se vecim dijelom na korištenju vode crpilišta „Strmec““.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Well field."
+ },
+ "01015": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbni sustav „Dugo Selo“, temelji se na dobavi vode iz crpilišta „Petruševec““.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Well field of the Zagreb system."
+ },
+ "00337": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Ovim sustavom [Dugo Selo] obuhvaca se podrucje Grada Dugo Selo i opcina: Brckovljani i Rugvica“, fed from crpilište „Petruševec“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "03760": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Ovim sustavom [Dugo Selo] obuhvaca se podrucje Grada Dugo Selo i opcina: Brckovljani i Rugvica“, fed from crpilište „Petruševec“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "05088": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbni sustav „Vrbovec“, koristi takoder vodu crpilišta „Petruševec“ … za podmirenje potreba užeg središta grada Vrbovca, koristi se i crpilište „Blanje“.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Two well fields."
+ },
+ "05410": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrba ovog podrucja obavlja se uz korištenje vode crpilišta “Velika Gorica”.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Well field."
+ },
+ "05452": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Velika Gorica system „osigurava otprema vode za opcine Kravarsko, Pokupsko i Orle“, from crpilište „Velika Gorica“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "05444": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Velika Gorica system „osigurava otprema vode za opcine Kravarsko, Pokupsko i Orle“, from crpilište „Velika Gorica“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "05428": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Velika Gorica system „osigurava otprema vode za opcine Kravarsko, Pokupsko i Orle“, from crpilište „Velika Gorica“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "05436": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Ovaj vodoopskrbni sustav temelji se na korištenju vodocrpilišta “Šibice”.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Well field."
+ },
+ "00345": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Zaprešić system serves „Grada Zaprešica i opcina: Brdovec, Pušca, Marija Gorica, Dubravica, Luka“ and „temelji se na korištenju vodocrpilišta “Šibice”“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "03620": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Zaprešić system serves „Grada Zaprešica i opcina: Brdovec, Pušca, Marija Gorica, Dubravica, Luka“ and is based on vodocrpilište „Šibice“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "05398": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Zaprešić system serves „Grada Zaprešica i opcina: Brdovec, Pušca, Marija Gorica, Dubravica, Luka“ and is based on vodocrpilište „Šibice“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "05495": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Zaprešić system serves „Grada Zaprešica i opcina: Brdovec, Pušca, Marija Gorica, Dubravica, Luka“ and is based on vodocrpilište „Šibice“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "05487": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Zaprešić system serves „Grada Zaprešica i opcina: Brdovec, Pušca, Marija Gorica, Dubravica, Luka“ and is based on vodocrpilište „Šibice“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "01635": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Magistralnim objektima ovog sustava [Zaprešić] osigurava se ujedno i transport vode namjenjen za potrebe \"Zagorskog vodovoda\" … te rješava vodoopskrbna problematika opcine Jakovlje“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level; fed through the Zaprešić/Šibice system."
+ },
+ "01694": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrba se temelji na korištenju veceg broja izvorišta smještenih na južnim obroncima Plešivice.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Springs."
+ },
+ "01902": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav “Jastrebarsko” putem kojeg se obavlja vodoopskrba na podrucju Grada Jastrebarsko i na podrucju opcine Klinca Sela … temelji se na korištenju veceg broja izvorišta smještenih na južnim obroncima Plešivice.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level; springs."
+ },
+ "01589": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbni sustav se temelji na zahvatu podzemnih voda na crpilištu „Prerovec“.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Well field."
+ },
+ "01937": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Ivanić-Grad system „osigurava vodoopskrba na podrucju Grada Ivanic Grad i susjednih opcina: Kloštar Ivanic i Križ“ and „temelji se na zahvatu podzemnih voda na crpilištu „Prerovec““.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "02135": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Ivanić-Grad system „osigurava vodoopskrba na podrucju Grada Ivanic Grad i susjednih opcina: Kloštar Ivanic i Križ“ and is based on crpilište „Prerovec“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "04294": {
+  "cat": "Mixed",
+  "conf": "high",
+  "ev": "„Vodoopskrbni sustav “Sv. I. Zelina”, koji se temelji na kaptažama izvora i otvorenom zahvatu vodotoka Reka.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Springs plus an open stream intake on the Reka."
+ },
+ "05517": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„vodoopskrbna mreža opcine Stupnik, direktno se povezuje na sustav „niske“ zone vodoopskrbnog sustava Grada Zagreba“ (Zagreb is supplied from the Petruševec, Mala Mlaka, Zaprešić and Jakuševec well fields).",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "System-level."
+ },
+ "00973": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "01147": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "01350": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "03310": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "03565": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05339": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05363": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05401": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05479": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05509": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan states that, apart from the Sv. Ivan Zelina system, every public supply system in Zagreb County is based on well fields („crpilišta“: Petruševec, Strmec, Velika Gorica, Šibice, Prerovec, Blanje) or on captured springs; no separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (Dippold & Gerold Hidroprojekt 91, Zagreb, 2007)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ }
+}

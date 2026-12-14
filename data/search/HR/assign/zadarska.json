@@ -1,0 +1,22 @@
+{
+ "05207": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Zadarski Vodovod zahvaća vodu na dva slivna područja i nekoliko lokalnih vodozahvata: Slivno područje rijeke Zrmanje gdje se u desnom zaobalju rijeke zahvaćaju vode iz Velebitskih izvora Čavlinovac, Dorinovac i Sekulića vrelo … U sušnijem dijelu godine koristi se i površinski vodozahvat Berberov buk na rijeci Zrmanji. Slivno područje Bokanjac-Poličnik gdje se zahvaćaju vode iz kopanih bunara Bunari 4 i 5, Jezerce, Boljkovac i iz izvora Golubinka.“",
+  "src": "Vodovod d.o.o. Zadar — Vodoopskrbni sustav zadarskog Vodovoda",
+  "url": "https://www.vodovod-zadar.hr/voda/kvaliteta-vode/vodoopskrbni-sustav-zadarskog-vodovoda",
+  "year": "undated",
+  "status": "found",
+  "note": "Springs and wells dominate; the Zrmanja surface intake is used only in the drier part of the year."
+ },
+ "04162": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Starigrad se većim dijelom snabdijeva vodom koja dolazi sa slijevnog područja rijeke Zrmanje, a dijelom iz Velebitskih izvora (Jukića vrilo, Kneževića vrilo, Vratrovac)“.",
+  "src": "Vodovod d.o.o. Zadar — Vodoopskrbni sustav zadarskog Vodovoda",
+  "url": "https://www.vodovod-zadar.hr/voda/kvaliteta-vode/vodoopskrbni-sustav-zadarskog-vodovoda",
+  "year": "undated",
+  "status": "found",
+  "note": "Mixed spring/river sources; springs named first."
+ }
+}

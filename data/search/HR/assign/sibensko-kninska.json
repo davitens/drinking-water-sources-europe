@@ -1,0 +1,182 @@
+{
+ "04448": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodozahvat i crpilište na izvorištu Jaruga … i danas je glavno izvorište za opskrbu cijele Županije“; „Izvor Jaruga se nalazi u blizini Skradinskog buka, na lijevoj obali Krke … koristi za potrebe vodoopskrbnog sustava Šibenik“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Spring (karst) — springs count as groundwater."
+ },
+ "03948": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodozahvat i crpilište na izvorištu Jaruga … glavno izvorište za opskrbu cijele Županije“; the Miljacka well field is planned for the Skradin area.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "System-level: Jaruga spring supplies the Šibenik/Skradin system."
+ },
+ "05002": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "Water is conveyed „od izvorišta Jaruga do Šibenika i dalje prema Primoštenu i Vodicama“; the Vodice system (Tribunj–Vodice–Srima) is on that Jaruga supply.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "System-level: Jaruga spring, via the coastal branch."
+ },
+ "03573": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„gradi se čitav niz novih objekata za vodoopskrbu od izvorišta Jaruga do Šibenika i dalje prema Primoštenu i Vodicama“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "System-level: Jaruga spring."
+ },
+ "05827": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The plan groups Rogoznica in the „Primoštensko-Rogozničko područje“ supplied from the Jaruga/Lozovac system and reports capacity shortfalls there, but gives no separate intake list.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "County-plan system grouping, not a municipality-specific intake list."
+ },
+ "01961": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrba grada Knina oslanja se na postojeće izvore: Šimića vrelo, izvor Miljacka i Vukovića vrelo, dok se za potrebe lokalnih vodovoda koristi nekoliko manjih izvora.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Springs/wells."
+ },
+ "00957": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodovod Čikola, s izvorišta rijeke Čikole, kapaciteta oko 200 l/s, izgrađen je većinom od azbestcementnih cjevovoda“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "River intake (Čikola)."
+ },
+ "01848": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav koji se napaja s vodocrpilišta Miljacka danas obuhvaća područje općina Kistanje i Promina, te dio grada Skradina.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Karst spring/well field Miljacka."
+ },
+ "02984": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav koji se napaja s vodocrpilišta Miljacka danas obuhvaća područje općina Kistanje i Promina“; „vodovod Promina, s izvorištem Miljacka na desnoj obali Krke, kapaciteta 15 l/s“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Karst spring Miljacka."
+ },
+ "03107": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Općina Biskupija za potrebe vodoopskrbe koristi Lopuško vrelo a zajedno s tvornicom gips ploča „Knauf“ koristi izvor Kosovčice (40 l/s) u Kosovu polju.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Springs."
+ },
+ "01830": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbnim sustavom Općine Kijevo upravlja Komunalno društvo Kijevo. Sustav se koristi vodozahvatom Vukovića vrelo“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Spring."
+ },
+ "00515": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "Water reaches the municipality from the Vukovića vrelo system: „Iz te vodospreme opskrbljuju se naselja Općine Civljane i Grada Vrlike“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Spring Vukovića vrelo, shared with Vrlika (Split-Dalmatia)."
+ },
+ "01139": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„za vodoopskrbu Kistanjske Bukovice (Općine Kistanje i Ervenik) planirana izgradnja vodoopskrbnog cjevovoda s izvora Miljacka“; until then the settlements use smaller local springs.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Planned connection to the Miljacka spring; current supply is local springs."
+ },
+ "03778": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "Petrovo polje settlements „koriste manje lokalne izvore“; the plan lists small springs in the Petrovo polje area.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Local springs; no single municipal intake named."
+ },
+ "04545": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„kapacitet izvorišta Primorskog vodovoda bio potpuno nedostatan … bila nužna izgradnja novog zapadnog vodovoda s Lozovca koji bi doveo nužne količine vode za Pirovac i Murter“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Lozovac spring via the Primorski vodovod."
+ },
+ "05819": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„izgradnja novog zapadnog vodovoda s Lozovca koji bi doveo nužne količine vode za Pirovac i Murter“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Lozovac spring via the Primorski vodovod."
+ },
+ "06173": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„izgradnja novog zapadnog vodovoda s Lozovca koji bi doveo nužne količine vode za Pirovac i Murter“; the island itself „nema značajnije pojave vode“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Lozovac spring; the island has no usable source of its own."
+ },
+ "06262": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The plan lists the „Tribunj-Vodice-Srima“ supply system within the Jaruga/Lozovac coastal supply.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Šibensko-kninske županije (Institut za elektroprivredu i energetiku, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/plan_vodoopskrbe_sibensko-kninske_zupanije_tekst.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "System-level only."
+ }
+}

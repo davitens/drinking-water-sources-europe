@@ -1,0 +1,858 @@
+LAU_ID,LAU_NAME,OO ID,Območje,Upravljavec,Izvor,n_sites,Uporabnikov,Priprava
+001,Ajdovščina,1284,KAMNJE,"KS Kamnje-Potoče, Vaški vodovod KAMNJE",pod vplivom površinske vode,2,200,dezinfekcija z UV žarki
+001,Ajdovščina,1368,LOKAVEC-SLOKARJI,"KS Lokavec, Vaška skupnost SLOKARJI",pod vplivom površinske vode,2,85,ni priprave
+001,Ajdovščina,1471,HUBELJ Ajdovščina,Komunalno stanovanjska družba d.o.o.,pod vplivom površinske vode,13,14988,"ultrafiltracija, dezinfekcija s plinskim klorom"
+001,Ajdovščina,1820,SKUK,Komunalno stanovanjska družba d.o.o.,pod vplivom površinske vode,4,2277,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+002,Beltinci,131,HRAŠČICE,Vodovod sistema B,Podzemna - brez vpliva površinske vode,7,7192,dezinfekcija s plinskim klorom
+002,Beltinci,222,DOKLEŽOVJE,Vodovod sistema B,Podzemna - brez vpliva površinske vode,4,795,dezinfekcija z natrijevim hipokloritom
+003,Bled,1101,KUPLJENIK,Infrastruktura Bled,Podzemna - brez vpliva površinske vode,2,52,dezinfekcija z UV žarki
+003,Bled,1654,Zatrnik,Infrastruktura Bled,Podzemna - brez vpliva površinske vode,2,30,dezinfekcija z UV žarki
+003,Bled,821,RADOVNA ,Infrastruktura Bled,Podzemna - brez vpliva površinske vode,5,9564,ni priprave
+003,Bled,88,OBRNE,Infrastruktura Bled,Podzemna - brez vpliva površinske vode,2,71,ni priprave
+003,Bled,897,BOHINJSKA BELA - ŽP,Infrastruktura Bled,Podzemna - brez vpliva površinske vode,2,107,ni priprave
+004,Bohinj,1102,NOMENJ,OBČINA BOHINJ,Podzemna - brez vpliva površinske vode,2,156,ni priprave
+004,Bohinj,1479,Srednja vas v Bohinju,VZ Srednja vas v Bohinju,Podzemna - brez vpliva površinske vode,4,426,
+004,Bohinj,1490,KOPRIVNIK,OBČINA BOHINJ,Podzemna - brez vpliva površinske vode,2,194,
+004,Bohinj,1617,Studor,Studor,pod vplivom površinske vode,2,120,
+004,Bohinj,1620,"Bohinjska Češnjica, Spodnje Pojelje",OBČINA BOHINJ,Podzemna - brez vpliva površinske vode,2,410,dezinfekcija z UV žarki
+004,Bohinj,1675,Konjščica- Uskovnica- Praprotnica,Agrarna skupnost,pod vplivom površinske vode,2,80,dezinfekcija z UV žarki
+004,Bohinj,83,VOJE - RIBČEV LAZ,OBČINA BOHINJ,Podzemna - brez vpliva površinske vode,4,1333,ni priprave
+004,Bohinj,84,NEMŠKI ROVT,OBČINA BOHINJ,Podzemna - brez vpliva površinske vode,2,117,ni priprave
+004,Bohinj,94,BOHINJSKA BISTRICA #2,OBČINA BOHINJ,pod vplivom površinske vode,4,1868,ni priprave
+005,Borovnica,1136,BREZOVICA PRI BOROVNICI,Občina Borovnica,pod vplivom površinske vode,2,248,dezinfekcija z natrijevim hipokloritom
+005,Borovnica,1141,NIŽEVEC DRAŽICA,Občina Borovnica,pod vplivom površinske vode,2,77,ni priprave
+005,Borovnica,1160,ZABOČEVO,Občina Borovnica,pod vplivom površinske vode,2,99,dezinfekcija z UV žarki
+005,Borovnica,36,Vrhnika - Borovnica,KOMUNALNO PODJETJE VRHNIKA,Podzemna - brez vpliva površinske vode,5,20522,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+006,Bovec,1511,DIMNK TRENTA,Vodovod DIMNK,pod vplivom površinske vode,2,50,
+006,Bovec,1512,TKK SRPENICA,TKK d.o.o.,pod vplivom površinske vode,2,150,
+006,Bovec,249,BREGINJ - LOGJE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,315,dezinfekcija z natrijevim hipokloritom
+006,Bovec,250,ŽAGA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,330,dezinfekcija z natrijevim hipokloritom
+006,Bovec,259,SRPENICA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,177,dezinfekcija z natrijevim hipokloritom
+006,Bovec,264,SOČA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,130,dezinfekcija z natrijevim hipokloritom
+006,Bovec,284,PLUŽNA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,53,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+006,Bovec,368,BOVEC - ČEZSOČA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,4,1929,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+006,Bovec,395,KAL KORITNICA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,145,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+006,Bovec,409,LOG ČEZSOŠKI,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,56,dezinfekcija z natrijevim hipokloritom
+006,Bovec,410,LOG POD MANGARTOM,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,139,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+006,Bovec,435,TRENTA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,80,dezinfekcija z natrijevim hipokloritom
+007,Brda,243,BRDA,VIK NG,pod vplivom površinske vode,7,5553,"filtri, koagulacija, flokulacija, redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z ozonom, dezinfekcija z UV žarki"
+008,Brezovica,1135,BREZOVICA NOVI VODOVOD,JKP Brezovica d.o.o.,Podzemna - brez vpliva površinske vode,2,143,dezinfekcija z natrijevim hipokloritom
+008,Brezovica,12,PODPEČ - PRESERJE,JP VOKA SNAGA d.o.o.,pod vplivom površinske vode,7,7170,"ultrafiltracija, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+008,Brezovica,1583,Zapadni vodovod Brezovica,JKP Brezovica d.o.o.,pod vplivom površinske vode,2,98,dezinfekcija s plinskim klorom
+008,Brezovica,1705,BREST - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,28423,"dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+008,Brezovica,180,RAKITNA,JP VOKA SNAGA d.o.o.,pod vplivom površinske vode,4,807,"filtri, sedimentacija ali usedanje, hitri peščeni filtri, počasni peščeni filtri, adsorpcija z aktivnim ogljem, dezinfekcija z ozonom, dezinfekcija s klorovim dioksidom, dezinfekcija z UV žarki"
+009,Brežice,1108,PIŠECE,Komunala Brežice,Podzemna - brez vpliva površinske vode,4,1104,dezinfekcija s plinskim klorom
+009,Brežice,1164,IZVIR,KRAJEVNA SKUPNOST CERKLJE OB KRKI,pod vplivom površinske vode,2,440,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+009,Brežice,1332,TERME ČATEŽ,TERME ČATEŽ d.d.,Podzemna - brez vpliva površinske vode,2,500,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+009,Brežice,1424,KRIŽE,Komunala Brežice,Podzemna - brez vpliva površinske vode,2,86,dezinfekcija z natrijevim hipokloritom
+009,Brežice,1548,Mrzlavski Gaj Vitovec Stankovo,Komunala Brežice,pod vplivom površinske vode,2,67,dezinfekcija z natrijevim hipokloritom
+009,Brežice,1596,Brezje na Dolenjskem,KS Velika Dolina,Podzemna - brez vpliva površinske vode,2,128,dezinfekcija z natrijevim hipokloritom
+009,Brežice,1598,Ponikve,KS Velika Dolina,pod vplivom površinske vode,2,111,dezinfekcija z natrijevim hipokloritom
+009,Brežice,1601,Vodovodna zadruga Duplo Pišece,VO Pišece,pod vplivom površinske vode,2,60,
+009,Brežice,316,BREŽICE,Komunala Brežice,Podzemna - brez vpliva površinske vode,13,18031,dezinfekcija s plinskim klorom
+009,Brežice,823,ARTIČE,Artiče,Podzemna - brez vpliva površinske vode,2,350,"drugo sredstvo, redna dezinfekcija"
+009,Brežice,827,BIZELJSKO,Komunala Brežice,Podzemna - brez vpliva površinske vode,4,1697,ni priprave
+009,Brežice,835,MOKRICE,Komunala Brežice,Podzemna - brez vpliva površinske vode,4,1857,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+009,Brežice,838,SROMLJE,Komunala Brežice,Podzemna - brez vpliva površinske vode,4,544,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+010,Tišina,10,SISTEM B,Vodovod sistema B,Podzemna - brez vpliva površinske vode,4,41781,dezinfekcija s plinskim klorom
+011,Celje,154,Celje  - osrednje območje,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,24,55177,"koagulacija, flokulacija, ultrafiltracija, hitri peščeni filtri, adsorpcija z aktivnim ogljem, redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom, dezinfekcija z ozonom, dezinfekcija z UV žarki"
+011,Celje,155,Toplica,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,4,934,"ultrafiltracija, adsorpcija z aktivnim ogljem, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+011,Celje,218,KOŠNICA - TREMERJE,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,4,963,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+011,Celje,718,SVETINA,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,2,289,"hitri peščeni filtri, adsorpcija z aktivnim ogljem, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+012,Cerklje na Gorenjskem,1643,Štefanja gora,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,2,133,"redna dezinfekcija, dezinfekcija z UV žarki"
+012,Cerklje na Gorenjskem,339,CERKLJE,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,6,6803,"ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+012,Cerklje na Gorenjskem,342,AMBROŽ POD KRVAVCEM,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,2,212,"redna dezinfekcija, dezinfekcija z UV žarki"
+012,Cerklje na Gorenjskem,61,ŠENTURŠKA GORA,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,2,436,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+013,Cerknica,1066,OSREDEK SV. VID,JP Komunala Cerknica d.o.o.,pod vplivom površinske vode,2,208,dezinfekcija z natrijevim hipokloritom
+013,Cerknica,1070,PIKOVNIK,JP Komunala Cerknica d.o.o.,Podzemna - brez vpliva površinske vode,2,140,ni priprave
+013,Cerknica,1554,Begunje,JP Komunala Cerknica d.o.o.,pod vplivom površinske vode,5,1161,dezinfekcija s klorovim dioksidom
+013,Cerknica,1555,Cajnarje,JP Komunala Cerknica d.o.o.,Podzemna - brez vpliva površinske vode,2,243,dezinfekcija z natrijevim hipokloritom
+013,Cerknica,1556,Podslivnica,JP Komunala Cerknica d.o.o.,pod vplivom površinske vode,1,170,"filtri, dezinfekcija z natrijevim hipokloritom, dezinfekcija s klorovim dioksidom"
+013,Cerknica,1560,Rakov Škocjan,JP Komunala Cerknica d.o.o.,pod vplivom površinske vode,2,2,dezinfekcija z natrijevim hipokloritom
+013,Cerknica,642,CERKNICA - RAKEK,JP Komunala Cerknica d.o.o.,pod vplivom površinske vode,7,9716,"ultrafiltracija, dezinfekcija s klorovim dioksidom"
+014,Cerkno,1286,ŠEBRELJE,Občina Cerkno,pod vplivom površinske vode,2,269,dezinfekcija z natrijevim hipokloritom
+014,Cerkno,1287,OTALEŽ,Občina Cerkno,pod vplivom površinske vode,2,132,dezinfekcija z natrijevim hipokloritom
+014,Cerkno,1289,PLUŽNJE,Občina Cerkno,pod vplivom površinske vode,2,67,dezinfekcija z natrijevim hipokloritom
+014,Cerkno,1290,TREBENČE,Občina Cerkno,pod vplivom površinske vode,2,95,ni priprave
+014,Cerkno,1291,RAVNE PRI CERKNEM,Občina Cerkno,pod vplivom površinske vode,2,96,dezinfekcija z natrijevim hipokloritom
+014,Cerkno,1293,POČE,Občina Cerkno,pod vplivom površinske vode,2,128,dezinfekcija z natrijevim hipokloritom
+014,Cerkno,1295,BUKOVO,Občina Cerkno,pod vplivom površinske vode,2,72,"ni priprave, ni podatka, dezinfekcija z UV žarki"
+014,Cerkno,1296,ZAKOJCA,Občina Cerkno,pod vplivom površinske vode,2,36,dezinfekcija z natrijevim hipokloritom
+014,Cerkno,1299,LABINJE,Labinje,pod vplivom površinske vode,2,76,ni priprave
+014,Cerkno,1304,ČEPLEZ,Občina Cerkno,pod vplivom površinske vode,2,63,"ni priprave, dezinfekcija z UV žarki"
+014,Cerkno,1309,JAZNE,Občina Cerkno,pod vplivom površinske vode,2,109,dezinfekcija z natrijevim hipokloritom
+014,Cerkno,1364,HUDAJUŽNA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,56,ni priprave
+014,Cerkno,1455,GORJE,Občina Cerkno,pod vplivom površinske vode,2,89,dezinfekcija z natrijevim hipokloritom
+016,Črna na Koroškem,38,CENTER ,OBČINA ČRNA,pod vplivom površinske vode,4,1850,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+016,Črna na Koroškem,943,ŽERJAV,OBČINA ČRNA,Podzemna - brez vpliva površinske vode,2,353,ni priprave
+016,Črna na Koroškem,960,ŠMELC,OBČINA ČRNA,pod vplivom površinske vode,2,50,"dezinfekcija s triklozen-natrijem, občasna dezinfekcija"
+017,Črnomelj,1582,Sinji vrh,Komunala Črnomelj,Podzemna - brez vpliva površinske vode,2,80,"filtri, koagulacija, flokulacija, dezinfekcija z natrijevim hipokloritom"
+017,Črnomelj,684,PREDGRAD - DOL,Hydrovod d.o.o.,Podzemna - brez vpliva površinske vode,2,188,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+017,Črnomelj,796,ČRNOMELJ-DOBLIČE,Komunala Črnomelj,pod vplivom površinske vode,10,12713,dezinfekcija s klorovim dioksidom
+018,Destrnik,1586,OO-4 - Slovenske gorice,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,4,7900,
+019,Divača,328,VODOVOD BRESTOVICA,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,4,19000,"filtri, redna dezinfekcija, dezinfekcija s plinskim klorom"
+019,Divača,329,VODOVOD NANOS,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,4,1000,"filtri, redna dezinfekcija, dezinfekcija s plinskim klorom"
+019,Divača,745,BARKA,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,2,101,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+020,Dobrepolje,711,DOBREPOLJE - ROB,JKP Grosuplje,Podzemna - brez vpliva površinske vode,4,3705,dezinfekcija s plinskim klorom
+021,Dobrova - Polhov Gradec,1579,Sr. vrh - Rovt,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,98,dezinfekcija z natrijevim hipokloritom
+021,Dobrova - Polhov Gradec,345,TOPOL,JP VOKA SNAGA d.o.o.,pod vplivom površinske vode,2,204,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+021,Dobrova - Polhov Gradec,566,DOBROVA,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,4,2807,dezinfekcija z natrijevim hipokloritom
+021,Dobrova - Polhov Gradec,567,POLHOV GRADEC,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,4,998,dezinfekcija z natrijevim hipokloritom
+021,Dobrova - Polhov Gradec,569,BUTAJNOVA,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,219,dezinfekcija z UV žarki
+021,Dobrova - Polhov Gradec,570,ČRNI VRH - SMOLNIK,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,296,dezinfekcija z natrijevim hipokloritom
+021,Dobrova - Polhov Gradec,571,DVOR - DOLENJA VAS,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,376,ni priprave
+021,Dobrova - Polhov Gradec,573,HRUŠEVO,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,52,dezinfekcija z natrijevim hipokloritom
+021,Dobrova - Polhov Gradec,574,KURJA VAS,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,52,dezinfekcija z UV žarki
+021,Dobrova - Polhov Gradec,575,OSREDEK PRI DOBROVI,DOBROVA -POLHOV GRADEC,Podzemna - brez vpliva površinske vode,2,73,dezinfekcija z natrijevim hipokloritom
+021,Dobrova - Polhov Gradec,576,PLANINA NAD HORJULOM,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,45,ni priprave
+021,Dobrova - Polhov Gradec,577,PODREBER,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,150,ni priprave
+021,Dobrova - Polhov Gradec,578,PRAPROČE,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,98,dezinfekcija z natrijevim hipokloritom
+021,Dobrova - Polhov Gradec,581,ŠENTJOŠT,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,378,ultrafiltracija
+021,Dobrova - Polhov Gradec,582,BREZJE PRI DOBROVI,DOBROVA -POLHOV GRADEC,pod vplivom površinske vode,2,399,dezinfekcija z natrijevim hipokloritom
+022,Dol pri Ljubljani,1703,JARŠKI PROD  - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,19041,"občasna dezinfekcija, dezinfekcija s plinskim klorom"
+022,Dol pri Ljubljani,590,PODGORA,Občina Dol pri Ljubljani,pod vplivom površinske vode,2,108,dezinfekcija z natrijevim hipokloritom
+022,Dol pri Ljubljani,739,KLOPCE VRH - ZAGORIC,Občina Dol pri Ljubljani,pod vplivom površinske vode,2,207,dezinfekcija z natrijevim hipokloritom
+022,Dol pri Ljubljani,985,VINJE ŽABJA VAS,Občina Dol pri Ljubljani,pod vplivom površinske vode,2,108,dezinfekcija z natrijevim hipokloritom
+023,Domžale,334,DOMŽALE - TRZIN - MENGEŠ,Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,24,36909,"občasna dezinfekcija, dezinfekcija s plinskim klorom"
+023,Domžale,336,TATERMAN - KAMRCA - ŽIROVŠE (Črni graben),Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,4,7843,dezinfekcija z UV žarki
+023,Domžale,935,KOLOVEC,Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,7,7079,"občasna dezinfekcija, redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+025,Dravograd,1592,CŠOD Ajda,CSOD,Podzemna - brez vpliva površinske vode,2,50,"filtri, dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+025,Dravograd,1603,Gorče - Libeliče,JKP Dravograd,pod vplivom površinske vode,2,177,
+025,Dravograd,8,DRAVOGRAD - ČRNEČE,JKP Dravograd,pod vplivom površinske vode,12,4770,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+025,Dravograd,946,LIBELIČE,JKP Dravograd,pod vplivom površinske vode,2,112,dezinfekcija z natrijevim hipokloritom
+026,Duplek,802,območje 4-DUPLEK,Mariborski vodovod,Podzemna - brez vpliva površinske vode,7,7796,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom"
+027,Gorenja vas - Poljane,1083,HOTAVLJE,Hotavlje,Podzemna - brez vpliva površinske vode,2,260,ni priprave
+027,Gorenja vas - Poljane,1084,JAVORJE,DRUŠTVO ZA ZDRAVO PITNO VODO JAVORJE,Podzemna - brez vpliva površinske vode,2,380,ni priprave
+027,Gorenja vas - Poljane,1085,LESKOVICA-STUDOR-DEBENI-SR.BRDO,Vodovodna zadruga Blegoš,Podzemna - brez vpliva površinske vode,2,300,ni priprave
+027,Gorenja vas - Poljane,1086,LOM - ZAKOBILJEK,KREK,Podzemna - brez vpliva površinske vode,2,84,ni priprave
+027,Gorenja vas - Poljane,1087,LUČINE,OBČINA GORENJA VAS - POLJANE,Podzemna - brez vpliva površinske vode,2,250,"filtri, dezinfekcija z UV žarki"
+027,Gorenja vas - Poljane,1088,POLJANE,OBČINA GORENJA VAS - POLJANE,Podzemna - brez vpliva površinske vode,4,700,dezinfekcija z natrijevim hipokloritom
+027,Gorenja vas - Poljane,1091,TREBIJA - TODRAŽ,OBČINA GORENJA VAS - POLJANE,Podzemna - brez vpliva površinske vode,4,2000,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+027,Gorenja vas - Poljane,1092,ZAROBAR - HLAVČE NJIVE,OBČINA GORENJA VAS - POLJANE,Podzemna - brez vpliva površinske vode,2,250,ni priprave
+027,Gorenja vas - Poljane,1093,DELNICE - PODPREVAL,OBČINA GORENJA VAS - POLJANE,Podzemna - brez vpliva površinske vode,2,95,ni priprave
+027,Gorenja vas - Poljane,1094,FUŽINE,OBČINA GORENJA VAS - POLJANE,Podzemna - brez vpliva površinske vode,2,60,ni priprave
+027,Gorenja vas - Poljane,1477,VOLČA,FRANC ARNOLJ,Podzemna - brez vpliva površinske vode,2,90,
+027,Gorenja vas - Poljane,1648,Podvrh - Zapreval,OBČINA GORENJA VAS - POLJANE,pod vplivom površinske vode,2,130,
+028,Gorišnica,1587,"OO5- Juršinci, Dornava, Gorišnica",Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,2,9300,
+030,Gornji Grad,1192,NOVA ŠTIFTA,Komunala d.o.o. Gornji Grad,Podzemna - brez vpliva površinske vode,2,250,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+030,Gornji Grad,830,BOČNA,Komunala d.o.o. Gornji Grad,Podzemna - brez vpliva površinske vode,4,650,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+030,Gornji Grad,869,GORNJI GRAD,Komunala d.o.o. Gornji Grad,pod vplivom površinske vode,4,1050,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+031,Gornji Petrovci,616,TRDKOVA - ROGAN,Občina Kuzma,Podzemna - brez vpliva površinske vode,2,220,dezinfekcija z natrijevim hipokloritom
+032,Grosuplje,1175,GROSUPLJE,JKP Grosuplje,Podzemna - brez vpliva površinske vode,13,14500,dezinfekcija s plinskim klorom
+032,Grosuplje,1575,Polica - Gradišče,Polica ,pod vplivom površinske vode,4,700,dezinfekcija z natrijevim hipokloritom
+032,Grosuplje,1594,Troščine,JKP Grosuplje,pod vplivom površinske vode,2,220,dezinfekcija z natrijevim hipokloritom
+032,Grosuplje,181,LIPOGLAV,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,632,dezinfekcija z natrijevim hipokloritom
+032,Grosuplje,738,ŠMARJE SAP,JKP Grosuplje,Podzemna - brez vpliva površinske vode,4,2808,dezinfekcija s plinskim klorom
+032,Grosuplje,783,VELIKE LIPLJENE,JKP Grosuplje,pod vplivom površinske vode,2,406,dezinfekcija s plinskim klorom
+032,Grosuplje,785,ŽALNA,JKP Grosuplje,Podzemna - brez vpliva površinske vode,2,375,dezinfekcija s plinskim klorom
+032,Grosuplje,786,SEVNIK,JKP Grosuplje,pod vplivom površinske vode,2,358,dezinfekcija s plinskim klorom
+033,Šalovci,1442,ČEPINCI ,Vodovod sistema B,Podzemna - brez vpliva površinske vode,2,425,ni priprave
+033,Šalovci,1499,DOMANJŠEVCI ,Vodovod sistema B,Podzemna - brez vpliva površinske vode,4,837,ni priprave
+034,Hrastnik,1552,Spodnje Krnice,JP Komunala Hrastnik d.o.o.,Podzemna - brez vpliva površinske vode,2,53,dezinfekcija z natrijevim hipokloritom
+034,Hrastnik,1683,Jepihovec,JP Komunala Hrastnik d.o.o.,Podzemna - brez vpliva površinske vode,4,686,dezinfekcija z natrijevim hipokloritom
+034,Hrastnik,1684,Rakovec,JP Komunala Hrastnik d.o.o.,pod vplivom površinske vode,2,372,dezinfekcija z natrijevim hipokloritom
+034,Hrastnik,281,HRASTNIK,JP Komunala Hrastnik d.o.o.,Podzemna - brez vpliva površinske vode,7,5800,"filtri, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom"
+034,Hrastnik,714,DOL PRI HRASTNIKU,JP Komunala Hrastnik d.o.o.,Podzemna - brez vpliva površinske vode,4,1211,dezinfekcija z natrijevim hipokloritom
+034,Hrastnik,715,RIBNIK,JP Komunala Hrastnik d.o.o.,Podzemna - brez vpliva površinske vode,4,1066,dezinfekcija s plinskim klorom
+034,Hrastnik,843,ČEČE,J.P. Komunala Trbovlje d.o.o.,pod vplivom površinske vode,2,259,dezinfekcija z natrijevim hipokloritom
+035,Hrpelje - Kozina,1604,Povezava Ilirska Bistrica,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,2,350,dezinfekcija s plinskim klorom
+035,Hrpelje - Kozina,328,VODOVOD BRESTOVICA,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,4,19000,"filtri, redna dezinfekcija, dezinfekcija s plinskim klorom"
+035,Hrpelje - Kozina,752,HOTIČNA,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,2,60,ni priprave
+035,Hrpelje - Kozina,767,SLIVJE,OBČINA HRPELJE - KOZINA,pod vplivom površinske vode,2,108,"filtri, dezinfekcija z natrijevim hipokloritom"
+035,Hrpelje - Kozina,879,BREZOVICA,OBČINA HRPELJE - KOZINA,pod vplivom površinske vode,2,86,ni priprave
+036,Idrija,1271,ČRNI VRH NAD IDRIJO,KOMUNALA IDRIJA,Podzemna - brez vpliva površinske vode,4,757,dezinfekcija z natrijevim hipokloritom
+036,Idrija,1275,LEDINE,KOMUNALA IDRIJA,Podzemna - brez vpliva površinske vode,2,379,"filtri, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+036,Idrija,1281,IDRIJA SISTEM,KOMUNALA IDRIJA,Podzemna - brez vpliva površinske vode,7,5254,dezinfekcija z natrijevim hipokloritom
+036,Idrija,1282,SPODNJA IDRIJA,KOMUNALA IDRIJA,Podzemna - brez vpliva površinske vode,4,1458,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+036,Idrija,1350,VOJSKO,KOMUNALA IDRIJA,Podzemna - brez vpliva površinske vode,2,183,dezinfekcija z natrijevim hipokloritom
+036,Idrija,1351,GODOVIČ - ZAVRATEC,KOMUNALA IDRIJA,Podzemna - brez vpliva površinske vode,4,648,dezinfekcija z natrijevim hipokloritom
+036,Idrija,1357,GORE - DOLE,KOMUNALA IDRIJA,Podzemna - brez vpliva površinske vode,2,204,dezinfekcija z natrijevim hipokloritom
+037,Ig,1018,VISOKO-ROGATEC,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,2,326,dezinfekcija z UV žarki
+037,Ig,1019,IŠKA VAS,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,866,dezinfekcija z UV žarki
+037,Ig,1506,IG,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,4640,dezinfekcija s klorovim dioksidom
+037,Ig,179,GOLO-ZAPOTOK,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,1558,dezinfekcija z natrijevim hipokloritom
+038,Ilirska Bistrica,193,VODOVOD ILIRSKA BISTRICA,KOMUNALA ILIRSKA BISTRICA,pod vplivom površinske vode,22,10226,"ultrafiltracija, redna dezinfekcija, dezinfekcija s plinskim klorom"
+038,Ilirska Bistrica,326,KNEŽAK,KOMUNALA ILIRSKA BISTRICA,pod vplivom površinske vode,4,1042,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+038,Ilirska Bistrica,327,PODSTENJŠEK,KOMUNALA ILIRSKA BISTRICA,pod vplivom površinske vode,2,382,"ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+038,Ilirska Bistrica,755,KUTEŽEVO,OBČINA ILIRSKA BISTRICA,pod vplivom površinske vode,2,342,"filtri, dezinfekcija z natrijevim hipokloritom"
+038,Ilirska Bistrica,761,PODGRAJE,OBČINA ILIRSKA BISTRICA,pod vplivom površinske vode,2,270,dezinfekcija z UV žarki
+038,Ilirska Bistrica,771,TRPČANE,OBČINA ILIRSKA BISTRICA,pod vplivom površinske vode,2,122,ni priprave
+038,Ilirska Bistrica,776,VRBICA,KS Vrbovo,pod vplivom površinske vode,2,153,dezinfekcija z natrijevim hipokloritom
+038,Ilirska Bistrica,777,VRBOVO,KS Vrbovo,pod vplivom površinske vode,2,315,dezinfekcija z natrijevim hipokloritom
+038,Ilirska Bistrica,778,ZABIČE,OBČINA ILIRSKA BISTRICA,pod vplivom površinske vode,2,314,dezinfekcija z natrijevim hipokloritom
+038,Ilirska Bistrica,792,JABLANICA #2,KS Vrbovo,pod vplivom površinske vode,2,149,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+039,Ivančna Gorica,1551,SOBRAČE,KS Sobrače,Podzemna - brez vpliva površinske vode,2,65,dezinfekcija z natrijevim hipokloritom
+039,Ivančna Gorica,1612,Jeromščica Višnja gora,KS Višnja gora,Podzemna - brez vpliva površinske vode,4,600,dezinfekcija z natrijevim hipokloritom
+039,Ivančna Gorica,24,STIČNA,JKP Grosuplje,Podzemna - brez vpliva površinske vode,10,13150,dezinfekcija s plinskim klorom
+039,Ivančna Gorica,787,METNAJ,JKP Grosuplje,pod vplivom površinske vode,2,422,dezinfekcija s plinskim klorom
+040,Izola/Isola,172,RIŽANSKI VODOVOD,Rižanski vodovod Koper,pod vplivom površinske vode,9,89433,"ultrafiltracija, dezinfekcija s plinskim klorom"
+041,Jesenice,1463,JAVORNIŠKI ROVT,JEKO,pod vplivom površinske vode,2,301,dezinfekcija z UV žarki
+041,Jesenice,57,PLANINA POD GOLICO1,JEKO,pod vplivom površinske vode,2,373,"redna dezinfekcija, dezinfekcija z UV žarki"
+041,Jesenice,58,KOČNA,JEKO,Podzemna - brez vpliva površinske vode,2,274,ni priprave
+041,Jesenice,854,JESENICE - PERIČNIK,JEKO,pod vplivom površinske vode,9,12117,"redna dezinfekcija, dezinfekcija z UV žarki"
+041,Jesenice,889,JESENICE ZAVRŠNICA,JEKO,pod vplivom površinske vode,6,10779,dezinfekcija z natrijevim hipokloritom
+042,Juršinci,1587,"OO5- Juršinci, Dornava, Gorišnica",Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,4,9300,
+043,Kamnik,1097,KAMNIŠKA BISTRICA - GODIČ,Komunalno podjetje Kamnik,pod vplivom površinske vode,4,2700,dezinfekcija z UV žarki
+043,Kamnik,1099,PALOVČE-VRANJA PEČ-VELIKA LAŠNA,Komunalno podjetje Kamnik,pod vplivom površinske vode,2,300,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1495,VODOVOD ČRNA,Komunalno podjetje Kamnik,Podzemna - brez vpliva površinske vode,2,105,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1496,VODOVOD GOZD,Komunalno podjetje Kamnik,pod vplivom površinske vode,2,192,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1659,KRIVČEVO-PODSTUDENEC,Občina Kamnik,nedoločeno,2,250,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1660,STOLNIK,Stolnik - Zakal,pod vplivom površinske vode,2,120,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1661,SOVINJA PEČ-ROŽIČNO,Sovinja peč - Rožično,nedoločeno,2,350,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1662,MARKOVO-VIR-PODHRUŠKA,Markovo - Podhruška,nedoločeno,2,330,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1663,SREDNJA VAS,Srednja vas,nedoločeno,2,430,dezinfekcija z UV žarki
+043,Kamnik,1664,SNOVIK-PIRŠEVO,Občina Kamnik,nedoločeno,2,70,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1665,ŠMARTNO-BUČ,Šmartno - Buč,nedoločeno,2,320,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1666,BUČ,Občina Kamnik,nedoločeno,2,70,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1667,TUHINJ,Tuhinj,nedoločeno,2,470,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1668,SOMEŠCA,Somešca,nedoločeno,4,570,
+043,Kamnik,1669,CIRKUŠE,Občina Kamnik,nedoločeno,2,210,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,1670,HRUŠEVKA,Hruševka,nedoločeno,2,46,
+043,Kamnik,1672,MOTNIK,Občina Kamnik,nedoločeno,2,189,
+043,Kamnik,346,KAMNIK - IVERJE,Komunalno podjetje Kamnik,Podzemna - brez vpliva površinske vode,9,21617,ni priprave
+043,Kamnik,347,POREBER - MARKOVO,Komunalno podjetje Kamnik,pod vplivom površinske vode,2,180,dezinfekcija z natrijevim hipokloritom
+043,Kamnik,634,MENINA KAMNIK,MENINA KAMNIK,Podzemna - brez vpliva površinske vode,2,104,ni podatka
+043,Kamnik,915,PŠAJNOVICA #2,Komunalno podjetje Kamnik,Podzemna - brez vpliva površinske vode,2,123,dezinfekcija z natrijevim hipokloritom
+044,Kanal,1400,GORENJE DESKLE,Občina Kanal ob Soči,pod vplivom površinske vode,2,279,"ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+044,Kanal,1535,KANALSKI VRH,Občina Kanal ob Soči,pod vplivom površinske vode,2,69,"filtri, koagulacija, flokulacija, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+044,Kanal,1536,KAL NAD KANALOM,Občina Kanal ob Soči,pod vplivom površinske vode,2,151,"filtri, dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+044,Kanal,1795,AVČE,Občina Kanal ob Soči,pod vplivom površinske vode,2,197,"ultrafiltracija, dezinfekcija z natrijevim hipokloritom"
+044,Kanal,1804,PRILESJE,Občina Kanal ob Soči,pod vplivom površinske vode,2,55,"filtri, koagulacija, flokulacija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+044,Kanal,241,KANAL,Občina Kanal ob Soči,pod vplivom površinske vode,4,1832,"ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+044,Kanal,245,DESKLE - ANHOVO,Občina Kanal ob Soči,pod vplivom površinske vode,3,1030,"filtri, koagulacija, flokulacija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+044,Kanal,275,AJBA,Občina Kanal ob Soči,pod vplivom površinske vode,2,70,"ultrafiltracija, dezinfekcija z natrijevim hipokloritom"
+044,Kanal,396,KAMBREŠKO,Občina Kanal ob Soči,pod vplivom površinske vode,2,60,"filtri, koagulacija, flokulacija, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+044,Kanal,412,LOŽICE,Občina Kanal ob Soči,pod vplivom površinske vode,2,264,"ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+044,Kanal,419,ROČINJ - DOBLAR,Občina Kanal ob Soči,pod vplivom površinske vode,2,369,"ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+046,Kobarid,1273,IDRSKO,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,355,dezinfekcija z natrijevim hipokloritom
+046,Kobarid,1365,KOSEČ,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,68,dezinfekcija z natrijevim hipokloritom
+046,Kobarid,1513,MLEKARNA PLANIKA,MLEKARNA PLANIKA,pod vplivom površinske vode,2,50,dezinfekcija z natrijevim hipokloritom
+046,Kobarid,1681,ROBIDIŠČE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,13,dezinfekcija z natrijevim hipokloritom
+046,Kobarid,251,DREŽNICA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,256,dezinfekcija z natrijevim hipokloritom
+046,Kobarid,252,SEDLO - STARO SELO,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,4,800,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+046,Kobarid,265,TRNOVO OB SOČI,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,143,dezinfekcija z natrijevim hipokloritom
+046,Kobarid,267,LIVEK,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,146,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+046,Kobarid,271,SUŽID,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,129,dezinfekcija z natrijevim hipokloritom
+046,Kobarid,274,LIVŠKE RAVNE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,21,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+046,Kobarid,279,SVINO,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,85,dezinfekcija z natrijevim hipokloritom
+046,Kobarid,373,KOBARID,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,4,1489,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+046,Kobarid,402,LADRA - SMAST,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,375,dezinfekcija z natrijevim hipokloritom
+048,Kočevje,1139,GOTENICA,MNZ,pod vplivom površinske vode,2,110,dezinfekcija z natrijevim hipokloritom
+048,Kočevje,671,BREZOVICA - VIMOLJ,Hydrovod d.o.o.,pod vplivom površinske vode,2,146,dezinfekcija z natrijevim hipokloritom
+048,Kočevje,677,KOČEVSKA REKA,Hydrovod d.o.o.,Podzemna - brez vpliva površinske vode,2,313,dezinfekcija z UV žarki
+048,Kočevje,678,KOPRIVNIK_,Hydrovod d.o.o.,pod vplivom površinske vode,2,65,dezinfekcija z natrijevim hipokloritom
+048,Kočevje,691,KOČEVJE,Hydrovod d.o.o.,pod vplivom površinske vode,12,20462,"filtri, dezinfekcija s plinskim klorom"
+049,Komen,328,VODOVOD BRESTOVICA,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,5,19000,"filtri, redna dezinfekcija, dezinfekcija s plinskim klorom"
+049,Komen,747,BRANICA,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,2,176,"filtri, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+050,Koper/Capodistria,172,RIŽANSKI VODOVOD,Rižanski vodovod Koper,pod vplivom površinske vode,30,89433,"ultrafiltracija, dezinfekcija s plinskim klorom"
+050,Koper/Capodistria,756,LOKA,MESTNA OBČINA KOPER,pod vplivom površinske vode,2,76,ni priprave
+051,Kozje,1150,KOZJE,OKP Rogaška Slatina,pod vplivom površinske vode,2,192,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+051,Kozje,1167,PODSREDA,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,205,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+051,Kozje,314,KOPRIVNICA,Kostak,Podzemna - brez vpliva površinske vode,2,314,dezinfekcija z natrijevim hipokloritom
+051,Kozje,859,BUČE,OKP Rogaška Slatina,pod vplivom površinske vode,2,94,ni priprave
+051,Kozje,975,OSREDEK,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,40,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+052,Kranj,104,KRANJ,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,15,61876,"ultrafiltracija, redna dezinfekcija, dezinfekcija z UV žarki"
+052,Kranj,1059,OO GOLNIK,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,4,1137,"redna dezinfekcija, dezinfekcija z UV žarki"
+052,Kranj,1060,GORIČE,KS Vodovodni odbor Goriče,pod vplivom površinske vode,4,800,ni priprave
+052,Kranj,1100,JAVORNIK,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,2,223,"redna dezinfekcija, dezinfekcija z UV žarki"
+052,Kranj,59,TRSTENIK,"Komunala Kranj, d.o.o.",Podzemna - brez vpliva površinske vode,4,1289,ni priprave
+052,Kranj,60,BESNICA,"Komunala Kranj, d.o.o.",Podzemna - brez vpliva površinske vode,4,927,"redna dezinfekcija, dezinfekcija z UV žarki"
+052,Kranj,632,BESNICA (ZGORNJA),VZ Zg. Besnica,Podzemna - brez vpliva površinske vode,4,700,ni priprave
+053,Kranjska Gora,69,RATEČE,Komunala Kranjska Gora,Podzemna - brez vpliva površinske vode,4,667,dezinfekcija z UV žarki
+053,Kranjska Gora,71,JASNA,Komunala Kranjska Gora,Podzemna - brez vpliva površinske vode,2,250,ni priprave
+053,Kranjska Gora,74,BELCA,Komunala Kranjska Gora,Podzemna - brez vpliva površinske vode,2,84,dezinfekcija z UV žarki
+053,Kranjska Gora,75,DOVJE,Komunala Kranjska Gora,Podzemna - brez vpliva površinske vode,4,622,dezinfekcija z UV žarki
+053,Kranjska Gora,988,"KRANJSKA GORA, LOG, GOZD MARTULJEK",Komunala Kranjska Gora,Podzemna - brez vpliva površinske vode,7,3256,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+053,Kranjska Gora,989,MOJSTRANA,Komunala Kranjska Gora,Podzemna - brez vpliva površinske vode,3,1086,dezinfekcija z UV žarki
+054,Krško,1411,STAGONCE - KANCIJAN,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,60,dezinfekcija z natrijevim hipokloritom
+054,Krško,145,KRŠKO,Kostak,Podzemna - brez vpliva površinske vode,13,14228,"dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom"
+054,Krško,150,SENOVO - BRESTANICA,Kostak,Podzemna - brez vpliva površinske vode,4,3759,"ultrafiltracija, dezinfekcija s plinskim klorom"
+054,Krško,1591,JEVŠA-REŠTANJ-MALI KAMEN-ŠEDEM,Mali Kamen,Podzemna - brez vpliva površinske vode,2,230,dezinfekcija z natrijevim hipokloritom
+054,Krško,228,DOLENJA VAS,Kostak,Podzemna - brez vpliva površinske vode,4,720,dezinfekcija z natrijevim hipokloritom
+054,Krško,229,PODBOČJE,Kostak,Podzemna - brez vpliva površinske vode,4,956,dezinfekcija z natrijevim hipokloritom
+054,Krško,305,RAKA,Kostak,Podzemna - brez vpliva površinske vode,4,1929,dezinfekcija z natrijevim hipokloritom
+054,Krško,310,V. TRN,Kostak,Podzemna - brez vpliva površinske vode,4,910,dezinfekcija s plinskim klorom
+054,Krško,313,SLOM ILOVEC,Slom Pihovec,Podzemna - brez vpliva površinske vode,2,250,ni priprave
+054,Krško,446,G. LESKOVEC - LOŽICE,Gorenji Leskovec,pod vplivom površinske vode,2,150,dezinfekcija z natrijevim hipokloritom
+054,Krško,447,MALI KAMEN,Mali Kamen,pod vplivom površinske vode,2,175,dezinfekcija z natrijevim hipokloritom
+054,Krško,451,V. KAMEN,Kostak,pod vplivom površinske vode,2,185,dezinfekcija z natrijevim hipokloritom
+054,Krško,453,ROŽNO - DOLENJI LESKOVEC,Rožno Dolenji Leskovec,pod vplivom površinske vode,2,220,ni priprave
+054,Krško,468,G. PIJAVŠKO,G. Pijavško,pod vplivom površinske vode,2,90,dezinfekcija z natrijevim hipokloritom
+054,Krško,480,ARDRO PRI RAKI,Kostak,pod vplivom površinske vode,2,70,dezinfekcija z natrijevim hipokloritom
+054,Krško,491,ROŽNO,Vodovod Rožno,pod vplivom površinske vode,2,68,dezinfekcija z natrijevim hipokloritom
+054,Krško,496,KOSTANJEK - ŠAPOLA,VO Kostanjek - Šapola,pod vplivom površinske vode,2,60,ni priprave
+054,Krško,517,PRESLADOL I.- KOZOLE #2,Presladol,pod vplivom površinske vode,2,62,dezinfekcija z natrijevim hipokloritom
+056,Kuzma,10,SISTEM B,Vodovod sistema B,Podzemna - brez vpliva površinske vode,4,41781,dezinfekcija s plinskim klorom
+057,Laško,1055,SEDRAŽ,KRAJEVNA SKUPNOST SEDRAŽ,Podzemna - brez vpliva površinske vode,2,180,ni priprave
+057,Laško,1128,LAŠKO,Komunala Laško,Podzemna - brez vpliva površinske vode,10,5130,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+057,Laško,1129,RIMSKE TOPLICE,Komunala Laško,Podzemna - brez vpliva površinske vode,4,1080,dezinfekcija z natrijevim hipokloritom
+057,Laško,1132,TRIJE STUDENCI,Komunala Laško,Podzemna - brez vpliva površinske vode,4,1430,dezinfekcija z natrijevim hipokloritom
+057,Laško,1345,ZIDANI MOST,Komunala Laško,Podzemna - brez vpliva površinske vode,2,175,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+057,Laško,55,PLAVŠKI ROVT,JEKO,pod vplivom površinske vode,2,75,"redna dezinfekcija, dezinfekcija z UV žarki"
+057,Laško,874,HUDA JAMA,Komunala Laško,Podzemna - brez vpliva površinske vode,2,348,dezinfekcija z natrijevim hipokloritom
+057,Laško,878,JURKLOŠTER,Komunala Laško,Podzemna - brez vpliva površinske vode,2,110,dezinfekcija z natrijevim hipokloritom
+058,Lenart,1039,SELCE,Vodovodna zadruga Selce,Podzemna - brez vpliva površinske vode,2,270,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+058,Lenart,1045,STRMA GORA,OBČ. LENART,pod vplivom površinske vode,2,300,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+059,Lendava/Lendva,1679,Gaberje,EKO-PARK,Podzemna - brez vpliva površinske vode,7,12250,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+060,Litija,1022,LITIJA - ŠMARTNO - GOLIŠČE,JP KSP Litija d.o.o.,pod vplivom površinske vode,7,8960,dezinfekcija s plinskim klorom
+060,Litija,1073,KRESNICE,JP KSP Litija d.o.o.,pod vplivom površinske vode,4,980,dezinfekcija z natrijevim hipokloritom
+060,Litija,1355,JEVNICA,KS Jevnica,pod vplivom površinske vode,4,921,dezinfekcija z natrijevim hipokloritom
+060,Litija,1356,SAVA - PONOVIČE,JP KSP Litija d.o.o.,pod vplivom površinske vode,4,510,dezinfekcija z natrijevim hipokloritom
+060,Litija,1501,GABROVKA,JP KSP Litija d.o.o.,pod vplivom površinske vode,4,600,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+060,Litija,1502,RIBČE - HOTIČ,JP KSP Litija d.o.o.,pod vplivom površinske vode,4,750,dezinfekcija z natrijevim hipokloritom
+060,Litija,1503,VODOVOD DOLE,JP KSP Litija d.o.o.,Podzemna - brez vpliva površinske vode,2,350,dezinfekcija z natrijevim hipokloritom
+060,Litija,1516,VAČE,JP KSP Litija d.o.o.,Podzemna - brez vpliva površinske vode,4,584,dezinfekcija z natrijevim hipokloritom
+060,Litija,1517,ČATEŠKA GORA,JP KSP Litija d.o.o.,Podzemna - brez vpliva površinske vode,2,200,
+060,Litija,1518,BREZOVO,KS Gabrovka,Podzemna - brez vpliva površinske vode,2,150,
+060,Litija,1519,VODICE (Litija),JP KSP Litija d.o.o.,Podzemna - brez vpliva površinske vode,2,100,dezinfekcija z natrijevim hipokloritom
+060,Litija,1520,SPODNJI LOG,KS Spodnji Log,Podzemna - brez vpliva površinske vode,2,80,
+060,Litija,1638,Mala Goba,JP KSP Litija d.o.o.,Podzemna - brez vpliva površinske vode,2,80,dezinfekcija z natrijevim hipokloritom
+060,Litija,1639,Konjšica,JP KSP Litija d.o.o.,Podzemna - brez vpliva površinske vode,2,130,dezinfekcija z natrijevim hipokloritom
+060,Litija,1703,JARŠKI PROD  - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,8,19041,"občasna dezinfekcija, dezinfekcija s plinskim klorom"
+060,Litija,337,DEŠEN - MIKLAVŽ - KATARIJA,Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,2,119,dezinfekcija z UV žarki
+060,Litija,795,POLŠNIK,JP KSP Litija d.o.o.,Podzemna - brez vpliva površinske vode,2,450,dezinfekcija z natrijevim hipokloritom
+061,Ljubljana,1005,ŽLEBE - SENIČICA,Občina Medvode,pod vplivom površinske vode,2,230,dezinfekcija z natrijevim hipokloritom
+061,Ljubljana,1155,PODMOLNIK,MOL,Podzemna - brez vpliva površinske vode,4,620,ni priprave
+061,Ljubljana,1162,ŠENTPAVEL,MOL,Podzemna - brez vpliva površinske vode,2,170,ni priprave
+061,Ljubljana,1507,ŠMARNA GORA,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,2,1,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+061,Ljubljana,1628,Trebeljevo,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,828,dezinfekcija z natrijevim hipokloritom
+061,Ljubljana,1701,KLEČE  - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,48,138695,ni priprave
+061,Ljubljana,1702,ŠENTVID - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,25,37633,ni priprave
+061,Ljubljana,1703,JARŠKI PROD  - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,19041,"občasna dezinfekcija, dezinfekcija s plinskim klorom"
+061,Ljubljana,1705,BREST - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,11,28423,"dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+061,Ljubljana,1706,KLEČE/BREST - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,27,17666,dezinfekcija s plinskim klorom
+061,Ljubljana,1707,JARŠKI PROD/HRASTJE/KLEČE - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,4171,ni priprave
+061,Ljubljana,1708,KLEČE/HRASTJE - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,37,14987,ni priprave
+061,Ljubljana,1709,HRASTJE/KLEČE -1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,16,38347,ni priprave
+061,Ljubljana,2,SADINJA VAS,MOL,Podzemna - brez vpliva površinske vode,2,450,ni priprave
+061,Ljubljana,220,BREZJE PRI LIPOGLAVU,MOL,Podzemna - brez vpliva površinske vode,2,101,ni podatka
+061,Ljubljana,221,ČEŠNJICE - ZAGRADIŠČE,MOL,Podzemna - brez vpliva površinske vode,2,205,ni podatka
+061,Ljubljana,307,JANČE - GABERJE,MOL,Podzemna - brez vpliva površinske vode,2,110,ni podatka
+061,Ljubljana,440,JAVOR VAS,MOL,Podzemna - brez vpliva površinske vode,2,100,dezinfekcija z UV žarki
+061,Ljubljana,640,BESNICA ŠOLA,MOL,nedoločeno,2,37,ni podatka
+061,Ljubljana,937,PODLIPOGLAV,MOL,Podzemna - brez vpliva površinske vode,2,182,dezinfekcija z natrijevim hipokloritom
+062,Ljubno,1810,LJUBNO OB SAVINJI,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,4,1263,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+062,Ljubno,1811,RADMIRJE,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,2,462,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+062,Ljubno,1817,OKONINA,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,2,219,dezinfekcija z natrijevim hipokloritom
+063,Ljutomer,10,SISTEM B,Vodovod sistema B,Podzemna - brez vpliva površinske vode,2,41781,dezinfekcija s plinskim klorom
+063,Ljutomer,1606,Bioterme Mala Nedelja,Segrap,Podzemna - brez vpliva površinske vode,2,580,
+063,Ljutomer,1818,VODARNA MOTA,PRLEŠKA KOMUNALA D.O.O.,Podzemna - brez vpliva površinske vode,2,2700,
+063,Ljutomer,1837,VODARNA LUKAVCI,PRLEŠKA KOMUNALA D.O.O.,Podzemna - brez vpliva površinske vode,10,13800,
+064,Logatec,1021,Logatec,KP Logatec d.o.o.,Podzemna - brez vpliva površinske vode,7,10051,"filtri, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+064,Logatec,1078,LAZE JAKOVICA,KP Logatec d.o.o.,Podzemna - brez vpliva površinske vode,2,414,"filtri, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+064,Logatec,1079,ROVTE,KP Logatec d.o.o.,Podzemna - brez vpliva površinske vode,4,1257,dezinfekcija z UV žarki
+064,Logatec,1081,MEDVEDJE BRDO,KP Logatec d.o.o.,Podzemna - brez vpliva površinske vode,2,305,dezinfekcija z UV žarki
+064,Logatec,1266,HOTEDRŠICA,KP Logatec d.o.o.,pod vplivom površinske vode,4,760,dezinfekcija z natrijevim hipokloritom
+064,Logatec,1522,Grčarevec,KP Logatec d.o.o.,Podzemna - brez vpliva površinske vode,2,264,"filtri, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+064,Logatec,1646,Vrh Svetih Treh Kraljev,KP Logatec d.o.o.,Podzemna - brez vpliva površinske vode,2,102,"filtri, dezinfekcija z natrijevim hipokloritom"
+065,Loška dolina,1082,STARI TRG - LOŽ,JP Komunala Cerknica d.o.o.,pod vplivom površinske vode,4,3497,"ultrafiltracija, dezinfekcija z natrijevim hipokloritom, dezinfekcija s klorovim dioksidom, dezinfekcija z UV žarki"
+066,Loški Potok,681,LOŠKI POTOK,Hydrovod d.o.o.,pod vplivom površinske vode,4,1805,"filtri, dezinfekcija s plinskim klorom"
+066,Loški Potok,687,TRAVA - SREDNJA VAS,Hydrovod d.o.o.,pod vplivom površinske vode,2,78,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+067,Luče,1113,STRUGE,OBČINA LUČE,pod vplivom površinske vode,2,80,"dezinfekcija z Dizosan klor tabletami, občasna dezinfekcija"
+067,Luče,912,LUČE,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,4,577,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+068,Lukovica,1494,BRŠLENOVICA - ŠENTOŽBOLT,Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,2,87,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+068,Lukovica,1624,Trojane,Občina Lukovica,pod vplivom površinske vode,1,100,
+068,Lukovica,1671,RAKITOVEC,Občina Kamnik,nedoločeno,2,70,dezinfekcija z natrijevim hipokloritom
+068,Lukovica,336,TATERMAN - KAMRCA - ŽIROVŠE (Črni graben),Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,3,7843,dezinfekcija z UV žarki
+069,Majšperk,1588,OO-6- Dravsko polje in Majšperk,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,2,12100,
+070,Maribor,1218,območje 11 - GAJ,Mariborski vodovod,Podzemna - brez vpliva površinske vode,2,86,dezinfekcija z natrijevim hipokloritom
+070,Maribor,1640,območje 13-Mariborski otok,Mariborski vodovod,pod vplivom površinske vode,2,1,dezinfekcija z natrijevim hipokloritom
+070,Maribor,799,območje 1-MARIBOR,Mariborski vodovod,Podzemna - brez vpliva površinske vode,53,84503,ni priprave
+070,Maribor,800,območje 2-HOČE-MIKLAVŽ,Mariborski vodovod,Podzemna - brez vpliva površinske vode,10,27331,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom"
+070,Maribor,806,območje 7 - KAMNICA -BRESTERNICA,Mariborski vodovod,Podzemna - brez vpliva površinske vode,7,4002,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+070,Maribor,921,območje 8 - SREDNJE,Mariborski vodovod,Podzemna - brez vpliva površinske vode,2,75,dezinfekcija z natrijevim hipokloritom
+071,Medvode,1002,ŽLEBE - PLANINA - JETERBENK #2,Društvo za varstvo voda ŽLEBE,Podzemna - brez vpliva površinske vode,2,140,dezinfekcija z natrijevim hipokloritom
+071,Medvode,1006,ŽLEBE ,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,2,300,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+071,Medvode,1475,DRAGA,VO Draga,Podzemna - brez vpliva površinske vode,2,115,
+071,Medvode,1611,Trnovec - Govejek,Občina Medvode,pod vplivom površinske vode,2,100,dezinfekcija z natrijevim hipokloritom
+071,Medvode,1655,STUDENČICE,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,2,154,dezinfekcija z natrijevim hipokloritom
+071,Medvode,338,MEDVODE,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,10,14369,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+071,Medvode,956,GOLO BRDO,JP VOKA SNAGA d.o.o.,pod vplivom površinske vode,2,54,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+071,Medvode,987,GOLO BRDO - POLANA,Občina Medvode,pod vplivom površinske vode,2,142,ni priprave
+072,Mengeš,1629,Mengeš,Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,3,2628,dezinfekcija z UV žarki
+072,Mengeš,334,DOMŽALE - TRZIN - MENGEŠ,Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,5,36909,"občasna dezinfekcija, dezinfekcija s plinskim klorom"
+073,Metlika,142,METLIKA OBRH,Komunala Metlika,pod vplivom površinske vode,4,5775,"dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+073,Metlika,143,METLIKA - JAMNIKI,Komunala Metlika,pod vplivom površinske vode,4,2211,dezinfekcija z natrijevim hipokloritom
+073,Metlika,315,METLIKA - HRAST,Komunala Metlika,pod vplivom površinske vode,2,570,dezinfekcija z natrijevim hipokloritom
+074,Mežica,21,MEŽICA,JKP Ravne na Koroškem,Podzemna - brez vpliva površinske vode,4,3154,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+074,Mežica,942,MEŽICA - SP. BREG,Komunala Mežica,Podzemna - brez vpliva površinske vode,2,43,ni priprave
+074,Mežica,944,MEŽICA - ZG. BREG,Komunala Mežica,pod vplivom površinske vode,2,60,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+076,Mislinja,1687,Ribniška koča,PD Paloma,pod vplivom površinske vode,1,50,
+076,Mislinja,51,MISLINJA,JKP SLOVENJ GRADEC,pod vplivom površinske vode,4,1140,dezinfekcija z natrijevim hipokloritom
+076,Mislinja,660,DOVŽE,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,1,100,dezinfekcija z natrijevim hipokloritom
+076,Mislinja,661,ZAVRŠE,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,2,200,ni priprave
+076,Mislinja,675,DOLIČ #2,JKP SLOVENJ GRADEC,pod vplivom površinske vode,2,400,dezinfekcija z natrijevim hipokloritom
+077,Moravče,335,PLES - MORAVČE - DRTIJA - STRAŽA,Prodnik d.o.o.,Podzemna - brez vpliva površinske vode,4,4432,"hitri peščeni filtri, počasni peščeni filtri, dezinfekcija z natrijevim hipokloritom"
+077,Moravče,589,KRIŽEVSKA VAS,Občina Dol pri Ljubljani,pod vplivom površinske vode,2,54,"filtri, dezinfekcija z natrijevim hipokloritom"
+078,Moravske Toplice,10,SISTEM B,Vodovod sistema B,Podzemna - brez vpliva površinske vode,6,41781,dezinfekcija s plinskim klorom
+078,Moravske Toplice,1499,DOMANJŠEVCI ,Vodovod sistema B,Podzemna - brez vpliva površinske vode,2,837,ni priprave
+079,Mozirje,1692,DOBROVLJE PRI MOZIRJU,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,2,26,dezinfekcija z natrijevim hipokloritom
+079,Mozirje,1808,MOZIRJE,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,3,6688,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+080,Murska Sobota,10,SISTEM B,Vodovod sistema B,Podzemna - brez vpliva površinske vode,11,41781,dezinfekcija s plinskim klorom
+081,Muta,30,GORTINA,JKP RADLJE,pod vplivom površinske vode,4,501,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+082,Naklo,104,KRANJ,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,6,61876,"ultrafiltracija, redna dezinfekcija, dezinfekcija z UV žarki"
+082,Naklo,340,KOVOR - NAKLO,"Komunala Kranj, d.o.o.",Podzemna - brez vpliva površinske vode,4,3270,ni priprave
+083,Nazarje,1812,LETOŠČ - ŠMARTNO - VOLOG,JP KOMUNALA p.o. Mozirje,nedoločeno,2,71,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+083,Nazarje,1813,LETOŠČ - ŠMARTNO - BRDO,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,2,72,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+083,Nazarje,1814,LETOŠČ - ŠMARTNO OB DRETI,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,2,473,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+084,Nova Gorica,1392,OZELJAN,VIK NG,Podzemna - brez vpliva površinske vode,4,601,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+084,Nova Gorica,1510,SVETA GORA,VIK NG,pod vplivom površinske vode,2,8,"filtri, dezinfekcija z UV žarki"
+084,Nova Gorica,244,ČEPOVAN - TRNOVO,VIK NG,pod vplivom površinske vode,4,850,"filtri, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+084,Nova Gorica,246,GRGAR,VIK NG,pod vplivom površinske vode,4,782,"filtri, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+084,Nova Gorica,366,HUBELJ NG,VIK NG,pod vplivom površinske vode,1,8295,"ultrafiltracija, dezinfekcija s plinskim klorom"
+084,Nova Gorica,367,NOVA GORICA,VIK NG,pod vplivom površinske vode,2,29670,"filtri, koagulacija, flokulacija, dezinfekcija s plinskim klorom, dezinfekcija z ozonom, dezinfekcija z UV žarki"
+084,Nova Gorica,374,KROMBERK,VIK NG,pod vplivom površinske vode,2,899,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+084,Nova Gorica,375,OSEK - VITOVLJE,VIK NG,Podzemna - brez vpliva površinske vode,4,2053,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+084,Nova Gorica,462,G. JESENICE,G. Jesenice,pod vplivom površinske vode,2,164,ni priprave
+085,Novo mesto,132,NOVO MESTO - JEZERO,Komunala Novo mesto,pod vplivom površinske vode,9,22721,dezinfekcija s plinskim klorom
+085,Novo mesto,161,BRUSNICE - RATEŽ,Komunala Novo mesto,pod vplivom površinske vode,4,1839,"dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+085,Novo mesto,162,GABRJE,Komunala Novo mesto,pod vplivom površinske vode,4,599,dezinfekcija s plinskim klorom
+085,Novo mesto,163,G. SUHADOL,Komunala Novo mesto,Podzemna - brez vpliva površinske vode,2,60,dezinfekcija s plinskim klorom
+085,Novo mesto,188,KAMENJE,Komunala Novo mesto,pod vplivom površinske vode,2,163,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+085,Novo mesto,592,NOVO MESTO - STOPIČE,Komunala Novo mesto,pod vplivom površinske vode,13,13513,"dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+087,Ormož,798,ZAJETJE OTOK,Komunala Ormož d.o.o.,pod vplivom površinske vode,2,18000,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z ozonom"
+088,Osilnica,1307,RIBJEK - OSILNICA,Občina Osilnica,pod vplivom površinske vode,2,98,ni podatka
+089,Pesnica,803,območje 5-SLOVENSKE GORICE,Mariborski vodovod,Podzemna - brez vpliva površinske vode,8,31048,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+090,Piran/Pirano,172,RIŽANSKI VODOVOD,Rižanski vodovod Koper,pod vplivom površinske vode,11,89433,"ultrafiltracija, dezinfekcija s plinskim klorom"
+091,Pivka,197,Osrednji del VS Postojna-Pivka,"Kovod Postojna, d.o.o",pod vplivom površinske vode,8,19851,"koagulacija, flokulacija, ultrafiltracija, dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+091,Pivka,769,SUHORJE,"Kovod Postojna, d.o.o",pod vplivom površinske vode,2,62,"filtri, dezinfekcija s plinskim klorom"
+092,Podčetrtek,1149,PODČETRTEK - OLIMJE,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,4,505,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+092,Podčetrtek,1152,PRISTAVA PRI MESTINJU,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,4,1106,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+092,Podčetrtek,1165,FUŽINE - OBSOTELJE,OKP Rogaška Slatina,pod vplivom površinske vode,4,2660,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+092,Podčetrtek,1538,MUKOVEC - VRH - LASTNIČ,OKP Rogaška Slatina,pod vplivom površinske vode,2,421,dezinfekcija z natrijevim hipokloritom
+093,Podvelka,1360,PODVELKA - STARI,JKP RADLJE,pod vplivom površinske vode,2,120,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+093,Podvelka,46,BREZNO,JKP RADLJE,Podzemna - brez vpliva površinske vode,2,360,ni priprave
+093,Podvelka,47,PODVELKA - RADLJE,JKP RADLJE,Podzemna - brez vpliva površinske vode,2,320,ni priprave
+093,Podvelka,947,KAPLA,JKP RADLJE,Podzemna - brez vpliva površinske vode,2,70,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+093,Podvelka,948,LEHEN,JKP RADLJE,pod vplivom površinske vode,2,100,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+094,Postojna,196,STRANE-HRUŠEVJE - ŠMIHEL,"Kovod Postojna, d.o.o",pod vplivom površinske vode,4,1917,"koagulacija, flokulacija, ultrafiltracija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+094,Postojna,197,Osrednji del VS Postojna-Pivka,"Kovod Postojna, d.o.o",pod vplivom površinske vode,14,19851,"koagulacija, flokulacija, ultrafiltracija, dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+094,Postojna,757,MALO UBELJSKO,KS V. Ubeljsko,pod vplivom površinske vode,2,54,ni priprave
+094,Postojna,765,RAZDRTO,KS Razdrto,pod vplivom površinske vode,2,168,dezinfekcija z UV žarki
+094,Postojna,772,VELIKO UBELJSKO,KS V. Ubeljsko,pod vplivom površinske vode,2,79,ni priprave
+095,Preddvor,124,PREDDVOR,VZ Preddvor,Podzemna - brez vpliva površinske vode,4,1285,dezinfekcija z UV žarki
+096,Ptuj,1589,"OO-7- Ptuj, Grajenščak",Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,6,8400,
+096,Ptuj,782,Ptuj_OO1 in OO2,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,5,28100,ni priprave
+097,Puconci,699,GORICA,Občina Puconci,Podzemna - brez vpliva površinske vode,2,279,dezinfekcija z natrijevim hipokloritom
+098,Rače - Fram,1033,RADIZEL,Občina Hoče - Slivnica,pod vplivom površinske vode,4,1550,občasna dezinfekcija
+098,Rače - Fram,1034,HOTINJA VAS,Občina Hoče - Slivnica,pod vplivom površinske vode,2,150,občasna dezinfekcija
+098,Rače - Fram,924,FRAM,OBČ.RAČE-FRAM,pod vplivom površinske vode,4,3678,ni priprave
+098,Rače - Fram,926,RANČE,OBČ.RAČE-FRAM,pod vplivom površinske vode,2,201,ni priprave
+099,Radeče,1130,RADEČE,JP KOMUNALA RADEČE d.o.o.,Podzemna - brez vpliva površinske vode,4,2600,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+099,Radeče,1131,SVIBNO,JP KOMUNALA RADEČE d.o.o.,Podzemna - brez vpliva površinske vode,2,150,dezinfekcija z natrijevim hipokloritom
+099,Radeče,1635,NJIVICE,JP KOMUNALA RADEČE d.o.o.,Podzemna - brez vpliva površinske vode,2,240,dezinfekcija z natrijevim hipokloritom
+100,Radenci,1824,VODARNA PODGRAD - SEGOVCI (OMREŽJE RADENCI),Komunala Radgona d.o.o.,Podzemna - brez vpliva površinske vode,2,5600,
+100,Radenci,323,HRASTJE MOTA,Komunala Radgona d.o.o.,Podzemna - brez vpliva površinske vode,2,254,dezinfekcija z natrijevim hipokloritom
+101,Radlje ob Dravi,41,ZGORNJA VIŽINGA,JKP RADLJE,Podzemna - brez vpliva površinske vode,2,160,dezinfekcija z natrijevim hipokloritom
+101,Radlje ob Dravi,42,RADLJE OB DRAVI,JKP RADLJE,Podzemna - brez vpliva površinske vode,6,5500,ni priprave
+101,Radlje ob Dravi,43,VUHRED,JKP RADLJE,Podzemna - brez vpliva površinske vode,4,530,dezinfekcija z natrijevim hipokloritom
+101,Radlje ob Dravi,45,VAS - KOZJI VRH,JKP RADLJE,Podzemna - brez vpliva površinske vode,2,250,ni priprave
+101,Radlje ob Dravi,959,REMŠNIK,JKP RADLJE,pod vplivom površinske vode,2,180,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+102,Radovljica,1498,LESCE,Komunala Radovljica,Podzemna - brez vpliva površinske vode,4,3704,dezinfekcija z natrijevim hipokloritom
+102,Radovljica,1636,Šobec,Infrastruktura Bled,Podzemna - brez vpliva površinske vode,2,300,
+102,Radovljica,350,ZALOŠE,Komunala Radovljica,pod vplivom površinske vode,2,91,dezinfekcija z UV žarki
+102,Radovljica,76,RADOVLJICA,Komunala Radovljica,Podzemna - brez vpliva površinske vode,10,11982,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+102,Radovljica,79,KROPA - KAMNA GORICA,Komunala Radovljica,pod vplivom površinske vode,4,2522,"filtri, dezinfekcija z natrijevim hipokloritom"
+102,Radovljica,809,PODNART,Komunala Radovljica,pod vplivom površinske vode,4,587,dezinfekcija z UV žarki
+102,Radovljica,821,RADOVNA ,Infrastruktura Bled,Podzemna - brez vpliva površinske vode,5,9564,ni priprave
+103,Ravne na Koroškem,1378,TOLSTI VRH III,Tolsti Vrh,Podzemna - brez vpliva površinske vode,2,112,ni priprave
+103,Ravne na Koroškem,1561,ZGO Železarna Ravne,Petrol,Podzemna - brez vpliva površinske vode,2,50,občasna dezinfekcija
+103,Ravne na Koroškem,23,RAVNE,JKP Ravne na Koroškem,Podzemna - brez vpliva površinske vode,4,4553,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+103,Ravne na Koroškem,25,KOTLJE,JKP Ravne na Koroškem,Podzemna - brez vpliva površinske vode,4,4319,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+104,Ribnica,1138,GAŠPINOVO - PRAPROČE,Občina Ribnica,pod vplivom površinske vode,2,70,ni priprave
+104,Ribnica,1157,STUDENČEVKA - SUŠJE,Studenčevka Sušje,pod vplivom površinske vode,2,208,dezinfekcija z natrijevim hipokloritom
+104,Ribnica,1158,SVETI GREGOR,Sv. Gregor,pod vplivom površinske vode,2,262,dezinfekcija z natrijevim hipokloritom
+104,Ribnica,1163,ŽLEBIČ,Občina Ribnica,pod vplivom površinske vode,2,234,ni podatka
+104,Ribnica,680,KOT - JURJEVICA - BREŽE,Hydrovod d.o.o.,pod vplivom površinske vode,4,540,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+104,Ribnica,685,SAJEVEC - DANE,Hydrovod d.o.o.,pod vplivom površinske vode,2,304,dezinfekcija z natrijevim hipokloritom
+104,Ribnica,691,KOČEVJE,Hydrovod d.o.o.,pod vplivom površinske vode,4,20462,"filtri, dezinfekcija s plinskim klorom"
+104,Ribnica,692,RIBNICA,Hydrovod d.o.o.,pod vplivom površinske vode,7,9259,"filtri, dezinfekcija s plinskim klorom"
+105,Rogašovci,10,SISTEM B,Vodovod sistema B,Podzemna - brez vpliva površinske vode,6,41781,dezinfekcija s plinskim klorom
+106,Rogaška Slatina,1133,LOKA - ŠMARJE -ROGAŠKA,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,4,12771,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+106,Rogaška Slatina,1328,SV. FLORIJAN,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,328,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+106,Rogaška Slatina,1343,ZGORNJE NEGONJE,OKP Rogaška Slatina,pod vplivom površinske vode,2,168,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+106,Rogaška Slatina,1344,BOČ CEROVEC,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,53,dezinfekcija z natrijevim hipokloritom
+106,Rogaška Slatina,1523,POLJČANE-ROGAŠKA-ROGATEC,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,3,15615,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+107,Rogatec,1166,DONAČKA GORA,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,85,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+107,Rogatec,1329,SVETI JURIJ,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,25,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+107,Rogatec,1523,POLJČANE-ROGAŠKA-ROGATEC,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,4,15615,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+108,Ruše,1189,LV LOBNICA,Občina Ruše,pod vplivom površinske vode,2,40,ni priprave
+109,Semič,144,ČRNOMELJ - ČERMOŠNJICE,Komunala Črnomelj,pod vplivom površinske vode,2,190,dezinfekcija z natrijevim hipokloritom
+109,Semič,1488,ROŽNI DOL - POTOKI,Komunala Črnomelj,pod vplivom površinske vode,2,113,dezinfekcija z natrijevim hipokloritom
+109,Semič,797,ČRNOMELJ-SEMIČ,Komunala Črnomelj,pod vplivom površinske vode,4,2912,"dezinfekcija s plinskim klorom, dezinfekcija s klorovim dioksidom"
+110,Sevnica,1144,SEVNICA,KOMUNALA d.o.o. SEVNICA,Podzemna - brez vpliva površinske vode,7,5410,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1176,DUO IMPOLJCA,DUO IMPOLJCA,Podzemna - brez vpliva površinske vode,2,350,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1412,DOLNJE BREZOVO,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,129,"filtri, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1413,GRAHOVICA OKIČ,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,90,dezinfekcija z natrijevim hipokloritom
+110,Sevnica,1414,LUKOVEC,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,187,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1418,BREG - ŠENTJUR,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,175,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+110,Sevnica,1419,LOKA PRI ZIDANEM MOSTU - RAČICA,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,480,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1422,RAZBOR - LISCE,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,98,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1423,PRIMOŽ,KOMUNALA d.o.o. SEVNICA,Podzemna - brez vpliva površinske vode,4,1090,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1426,KRSINJI VRH,KS Tržišče,Podzemna - brez vpliva površinske vode,2,62,
+110,Sevnica,1436,VRH PRI BOŠTANJU,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,137,dezinfekcija z natrijevim hipokloritom
+110,Sevnica,1480,Šmarčna - Kompolje,KOMUNALA d.o.o. SEVNICA,Podzemna - brez vpliva površinske vode,2,270,dezinfekcija z natrijevim hipokloritom
+110,Sevnica,1482,Spodnje Vodale,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,142,"filtri, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+110,Sevnica,1544,Žigrski Vrh,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,170,dezinfekcija z natrijevim hipokloritom
+110,Sevnica,1545,Ledina (Sevnica),KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,101,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1546,Skrovnik,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,65,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,1580,DOLNJE BREZOVO  - INPLET,KOMUNALA d.o.o. SEVNICA,Podzemna - brez vpliva površinske vode,2,129,dezinfekcija z natrijevim hipokloritom
+110,Sevnica,479,NOVA GORA,KOMUNALA d.o.o. SEVNICA,Podzemna - brez vpliva površinske vode,4,750,dezinfekcija z natrijevim hipokloritom
+110,Sevnica,828,BLANCA,KOMUNALA d.o.o. SEVNICA,Podzemna - brez vpliva površinske vode,4,690,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,831,BOŠTANJ,KS Boštanj,Podzemna - brez vpliva površinske vode,4,1100,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,857,Brunk in Brunška gora,JP KOMUNALA RADEČE d.o.o.,Podzemna - brez vpliva površinske vode,2,270,dezinfekcija z natrijevim hipokloritom
+110,Sevnica,890,KRMELJ,KOMUNALA d.o.o. SEVNICA,Podzemna - brez vpliva površinske vode,4,1195,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+110,Sevnica,900,LOG PRI SEVNICI,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,322,dezinfekcija z natrijevim hipokloritom
+110,Sevnica,999,TRNOVEC,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,80,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+111,Sežana,328,VODOVOD BRESTOVICA,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,9,19000,"filtri, redna dezinfekcija, dezinfekcija s plinskim klorom"
+111,Sežana,766,SELA,OBČINA SEŽANA,pod vplivom površinske vode,2,50,ni priprave
+111,Sežana,781,ŠTJAK,KRAŠKI VODOVOD SEŽANA D.O.O.,pod vplivom površinske vode,2,156,"filtri, dezinfekcija z natrijevim hipokloritom"
+112,Slovenj Gradec,1381,Sv. Jedrt,Jedert - nova vas,Podzemna - brez vpliva površinske vode,2,80,ni priprave
+112,Slovenj Gradec,1613,Počitniško naselje Partizanka,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,2,45,dezinfekcija z natrijevim hipokloritom
+112,Slovenj Gradec,49,MISLINJSKA DOBRAVA,JKP SLOVENJ GRADEC,pod vplivom površinske vode,2,350,dezinfekcija z natrijevim hipokloritom
+112,Slovenj Gradec,50,TURIŠKA VAS,JKP SLOVENJ GRADEC,pod vplivom površinske vode,4,700,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+112,Slovenj Gradec,816,PODGORJE - SG,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,4,1000,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+112,Slovenj Gradec,817,ŠMARTNO,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,4,2000,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+112,Slovenj Gradec,818,SLOVENJ GRADEC,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,10,7500,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+112,Slovenj Gradec,949,PAMEČE - NOVO NASELJE,JKP SLOVENJ GRADEC,pod vplivom površinske vode,4,600,dezinfekcija s plinskim klorom
+112,Slovenj Gradec,961,PAMEČE - STARO NASELJE,JKP SLOVENJ GRADEC,pod vplivom površinske vode,2,200,dezinfekcija z natrijevim hipokloritom
+112,Slovenj Gradec,962,TROBLJE,JKP SLOVENJ GRADEC,pod vplivom površinske vode,2,250,dezinfekcija s plinskim klorom
+112,Slovenj Gradec,968,RAZBOR,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,1,130,dezinfekcija z natrijevim hipokloritom
+112,Slovenj Gradec,973,GRAJSKA VAS - ST. TRG,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,2,150,dezinfekcija z natrijevim hipokloritom
+112,Slovenj Gradec,994,SELE - VRHE,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,2,70,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,1031,CEZLAK,Komunala Slovenska Bistrica d.o.o.,pod vplivom površinske vode,2,50,ni priprave
+113,Slovenska Bistrica,1191,MALO TINJE,KS TINJE,nedoločeno,2,45,ni podatka
+113,Slovenska Bistrica,1194,VELIKO TINJE,KS TINJE,pod vplivom površinske vode,2,98,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,1196,TURIŠKA VAS,KS TINJE,pod vplivom površinske vode,2,79,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,1198,GLADOMES,KS ZGORNJA LOŽNICA,Podzemna - brez vpliva površinske vode,1,481,ni priprave
+113,Slovenska Bistrica,1199,KOSTANJEVEC ,KS ZGORNJA LOŽNICA,pod vplivom površinske vode,2,120,ni priprave
+113,Slovenska Bistrica,1245,GABERNIK I,KS ZGORNJA POLSKAVA,pod vplivom površinske vode,2,50,ni priprave
+113,Slovenska Bistrica,1246,GABERNIK II,KS ZGORNJA POLSKAVA,Podzemna - brez vpliva površinske vode,2,150,"dezinfekcija z Dizosan klor tabletami, občasna dezinfekcija"
+113,Slovenska Bistrica,1249,POKOŠE,KS Spodnja Polskava,pod vplivom površinske vode,2,184,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,1250,PRIHOVA,VODOVODNA ZADRUGA POHORSKI IZVIRI,pod vplivom površinske vode,4,1189,ni priprave
+113,Slovenska Bistrica,1460,območje 10 - AREH - BELVI,Mariborski vodovod,Podzemna - brez vpliva površinske vode,1,14,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,1469,ZGORNJA LOŽNICA ,KS ZGORNJA LOŽNICA,pod vplivom površinske vode,2,100,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,1505,Hotel Jakec,Hotel Jakec,pod vplivom površinske vode,2,50,
+113,Slovenska Bistrica,1541,TINJSKA GORA I ,KS TINJE,pod vplivom površinske vode,2,368,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,1542,URH,KS TINJE,pod vplivom površinske vode,2,45,
+113,Slovenska Bistrica,1553,OKOŠKA GORA,VODOVODNA ZADRUGA POHORSKI IZVIRI,pod vplivom površinske vode,2,350,
+113,Slovenska Bistrica,1689,TINJSKA GORA 2,KS TINJE,pod vplivom površinske vode,2,50,
+113,Slovenska Bistrica,848,ZG. NOVA VAS- NOVA GORA (Kovača vas),Komunala Slovenska Bistrica d.o.o.,pod vplivom površinske vode,4,870,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,850,VISOLE,Komunala Slovenska Bistrica d.o.o.,pod vplivom površinske vode,4,1099,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+113,Slovenska Bistrica,851,ŠMARTNO NA POHORJU - BOJTINA- ZG. PREBUKOVJE,Komunala Slovenska Bistrica d.o.o.,pod vplivom površinske vode,2,458,dezinfekcija z natrijevim hipokloritom
+113,Slovenska Bistrica,895,SLOV. BISTRICA- KIDRIČEVO,Komunala Slovenska Bistrica d.o.o.,pod vplivom površinske vode,12,17000,"ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+113,Slovenska Bistrica,906,ZG.POLSKAVA,KS ZGORNJA POLSKAVA,Podzemna - brez vpliva površinske vode,4,1234,občasna dezinfekcija
+114,Slovenske Konjice,1026,POLENE,KRAJEVNA SKUPNOST POLENE,Podzemna - brez vpliva površinske vode,2,100,ni priprave
+114,Slovenske Konjice,1051,PRISTAVA - PRELOGE,Vodovodna zadruga ZIMERL z.o.o.,Podzemna - brez vpliva površinske vode,2,400,"drugo sredstvo, občasna dezinfekcija"
+114,Slovenske Konjice,1124,SLOVENSKE KONJICE,JKP Sl. Konjice,Podzemna - brez vpliva površinske vode,13,11300,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+114,Slovenske Konjice,1183,ŽEČE - ŠTARKLJA,JKP Sl. Konjice,Podzemna - brez vpliva površinske vode,2,200,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+114,Slovenske Konjice,1184,TOLSTI VRH,JKP Sl. Konjice,Podzemna - brez vpliva površinske vode,2,50,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+114,Slovenske Konjice,870,GRAČIČ - BEZINA,KRAJEVNA SKUPNOST BEZINA,Podzemna - brez vpliva površinske vode,4,550,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+114,Slovenske Konjice,882,KONJIŠKA VAS,Skrbinšek,Podzemna - brez vpliva površinske vode,2,450,"drugo sredstvo, občasna dezinfekcija"
+115,Starše,1588,OO-6- Dravsko polje in Majšperk,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,4,12100,
+116,Sveti Jurij ob Ščavnici,1818,VODARNA MOTA,PRLEŠKA KOMUNALA D.O.O.,Podzemna - brez vpliva površinske vode,2,2700,
+116,Sveti Jurij ob Ščavnici,524,ROŽIČKI VRH (skupinski) - SMOLKO IGOR,Občina Sveti Jurij ob Ščavnici,Podzemna - brez vpliva površinske vode,2,200,ni priprave
+116,Sveti Jurij ob Ščavnici,916,GRABONOŠ,Občina Sveti Jurij ob Ščavnici,Podzemna - brez vpliva površinske vode,2,60,"filtri, dezinfekcija z natrijevim hipokloritom"
+117,Šenčur,104,KRANJ,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,18,61876,"ultrafiltracija, redna dezinfekcija, dezinfekcija z UV žarki"
+118,Šentilj,804,območje 6 - CERŠAK,Mariborski vodovod,Podzemna - brez vpliva površinske vode,4,3329,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+119,Šentjernej,132,NOVO MESTO - JEZERO,Komunala Novo mesto,pod vplivom površinske vode,4,22721,dezinfekcija s plinskim klorom
+119,Šentjernej,171,HRASTJE,Komunala Novo mesto,pod vplivom površinske vode,4,2135,dezinfekcija z natrijevim hipokloritom
+119,Šentjernej,185,JAVOROVICA,Komunala Novo mesto,pod vplivom površinske vode,4,1204,"filtri, dezinfekcija z natrijevim hipokloritom"
+119,Šentjernej,455,S. LAKNICE - VRH PRI MOKRONOGU,S. Laknice - Vrh pri Mokronogu,Podzemna - brez vpliva površinske vode,2,198,ni priprave
+119,Šentjernej,595,VRHPOLJE,Komunala Novo mesto,Podzemna - brez vpliva površinske vode,4,2058,dezinfekcija s plinskim klorom
+120,Šentjur,1017,PLANINSKA VAS - PLANINSKI VRH,V.Z. Planinska vas - Planinski vrh ,Podzemna - brez vpliva površinske vode,2,150,ni priprave
+120,Šentjur,1120,PREVORJE,JAVNO KOMUNALNO PODJETJE ŠENTJUR,Podzemna - brez vpliva površinske vode,4,487,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+120,Šentjur,826,BEZOVJE,OBČINA ŠENTJUR,Podzemna - brez vpliva površinske vode,2,80,"drugo sredstvo, redna dezinfekcija"
+120,Šentjur,863,DOLGA GORA,OBČINA ŠENTJUR,Podzemna - brez vpliva površinske vode,2,65,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+120,Šentjur,932,OKROG,OBČINA ŠENTJUR,pod vplivom površinske vode,2,80,"drugo sredstvo, redna dezinfekcija"
+121,Škocjan,1107,BUČKA,Komunala Novo mesto,pod vplivom površinske vode,2,373,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+121,Škocjan,1539,JELENDOL,Komunala Novo mesto,pod vplivom površinske vode,2,173,dezinfekcija z natrijevim hipokloritom
+121,Škocjan,187,ŠKOCJAN,Komunala Novo mesto,pod vplivom površinske vode,4,2014,dezinfekcija s plinskim klorom
+121,Škocjan,317,RADULJE,Radulje,pod vplivom površinske vode,2,274,dezinfekcija z natrijevim hipokloritom
+122,Škofja Loka,352,BRODE ,KREK,Podzemna - brez vpliva površinske vode,2,106,ni priprave
+122,Škofja Loka,353,BUKOVŠČICA,"Strojne inštalacije, Klemen Berce s.p.",Podzemna - brez vpliva površinske vode,2,120,ni priprave
+122,Škofja Loka,354,GABRK,Ogrevanje Starman,Podzemna - brez vpliva površinske vode,2,73,ni priprave
+122,Škofja Loka,358,KRIŽNA GORA,KRIŽNA GORA,Podzemna - brez vpliva površinske vode,2,74,ni priprave
+122,Škofja Loka,359,ROVTE - LENART - LUŠA,Komunala Škofja Loka d.o.o. ,Podzemna - brez vpliva površinske vode,2,183,"redna dezinfekcija, dezinfekcija z UV žarki"
+122,Škofja Loka,361,PEVNO,OBČINA ŠKOFJA LOKA,Podzemna - brez vpliva površinske vode,2,80,ni priprave
+122,Škofja Loka,362,PRAPROTNO 2 (ŠIFRER),VZ PRAPROTNO II Z.O.O.,Podzemna - brez vpliva površinske vode,2,68,ni priprave
+122,Škofja Loka,365,ŠEVLJE,VO Ševlje,Podzemna - brez vpliva površinske vode,2,100,ni priprave
+122,Škofja Loka,563,ZMINEC 2,Društvo za zdravo pitno vodo Zminec II Livar,Podzemna - brez vpliva površinske vode,2,67,ni priprave
+122,Škofja Loka,68,ŠKOFJA LOKA,Komunala Škofja Loka d.o.o. ,Podzemna - brez vpliva površinske vode,13,19573,"dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+122,Škofja Loka,992,BUKOVICA,Klemen Berce in Klemen Štibelj,Podzemna - brez vpliva površinske vode,2,93,ni priprave
+123,Škofljica,1706,KLEČE/BREST - 1,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,8,17666,dezinfekcija s plinskim klorom
+123,Škofljica,178,PIJAVA GORICA,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,3488,dezinfekcija s klorovim dioksidom
+123,Škofljica,318,ŽELIMLJE ,JP VOKA SNAGA d.o.o.,Podzemna - brez vpliva površinske vode,4,721,dezinfekcija z natrijevim hipokloritom
+124,Šmarje pri Jelšah,1133,LOKA - ŠMARJE -ROGAŠKA,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,15,12771,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+124,Šmarje pri Jelšah,1168,SLADKA GORA,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,122,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+124,Šmarje pri Jelšah,1537,DOLGA GORA - ŠMARJE PRI JELŠAH,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,4,575,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+124,Šmarje pri Jelšah,829,BOBOVO,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,149,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+124,Šmarje pri Jelšah,930,ZBELOVSKA GORA - PEČICA (NUNSKA GORA),OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,262,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+124,Šmarje pri Jelšah,984,PIJOVCI - PRELOGE,OKP Rogaška Slatina,Podzemna - brez vpliva površinske vode,2,289,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+126,Šoštanj,1610,Zavodnje - center,KS Zavodnje,Podzemna - brez vpliva površinske vode,2,180,
+126,Šoštanj,1625,Vrhi,KS Zavodnje,Podzemna - brez vpliva površinske vode,2,70,
+126,Šoštanj,212,Grmov vrh,KOMUNALNO PODJETJE VELENJE d.o.o.,pod vplivom površinske vode,8,21265,"filtri, koagulacija, flokulacija, ultrafiltracija, redna dezinfekcija, dezinfekcija s plinskim klorom"
+126,Šoštanj,213,Mazej- Topolšica,KOMUNALNO PODJETJE VELENJE d.o.o.,pod vplivom površinske vode,4,4408,"filtri, ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+126,Šoštanj,214,Bele vode,KOMUNALNO PODJETJE VELENJE d.o.o.,pod vplivom površinske vode,2,325,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+127,Štore,1180,ŠENTJANŽ I.,VS Šentjanž nad Štorami,pod vplivom površinske vode,2,56,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+127,Štore,1182,ZAGABER,VO Zagaber - Straža,Podzemna - brez vpliva površinske vode,2,100,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+127,Štore,154,Celje  - osrednje območje,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,5,55177,"koagulacija, flokulacija, ultrafiltracija, hitri peščeni filtri, adsorpcija z aktivnim ogljem, redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom, dezinfekcija z ozonom, dezinfekcija z UV žarki"
+127,Štore,156,Laška vas - Bojansko,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,4,462,"koagulacija, flokulacija, hitri peščeni filtri, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,1362,GABRJE_,AGRARNA SKUPNOST DOLJE GABRJE,pod vplivom površinske vode,2,110,dezinfekcija z UV žarki
+128,Tolmin,1375,POSTAJA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,122,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,1386,DOLENJA TREBUŠA,KS Dolenja Trebuša,pod vplivom površinske vode,2,169,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,1399,ZATOLMIN - DOLJE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,4,505,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,1514,ČADRG,ČADRG,pod vplivom površinske vode,2,45,dezinfekcija z UV žarki
+128,Tolmin,242,ZADLAŠČICA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,7,5429,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,247,KAMNO - VOLARJE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,4,514,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,253,ŠENTVIŠKA PLANOTA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,4,677,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+128,Tolmin,257,KNEŽA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,213,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,261,GRAHOVO OB BAČI,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,153,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,268,LJUBINJ,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,138,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,270,VRSNO - SELCE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,155,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,282,LOGARŠČE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,35,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,386,ČIGINJ,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,176,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,400,KORITNICA,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,179,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,401,KOZARŠČE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,98,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,414,PETROVO BRDO,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,126,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,417,PODBRDO,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,4,752,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,418,PODMELEC - KLAVŽE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,172,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+128,Tolmin,422,SELA PRI VOLČAH,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,89,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,424,SLAP OB IDRIJCI,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,2,306,dezinfekcija z natrijevim hipokloritom
+128,Tolmin,437,VOLČE,"Komunala Tolmin, d.o.o.",pod vplivom površinske vode,4,589,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+129,Trbovlje,128,Zahodni del Trbovelj,J.P. Komunala Trbovlje d.o.o.,Podzemna - brez vpliva površinske vode,7,2490,dezinfekcija z natrijevim hipokloritom
+129,Trbovlje,129,Severni del Trbovelj,J.P. Komunala Trbovlje d.o.o.,Podzemna - brez vpliva površinske vode,4,1253,dezinfekcija z natrijevim hipokloritom
+129,Trbovlje,44,Osrednji del Trbovelj,J.P. Komunala Trbovlje d.o.o.,pod vplivom površinske vode,7,10820,dezinfekcija z natrijevim hipokloritom
+129,Trbovlje,841,Dobovec,Trbovlje,Podzemna - brez vpliva površinske vode,4,800,ni podatka
+130,Trebnje,135,TREBNJE,Komunala Trebnje,Podzemna - brez vpliva površinske vode,10,10755,dezinfekcija s plinskim klorom
+130,Trebnje,136,ČATEŽ,Komunala Trebnje,Podzemna - brez vpliva površinske vode,4,870,dezinfekcija z natrijevim hipokloritom
+130,Trebnje,472,DOL PRI TREBNJEM,Komunala Trebnje,pod vplivom površinske vode,2,96,ni priprave
+131,Tržič,1063,LOM POD STORŽIČEM,Vodovodna zadruga Lom pod Storžičem,Podzemna - brez vpliva površinske vode,2,350,ni priprave
+131,Tržič,1064,SENIČNO #2,VZ Senično,pod vplivom površinske vode,2,315,ni priprave
+131,Tržič,1096,BREZJE,Komunala Tržič d.o.o.,Podzemna - brez vpliva površinske vode,4,653,ni priprave
+131,Tržič,1105,BISTRICA PRI TRŽIČU,VO Bistrica pri Tržiču,Podzemna - brez vpliva površinske vode,2,78,ni priprave
+131,Tržič,1634,Leše - Hudi graben,VZ Leše,Podzemna - brez vpliva površinske vode,2,309,
+131,Tržič,1650,Paloviče,Komunala Tržič d.o.o.,Podzemna - brez vpliva površinske vode,2,81,dezinfekcija z natrijevim hipokloritom
+131,Tržič,62,ŽEGNANI STUDENC,Komunala Tržič d.o.o.,Podzemna - brez vpliva površinske vode,4,4708,dezinfekcija z UV žarki
+131,Tržič,63,ČRNI GOZD,Komunala Tržič d.o.o.,Podzemna - brez vpliva površinske vode,4,4396,ni priprave
+131,Tržič,65,VETRNO,Komunala Tržič d.o.o.,Podzemna - brez vpliva površinske vode,2,164,dezinfekcija z UV žarki
+131,Tržič,66,TRŽIČ MESTNI - RAVNE IN MARKOV,Komunala Tržič d.o.o.,Podzemna - brez vpliva površinske vode,4,2221,dezinfekcija z UV žarki
+131,Tržič,727,TRŽIČ PRESKA,Komunala Tržič d.o.o.,Podzemna - brez vpliva površinske vode,2,288,dezinfekcija z UV žarki
+132,Turnišče,32,TURNIŠČE,EKO-PARK,Podzemna - brez vpliva površinske vode,4,3240,dezinfekcija z natrijevim hipokloritom
+133,Velenje,1429,PODKRAJ,"JKP Žalec, d.o.o.",pod vplivom površinske vode,2,211,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+133,Velenje,209,R1 Velenje,KOMUNALNO PODJETJE VELENJE d.o.o.,pod vplivom površinske vode,10,16765,"filtri, ultrafiltracija, redna dezinfekcija, dezinfekcija s plinskim klorom"
+133,Velenje,212,Grmov vrh,KOMUNALNO PODJETJE VELENJE d.o.o.,pod vplivom površinske vode,8,21265,"filtri, koagulacija, flokulacija, ultrafiltracija, redna dezinfekcija, dezinfekcija s plinskim klorom"
+133,Velenje,788,GRAŠKA GORA,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,2,100,dezinfekcija z natrijevim hipokloritom
+134,Velike Lašče,1456,KAPLANOVO,Občina Velike Lašče,pod vplivom površinske vode,2,73,dezinfekcija z UV žarki
+134,Velike Lašče,1688,VELIKE LAŠČE IN BOROVEC KARLOVICA,"VODOKOMUNALNI SISTEMI, d.o.o.",Podzemna - brez vpliva površinske vode,4,2568,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+134,Velike Lašče,177,TURJAK,"VODOKOMUNALNI SISTEMI, d.o.o.",Podzemna - brez vpliva površinske vode,4,831,dezinfekcija s plinskim klorom
+134,Velike Lašče,952,SELO - DEDNIK - NAREDI,"VODOKOMUNALNI SISTEMI, d.o.o.",Podzemna - brez vpliva površinske vode,2,129,dezinfekcija z natrijevim hipokloritom
+134,Velike Lašče,954,DOLŠČAKI,DRUŠTVO ZA OHRANITEV ČISTE VODE,Podzemna - brez vpliva površinske vode,2,82,dezinfekcija z UV žarki
+135,Videm,1585,OO3-Lancova vas,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,3,8100,"filtri, dezinfekcija z natrijevim hipokloritom"
+136,Vipava,1277,SANABOR,Komunalno stanovanjska družba d.o.o.,pod vplivom površinske vode,2,72,dezinfekcija z natrijevim hipokloritom
+136,Vipava,377,"VIPAVA, BUDANJE, PODNANOS",Komunalno stanovanjska družba d.o.o.,pod vplivom površinske vode,7,6423,"filtri, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+137,Vitanje,1143,VITANJE,"KOMUNALA VITANJE, d.o.o.",Podzemna - brez vpliva površinske vode,4,1039,dezinfekcija z natrijevim hipokloritom
+137,Vitanje,1391,ZGORNJI BREZEN,"KOMUNALA VITANJE, d.o.o.",pod vplivom površinske vode,2,60,dezinfekcija z natrijevim hipokloritom
+138,Vodice,175,VODICE,"JP Komunala Vodice d.o.o.,",Podzemna - brez vpliva površinske vode,7,4798,dezinfekcija z natrijevim hipokloritom
+139,Vojnik,1336,VINE ,Vine,Podzemna - brez vpliva površinske vode,2,56,občasna dezinfekcija
+139,Vojnik,1437,INDUSTRIJA VITANJE,"KOMUNALA VITANJE, d.o.o.",Podzemna - brez vpliva površinske vode,2,70,"filtri, dezinfekcija z natrijevim hipokloritom"
+139,Vojnik,154,Celje  - osrednje območje,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,5,55177,"koagulacija, flokulacija, ultrafiltracija, hitri peščeni filtri, adsorpcija z aktivnim ogljem, redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom, dezinfekcija z ozonom, dezinfekcija z UV žarki"
+139,Vojnik,1827,LAHKA PEČ,"VOKA CELJE, d.o.o.",Izviri podzemne vode s površinskim dotokom,2,127,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+139,Vojnik,719,Kapelca,"VOKA CELJE, d.o.o.",Podzemna - brez vpliva površinske vode,4,661,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+139,Vojnik,720,Beli potok,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,4,626,"ultrafiltracija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+139,Vojnik,893,LANDEK,Landek,Podzemna - brez vpliva površinske vode,2,48,občasna dezinfekcija
+140,Vrhnika,1156,POKOJIŠČE,KOMUNALNO PODJETJE VRHNIKA,Podzemna - brez vpliva površinske vode,2,73,dezinfekcija z UV žarki
+140,Vrhnika,1353,ZAPLANA - ZGORNJA,KOMUNALNO PODJETJE VRHNIKA,Podzemna - brez vpliva površinske vode,2,572,dezinfekcija z UV žarki
+140,Vrhnika,1458,PODLIPA,Bagrček Franc Železnik,pod vplivom površinske vode,2,420,dezinfekcija z UV žarki
+140,Vrhnika,1459,SAMIJA,Bagrček Franc Železnik,pod vplivom površinske vode,2,97,dezinfekcija z natrijevim hipokloritom
+140,Vrhnika,1607,Ligojna,KOMUNALNO PODJETJE VRHNIKA,Podzemna - brez vpliva površinske vode,4,574,dezinfekcija z natrijevim hipokloritom
+140,Vrhnika,36,Vrhnika - Borovnica,KOMUNALNO PODJETJE VRHNIKA,Podzemna - brez vpliva površinske vode,8,20522,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+141,Vuzenica,1389,DRAVČE,JKP RADLJE,Podzemna - brez vpliva površinske vode,2,100,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+141,Vuzenica,29,MUTA,JKP RADLJE,pod vplivom površinske vode,4,2164,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+141,Vuzenica,933,VUZENICA,JKP RADLJE,pod vplivom površinske vode,4,2000,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+142,Zagorje ob Savi,1549,Peške- Kandrše,Komunala Zagorje,pod vplivom površinske vode,2,53,dezinfekcija z natrijevim hipokloritom
+142,Zagorje ob Savi,1550,Potoška vas,Komunala Zagorje,Podzemna - brez vpliva površinske vode,2,111,dezinfekcija s plinskim klorom
+142,Zagorje ob Savi,1562,"Spodnje Jesenovo, Spodnje Znojile",Zagorje ob Savi,pod vplivom površinske vode,2,80,
+142,Zagorje ob Savi,1563,Dobrljevo,Zagorje ob Savi,pod vplivom površinske vode,2,80,
+142,Zagorje ob Savi,1564,ČOLNIŠČE,DRUŠTVO ZA VARSTVO VODA-OKOLJA ČOLNIŠČE,Podzemna - brez vpliva površinske vode,2,272,
+142,Zagorje ob Savi,1565,ŠENTLAMBERT,DRUŠTVO ZA VAROVANJE VODA IN OKOLJA ŠENTLAMBERT,Podzemna - brez vpliva površinske vode,2,281,
+142,Zagorje ob Savi,1566,TIRNA II,Zagorje ob Savi,Podzemna - brez vpliva površinske vode,2,86,
+142,Zagorje ob Savi,1568,TIRNA - ROVIŠČE,Tirna,Podzemna - brez vpliva površinske vode,2,257,
+142,Zagorje ob Savi,1569,VIDRGA,Zagorje ob Savi,pod vplivom površinske vode,2,82,
+142,Zagorje ob Savi,1570,LEPIŠ,Zagorje ob Savi,Podzemna - brez vpliva površinske vode,2,79,
+142,Zagorje ob Savi,1571,PRVINE,Komunala Zagorje,Podzemna - brez vpliva površinske vode,2,60,dezinfekcija z natrijevim hipokloritom
+142,Zagorje ob Savi,1573,BREZJE - Zagorje,Zagorje ob Savi,pod vplivom površinske vode,2,77,
+142,Zagorje ob Savi,1574,ROVE - TESEN,Zagorje ob Savi,Podzemna - brez vpliva površinske vode,2,100,
+142,Zagorje ob Savi,1615,Zgornje Jesenovo,Zagorje ob Savi,pod vplivom površinske vode,2,132,
+142,Zagorje ob Savi,35,ŠEMNIK - STRAHOVLJE,Komunala Zagorje,pod vplivom površinske vode,7,7224,dezinfekcija s plinskim klorom
+142,Zagorje ob Savi,732,ROVE,Komunala Zagorje,Podzemna - brez vpliva površinske vode,4,991,dezinfekcija s plinskim klorom
+142,Zagorje ob Savi,736,KOTREDEŽ - LOŠČ (del Zagorja),Komunala Zagorje,pod vplivom površinske vode,4,695,dezinfekcija s plinskim klorom
+142,Zagorje ob Savi,839,ELEKTROELEMENT,Elektroelement,Podzemna - brez vpliva površinske vode,4,1000,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+142,Zagorje ob Savi,842,IZLAKE,Komunala Zagorje,pod vplivom površinske vode,4,1032,dezinfekcija z natrijevim hipokloritom
+142,Zagorje ob Savi,981,MLINŠE - KOLOVRAT,Zagorje ob Savi,Podzemna - brez vpliva površinske vode,2,167,dezinfekcija z natrijevim hipokloritom
+142,Zagorje ob Savi,982,ŠENTGOTARD,Zagorje ob Savi,Podzemna - brez vpliva površinske vode,2,110,ni priprave
+142,Zagorje ob Savi,983,ČEMŠENIK,Zagorje ob Savi,Podzemna - brez vpliva površinske vode,2,126,dezinfekcija z natrijevim hipokloritom
+143,Zavrč,782,Ptuj_OO1 in OO2,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,4,28100,ni priprave
+144,Zreče,1122,ZREČE 1 (zgornji sistem),Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,4,3600,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom, dezinfekcija s kalcijevim hipokloritom"
+144,Zreče,1123,STRANICE,Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,4,1300,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+144,Zreče,1173,GORENJE,KS Gorenje - Padeški vrh,Podzemna - brez vpliva površinske vode,2,100,"drugo sredstvo, redna dezinfekcija, dezinfekcija s kalcijevim hipokloritom"
+144,Zreče,1178,HOTEL PLANJA ROGLA,UNIOR d.d. - Program Turizem,pod vplivom površinske vode,2,20,"filtri, redna dezinfekcija, dezinfekcija s plinskim klorom"
+144,Zreče,1179,SKOMARJE,Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,2,126,"drugo sredstvo, redna dezinfekcija, dezinfekcija s kalcijevim hipokloritom"
+144,Zreče,1190,RESNIK,Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,2,172,"drugo sredstvo, redna dezinfekcija, dezinfekcija s kalcijevim hipokloritom"
+144,Zreče,1346,ZLAKOVA,Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,2,150,"drugo sredstvo, redna dezinfekcija, dezinfekcija s kalcijevim hipokloritom"
+144,Zreče,1652,ZREČE 2 (spodnji sistem),Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,4,1160,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+144,Zreče,1653,Sistem za oskrbo s pitno vodo FIJAVŽ,Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,2,92,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+144,Zreče,1682,Padeški vrh,KS Gorenje - Padeški vrh,pod vplivom površinske vode,2,122,
+144,Zreče,853,BRINJEVA GORA,Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,2,168,"drugo sredstvo, redna dezinfekcija, dezinfekcija s kalcijevim hipokloritom"
+146,Železniki,106,ŽELEZNIKI,Občina Železniki,Podzemna - brez vpliva površinske vode,4,3216,dezinfekcija z UV žarki
+146,Železniki,108,DOLENJA VAS (Železniki),Občina Železniki,Podzemna - brez vpliva površinske vode,2,450,ni priprave
+146,Železniki,110,ZALI LOG,Občina Železniki,Podzemna - brez vpliva površinske vode,2,150,ni priprave
+146,Železniki,112,DRAŽGOŠE ,Občina Železniki,Podzemna - brez vpliva površinske vode,2,320,ni priprave
+146,Železniki,116,PODLONK,Občina Železniki,Podzemna - brez vpliva površinske vode,2,90,ni priprave
+146,Železniki,125,KALIŠE,Občina Železniki,Podzemna - brez vpliva površinske vode,2,58,ni priprave
+146,Železniki,1464,RUDNO,Občina Železniki,Podzemna - brez vpliva površinske vode,2,230,
+146,Železniki,1465,RON,Občina Železniki,pod vplivom površinske vode,2,85,
+146,Železniki,1466,SPODNJE DANJE ,Občina Železniki,pod vplivom površinske vode,2,57,dezinfekcija z UV žarki
+146,Železniki,1467,SORICA,Občina Železniki,pod vplivom površinske vode,2,132,
+146,Železniki,1616,OŠ Davča,Občina Železniki,Podzemna - brez vpliva površinske vode,2,20,dezinfekcija z UV žarki
+146,Železniki,723,SELCA,Občina Železniki,Podzemna - brez vpliva površinske vode,4,800,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+147,Žiri,1090,SOVODENJ,OBČINA GORENJA VAS - POLJANE,Podzemna - brez vpliva površinske vode,2,128,ni priprave
+147,Žiri,1103,LEDINICA,VAŠKA SKUPNOST LEDINICA,Podzemna - brez vpliva površinske vode,2,65,dezinfekcija z UV žarki
+147,Žiri,621,ŽIRI,OBČINA ŽIRI,Podzemna - brez vpliva površinske vode,4,3602,"redna dezinfekcija, dezinfekcija z UV žarki"
+147,Žiri,622,BREZNICA NAD ŽIRMI,OBČINA ŽIRI,Podzemna - brez vpliva površinske vode,2,50,"redna dezinfekcija, dezinfekcija z UV žarki"
+147,Žiri,623,GOROPEKE,OBČINA ŽIRI,Podzemna - brez vpliva površinske vode,2,73,dezinfekcija z UV žarki
+147,Žiri,624,RAKULK,OBČINA ŽIRI,Podzemna - brez vpliva površinske vode,2,100,dezinfekcija z UV žarki
+147,Žiri,625,DOBRAČEVA (ŽIRI),VVS Dobračeva,Podzemna - brez vpliva površinske vode,2,50,dezinfekcija z UV žarki
+147,Žiri,626,BEDRIH (ŽIRI),OBČINA ŽIRI,Podzemna - brez vpliva površinske vode,2,73,dezinfekcija z UV žarki
+147,Žiri,627,SELO 1 PRI ŽIREH,OBČINA ŽIRI,Podzemna - brez vpliva površinske vode,2,100,dezinfekcija z UV žarki
+148,Benedikt,803,območje 5-SLOVENSKE GORICE,Mariborski vodovod,Podzemna - brez vpliva površinske vode,4,31048,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+149,Bistrica ob Sotli,1151,ČEHOVEC- BISTRICA OB SOTLI,OKP Rogaška Slatina,pod vplivom površinske vode,4,1056,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+149,Bistrica ob Sotli,892,KUNŠPERK,OBČINA BISTRICA OB SOTLI,Podzemna - brez vpliva površinske vode,2,70,ni priprave
+150,Bloke,1071,BLOŠKA PLANOTA,Občina Bloke,Podzemna - brez vpliva površinske vode,4,1678,dezinfekcija z natrijevim hipokloritom
+151,Braslovče,1126,VRANSKO - POLZELA,"JKP Žalec, d.o.o.",pod vplivom površinske vode,4,9637,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+151,Braslovče,1146,LETUŠ,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,4,1009,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+151,Braslovče,1148,TABOR,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,4,4086,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+151,Braslovče,1809,GNEČ - SLATINA,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,2,280,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+152,Cankova,10,SISTEM B,Vodovod sistema B,Podzemna - brez vpliva površinske vode,2,41781,dezinfekcija s plinskim klorom
+153,Cerkvenjak,1586,OO-4 - Slovenske gorice,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,3,7900,
+154,Dobje,861,DOBJE,OBČINA DOBJE,Podzemna - brez vpliva površinske vode,2,300,"drugo sredstvo, občasna dezinfekcija"
+155,Dobrna,211,Paški Kozjak,KOMUNALNO PODJETJE VELENJE d.o.o.,pod vplivom površinske vode,2,315,"filtri, koagulacija, flokulacija, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+155,Dobrna,721,Hudičev graben - Landšperg,"VOKA CELJE, d.o.o.",pod vplivom površinske vode,4,1209,"ultrafiltracija, adsorpcija z aktivnim ogljem, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+155,Dobrna,881,PAROŽ,"VOKA CELJE, d.o.o.",Podzemna - brez vpliva površinske vode,4,789,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+157,Dolenjske Toplice,1489,STARE ŽAGE,Komunala Novo mesto,pod vplivom površinske vode,2,95,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+157,Dolenjske Toplice,151,DOLENJSKE TOPLICE,Komunala Novo mesto,pod vplivom površinske vode,4,3340,"dezinfekcija s plinskim klorom, dezinfekcija z UV žarki"
+159,Hajdina,782,Ptuj_OO1 in OO2,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,5,28100,ni priprave
+160,Hoče - Slivnica,1037,REKA-POHORJE,Društvo krajanov Reka Pohorje,pod vplivom površinske vode,2,300,"drugo sredstvo, občasna dezinfekcija"
+160,Hoče - Slivnica,1038,območje 9 - PIVOLA - POHORSKI DVOR,Mariborski vodovod,Podzemna - brez vpliva površinske vode,2,609,dezinfekcija z natrijevim hipokloritom
+160,Hoče - Slivnica,1048,ZG.HOČE,Društvo krajanov Reka Pohorje,pod vplivom površinske vode,2,500,"drugo sredstvo, občasna dezinfekcija"
+160,Hoče - Slivnica,1233,PLANINKA,Občina Hoče - Slivnica,pod vplivom površinske vode,2,160,občasna dezinfekcija
+160,Hoče - Slivnica,1234,LEDINA,Občina Hoče - Slivnica,pod vplivom površinske vode,2,135,občasna dezinfekcija
+160,Hoče - Slivnica,1491,SLIVNICA,Občina Hoče - Slivnica,pod vplivom površinske vode,2,118,občasna dezinfekcija
+160,Hoče - Slivnica,1493,PIVOLA,Mariborski vodovod,pod vplivom površinske vode,2,259,dezinfekcija z natrijevim hipokloritom
+160,Hoče - Slivnica,1557,KRIŽNA KAPELA,Občina Hoče - Slivnica,pod vplivom površinske vode,2,100,občasna dezinfekcija
+160,Hoče - Slivnica,1558,TISA,Občina Hoče - Slivnica,pod vplivom površinske vode,2,5,občasna dezinfekcija
+160,Hoče - Slivnica,1800,ČRETA,Mariborski vodovod,pod vplivom površinske vode,2,427,"dezinfekcija z Dizosan klor tabletami, dezinfekcija s klorovim dioksidom"
+160,Hoče - Slivnica,1801,POLANA,Občina Hoče - Slivnica,pod vplivom površinske vode,2,145,občasna dezinfekcija
+160,Hoče - Slivnica,1802,VRHI,Občina Hoče - Slivnica,pod vplivom površinske vode,2,375,občasna dezinfekcija
+160,Hoče - Slivnica,1803,ŽELEZNIČAR,Občina Hoče - Slivnica,pod vplivom površinske vode,2,50,ni priprave
+160,Hoče - Slivnica,800,območje 2-HOČE-MIKLAVŽ,Mariborski vodovod,Podzemna - brez vpliva površinske vode,7,27331,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom"
+160,Hoče - Slivnica,922,DOM MILOŠA ZIDANŠKA-POHORJE,Občina Hoče - Slivnica,Podzemna - brez vpliva površinske vode,1,30,ni priprave
+161,Hodoš/Hodos,610,HODOŠ,Vodovod sistema B,Podzemna - brez vpliva površinske vode,2,267,ni priprave
+162,Horjul,583,HORJUL- LJUBGOJNA,OBČINA HORJUL,Podzemna - brez vpliva površinske vode,4,1496,dezinfekcija z natrijevim hipokloritom
+162,Horjul,584,KORENO - SAMOTORICA,OBČINA HORJUL,pod vplivom površinske vode,2,166,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+162,Horjul,587,VRZDENEC - ŽAŽAR,OBČINA HORJUL,Podzemna - brez vpliva površinske vode,4,703,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+163,Jezersko,1476,GORJUŠE,OBČINA BOHINJ,Podzemna - brez vpliva površinske vode,2,119,
+163,Jezersko,633,JEZERSKO - ZGORNJE,"Komunala Kranj, d.o.o.",pod vplivom površinske vode,4,649,"redna dezinfekcija, dezinfekcija z UV žarki"
+164,Komenda,1700,KOMENDA,Komunalno podjetje Kamnik,pod vplivom površinske vode,4,6419,ni priprave
+165,Kostel,679,KOSTEL - KAPTOL - DELAČ,Hydrovod d.o.o.,pod vplivom površinske vode,2,168,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+165,Kostel,688,VRH - KRKOVO,Hydrovod d.o.o.,pod vplivom površinske vode,2,77,dezinfekcija z natrijevim hipokloritom
+167,Lovrenc na Pohorju,1030,LOVRENC NA POHORJU,LV LOVRENC NA POHORJU,pod vplivom površinske vode,3,2200,"drugo sredstvo, občasna dezinfekcija"
+167,Lovrenc na Pohorju,957,OŽBALT,JKP RADLJE,pod vplivom površinske vode,2,250,"občasna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+169,Miklavž na Dravskem polju,800,območje 2-HOČE-MIKLAVŽ,Mariborski vodovod,Podzemna - brez vpliva površinske vode,8,27331,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z natrijevim hipokloritom"
+170,Mirna Peč,1474,MIRNA PEČ,Komunala Novo mesto,pod vplivom površinske vode,4,2443,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+171,Oplotnica,1203,POBREŽ,VODOVODNA ZADRUGA POHORSKI IZVIRI,pod vplivom površinske vode,2,324,dezinfekcija z natrijevim hipokloritom
+171,Oplotnica,1678,"Božje, Koritno, Kovaški vrh, Brezje",VODOVODNA ZADRUGA POHORSKI IZVIRI,pod vplivom površinske vode,2,240,
+171,Oplotnica,849,OPLOTNICA- KEBELJ,Komunala Slovenska Bistrica d.o.o.,pod vplivom površinske vode,3,1984,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+173,Polzela,1126,VRANSKO - POLZELA,"JKP Žalec, d.o.o.",pod vplivom površinske vode,3,9637,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+173,Polzela,1195,PODVIN - DOBRIČ,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,2,721,"drugo sredstvo, redna dezinfekcija"
+174,Prebold,1125,PREBOLD,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,4,2531,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+174,Prebold,1621,Šešče,Občina Prebold,pod vplivom površinske vode,2,110,
+175,Prevalje,1726,STRAŽIŠČE,JKP Ravne na Koroškem,pod vplivom površinske vode,2,96,
+175,Prevalje,22,PREVALJE,JKP Ravne na Koroškem,Podzemna - brez vpliva površinske vode,4,4399,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+175,Prevalje,790,LEŠE - PREVALJE,JKP LOG,pod vplivom površinske vode,2,430,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+177,Ribnica na Pohorju,1619,Kope,JKP SLOVENJ GRADEC,Podzemna - brez vpliva površinske vode,2,50,dezinfekcija z natrijevim hipokloritom
+177,Ribnica na Pohorju,31,JOSIPDOL,JKP RADLJE,Podzemna - brez vpliva površinske vode,2,190,dezinfekcija z natrijevim hipokloritom
+177,Ribnica na Pohorju,34,RIBNICA NA POHORJU,JKP RADLJE,pod vplivom površinske vode,2,400,dezinfekcija z natrijevim hipokloritom
+178,Selnica ob Dravi,1593,CŠOD Škorpijon,CSOD,pod vplivom površinske vode,2,50,"filtri, dezinfekcija z UV žarki"
+178,Selnica ob Dravi,801,območje 3-RUŠE-SELNICA,Mariborski vodovod,Podzemna - brez vpliva površinske vode,3,9276,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+178,Selnica ob Dravi,910,območje 12 - DUH NA OSTREM VRHU,Mariborski vodovod,pod vplivom površinske vode,2,33,dezinfekcija z natrijevim hipokloritom
+179,Sodražica,672,GORA,Hydrovod d.o.o.,Podzemna - brez vpliva površinske vode,2,141,dezinfekcija z UV žarki
+179,Sodražica,690,ŽIMARICE,Hydrovod d.o.o.,Podzemna - brez vpliva površinske vode,2,288,ni priprave
+179,Sodražica,693,SODRAŽICA,Hydrovod d.o.o.,pod vplivom površinske vode,4,2414,"filtri, dezinfekcija s plinskim klorom"
+180,Solčava,1500,SOLČAVA,OBČINA SOLČAVA,Podzemna - brez vpliva površinske vode,2,280,dezinfekcija z natrijevim hipokloritom
+180,Solčava,1504,LOGARSKA DOLINA,OBČINA SOLČAVA,pod vplivom površinske vode,4,50,dezinfekcija z natrijevim hipokloritom
+181,Sveta Ana,803,območje 5-SLOVENSKE GORICE,Mariborski vodovod,Podzemna - brez vpliva površinske vode,4,31048,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+182,Sveti Andraž v Slov. goricah,444,NOVINCI- SLAVŠINA - GALUŠAK ,Občina Sv. Andraž v Slovenskih goricah,Podzemna - brez vpliva površinske vode,2,160,ni priprave
+187,Velika Polana,186,VODOVOD OBČINE VELIKA POLANA,Občina Velika Polana,Podzemna - brez vpliva površinske vode,4,1433,dezinfekcija z natrijevim hipokloritom
+189,Vransko,1170,TEŠOVA,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,2,103,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+189,Vransko,1605,Ločica,Ločica,Podzemna - brez vpliva površinske vode,2,50,
+190,Žalec,1027,PONIKVA,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,2,385,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+190,Žalec,1127,ŽALEC,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,13,13130,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+190,Žalec,1145,ŠEMPETER,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,4,4356,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+190,Žalec,1147,GRIŽE,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,4,2266,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+190,Žalec,1186,ZAHOM,Zahom,Podzemna - brez vpliva površinske vode,2,90,ni priprave
+190,Žalec,1334,VELIKA HOSTA,Velika hosta,Podzemna - brez vpliva površinske vode,2,90,ni priprave
+190,Žalec,1341,ZABUKOVICA VAS,"JKP Žalec, d.o.o.",Podzemna - brez vpliva površinske vode,2,200,ni priprave
+190,Žalec,1651,Podbukovica,Zasebni vodovod Ernest Pinter Zabukovica,Podzemna - brez vpliva površinske vode,2,62,
+190,Žalec,855,BRITNO SELO - GRIŽE,OBČINA ŽALEC,Podzemna - brez vpliva površinske vode,2,150,ni priprave
+191,Žetale,1585,OO3-Lancova vas,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,4,8100,"filtri, dezinfekcija z natrijevim hipokloritom"
+192,Žirovnica,887,AJDNA,JEKO,Podzemna - brez vpliva površinske vode,4,1168,ni priprave
+192,Žirovnica,889,JESENICE ZAVRŠNICA,JEKO,pod vplivom površinske vode,5,10779,dezinfekcija z natrijevim hipokloritom
+193,Žužemberk,1109,GORNJI KRIŽ,Komunala Novo mesto,pod vplivom površinske vode,2,255,dezinfekcija z natrijevim hipokloritom
+193,Žužemberk,1698,ŽUŽEMBERK VISOKA CONA - HYDROVOD,Komunala Novo mesto,pod vplivom površinske vode,4,1440,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+193,Žužemberk,1699,ŽUŽEMBERK NIZKA CONA VINKOV VRH,Komunala Novo mesto,Podzemna - brez vpliva površinske vode,8,2681,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+193,Žužemberk,28,GLOBOČEC,JKP Grosuplje,pod vplivom površinske vode,4,1000,dezinfekcija s plinskim klorom
+194,Šmartno pri Litiji,1486,DEBELI HRIB,JKP Grosuplje,Podzemna - brez vpliva površinske vode,2,484,dezinfekcija s plinskim klorom
+194,Šmartno pri Litiji,1524,Cerovica - Selšek,VO CEROVICA - SELŠEK,pod vplivom površinske vode,2,241,
+194,Šmartno pri Litiji,1526,Gradiške Laze - Spodnja Jablanica,JP KSP Litija d.o.o.,pod vplivom površinske vode,2,155,dezinfekcija z natrijevim hipokloritom
+194,Šmartno pri Litiji,1527,Leskovica - Vrata,JP KSP Litija d.o.o.,pod vplivom površinske vode,2,143,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+194,Šmartno pri Litiji,1528,Račica - Velika Štanga,JP KSP Litija d.o.o.,pod vplivom površinske vode,2,139,dezinfekcija z natrijevim hipokloritom
+194,Šmartno pri Litiji,1530,Štangarske Poljane,Šmartno pri Litiji,pod vplivom površinske vode,2,50,
+194,Šmartno pri Litiji,1531,Velika Kostrevnica - Obla Gorica,JP KSP Litija d.o.o.,Podzemna - brez vpliva površinske vode,4,520,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+194,Šmartno pri Litiji,1532,Vintarjevec,JP KSP Litija d.o.o.,pod vplivom površinske vode,2,137,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+194,Šmartno pri Litiji,1533,Zavrstnik,VO ZAVRSTNIK,pod vplivom površinske vode,2,350,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+194,Šmartno pri Litiji,1543,Primskovo,JP KSP Litija d.o.o.,pod vplivom površinske vode,2,240,"filtri, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+194,Šmartno pri Litiji,955,DOM TISJE,JP KSP Litija d.o.o.,pod vplivom površinske vode,2,250,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+195,Apače,1825,"VODARNA PODGRAD - SEGOVCI (OMREŽJE APAČE, GORNJA RADGONA)",Komunala Radgona d.o.o.,Podzemna - brez vpliva površinske vode,4,10500,
+196,Cirkulane,782,Ptuj_OO1 in OO2,Komunala Ptuj d.d.,Podzemna - brez vpliva površinske vode,4,28100,ni priprave
+197,Kostanjevica na Krki,225,KOSTANJEVICA,Kostak,Podzemna - brez vpliva površinske vode,4,2453,dezinfekcija s plinskim klorom
+198,Makole,1492,DEŽNO,Komunala Slovenska Bistrica d.o.o.,Podzemna - brez vpliva površinske vode,2,96,občasna dezinfekcija
+198,Makole,847,JELOVEC - MAKOLE - DOLINA LOŽNICE,Komunala Slovenska Bistrica d.o.o.,pod vplivom površinske vode,2,4074,"filtri, redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+199,Mokronog - Trebelno,137,TREBELNO,Komunala Trebnje,Podzemna - brez vpliva površinske vode,2,300,dezinfekcija z natrijevim hipokloritom
+199,Mokronog - Trebelno,1595,Nekdanja vojašnica Puščava Mokronog, DOB- MIRNA,pod vplivom površinske vode,2,25,
+199,Mokronog - Trebelno,1622,Radulja,Komunala Trebnje,pod vplivom površinske vode,2,116,dezinfekcija s plinskim klorom
+199,Mokronog - Trebelno,227,MOKRONOG ,Komunala Trebnje,Podzemna - brez vpliva površinske vode,4,1865,dezinfekcija z natrijevim hipokloritom
+199,Mokronog - Trebelno,467,ČEŠNJICE PRI TREBELNEM,Komunala Trebnje,pod vplivom površinske vode,2,100,dezinfekcija z natrijevim hipokloritom
+199,Mokronog - Trebelno,484,BOGNEČA VAS,Komunala Trebnje,pod vplivom površinske vode,2,80,ni priprave
+199,Mokronog - Trebelno,485,BREZJE PRI TREBELNEM,Komunala Trebnje,pod vplivom površinske vode,2,78,dezinfekcija z natrijevim hipokloritom
+199,Mokronog - Trebelno,486,G. LAKNICE,G. Laknice,pod vplivom površinske vode,2,76,ni priprave
+200,Poljčane,1327,SPODNJE LAŽE,JKP Sl. Konjice,Podzemna - brez vpliva površinske vode,2,150,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+200,Poljčane,899,STUDENICE - POLJČANE,OKP Rogaška Slatina,pod vplivom površinske vode,4,1057,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+201,Renče - Vogrsko,366,HUBELJ NG,VIK NG,pod vplivom površinske vode,3,8295,"ultrafiltracija, dezinfekcija s plinskim klorom"
+202,Središče ob Dravi,798,ZAJETJE OTOK,Komunala Ormož d.o.o.,pod vplivom površinske vode,4,18000,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z ozonom"
+203,Straža,132,NOVO MESTO - JEZERO,Komunala Novo mesto,pod vplivom površinske vode,6,22721,dezinfekcija s plinskim klorom
+205,Sveti Tomaž,798,ZAJETJE OTOK,Komunala Ormož d.o.o.,pod vplivom površinske vode,4,18000,"redna dezinfekcija, dezinfekcija s plinskim klorom, dezinfekcija z ozonom"
+206,Šmarješke Toplice,461,MIRNA VAS - V. STRMICA,Komunala Trebnje,pod vplivom površinske vode,2,300,dezinfekcija z natrijevim hipokloritom
+207,Gorje,73,ZG. RADOVNA,Komunala Kranjska Gora,Podzemna - brez vpliva površinske vode,2,70,dezinfekcija z UV žarki
+209,Rečica ob Savinji,1685,Golte,Golte,Podzemna - brez vpliva površinske vode,2,43,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+209,Rečica ob Savinji,1808,MOZIRJE,JP KOMUNALA p.o. Mozirje,Podzemna - brez vpliva površinske vode,4,6688,"redna dezinfekcija, dezinfekcija s plinskim klorom"
+211,Šentrupert,1132,TRIJE STUDENCI,Komunala Laško,Podzemna - brez vpliva površinske vode,2,1430,dezinfekcija z natrijevim hipokloritom
+211,Šentrupert,1387,POHORJE DOB, DOB- MIRNA,Podzemna - brez vpliva površinske vode,4,550,"redna dezinfekcija, dezinfekcija z natrijevim hipokloritom"
+211,Šentrupert,139,ZALOKA,Komunala Trebnje,pod vplivom površinske vode,2,380,"dezinfekcija z natrijevim hipokloritom, dezinfekcija z UV žarki"
+211,Šentrupert,1405,VELIKI CIRNIK,KOMUNALA d.o.o. SEVNICA,pod vplivom površinske vode,2,65,dezinfekcija z natrijevim hipokloritom
+211,Šentrupert,231,ŠENTRUPERT,Komunala Trebnje,Podzemna - brez vpliva površinske vode,4,580,dezinfekcija z natrijevim hipokloritom
+212,Mirna,1301,SELO PRI MIRNI,Komunala Trebnje,pod vplivom površinske vode,3,180,dezinfekcija z natrijevim hipokloritom
+212,Mirna,1645,Zabrdje Praprotnica,Komunala Trebnje,Podzemna - brez vpliva površinske vode,2,60,dezinfekcija z natrijevim hipokloritom
+212,Mirna,1819,DEBENEC - STAN,DRUŠTVO ZA RAZVOJ DEBENCA IN STANA,Podzemna - brez vpliva površinske vode,1,160,dezinfekcija z natrijevim hipokloritom
+212,Mirna,499,CIRNIK - RAVNE,FRANC ŠTEPIC,pod vplivom površinske vode,2,49,dezinfekcija z natrijevim hipokloritom
+212,Mirna,694,MIRNA,Dana d.o.o.,pod vplivom površinske vode,4,2401,dezinfekcija s klorovim dioksidom

@@ -1,0 +1,551 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,061001,Ailano,1283.0
+IT,061002,Alife,7416.0
+IT,061003,Alvignano,4660.0
+IT,061004,Arienzo,5331.0
+IT,061005,Aversa,51228.0
+IT,061006,Baia e Latina,2058.0
+IT,061007,Bellona,6067.0
+IT,061008,Caianello,1772.0
+IT,061009,Caiazzo,5277.0
+IT,061010,Calvi Risorta,5583.0
+IT,061011,Camigliano,1989.0
+IT,061012,Cancello ed Arnone,5635.0
+IT,061013,Capodrise,10104.0
+IT,061014,Capriati a Volturno,1489.0
+IT,061015,Capua,17838.0
+IT,061016,Carinaro,7126.0
+IT,061017,Carinola,7241.0
+IT,061018,Casagiove,13285.0
+IT,061019,Casal di Principe,21471.0
+IT,061020,Casaluce,9568.0
+IT,061021,Casapulla,8389.0
+IT,061022,Caserta,73398.0
+IT,061023,Castel Campagnano,1491.0
+IT,061024,Castel di Sasso,1095.0
+IT,061025,Castello del Matese,1433.0
+IT,061026,Castel Morrone,3678.0
+IT,061027,Castel Volturno,26972.0
+IT,061028,Cervino,4854.0
+IT,061029,Cesa,9406.0
+IT,061030,Ciorlano,376.0
+IT,061031,Conca della Campania,1182.0
+IT,061032,Curti,6819.0
+IT,061033,Dragoni,2027.0
+IT,061034,Fontegreca,765.0
+IT,061035,Formicola,1383.0
+IT,061036,Francolise,4630.0
+IT,061037,Frignano,9190.0
+IT,061038,Gallo Matese,526.0
+IT,061039,Galluccio,2028.0
+IT,061040,Giano Vetusto,661.0
+IT,061041,Gioia Sannitica,3409.0
+IT,061042,Grazzanise,6818.0
+IT,061043,Gricignano di Aversa,12682.0
+IT,061044,Letino,639.0
+IT,061045,Liberi,1079.0
+IT,061046,Lusciano,15907.0
+IT,061047,Macerata Campania,10119.0
+IT,061048,Maddaloni,37728.0
+IT,061049,Marcianise,38778.0
+IT,061050,Marzano Appio,2083.0
+IT,061051,Mignano Monte Lungo,3004.0
+IT,061052,Mondragone,29444.0
+IT,061053,Orta di Atella,27548.0
+IT,061054,Parete,12087.0
+IT,061055,Pastorano,2987.0
+IT,061056,Piana di Monte Verna,2204.0
+IT,061057,Piedimonte Matese,10482.0
+IT,061058,Pietramelara,4541.0
+IT,061059,Pietravairano,2824.0
+IT,061060,Pignataro Maggiore,5741.0
+IT,061061,Pontelatone,1597.0
+IT,061062,Portico di Caserta,7827.0
+IT,061063,Prata Sannita,1403.0
+IT,061064,Pratella,1470.0
+IT,061065,Presenzano,1731.0
+IT,061066,Raviscanina,1245.0
+IT,061067,Recale,7756.0
+IT,061068,Riardo,2257.0
+IT,061069,Rocca d'Evandro,3054.0
+IT,061070,Roccamonfina,3292.0
+IT,061071,Roccaromana,828.0
+IT,061072,Rocchetta e Croce,447.0
+IT,061073,Ruviano,1725.0
+IT,061074,San Cipriano d'Aversa,13530.0
+IT,061075,San Felice a Cancello,17021.0
+IT,061076,San Gregorio Matese,891.0
+IT,061077,San Marcellino,14547.0
+IT,061078,San Nicola la Strada,22265.0
+IT,061079,San Pietro Infine,872.0
+IT,061080,San Potito Sannitico,1962.0
+IT,061081,San Prisco,12133.0
+IT,061082,Santa Maria a Vico,14190.0
+IT,061083,Santa Maria Capua Vetere,32183.0
+IT,061084,Santa Maria la Fossa,2597.0
+IT,061085,San Tammaro,5635.0
+IT,061086,Sant'Angelo d'Alife,2129.0
+IT,061087,Sant'Arpino,14857.0
+IT,061088,Sessa Aurunca,20688.0
+IT,061089,Sparanise,7270.0
+IT,061090,Succivo,8671.0
+IT,061091,Teano,11691.0
+IT,061092,Teverola,14504.0
+IT,061093,Tora e Piccilli,813.0
+IT,061094,Trentola Ducenta,19790.0
+IT,061095,Vairano Patenora,6503.0
+IT,061096,Valle Agricola,777.0
+IT,061097,Valle di Maddaloni,2665.0
+IT,061098,Villa di Briano,7215.0
+IT,061099,Villa Literno,12165.0
+IT,061100,Vitulazio,7618.0
+IT,061101,Falciano del Massico,3425.0
+IT,061102,Cellole,8089.0
+IT,061103,Casapesenna,6873.0
+IT,061104,San Marco Evangelista,6577.0
+IT,062001,Airola,8115.0
+IT,062002,Amorosi,2690.0
+IT,062003,Apice,5450.0
+IT,062004,Apollosa,2476.0
+IT,062005,Arpaia,2011.0
+IT,062006,Arpaise,731.0
+IT,062007,Baselice,2175.0
+IT,062008,Benevento,57778.0
+IT,062009,Bonea,1387.0
+IT,062010,Bucciano,2048.0
+IT,062011,Buonalbergo,1594.0
+IT,062012,Calvi,2537.0
+IT,062013,Campolattaro,977.0
+IT,062014,Campoli del Monte Taburno,1612.0
+IT,062015,Casalduni,1260.0
+IT,062016,Castelfranco in Miscano,842.0
+IT,062017,Castelpagano,1361.0
+IT,062018,Castelpoto,1161.0
+IT,062019,Castelvenere,2595.0
+IT,062020,Castelvetere in Val Fortore,1072.0
+IT,062021,Cautano,1974.0
+IT,062022,Ceppaloni,3228.0
+IT,062023,Cerreto Sannita,3699.0
+IT,062024,Circello,2229.0
+IT,062025,Colle Sannita,2208.0
+IT,062026,Cusano Mutri,3907.0
+IT,062027,Dugenta,2635.0
+IT,062028,Durazzano,2137.0
+IT,062029,Faicchio,3443.0
+IT,062030,Foglianise,3227.0
+IT,062031,Foiano di Val Fortore,1381.0
+IT,062032,Forchia,1206.0
+IT,062033,Fragneto l'Abate,1001.0
+IT,062034,Fragneto Monforte,1706.0
+IT,062035,Frasso Telesino,2132.0
+IT,062036,Ginestra degli Schiavoni,423.0
+IT,062037,Guardia Sanframondi,4655.0
+IT,062038,Limatola,4112.0
+IT,062039,Melizzano,1753.0
+IT,062040,Moiano,4037.0
+IT,062041,Molinara,1480.0
+IT,062042,Montefalcone di Val Fortore,1374.0
+IT,062043,Montesarchio,13143.0
+IT,062044,Morcone,4682.0
+IT,062045,Paduli,3756.0
+IT,062046,Pago Veiano,2343.0
+IT,062047,Pannarano,2055.0
+IT,062048,Paolisi,2020.0
+IT,062049,Paupisi,1611.0
+IT,062050,Pesco Sannita,1879.0
+IT,062051,Pietraroja,503.0
+IT,062052,Pietrelcina,2948.0
+IT,062053,Ponte,2466.0
+IT,062054,Pontelandolfo,2055.0
+IT,062055,Puglianello,1333.0
+IT,062056,Reino,1127.0
+IT,062057,San Bartolomeo in Galdo,4471.0
+IT,062058,San Giorgio del Sannio,9891.0
+IT,062059,San Giorgio La Molara,2898.0
+IT,062060,San Leucio del Sannio,2962.0
+IT,062061,San Lorenzello,2174.0
+IT,062062,San Lorenzo Maggiore,1962.0
+IT,062063,San Lupo,725.0
+IT,062064,San Marco dei Cavoti,3125.0
+IT,062065,San Martino Sannita,1161.0
+IT,062066,San Nazzaro,865.0
+IT,062067,San Nicola Manfredi,3627.0
+IT,062068,San Salvatore Telesino,3877.0
+IT,062069,Santa Croce del Sannio,867.0
+IT,062070,Sant'Agata de' Goti,10663.0
+IT,062071,Sant'Angelo a Cupolo,4198.0
+IT,062072,Sassinoro,632.0
+IT,062073,Solopaca,3587.0
+IT,062074,Telese Terme,7741.0
+IT,062075,Tocco Caudio,1442.0
+IT,062076,Torrecuso,3325.0
+IT,062077,Vitulano,2808.0
+IT,062078,Sant'Arcangelo Trimonte,492.0
+IT,063001,Acerra,58961.0
+IT,063002,Afragola,62271.0
+IT,063003,Agerola,7710.0
+IT,063004,Anacapri,6944.0
+IT,063005,Arzano,33527.0
+IT,063006,Bacoli,25694.0
+IT,063007,Barano d'Ischia,9981.0
+IT,063008,Boscoreale,27092.0
+IT,063009,Boscotrecase,9995.0
+IT,063010,Brusciano,16108.0
+IT,063011,Caivano,36781.0
+IT,063012,Calvizzano,12255.0
+IT,063013,Camposano,5163.0
+IT,063014,Capri,6976.0
+IT,063015,Carbonara di Nola,2487.0
+IT,063016,Cardito,21800.0
+IT,063017,Casalnuovo di Napoli,47261.0
+IT,063018,Casamarciano,3170.0
+IT,063019,Casamicciola Terme,7903.0
+IT,063020,Casandrino,13515.0
+IT,063021,Casavatore,18428.0
+IT,063022,Casola di Napoli,3767.0
+IT,063023,Casoria,74416.0
+IT,063024,Castellammare di Stabia,63824.0
+IT,063025,Castello di Cisterna,7882.0
+IT,063026,Cercola,16921.0
+IT,063027,Cicciano,12517.0
+IT,063028,Cimitile,7046.0
+IT,063029,Comiziano,1715.0
+IT,063030,Crispano,11958.0
+IT,063031,Forio,17525.0
+IT,063032,Frattamaggiore,28565.0
+IT,063033,Frattaminore,15787.0
+IT,063034,Giugliano in Campania,118906.0
+IT,063035,Gragnano,28454.0
+IT,063036,Grumo Nevano,17522.0
+IT,063037,Ischia,19382.0
+IT,063038,Lacco Ameno,4770.0
+IT,063039,Lettere,6147.0
+IT,063040,Liveri,1554.0
+IT,063041,Marano di Napoli,57750.0
+IT,063042,Mariglianella,7791.0
+IT,063043,Marigliano,28994.0
+IT,063044,Massa Lubrense,13983.0
+IT,063045,Melito di Napoli,35535.0
+IT,063046,Meta,7928.0
+IT,063047,Monte di Procida,12349.0
+IT,063048,Mugnano di Napoli,34843.0
+IT,063049,Napoli,940940.0
+IT,063050,Nola,34139.0
+IT,063051,Ottaviano,23459.0
+IT,063052,Palma Campania,16167.0
+IT,063053,Piano di Sorrento,12667.0
+IT,063054,Pimonte,5919.0
+IT,063055,Poggiomarino,21948.0
+IT,063056,Pollena Trocchia,13200.0
+IT,063057,Pomigliano d'Arco,40065.0
+IT,063058,Pompei,24848.0
+IT,063059,Portici,53254.0
+IT,063060,Pozzuoli,78870.0
+IT,063061,Procida,10298.0
+IT,063062,Qualiano,25071.0
+IT,063063,Quarto,39685.0
+IT,063064,Ercolano,51600.0
+IT,063065,Roccarainola,6756.0
+IT,063066,San Gennaro Vesuviano,11928.0
+IT,063067,San Giorgio a Cremano,43304.0
+IT,063068,San Giuseppe Vesuviano,29468.0
+IT,063069,San Paolo Bel Sito,3385.0
+IT,063070,San Sebastiano al Vesuvio,8831.0
+IT,063071,Sant'Agnello,8833.0
+IT,063072,Sant'Anastasia,26617.0
+IT,063073,Sant'Antimo,33075.0
+IT,063074,Sant'Antonio Abate,19376.0
+IT,063075,San Vitaliano,6436.0
+IT,063076,Saviano,16183.0
+IT,063077,Scisciano,6122.0
+IT,063078,Serrara Fontana,3093.0
+IT,063079,Somma Vesuviana,34220.0
+IT,063080,Sorrento,15956.0
+IT,063081,Striano,8735.0
+IT,063082,Terzigno,17752.0
+IT,063083,Torre Annunziata,41088.0
+IT,063084,Torre del Greco,82329.0
+IT,063085,Tufino,3500.0
+IT,063086,Vico Equense,20416.0
+IT,063087,Villaricca,30997.0
+IT,063088,Visciano,4295.0
+IT,063089,Volla,25269.0
+IT,063090,Santa Maria la Carità,11879.0
+IT,063091,Trecase,8738.0
+IT,063092,Massa di Somma,5094.0
+IT,064001,Aiello del Sabato,3962.0
+IT,064002,Altavilla Irpina,4064.0
+IT,064003,Andretta,1747.0
+IT,064004,Aquilonia,1532.0
+IT,064005,Ariano Irpino,21146.0
+IT,064006,Atripalda,10563.0
+IT,064007,Avella,7584.0
+IT,064008,Avellino,53064.0
+IT,064009,Bagnoli Irpino,3076.0
+IT,064010,Baiano,4523.0
+IT,064011,Bisaccia,3619.0
+IT,064012,Bonito,2258.0
+IT,064013,Cairano,277.0
+IT,064014,Calabritto,2270.0
+IT,064015,Calitri,4370.0
+IT,064016,Candida,1101.0
+IT,064017,Caposele,3339.0
+IT,064018,Capriglia Irpina,2266.0
+IT,064019,Carife,1326.0
+IT,064020,Casalbore,1644.0
+IT,064021,Cassano Irpino,910.0
+IT,064022,Castel Baronia,1082.0
+IT,064023,Castelfranci,1893.0
+IT,064024,Castelvetere sul Calore,1552.0
+IT,064025,Cervinara,9061.0
+IT,064026,Cesinali,2627.0
+IT,064027,Chianche,455.0
+IT,064028,Chiusano di San Domenico,2161.0
+IT,064029,Contrada,2991.0
+IT,064030,Conza della Campania,1269.0
+IT,064031,Domicella,1854.0
+IT,064032,Flumeri,2739.0
+IT,064033,Fontanarosa,2921.0
+IT,064034,Forino,5213.0
+IT,064035,Frigento,3512.0
+IT,064036,Gesualdo,3342.0
+IT,064037,Greci,610.0
+IT,064038,Grottaminarda,7813.0
+IT,064039,Grottolella,1851.0
+IT,064040,Guardia Lombardi,1556.0
+IT,064041,Lacedonia,2126.0
+IT,064042,Lapio,1469.0
+IT,064043,Lauro,3325.0
+IT,064044,Lioni,6091.0
+IT,064045,Luogosano,1103.0
+IT,064046,Manocalzati,3071.0
+IT,064047,Marzano di Nola,1636.0
+IT,064048,Melito Irpino,1825.0
+IT,064049,Mercogliano,11837.0
+IT,064050,Mirabella Eclano,7259.0
+IT,064051,Montaguto,358.0
+IT,064052,Montecalvo Irpino,3446.0
+IT,064053,Montefalcione,3149.0
+IT,064054,Monteforte Irpino,11404.0
+IT,064055,Montefredane,2118.0
+IT,064056,Montefusco,1236.0
+IT,064057,Montella,7455.0
+IT,064058,Montemarano,2694.0
+IT,064059,Montemiletto,5158.0
+IT,064060,Monteverde,740.0
+IT,064063,Morra De Sanctis,1156.0
+IT,064064,Moschiano,1581.0
+IT,064065,Mugnano del Cardinale,5171.0
+IT,064066,Nusco,3875.0
+IT,064067,Ospedaletto d'Alpinolo,2105.0
+IT,064068,Pago del Vallo di Lauro,1702.0
+IT,064069,Parolise,631.0
+IT,064070,Paternopoli,2218.0
+IT,064071,Petruro Irpino,282.0
+IT,064072,Pietradefusi,2097.0
+IT,064073,Pietrastornina,1439.0
+IT,064074,Prata di Principato Ultra,2842.0
+IT,064075,Pratola Serra,3702.0
+IT,064076,Quadrelle,1818.0
+IT,064077,Quindici,1899.0
+IT,064078,Roccabascerana,2307.0
+IT,064079,Rocca San Felice,799.0
+IT,064080,Rotondi,3516.0
+IT,064081,Salza Irpina,715.0
+IT,064082,San Mango sul Calore,1130.0
+IT,064083,San Martino Valle Caudina,4789.0
+IT,064084,San Michele di Serino,2476.0
+IT,064085,San Nicola Baronia,762.0
+IT,064086,San Potito Ultra,1500.0
+IT,064087,San Sossio Baronia,1544.0
+IT,064088,Santa Lucia di Serino,1415.0
+IT,064089,Sant'Andrea di Conza,1360.0
+IT,064090,Sant'Angelo all'Esca,711.0
+IT,064091,Sant'Angelo a Scala,711.0
+IT,064092,Sant'Angelo dei Lombardi,3998.0
+IT,064093,Santa Paolina,1221.0
+IT,064095,Santo Stefano del Sole,2070.0
+IT,064096,Savignano Irpino,1035.0
+IT,064097,Scampitella,1100.0
+IT,064098,Senerchia,775.0
+IT,064099,Serino,6840.0
+IT,064100,Sirignano,2779.0
+IT,064101,Solofra,12217.0
+IT,064102,Sorbo Serpico,543.0
+IT,064103,Sperone,3695.0
+IT,064104,Sturno,2907.0
+IT,064105,Summonte,1507.0
+IT,064106,Taurano,1500.0
+IT,064107,Taurasi,2193.0
+IT,064108,Teora,1467.0
+IT,064109,Torella dei Lombardi,1990.0
+IT,064110,Torre Le Nocelle,1224.0
+IT,064111,Torrioni,459.0
+IT,064112,Trevico,879.0
+IT,064113,Tufo,785.0
+IT,064114,Vallata,2606.0
+IT,064115,Vallesaccarda,1258.0
+IT,064116,Venticano,2358.0
+IT,064117,Villamaina,916.0
+IT,064118,Villanova del Battista,1524.0
+IT,064119,Volturara Irpina,3093.0
+IT,064120,Zungoli,997.0
+IT,064121,Montoro,19131.0
+IT,065001,Acerno,2533.0
+IT,065002,Agropoli,21590.0
+IT,065003,Albanella,6310.0
+IT,065004,Alfano,939.0
+IT,065005,Altavilla Silentina,6969.0
+IT,065006,Amalfi,4876.0
+IT,065007,Angri,33885.0
+IT,065008,Aquara,1389.0
+IT,065009,Ascea,5810.0
+IT,065010,Atena Lucana,2406.0
+IT,065011,Atrani,801.0
+IT,065012,Auletta,2206.0
+IT,065013,Baronissi,16953.0
+IT,065014,Battipaglia,50281.0
+IT,065015,Bellosguardo,734.0
+IT,065016,Bracigliano,5386.0
+IT,065017,Buccino,4725.0
+IT,065018,Buonabitacolo,2449.0
+IT,065019,Caggiano,2608.0
+IT,065020,Calvanico,1418.0
+IT,065021,Camerota,7077.0
+IT,065022,Campagna,16837.0
+IT,065023,Campora,359.0
+IT,065024,Cannalonga,980.0
+IT,065025,Capaccio Paestum,23142.0
+IT,065026,Casalbuono,1112.0
+IT,065027,Casaletto Spartano,1322.0
+IT,065028,Casal Velino,5425.0
+IT,065029,Caselle in Pittari,1891.0
+IT,065030,Castelcivita,1517.0
+IT,065031,Castellabate,8878.0
+IT,065032,Castelnuovo Cilento,2796.0
+IT,065033,Castelnuovo di Conza,494.0
+IT,065034,Castel San Giorgio,13456.0
+IT,065035,Castel San Lorenzo,2295.0
+IT,065036,Castiglione del Genovesi,1306.0
+IT,065037,Cava de' Tirreni,50774.0
+IT,065038,Celle di Bulgheria,1806.0
+IT,065039,Centola,5063.0
+IT,065040,Ceraso,2260.0
+IT,065041,Cetara,2033.0
+IT,065042,Cicerale,1183.0
+IT,065043,Colliano,3471.0
+IT,065044,Conca dei Marini,671.0
+IT,065045,Controne,795.0
+IT,065046,Contursi Terme,3243.0
+IT,065047,Corbara,2519.0
+IT,065048,Corleto Monforte,524.0
+IT,065049,Cuccaro Vetere,557.0
+IT,065050,Eboli,38492.0
+IT,065051,Felitto,1193.0
+IT,065052,Fisciano,13788.0
+IT,065053,Furore,719.0
+IT,065054,Futani,1108.0
+IT,065055,Giffoni Sei Casali,4966.0
+IT,065056,Giffoni Valle Piana,11709.0
+IT,065057,Gioi,1170.0
+IT,065058,Giungano,1312.0
+IT,065059,Ispani,1014.0
+IT,065060,Laureana Cilento,1201.0
+IT,065061,Laurino,1366.0
+IT,065062,Laurito,729.0
+IT,065063,Laviano,1381.0
+IT,065064,Lustra,1012.0
+IT,065065,Magliano Vetere,615.0
+IT,065066,Maiori,5495.0
+IT,065067,Mercato San Severino,21930.0
+IT,065068,Minori,2649.0
+IT,065069,Moio della Civitella,1856.0
+IT,065070,Montano Antilia,1856.0
+IT,065071,Montecorice,2629.0
+IT,065072,Montecorvino Pugliano,11138.0
+IT,065073,Montecorvino Rovella,12176.0
+IT,065074,Monteforte Cilento,525.0
+IT,065075,Monte San Giacomo,1486.0
+IT,065076,Montesano sulla Marcellana,6363.0
+IT,065077,Morigerati,604.0
+IT,065078,Nocera Inferiore,44667.0
+IT,065079,Nocera Superiore,23983.0
+IT,065080,Novi Velia,2309.0
+IT,065081,Ogliastro Cilento,2288.0
+IT,065082,Olevano sul Tusciano,6574.0
+IT,065083,Oliveto Citra,3700.0
+IT,065084,Omignano,1667.0
+IT,065085,Orria,987.0
+IT,065086,Ottati,634.0
+IT,065087,Padula,5014.0
+IT,065088,Pagani,34777.0
+IT,065089,Palomonte,3835.0
+IT,065090,Pellezzano,10863.0
+IT,065091,Perdifumo,1765.0
+IT,065092,Perito,853.0
+IT,065093,Pertosa,655.0
+IT,065094,Petina,1051.0
+IT,065095,Piaggine,1204.0
+IT,065096,Pisciotta,2523.0
+IT,065097,Polla,5217.0
+IT,065098,Pollica,2254.0
+IT,065099,Pontecagnano Faiano,25939.0
+IT,065100,Positano,3809.0
+IT,065101,Postiglione,2037.0
+IT,065102,Praiano,2008.0
+IT,065103,Prignano Cilento,1065.0
+IT,065104,Ravello,2469.0
+IT,065105,Ricigliano,1092.0
+IT,065106,Roccadaspide,7012.0
+IT,065107,Roccagloriosa,1585.0
+IT,065108,Roccapiemonte,8800.0
+IT,065109,Rofrano,1415.0
+IT,065110,Romagnano al Monte,378.0
+IT,065111,Roscigno,652.0
+IT,065112,Rutino,771.0
+IT,065113,Sacco,450.0
+IT,065114,Sala Consilina,11869.0
+IT,065115,Salento,1842.0
+IT,065116,Salerno,130240.0
+IT,065117,Salvitelle,499.0
+IT,065118,San Cipriano Picentino,6562.0
+IT,065119,San Giovanni a Piro,3709.0
+IT,065120,San Gregorio Magno,4071.0
+IT,065121,San Mango Piemonte,2689.0
+IT,065122,San Marzano sul Sarno,10467.0
+IT,065123,San Mauro Cilento,868.0
+IT,065124,San Mauro la Bruca,545.0
+IT,065125,San Pietro al Tanagro,1672.0
+IT,065126,San Rufo,1655.0
+IT,065127,Santa Marina,3193.0
+IT,065128,Sant'Angelo a Fasanella,539.0
+IT,065129,Sant'Arsenio,2716.0
+IT,065130,Sant'Egidio del Monte Albino,8867.0
+IT,065131,Santomenna,405.0
+IT,065132,San Valentino Torio,11014.0
+IT,065133,Sanza,2414.0
+IT,065134,Sapri,6516.0
+IT,065135,Sarno,30748.0
+IT,065136,Sassano,4745.0
+IT,065137,Scafati,48762.0
+IT,065138,Scala,1524.0
+IT,065139,Serramezzana,286.0
+IT,065140,Serre,3808.0
+IT,065141,Sessa Cilento,1227.0
+IT,065142,Siano,9554.0
+IT,065143,Sicignano degli Alburni,3229.0
+IT,065144,Stella Cilento,685.0
+IT,065145,Stio,782.0
+IT,065146,Teggiano,7432.0
+IT,065147,Torchiara,1840.0
+IT,065148,Torraca,1211.0
+IT,065149,Torre Orsaia,2044.0
+IT,065150,Tortorella,482.0
+IT,065151,Tramonti,4107.0
+IT,065152,Trentinara,1570.0
+IT,065153,Valle dell'Angelo,223.0
+IT,065154,Vallo della Lucania,8172.0
+IT,065155,Valva,1592.0
+IT,065156,Vibonati,3260.0
+IT,065157,Vietri sul Mare,7408.0
+IT,065158,Bellizzi,13418.0

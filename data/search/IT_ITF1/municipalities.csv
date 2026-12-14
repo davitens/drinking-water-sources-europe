@@ -1,0 +1,306 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,066001,Acciano,300.0
+IT,066002,Aielli,1453.0
+IT,066003,Alfedena,935.0
+IT,066004,Anversa degli Abruzzi,316.0
+IT,066005,Ateleta,1104.0
+IT,066006,Avezzano,41048.0
+IT,066007,Balsorano,3288.0
+IT,066008,Barete,622.0
+IT,066009,Barisciano,1689.0
+IT,066010,Barrea,722.0
+IT,066011,Bisegna,200.0
+IT,066012,Bugnara,1064.0
+IT,066013,Cagnano Amiterno,1192.0
+IT,066014,Calascio,130.0
+IT,066015,Campo di Giove,781.0
+IT,066016,Campotosto,461.0
+IT,066017,Canistro,927.0
+IT,066018,Cansano,222.0
+IT,066019,Capestrano,851.0
+IT,066020,Capistrello,4957.0
+IT,066021,Capitignano,628.0
+IT,066022,Caporciano,198.0
+IT,066023,Cappadocia,552.0
+IT,066024,Carapelle Calvisio,83.0
+IT,066025,Carsoli,5231.0
+IT,066026,Castel del Monte,441.0
+IT,066027,Castel di Ieri,298.0
+IT,066028,Castel di Sangro,6639.0
+IT,066029,Castellafiume,1058.0
+IT,066030,Castelvecchio Calvisio,120.0
+IT,066031,Castelvecchio Subequo,855.0
+IT,066032,Celano,10474.0
+IT,066033,Cerchio,1576.0
+IT,066034,Civita d'Antino,945.0
+IT,066035,Civitella Alfedena,287.0
+IT,066036,Civitella Roveto,3096.0
+IT,066037,Cocullo,219.0
+IT,066038,Collarmele,849.0
+IT,066039,Collelongo,1143.0
+IT,066040,Collepietro,213.0
+IT,066041,Corfinio,977.0
+IT,066042,Fagnano Alto,369.0
+IT,066043,Fontecchio,292.0
+IT,066044,Fossa,686.0
+IT,066045,Gagliano Aterno,238.0
+IT,066046,Gioia dei Marsi,1739.0
+IT,066047,Goriano Sicoli,528.0
+IT,066048,Introdacqua,1989.0
+IT,066049,L'Aquila,69941.0
+IT,066050,Lecce nei Marsi,1553.0
+IT,066051,Luco dei Marsi,6047.0
+IT,066052,Lucoli,869.0
+IT,066053,Magliano de' Marsi,3570.0
+IT,066054,Massa d'Albe,1391.0
+IT,066055,Molina Aterno,364.0
+IT,066056,Montereale,2285.0
+IT,066057,Morino,1351.0
+IT,066058,Navelli,535.0
+IT,066059,Ocre,1129.0
+IT,066060,Ofena,439.0
+IT,066061,Opi,379.0
+IT,066062,Oricola,1289.0
+IT,066063,Ortona dei Marsi,438.0
+IT,066064,Ortucchio,1763.0
+IT,066065,Ovindoli,1168.0
+IT,066066,Pacentro,1121.0
+IT,066067,Pereto,642.0
+IT,066068,Pescasseroli,2105.0
+IT,066069,Pescina,3837.0
+IT,066070,Pescocostanzo,1110.0
+IT,066071,Pettorano sul Gizio,1385.0
+IT,066072,Pizzoli,4331.0
+IT,066073,Poggio Picenze,1068.0
+IT,066074,Prata d'Ansidonia,436.0
+IT,066075,Pratola Peligna,7200.0
+IT,066076,Prezza,904.0
+IT,066077,Raiano,2662.0
+IT,066078,Rivisondoli,681.0
+IT,066079,Roccacasale,601.0
+IT,066080,Rocca di Botte,848.0
+IT,066081,Rocca di Cambio,489.0
+IT,066082,Rocca di Mezzo,1407.0
+IT,066083,Rocca Pia,179.0
+IT,066084,Roccaraso,1563.0
+IT,066085,San Benedetto dei Marsi,3753.0
+IT,066086,San Benedetto in Perillis,99.0
+IT,066087,San Demetrio ne' Vestini,1880.0
+IT,066088,San Pio delle Camere,669.0
+IT,066089,Sante Marie,1128.0
+IT,066090,Sant'Eusanio Forconese,378.0
+IT,066091,Santo Stefano di Sessanio,116.0
+IT,066092,San Vincenzo Valle Roveto,2168.0
+IT,066093,Scanno,1751.0
+IT,066094,Scontrone,548.0
+IT,066095,Scoppito,3805.0
+IT,066096,Scurcola Marsicana,2706.0
+IT,066097,Secinaro,328.0
+IT,066098,Sulmona,22931.0
+IT,066099,Tagliacozzo,6552.0
+IT,066100,Tione degli Abruzzi,276.0
+IT,066101,Tornimparte,2889.0
+IT,066102,Trasacco,5938.0
+IT,066103,Villalago,515.0
+IT,066104,Villa Santa Lucia degli Abruzzi,94.0
+IT,066105,Villa Sant'Angelo,473.0
+IT,066106,Villavallelonga,857.0
+IT,066107,Villetta Barrea,597.0
+IT,066108,Vittorito,840.0
+IT,067001,Alba Adriatica,12188.0
+IT,067002,Ancarano,1822.0
+IT,067003,Arsita,791.0
+IT,067004,Atri,10135.0
+IT,067005,Basciano,2380.0
+IT,067006,Bellante,6758.0
+IT,067007,Bisenti,1727.0
+IT,067008,Campli,6731.0
+IT,067009,Canzano,1776.0
+IT,067010,Castel Castagna,461.0
+IT,067011,Castellalto,7473.0
+IT,067012,Castelli,1005.0
+IT,067013,Castiglione Messer Raimondo,2096.0
+IT,067014,Castilenti,1405.0
+IT,067015,Cellino Attanasio,2336.0
+IT,067016,Cermignano,1514.0
+IT,067017,Civitella del Tronto,4630.0
+IT,067018,Colledara,2137.0
+IT,067019,Colonnella,3619.0
+IT,067020,Controguerra,2246.0
+IT,067021,Corropoli,5093.0
+IT,067022,Cortino,597.0
+IT,067023,Crognaleto,1152.0
+IT,067024,Fano Adriano,265.0
+IT,067025,Giulianova,23278.0
+IT,067026,Isola del Gran Sasso d'Italia,4502.0
+IT,067027,Montefino,965.0
+IT,067028,Montorio al Vomano,7689.0
+IT,067029,Morro d'Oro,3589.0
+IT,067030,Mosciano Sant'Angelo,9122.0
+IT,067031,Nereto,5202.0
+IT,067032,Notaresco,6371.0
+IT,067033,Penna Sant'Andrea,1678.0
+IT,067034,Pietracamela,225.0
+IT,067035,Pineto,14798.0
+IT,067036,Rocca Santa Maria,482.0
+IT,067037,Roseto degli Abruzzi,25669.0
+IT,067038,Sant'Egidio alla Vibrata,9786.0
+IT,067039,Sant'Omero,5148.0
+IT,067040,Silvi,15393.0
+IT,067041,Teramo,53481.0
+IT,067042,Torano Nuovo,1529.0
+IT,067043,Torricella Sicura,2518.0
+IT,067044,Tortoreto,11861.0
+IT,067045,Tossicia,1266.0
+IT,067046,Valle Castellana,867.0
+IT,067047,Martinsicuro,16058.0
+IT,068001,Abbateggio,363.0
+IT,068002,Alanno,3447.0
+IT,068003,Bolognano,1054.0
+IT,068004,Brittoli,263.0
+IT,068005,Bussi sul Tirino,2370.0
+IT,068006,Cappelle sul Tavo,3976.0
+IT,068007,Caramanico Terme,1901.0
+IT,068008,Carpineto della Nora,573.0
+IT,068009,Castiglione a Casauria,743.0
+IT,068010,Catignano,1250.0
+IT,068011,Cepagatti,10777.0
+IT,068012,Città Sant'Angelo,14829.0
+IT,068013,Civitaquana,1195.0
+IT,068014,Civitella Casanova,1686.0
+IT,068015,Collecorvino,6019.0
+IT,068016,Corvara,208.0
+IT,068017,Cugnoli,1359.0
+IT,068018,Elice,1642.0
+IT,068019,Farindola,1383.0
+IT,068020,Lettomanoppello,2750.0
+IT,068021,Loreto Aprutino,7223.0
+IT,068022,Manoppello,6815.0
+IT,068023,Montebello di Bertona,907.0
+IT,068024,Montesilvano,53113.0
+IT,068025,Moscufo,3103.0
+IT,068026,Nocciano,1775.0
+IT,068027,Penne,11716.0
+IT,068028,Pescara,119455.0
+IT,068029,Pescosansonesco,475.0
+IT,068030,Pianella,8564.0
+IT,068031,Picciano,1305.0
+IT,068032,Pietranico,441.0
+IT,068033,Popoli,4805.0
+IT,068034,Roccamorice,900.0
+IT,068035,Rosciano,3995.0
+IT,068036,Salle,269.0
+IT,068037,Sant'Eufemia a Maiella,254.0
+IT,068038,San Valentino in Abruzzo Citeriore,1879.0
+IT,068039,Scafa,3559.0
+IT,068040,Serramonacesca,534.0
+IT,068041,Spoltore,18689.0
+IT,068042,Tocco da Casauria,2463.0
+IT,068043,Torre de' Passeri,2919.0
+IT,068044,Turrivalignani,791.0
+IT,068045,Vicoli,381.0
+IT,068046,Villa Celiera,571.0
+IT,069001,Altino,3089.0
+IT,069002,Archi,2066.0
+IT,069003,Ari,1077.0
+IT,069004,Arielli,1106.0
+IT,069005,Atessa,10495.0
+IT,069006,Bomba,751.0
+IT,069007,Borrello,314.0
+IT,069008,Bucchianico,5032.0
+IT,069009,Montebello sul Sangro,81.0
+IT,069010,Canosa Sannita,1293.0
+IT,069011,Carpineto Sinello,524.0
+IT,069012,Carunchio,604.0
+IT,069013,Casacanditella,1186.0
+IT,069014,Casalanguida,874.0
+IT,069015,Casalbordino,5844.0
+IT,069016,Casalincontrada,3039.0
+IT,069017,Casoli,5350.0
+IT,069018,Castel Frentano,4231.0
+IT,069019,Castelguidone,333.0
+IT,069020,Castiglione Messer Marino,1602.0
+IT,069021,Celenza sul Trigno,819.0
+IT,069022,Chieti,50008.0
+IT,069023,Civitaluparella,299.0
+IT,069024,Civitella Messer Raimondo,789.0
+IT,069025,Colledimacine,166.0
+IT,069026,Colledimezzo,424.0
+IT,069027,Crecchio,2705.0
+IT,069028,Cupello,4856.0
+IT,069029,Dogliola,320.0
+IT,069030,Fara Filiorum Petri,1950.0
+IT,069031,Fara San Martino,1320.0
+IT,069032,Filetto,880.0
+IT,069033,Fossacesia,6219.0
+IT,069034,Fraine,283.0
+IT,069035,Francavilla al Mare,25199.0
+IT,069036,Fresagrandinaria,906.0
+IT,069037,Frisa,1674.0
+IT,069038,Furci,858.0
+IT,069039,Gamberale,292.0
+IT,069040,Gessopalena,1275.0
+IT,069041,Gissi,2580.0
+IT,069042,Giuliano Teatino,1153.0
+IT,069043,Guardiagrele,8693.0
+IT,069044,Guilmi,412.0
+IT,069045,Lama dei Peligni,1131.0
+IT,069046,Lanciano,34360.0
+IT,069047,Lentella,646.0
+IT,069048,Lettopalena,326.0
+IT,069049,Liscia,671.0
+IT,069050,Miglianico,4700.0
+IT,069051,Montazzoli,877.0
+IT,069052,Monteferrante,119.0
+IT,069053,Montelapiano,80.0
+IT,069054,Montenerodomo,613.0
+IT,069055,Monteodorisio,2344.0
+IT,069056,Mozzagrogna,2427.0
+IT,069057,Orsogna,3707.0
+IT,069058,Ortona,22136.0
+IT,069059,Paglieta,4172.0
+IT,069060,Palena,1284.0
+IT,069061,Palmoli,806.0
+IT,069062,Palombaro,957.0
+IT,069063,Pennadomo,224.0
+IT,069064,Pennapiedimonte,435.0
+IT,069065,Perano,1533.0
+IT,069066,Pizzoferrato,991.0
+IT,069067,Poggiofiorito,825.0
+IT,069068,Pollutri,2090.0
+IT,069069,Pretoro,864.0
+IT,069070,Quadri,736.0
+IT,069071,Rapino,1238.0
+IT,069072,Ripa Teatina,3980.0
+IT,069073,Roccamontepiano,1608.0
+IT,069074,Rocca San Giovanni,2301.0
+IT,069075,Roccascalegna,1103.0
+IT,069076,Roccaspinalveti,1219.0
+IT,069077,Roio del Sangro,95.0
+IT,069078,Rosello,203.0
+IT,069079,San Buono,892.0
+IT,069080,San Giovanni Lipioni,150.0
+IT,069081,San Giovanni Teatino,13884.0
+IT,069082,San Martino sulla Marrucina,851.0
+IT,069083,San Salvo,19809.0
+IT,069084,Santa Maria Imbaro,2064.0
+IT,069085,Sant'Eusanio del Sangro,2312.0
+IT,069086,San Vito Chietino,5218.0
+IT,069087,Scerni,3036.0
+IT,069088,Schiavi di Abruzzo,703.0
+IT,069089,Taranta Peligna,343.0
+IT,069090,Tollo,3906.0
+IT,069091,Torino di Sangro,2978.0
+IT,069092,Tornareccio,1642.0
+IT,069093,Torrebruna,751.0
+IT,069094,Torrevecchia Teatina,4158.0
+IT,069095,Torricella Peligna,1205.0
+IT,069096,Treglio,1700.0
+IT,069097,Tufillo,373.0
+IT,069098,Vacri,1566.0
+IT,069099,Vasto,40534.0
+IT,069100,Villalfonsina,899.0
+IT,069101,Villamagna,2208.0
+IT,069102,Villa Santa Maria,1193.0
+IT,069103,Pietraferrazzana,130.0
+IT,069104,Fallo,120.0

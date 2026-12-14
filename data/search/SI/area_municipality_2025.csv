@@ -1,0 +1,865 @@
+OO ID,Območje,Upravljavec,Vodovod,Uporabnikov,Izvor,LAU_ID,LAU_NAME,n_sites
+10,SISTEM B,Vodovod sistema B,Sistem B,41781,Podzemna - brez vpliva površinske vode,010,Tišina,4
+10,SISTEM B,Vodovod sistema B,Sistem B,41781,Podzemna - brez vpliva površinske vode,056,Kuzma,4
+10,SISTEM B,Vodovod sistema B,Sistem B,41781,Podzemna - brez vpliva površinske vode,063,Ljutomer,2
+10,SISTEM B,Vodovod sistema B,Sistem B,41781,Podzemna - brez vpliva površinske vode,078,Moravske Toplice,6
+10,SISTEM B,Vodovod sistema B,Sistem B,41781,Podzemna - brez vpliva površinske vode,080,Murska Sobota,11
+10,SISTEM B,Vodovod sistema B,Sistem B,41781,Podzemna - brez vpliva površinske vode,105,Rogašovci,6
+10,SISTEM B,Vodovod sistema B,Sistem B,41781,Podzemna - brez vpliva površinske vode,152,Cankova,2
+1002,ŽLEBE - PLANINA - JETERBENK #2,Društvo za varstvo voda ŽLEBE,ŽLEBE - PLANINA - JETERBENK,140,Podzemna - brez vpliva površinske vode,071,Medvode,2
+1005,ŽLEBE - SENIČICA,Občina Medvode,ŽLEBE - SENIČICA,230,pod vplivom površinske vode,061,Ljubljana,2
+1006,ŽLEBE ,JP VOKA SNAGA d.o.o.,ŽLEBE,300,Podzemna - brez vpliva površinske vode,071,Medvode,2
+1017,PLANINSKA VAS - PLANINSKI VRH,V.Z. Planinska vas - Planinski vrh ,Planinska vas - Planinski vrh,150,Podzemna - brez vpliva površinske vode,120,Šentjur,2
+1018,VISOKO-ROGATEC,JP VOKA SNAGA d.o.o.,VISOKO ROGATEC,326,Podzemna - brez vpliva površinske vode,037,Ig,2
+1019,IŠKA VAS,JP VOKA SNAGA d.o.o.,IŠKA VAS,866,Podzemna - brez vpliva površinske vode,037,Ig,4
+1021,Logatec,KP Logatec d.o.o.,LOGATEC,10051,Podzemna - brez vpliva površinske vode,064,Logatec,7
+1022,LITIJA - ŠMARTNO - GOLIŠČE,JP KSP Litija d.o.o.,LITIJA - ŠMARTNO - GOLIŠČE,8960,pod vplivom površinske vode,060,Litija,7
+1026,POLENE,KRAJEVNA SKUPNOST POLENE,POLENE,100,Podzemna - brez vpliva površinske vode,114,Slovenske Konjice,2
+1027,PONIKVA,"JKP Žalec, d.o.o.",PONIKVA,385,Podzemna - brez vpliva površinske vode,190,Žalec,2
+1030,LOVRENC NA POHORJU,LV LOVRENC NA POHORJU,LOVRENC NA POHORJU,2200,pod vplivom površinske vode,167,Lovrenc na Pohorju,3
+1031,CEZLAK,Komunala Slovenska Bistrica d.o.o.,LV CEZLAK,50,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1033,RADIZEL,Občina Hoče - Slivnica,ČRETA-SLIVNICA-RADIZEL,1550,pod vplivom površinske vode,098,Rače - Fram,4
+1034,HOTINJA VAS,Občina Hoče - Slivnica,OREHOVA - HOTINJA VAS,150,pod vplivom površinske vode,098,Rače - Fram,2
+1037,REKA-POHORJE,Društvo krajanov Reka Pohorje,REKA POHORJE,300,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1038,območje 9 - PIVOLA - POHORSKI DVOR,Mariborski vodovod,MARIBORSKI VODOVOD,609,Podzemna - brez vpliva površinske vode,160,Hoče - Slivnica,2
+1039,SELCE,Vodovodna zadruga Selce,SELCE ,270,Podzemna - brez vpliva površinske vode,058,Lenart,2
+104,KRANJ,"Komunala Kranj, d.o.o.",KRANJ,61876,pod vplivom površinske vode,052,Kranj,15
+104,KRANJ,"Komunala Kranj, d.o.o.",KRANJ,61876,pod vplivom površinske vode,082,Naklo,6
+104,KRANJ,"Komunala Kranj, d.o.o.",KRANJ,61876,pod vplivom površinske vode,117,Šenčur,18
+1045,STRMA GORA,OBČ. LENART,STRMA GORA,300,pod vplivom površinske vode,058,Lenart,2
+1048,ZG.HOČE,Društvo krajanov Reka Pohorje,ZG. HOČE,500,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1051,PRISTAVA - PRELOGE,Vodovodna zadruga ZIMERL z.o.o.,PRISTAVA - PRELOGE,400,Podzemna - brez vpliva površinske vode,114,Slovenske Konjice,2
+1055,SEDRAŽ,KRAJEVNA SKUPNOST SEDRAŽ,SEDRAŽ,180,Podzemna - brez vpliva površinske vode,057,Laško,2
+1059,OO GOLNIK,"Komunala Kranj, d.o.o.",GOLNIK,1137,pod vplivom površinske vode,052,Kranj,4
+106,ŽELEZNIKI,Občina Železniki,ŽELEZNIKI,3216,Podzemna - brez vpliva površinske vode,146,Železniki,4
+1060,GORIČE,KS Vodovodni odbor Goriče,GORIČE,800,pod vplivom površinske vode,052,Kranj,4
+1063,LOM POD STORŽIČEM,Vodovodna zadruga Lom pod Storžičem,LOM POD STORŽIČEM,350,Podzemna - brez vpliva površinske vode,131,Tržič,2
+1064,SENIČNO #2,VZ Senično,SENIČNO,315,pod vplivom površinske vode,131,Tržič,2
+1066,OSREDEK SV. VID,JP Komunala Cerknica d.o.o.,OSREDEK SV. VID,208,pod vplivom površinske vode,013,Cerknica,2
+1070,PIKOVNIK,JP Komunala Cerknica d.o.o.,PIKOVNIK,140,Podzemna - brez vpliva površinske vode,013,Cerknica,2
+1071,BLOŠKA PLANOTA,Občina Bloke,BLOŠKA PLANOTA,1678,Podzemna - brez vpliva površinske vode,150,Bloke,4
+1073,KRESNICE,JP KSP Litija d.o.o.,KRESNICE,980,pod vplivom površinske vode,060,Litija,4
+1078,LAZE JAKOVICA,KP Logatec d.o.o.,LAZE - JAKOVICA,414,Podzemna - brez vpliva površinske vode,064,Logatec,2
+1079,ROVTE,KP Logatec d.o.o.,ROVTE,1257,Podzemna - brez vpliva površinske vode,064,Logatec,4
+108,DOLENJA VAS (Železniki),Občina Železniki,DOLENJA VAS,450,Podzemna - brez vpliva površinske vode,146,Železniki,2
+1081,MEDVEDJE BRDO,KP Logatec d.o.o.,MEDVEDJE BRDO,305,Podzemna - brez vpliva površinske vode,064,Logatec,2
+1082,STARI TRG - LOŽ,JP Komunala Cerknica d.o.o.,STARI TRG - LOŽ,3497,pod vplivom površinske vode,065,Loška dolina,4
+1083,HOTAVLJE,Hotavlje,HOTAVLJE,260,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1084,JAVORJE,DRUŠTVO ZA ZDRAVO PITNO VODO JAVORJE,JAVORJE,380,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1085,LESKOVICA-STUDOR-DEBENI-SR.BRDO,Vodovodna zadruga Blegoš,LESKOVICA-STUDOR-DEBENI-SR. BRDO,300,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1086,LOM - ZAKOBILJEK,KREK,LOM-ZAKOBILJEK,84,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1087,LUČINE,OBČINA GORENJA VAS - POLJANE,LUČINE - SUHI DOL,250,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1088,POLJANE,OBČINA GORENJA VAS - POLJANE,POLJANE,700,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,4
+1090,SOVODENJ,OBČINA GORENJA VAS - POLJANE,SOVODENJ,128,Podzemna - brez vpliva površinske vode,147,Žiri,2
+1091,TREBIJA - TODRAŽ,OBČINA GORENJA VAS - POLJANE,TREBIJA -TODRAŽ,2000,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,4
+1092,ZAROBAR - HLAVČE NJIVE,OBČINA GORENJA VAS - POLJANE,ZAROBAR - HLAVČE NJIVE,250,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1093,DELNICE - PODPREVAL,OBČINA GORENJA VAS - POLJANE,DELNICE - PODPREVAL,95,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1094,FUŽINE,OBČINA GORENJA VAS - POLJANE,FUŽINE,60,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1096,BREZJE,Komunala Tržič d.o.o.,BREZJE (TRŽIČ),653,Podzemna - brez vpliva površinske vode,131,Tržič,4
+1097,KAMNIŠKA BISTRICA - GODIČ,Komunalno podjetje Kamnik,KAMNIŠKA BISTRICA - GODIČ,2700,pod vplivom površinske vode,043,Kamnik,4
+1099,PALOVČE-VRANJA PEČ-VELIKA LAŠNA,Komunalno podjetje Kamnik,PALOVČE-VRANJA PEČ-VELIKA LAŠNA,300,pod vplivom površinske vode,043,Kamnik,2
+110,ZALI LOG,Občina Železniki,ZALI LOG,150,Podzemna - brez vpliva površinske vode,146,Železniki,2
+1100,JAVORNIK,"Komunala Kranj, d.o.o.",JAVORNIK,223,pod vplivom površinske vode,052,Kranj,2
+1101,KUPLJENIK,Infrastruktura Bled,KUPLJENIK,52,Podzemna - brez vpliva površinske vode,003,Bled,2
+1102,NOMENJ,OBČINA BOHINJ,NOMENJ,156,Podzemna - brez vpliva površinske vode,004,Bohinj,2
+1103,LEDINICA,VAŠKA SKUPNOST LEDINICA,LEDINICA,65,Podzemna - brez vpliva površinske vode,147,Žiri,2
+1105,BISTRICA PRI TRŽIČU,VO Bistrica pri Tržiču,BISTRICA PRI TRŽIČU,78,Podzemna - brez vpliva površinske vode,131,Tržič,2
+1107,BUČKA,Komunala Novo mesto,BUČKA,373,pod vplivom površinske vode,121,Škocjan,2
+1108,PIŠECE,Komunala Brežice,PIŠECE,1104,Podzemna - brez vpliva površinske vode,009,Brežice,4
+1109,GORNJI KRIŽ,Komunala Novo mesto,GORNJI KRIŽ,255,pod vplivom površinske vode,193,Žužemberk,2
+1113,STRUGE,OBČINA LUČE,STRUGE,80,pod vplivom površinske vode,067,Luče,2
+112,DRAŽGOŠE ,Občina Železniki,DRAŽGOŠE,320,Podzemna - brez vpliva površinske vode,146,Železniki,2
+1120,PREVORJE,JAVNO KOMUNALNO PODJETJE ŠENTJUR,PREVORJE,487,Podzemna - brez vpliva površinske vode,120,Šentjur,4
+1122,ZREČE 1 (zgornji sistem),Komunala Slovenska Bistrica d.o.o.,ZREČE,3600,Podzemna - brez vpliva površinske vode,144,Zreče,4
+1123,STRANICE,Komunala Slovenska Bistrica d.o.o.,STRANICE,1300,Podzemna - brez vpliva površinske vode,144,Zreče,4
+1124,SLOVENSKE KONJICE,JKP Sl. Konjice,SLOVENSKE KONJICE,11300,Podzemna - brez vpliva površinske vode,114,Slovenske Konjice,13
+1125,PREBOLD,"JKP Žalec, d.o.o.",PREBOLD,2531,Podzemna - brez vpliva površinske vode,174,Prebold,4
+1126,VRANSKO - POLZELA,"JKP Žalec, d.o.o.",VRANSKO - POLZELA,9637,pod vplivom površinske vode,151,Braslovče,4
+1126,VRANSKO - POLZELA,"JKP Žalec, d.o.o.",VRANSKO - POLZELA,9637,pod vplivom površinske vode,173,Polzela,3
+1127,ŽALEC,"JKP Žalec, d.o.o.",ŽALEC,13130,Podzemna - brez vpliva površinske vode,190,Žalec,13
+1128,LAŠKO,Komunala Laško,LAŠKO,5130,Podzemna - brez vpliva površinske vode,057,Laško,10
+1129,RIMSKE TOPLICE,Komunala Laško,RIMSKE TOPLICE,1080,Podzemna - brez vpliva površinske vode,057,Laško,4
+1130,RADEČE,JP KOMUNALA RADEČE d.o.o.,RADEČE,2600,Podzemna - brez vpliva površinske vode,099,Radeče,4
+1131,SVIBNO,JP KOMUNALA RADEČE d.o.o.,SVIBNO,150,Podzemna - brez vpliva površinske vode,099,Radeče,2
+1132,TRIJE STUDENCI,Komunala Laško,TRIJE STUDENCI,1430,Podzemna - brez vpliva površinske vode,057,Laško,4
+1132,TRIJE STUDENCI,Komunala Laško,TRIJE STUDENCI,1430,Podzemna - brez vpliva površinske vode,211,Šentrupert,2
+1133,LOKA - ŠMARJE -ROGAŠKA,OKP Rogaška Slatina,LOKA -ŠMARJE- ROGAŠKA,12771,Podzemna - brez vpliva površinske vode,106,Rogaška Slatina,4
+1133,LOKA - ŠMARJE -ROGAŠKA,OKP Rogaška Slatina,LOKA -ŠMARJE- ROGAŠKA,12771,Podzemna - brez vpliva površinske vode,124,Šmarje pri Jelšah,15
+1135,BREZOVICA NOVI VODOVOD,JKP Brezovica d.o.o.,BREZOVICA NOVI VODOVOD,143,Podzemna - brez vpliva površinske vode,008,Brezovica,2
+1136,BREZOVICA PRI BOROVNICI,Občina Borovnica,BREZOVICA PRI BOROVNICI,248,pod vplivom površinske vode,005,Borovnica,2
+1138,GAŠPINOVO - PRAPROČE,Občina Ribnica,GAŠPINOVO - PRAPROČE,70,pod vplivom površinske vode,104,Ribnica,2
+1139,GOTENICA,MNZ,GOTENICA,110,pod vplivom površinske vode,048,Kočevje,2
+1141,NIŽEVEC DRAŽICA,Občina Borovnica,NIŽEVEC DRAŽICA,77,pod vplivom površinske vode,005,Borovnica,2
+1143,VITANJE,"KOMUNALA VITANJE, d.o.o.",VITANJE,1039,Podzemna - brez vpliva površinske vode,137,Vitanje,4
+1144,SEVNICA,KOMUNALA d.o.o. SEVNICA,SEVNICA,5410,Podzemna - brez vpliva površinske vode,110,Sevnica,7
+1145,ŠEMPETER,"JKP Žalec, d.o.o.",ŠEMPETER,4356,Podzemna - brez vpliva površinske vode,190,Žalec,4
+1146,LETUŠ,"JKP Žalec, d.o.o.",LETUŠ,1009,Podzemna - brez vpliva površinske vode,151,Braslovče,4
+1147,GRIŽE,"JKP Žalec, d.o.o.",GRIŽE,2266,Podzemna - brez vpliva površinske vode,190,Žalec,4
+1148,TABOR,"JKP Žalec, d.o.o.",TABOR,4086,Podzemna - brez vpliva površinske vode,151,Braslovče,4
+1149,PODČETRTEK - OLIMJE,OKP Rogaška Slatina,PODČETRTEK - OLIMJE,505,Podzemna - brez vpliva površinske vode,092,Podčetrtek,4
+1150,KOZJE,OKP Rogaška Slatina,KOZJE,192,pod vplivom površinske vode,051,Kozje,2
+1151,ČEHOVEC- BISTRICA OB SOTLI,OKP Rogaška Slatina,BISTRICA OB SOTLI,1056,pod vplivom površinske vode,149,Bistrica ob Sotli,4
+1152,PRISTAVA PRI MESTINJU,OKP Rogaška Slatina,PRISTAVA PRI MESTINJU,1106,Podzemna - brez vpliva površinske vode,092,Podčetrtek,4
+1153,DOBOVEC pri Rogatcu,OKP Rogaška Slatina,DOBOVEC-TRLIČNO,277,pod vplivom površinske vode,,,2
+1155,PODMOLNIK,MOL,PODMOLNIK,620,Podzemna - brez vpliva površinske vode,061,Ljubljana,4
+1156,POKOJIŠČE,KOMUNALNO PODJETJE VRHNIKA,POKOJIŠČE,73,Podzemna - brez vpliva površinske vode,140,Vrhnika,2
+1157,STUDENČEVKA - SUŠJE,Studenčevka Sušje,STUDENČEVKA - SUŠJE,208,pod vplivom površinske vode,104,Ribnica,2
+1158,SVETI GREGOR,Sv. Gregor,SVETI GREGOR,262,pod vplivom površinske vode,104,Ribnica,2
+116,PODLONK,Občina Železniki,PODLONK,90,Podzemna - brez vpliva površinske vode,146,Železniki,2
+1160,ZABOČEVO,Občina Borovnica,ZABOČEVO,99,pod vplivom površinske vode,005,Borovnica,2
+1162,ŠENTPAVEL,MOL,ŠENTPAVEL,170,Podzemna - brez vpliva površinske vode,061,Ljubljana,2
+1163,ŽLEBIČ,Občina Ribnica,ŽLEBIČ,234,pod vplivom površinske vode,104,Ribnica,2
+1164,IZVIR,KRAJEVNA SKUPNOST CERKLJE OB KRKI,CERKLJE OB KRKI,440,pod vplivom površinske vode,009,Brežice,2
+1165,FUŽINE - OBSOTELJE,OKP Rogaška Slatina,FUŽINE - OBSOTELJE,2660,pod vplivom površinske vode,092,Podčetrtek,4
+1166,DONAČKA GORA,OKP Rogaška Slatina,DONAČKA GORA,85,Podzemna - brez vpliva površinske vode,107,Rogatec,2
+1167,PODSREDA,OKP Rogaška Slatina,PODSREDA,205,Podzemna - brez vpliva površinske vode,051,Kozje,2
+1168,SLADKA GORA,OKP Rogaška Slatina,SLADKA GORA,122,Podzemna - brez vpliva površinske vode,124,Šmarje pri Jelšah,2
+1170,TEŠOVA,"JKP Žalec, d.o.o.",TEŠOVA,103,Podzemna - brez vpliva površinske vode,189,Vransko,2
+1173,GORENJE,KS Gorenje - Padeški vrh,GORENJE,100,Podzemna - brez vpliva površinske vode,144,Zreče,2
+1175,GROSUPLJE,JKP Grosuplje,GROSUPLJE,14500,Podzemna - brez vpliva površinske vode,032,Grosuplje,13
+1176,DUO IMPOLJCA,DUO IMPOLJCA,DUO IMPOLJCA,350,Podzemna - brez vpliva površinske vode,110,Sevnica,2
+1178,HOTEL PLANJA ROGLA,UNIOR d.d. - Program Turizem,HOTEL PLANJA ROGLA,20,pod vplivom površinske vode,144,Zreče,2
+1179,SKOMARJE,Komunala Slovenska Bistrica d.o.o.,SKOMARJE,126,Podzemna - brez vpliva površinske vode,144,Zreče,2
+1180,ŠENTJANŽ I.,VS Šentjanž nad Štorami,ŠENTJANŽ I.,56,pod vplivom površinske vode,127,Štore,2
+1182,ZAGABER,VO Zagaber - Straža,ZAGABER,100,Podzemna - brez vpliva površinske vode,127,Štore,2
+1183,ŽEČE - ŠTARKLJA,JKP Sl. Konjice,ŽEČE - ŠTARKLJA,200,Podzemna - brez vpliva površinske vode,114,Slovenske Konjice,2
+1184,TOLSTI VRH,JKP Sl. Konjice,TOLSTI VRH,50,Podzemna - brez vpliva površinske vode,114,Slovenske Konjice,2
+1186,ZAHOM,Zahom,ZAHOM,90,Podzemna - brez vpliva površinske vode,190,Žalec,2
+1189,LV LOBNICA,Občina Ruše,LV LOBNICA,40,pod vplivom površinske vode,108,Ruše,2
+1190,RESNIK,Komunala Slovenska Bistrica d.o.o.,RESNIK,172,Podzemna - brez vpliva površinske vode,144,Zreče,2
+1191,MALO TINJE,KS TINJE,TINJE,45,nedoločeno,113,Slovenska Bistrica,2
+1192,NOVA ŠTIFTA,Komunala d.o.o. Gornji Grad,NOVA ŠTIFTA,250,Podzemna - brez vpliva površinske vode,030,Gornji Grad,2
+1194,VELIKO TINJE,KS TINJE,TINJE,98,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1195,PODVIN - DOBRIČ,"JKP Žalec, d.o.o.",PODVIN - DOBRIČ,721,Podzemna - brez vpliva površinske vode,173,Polzela,2
+1196,TURIŠKA VAS,KS TINJE,TURIŠKA VAS,79,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1198,GLADOMES,KS ZGORNJA LOŽNICA,GLADOMES,481,Podzemna - brez vpliva površinske vode,113,Slovenska Bistrica,1
+1199,KOSTANJEVEC ,KS ZGORNJA LOŽNICA,KOSTANJEVEC,120,pod vplivom površinske vode,113,Slovenska Bistrica,2
+12,PODPEČ - PRESERJE,JP VOKA SNAGA d.o.o.,PODPEČ - PRESERJE,7170,pod vplivom površinske vode,008,Brezovica,7
+1203,POBREŽ,VODOVODNA ZADRUGA POHORSKI IZVIRI,POBREŽ,324,pod vplivom površinske vode,171,Oplotnica,2
+1218,območje 11 - GAJ,Mariborski vodovod,MARIBORSKI VODOVOD,86,Podzemna - brez vpliva površinske vode,070,Maribor,2
+1233,PLANINKA,Občina Hoče - Slivnica,PLANINKA,160,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1234,LEDINA,Občina Hoče - Slivnica,LEDINA,135,pod vplivom površinske vode,160,Hoče - Slivnica,2
+124,PREDDVOR,VZ Preddvor,PREDDVOR,1285,Podzemna - brez vpliva površinske vode,095,Preddvor,4
+1245,GABERNIK I,KS ZGORNJA POLSKAVA,GABERNIK I,50,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1246,GABERNIK II,KS ZGORNJA POLSKAVA,GABERNIK II,150,Podzemna - brez vpliva površinske vode,113,Slovenska Bistrica,2
+1249,POKOŠE,KS Spodnja Polskava,POKOŠE,184,pod vplivom površinske vode,113,Slovenska Bistrica,2
+125,KALIŠE,Občina Železniki,KALIŠE,58,Podzemna - brez vpliva površinske vode,146,Železniki,2
+1250,PRIHOVA,VODOVODNA ZADRUGA POHORSKI IZVIRI,PRIHOVA,1189,pod vplivom površinske vode,113,Slovenska Bistrica,4
+1266,HOTEDRŠICA,KP Logatec d.o.o.,HOTEDRŠICA,760,pod vplivom površinske vode,064,Logatec,4
+1271,ČRNI VRH NAD IDRIJO,KOMUNALA IDRIJA,ČRNI VRH,757,Podzemna - brez vpliva površinske vode,036,Idrija,4
+1273,IDRSKO,"Komunala Tolmin, d.o.o.",IDRSKO,355,pod vplivom površinske vode,046,Kobarid,2
+1275,LEDINE,KOMUNALA IDRIJA,LEDINE,379,Podzemna - brez vpliva površinske vode,036,Idrija,2
+1277,SANABOR,Komunalno stanovanjska družba d.o.o.,SANABOR,72,pod vplivom površinske vode,136,Vipava,2
+128,Zahodni del Trbovelj,J.P. Komunala Trbovlje d.o.o.,TRBOVLJE,2490,Podzemna - brez vpliva površinske vode,129,Trbovlje,7
+1281,IDRIJA SISTEM,KOMUNALA IDRIJA,IDRIJA SISTEM,5254,Podzemna - brez vpliva površinske vode,036,Idrija,7
+1282,SPODNJA IDRIJA,KOMUNALA IDRIJA,SPODNJA IDRIJA,1458,Podzemna - brez vpliva površinske vode,036,Idrija,4
+1284,KAMNJE,"KS Kamnje-Potoče, Vaški vodovod KAMNJE",KAMNJE,200,pod vplivom površinske vode,001,Ajdovščina,2
+1286,ŠEBRELJE,Občina Cerkno,ŠEBRELJE,269,pod vplivom površinske vode,014,Cerkno,2
+1287,OTALEŽ,Občina Cerkno,OTALEŽ,132,pod vplivom površinske vode,014,Cerkno,2
+1289,PLUŽNJE,Občina Cerkno,PLUŽNJE,67,pod vplivom površinske vode,014,Cerkno,2
+129,Severni del Trbovelj,J.P. Komunala Trbovlje d.o.o.,TRBOVLJE,1253,Podzemna - brez vpliva površinske vode,129,Trbovlje,4
+1290,TREBENČE,Občina Cerkno,TREBENČE,95,pod vplivom površinske vode,014,Cerkno,2
+1291,RAVNE PRI CERKNEM,Občina Cerkno,ZGORNJE RAVNE,96,pod vplivom površinske vode,014,Cerkno,2
+1293,POČE,Občina Cerkno,POČE,128,pod vplivom površinske vode,014,Cerkno,2
+1295,BUKOVO,Občina Cerkno,BUKOVO,72,pod vplivom površinske vode,014,Cerkno,2
+1296,ZAKOJCA,Občina Cerkno,ZAKOJCA,36,pod vplivom površinske vode,014,Cerkno,2
+1299,LABINJE,Labinje,LABINJE,76,pod vplivom površinske vode,014,Cerkno,2
+1301,SELO PRI MIRNI,Komunala Trebnje,SELO PRI MIRNI,180,pod vplivom površinske vode,212,Mirna,3
+1304,ČEPLEZ,Občina Cerkno,ČEPLEZ,63,pod vplivom površinske vode,014,Cerkno,2
+1305,OSILNICA - SELA,Občina Osilnica,OSILNICA - SELA,232,pod vplivom površinske vode,,,2
+1307,RIBJEK - OSILNICA,Občina Osilnica,RIBJEK - OSILNICA,98,pod vplivom površinske vode,088,Osilnica,2
+1309,JAZNE,Občina Cerkno,JAZNE,109,pod vplivom površinske vode,014,Cerkno,2
+131,HRAŠČICE,Vodovod sistema B,Hraščice,7192,Podzemna - brez vpliva površinske vode,002,Beltinci,7
+132,NOVO MESTO - JEZERO,Komunala Novo mesto,NOVO MESTO - JEZERO,22721,pod vplivom površinske vode,085,Novo mesto,9
+132,NOVO MESTO - JEZERO,Komunala Novo mesto,NOVO MESTO - JEZERO,22721,pod vplivom površinske vode,119,Šentjernej,4
+132,NOVO MESTO - JEZERO,Komunala Novo mesto,NOVO MESTO - JEZERO,22721,pod vplivom površinske vode,203,Straža,6
+1327,SPODNJE LAŽE,JKP Sl. Konjice,SPODNJE LAŽE,150,Podzemna - brez vpliva površinske vode,200,Poljčane,2
+1328,SV. FLORIJAN,OKP Rogaška Slatina,SV. FLORIJAN,328,Podzemna - brez vpliva površinske vode,106,Rogaška Slatina,2
+1329,SVETI JURIJ,OKP Rogaška Slatina,SVETI JURIJ,25,Podzemna - brez vpliva površinske vode,107,Rogatec,2
+1332,TERME ČATEŽ,TERME ČATEŽ d.d.,TERME ČATEŽ,500,Podzemna - brez vpliva površinske vode,009,Brežice,2
+1334,VELIKA HOSTA,Velika hosta,VELIKA HOSTA,90,Podzemna - brez vpliva površinske vode,190,Žalec,2
+1336,VINE ,Vine,VINE,56,Podzemna - brez vpliva površinske vode,139,Vojnik,2
+1341,ZABUKOVICA VAS,"JKP Žalec, d.o.o.",ZABUKOVICA VAS,200,Podzemna - brez vpliva površinske vode,190,Žalec,2
+1343,ZGORNJE NEGONJE,OKP Rogaška Slatina,ZGORNJE NEGONJE,168,pod vplivom površinske vode,106,Rogaška Slatina,2
+1344,BOČ CEROVEC,OKP Rogaška Slatina,ZGORNJI CEROVEC,53,Podzemna - brez vpliva površinske vode,106,Rogaška Slatina,2
+1345,ZIDANI MOST,Komunala Laško,ZIDANI MOST,175,Podzemna - brez vpliva površinske vode,057,Laško,2
+1346,ZLAKOVA,Komunala Slovenska Bistrica d.o.o.,ZLAKOVA,150,Podzemna - brez vpliva površinske vode,144,Zreče,2
+135,TREBNJE,Komunala Trebnje,TREBNJE,10755,Podzemna - brez vpliva površinske vode,130,Trebnje,10
+1350,VOJSKO,KOMUNALA IDRIJA,VOJSKO,183,Podzemna - brez vpliva površinske vode,036,Idrija,2
+1351,GODOVIČ - ZAVRATEC,KOMUNALA IDRIJA,GODOVIČ - ZAVRATEC,648,Podzemna - brez vpliva površinske vode,036,Idrija,4
+1353,ZAPLANA - ZGORNJA,KOMUNALNO PODJETJE VRHNIKA,ZAPLANA - ZGORNJA,572,Podzemna - brez vpliva površinske vode,140,Vrhnika,2
+1355,JEVNICA,KS Jevnica,JEVNICA,921,pod vplivom površinske vode,060,Litija,4
+1356,SAVA - PONOVIČE,JP KSP Litija d.o.o.,SAVA - PONOVIČE,510,pod vplivom površinske vode,060,Litija,4
+1357,GORE - DOLE,KOMUNALA IDRIJA,GORE - DOLE,204,Podzemna - brez vpliva površinske vode,036,Idrija,2
+136,ČATEŽ,Komunala Trebnje,ČATEŽ,870,Podzemna - brez vpliva površinske vode,130,Trebnje,4
+1360,PODVELKA - STARI,JKP RADLJE,PODVELKA,120,pod vplivom površinske vode,093,Podvelka,2
+1362,GABRJE_,AGRARNA SKUPNOST DOLJE GABRJE,GABRJE 2,110,pod vplivom površinske vode,128,Tolmin,2
+1364,HUDAJUŽNA,"Komunala Tolmin, d.o.o.",HUDAJUŽNA,56,pod vplivom površinske vode,014,Cerkno,2
+1365,KOSEČ,"Komunala Tolmin, d.o.o.",KOSEČ,68,pod vplivom površinske vode,046,Kobarid,2
+1368,LOKAVEC-SLOKARJI,"KS Lokavec, Vaška skupnost SLOKARJI",LOKAVEC-SLOKARJI,85,pod vplivom površinske vode,001,Ajdovščina,2
+137,TREBELNO,Komunala Trebnje,TREBELNO,300,Podzemna - brez vpliva površinske vode,199,Mokronog - Trebelno,2
+1375,POSTAJA,"Komunala Tolmin, d.o.o.",POSTAJA 2,122,pod vplivom površinske vode,128,Tolmin,2
+1378,TOLSTI VRH III,Tolsti Vrh,TOLSTI VRH III,112,Podzemna - brez vpliva površinske vode,103,Ravne na Koroškem,2
+1381,Sv. Jedrt,Jedert - nova vas,Sveti Jedrt,80,Podzemna - brez vpliva površinske vode,112,Slovenj Gradec,2
+1386,DOLENJA TREBUŠA,KS Dolenja Trebuša,DOLENJA TREBUŠA,169,pod vplivom površinske vode,128,Tolmin,2
+1387,POHORJE DOB, DOB- MIRNA,POHORJE DOB,550,Podzemna - brez vpliva površinske vode,211,Šentrupert,4
+1389,DRAVČE,JKP RADLJE,DRAVČE,100,Podzemna - brez vpliva površinske vode,141,Vuzenica,2
+139,ZALOKA,Komunala Trebnje,ZALOKA,380,pod vplivom površinske vode,211,Šentrupert,2
+1391,ZGORNJI BREZEN,"KOMUNALA VITANJE, d.o.o.",ZGORNJI BREZEN,60,pod vplivom površinske vode,137,Vitanje,2
+1392,OZELJAN,VIK NG,OZELJAN,601,Podzemna - brez vpliva površinske vode,084,Nova Gorica,4
+1399,ZATOLMIN - DOLJE,"Komunala Tolmin, d.o.o.",ZATOLMIN - DOLJE,505,pod vplivom površinske vode,128,Tolmin,4
+1400,GORENJE DESKLE,Občina Kanal ob Soči,GORENJE DESKLE,279,pod vplivom površinske vode,044,Kanal,2
+1405,VELIKI CIRNIK,KOMUNALA d.o.o. SEVNICA,VELIKI CIRNIK,65,pod vplivom površinske vode,211,Šentrupert,2
+1411,STAGONCE - KANCIJAN,KOMUNALA d.o.o. SEVNICA,STAGONCE - KANCIJAN,60,pod vplivom površinske vode,054,Krško,2
+1412,DOLNJE BREZOVO,KOMUNALA d.o.o. SEVNICA,DOLNJE BREZOVO,129,pod vplivom površinske vode,110,Sevnica,2
+1413,GRAHOVICA OKIČ,KOMUNALA d.o.o. SEVNICA,GRAHOVICA OKIČ,90,pod vplivom površinske vode,110,Sevnica,2
+1414,LUKOVEC,KOMUNALA d.o.o. SEVNICA,LUKOVEC,187,pod vplivom površinske vode,110,Sevnica,2
+1418,BREG - ŠENTJUR,KOMUNALA d.o.o. SEVNICA,BREG - ŠENTJUR,175,pod vplivom površinske vode,110,Sevnica,2
+1419,LOKA PRI ZIDANEM MOSTU - RAČICA,KOMUNALA d.o.o. SEVNICA,LOKA PRI ZIDANEM MOSTU - RAČICA,480,pod vplivom površinske vode,110,Sevnica,2
+142,METLIKA OBRH,Komunala Metlika,METLIKA OBRH,5775,pod vplivom površinske vode,073,Metlika,4
+142,METLIKA OBRH,Komunala Metlika,METLIKA OBRH,5775,pod vplivom površinske vode,,,3
+1422,RAZBOR - LISCE,KOMUNALA d.o.o. SEVNICA,Razbor - Lisce,98,pod vplivom površinske vode,110,Sevnica,2
+1423,PRIMOŽ,KOMUNALA d.o.o. SEVNICA,PRIMOŽ,1090,Podzemna - brez vpliva površinske vode,110,Sevnica,4
+1424,KRIŽE,Komunala Brežice,KRIŽE - PEČICE - ŠAPOLE,86,Podzemna - brez vpliva površinske vode,009,Brežice,2
+1426,KRSINJI VRH,KS Tržišče,KRSINJI VRH,62,Podzemna - brez vpliva površinske vode,110,Sevnica,2
+1429,PODKRAJ,"JKP Žalec, d.o.o.",PODKRAJ,211,pod vplivom površinske vode,133,Velenje,2
+143,METLIKA - JAMNIKI,Komunala Metlika,METLIKA - JAMNIKI,2211,pod vplivom površinske vode,073,Metlika,4
+1436,VRH PRI BOŠTANJU,KOMUNALA d.o.o. SEVNICA,VRH PRI BOŠTANJU,137,pod vplivom površinske vode,110,Sevnica,2
+1437,INDUSTRIJA VITANJE,"KOMUNALA VITANJE, d.o.o.",INDUSTRIJA VITANJE,70,Podzemna - brez vpliva površinske vode,139,Vojnik,2
+144,ČRNOMELJ - ČERMOŠNJICE,Komunala Črnomelj,ČRNOMELJ - ČRMOŠNJICE,190,pod vplivom površinske vode,109,Semič,2
+1442,ČEPINCI ,Vodovod sistema B,ČEPINCI,425,Podzemna - brez vpliva površinske vode,033,Šalovci,2
+145,KRŠKO,Kostak,KRŠKO,14228,Podzemna - brez vpliva površinske vode,054,Krško,13
+1455,GORJE,Občina Cerkno,GORJE 2,89,pod vplivom površinske vode,014,Cerkno,2
+1456,KAPLANOVO,Občina Velike Lašče,KAPLANOVO,73,pod vplivom površinske vode,134,Velike Lašče,2
+1458,PODLIPA,Bagrček Franc Železnik,PODLIPA,420,pod vplivom površinske vode,140,Vrhnika,2
+1459,SAMIJA,Bagrček Franc Železnik,SAMIJA,97,pod vplivom površinske vode,140,Vrhnika,2
+1460,območje 10 - AREH - BELVI,Mariborski vodovod,MARIBORSKI VODOVOD,14,Podzemna - brez vpliva površinske vode,113,Slovenska Bistrica,1
+1463,JAVORNIŠKI ROVT,JEKO,JAVORNIŠKI ROVT,301,pod vplivom površinske vode,041,Jesenice,2
+1464,RUDNO,Občina Železniki,RUDNO,230,Podzemna - brez vpliva površinske vode,146,Železniki,2
+1465,RON,Občina Železniki,RON,85,pod vplivom površinske vode,146,Železniki,2
+1466,SPODNJE DANJE ,Občina Železniki,SPODNJE DANJE,57,pod vplivom površinske vode,146,Železniki,2
+1467,SORICA,Občina Železniki,SORICA,132,pod vplivom površinske vode,146,Železniki,2
+1469,ZGORNJA LOŽNICA ,KS ZGORNJA LOŽNICA,ZGORNJA LOŽNICA,100,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1471,HUBELJ Ajdovščina,Komunalno stanovanjska družba d.o.o.,HUBELJ Ajdovščina,14988,pod vplivom površinske vode,001,Ajdovščina,13
+1474,MIRNA PEČ,Komunala Novo mesto,MIRNA PEČ,2443,pod vplivom površinske vode,170,Mirna Peč,4
+1475,DRAGA,VO Draga,DRAGA,115,Podzemna - brez vpliva površinske vode,071,Medvode,2
+1476,GORJUŠE,OBČINA BOHINJ,GORJUŠE,119,Podzemna - brez vpliva površinske vode,163,Jezersko,2
+1477,VOLČA,FRANC ARNOLJ,VOLČA,90,Podzemna - brez vpliva površinske vode,027,Gorenja vas - Poljane,2
+1479,Srednja vas v Bohinju,VZ Srednja vas v Bohinju,SREDNJA VAS V BOHINJU,426,Podzemna - brez vpliva površinske vode,004,Bohinj,4
+1480,Šmarčna - Kompolje,KOMUNALA d.o.o. SEVNICA,Šmarčna - Kompolje,270,Podzemna - brez vpliva površinske vode,110,Sevnica,2
+1482,Spodnje Vodale,KOMUNALA d.o.o. SEVNICA,Spodnje Vodale,142,pod vplivom površinske vode,110,Sevnica,2
+1486,DEBELI HRIB,JKP Grosuplje,DEBELI HRIB,484,Podzemna - brez vpliva površinske vode,194,Šmartno pri Litiji,2
+1488,ROŽNI DOL - POTOKI,Komunala Črnomelj,ROŽNI DOL - POTOKI,113,pod vplivom površinske vode,109,Semič,2
+1489,STARE ŽAGE,Komunala Novo mesto,STARE ŽAGE,95,pod vplivom površinske vode,157,Dolenjske Toplice,2
+1490,KOPRIVNIK,OBČINA BOHINJ,KOPRIVNIK 2,194,Podzemna - brez vpliva površinske vode,004,Bohinj,2
+1491,SLIVNICA,Občina Hoče - Slivnica,ČRETA-SLIVNICA-RADIZEL,118,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1492,DEŽNO,Komunala Slovenska Bistrica d.o.o.,DEŽNO,96,Podzemna - brez vpliva površinske vode,198,Makole,2
+1493,PIVOLA,Mariborski vodovod,PIVOLA,259,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1494,BRŠLENOVICA - ŠENTOŽBOLT,Prodnik d.o.o.,BRŠLENOVICA - ŠENTOŽBOLT,87,Podzemna - brez vpliva površinske vode,068,Lukovica,2
+1495,VODOVOD ČRNA,Komunalno podjetje Kamnik,VODOVOD ČRNA,105,Podzemna - brez vpliva površinske vode,043,Kamnik,2
+1496,VODOVOD GOZD,Komunalno podjetje Kamnik,VODOVOD GOZD,192,pod vplivom površinske vode,043,Kamnik,2
+1498,LESCE,Komunala Radovljica,LESCE (del sistema Radovna - Bled- Lesce),3704,Podzemna - brez vpliva površinske vode,102,Radovljica,4
+1499,DOMANJŠEVCI ,Vodovod sistema B,DOMANJŠEVCI,837,Podzemna - brez vpliva površinske vode,033,Šalovci,4
+1499,DOMANJŠEVCI ,Vodovod sistema B,DOMANJŠEVCI,837,Podzemna - brez vpliva površinske vode,078,Moravske Toplice,2
+150,SENOVO - BRESTANICA,Kostak,SENOVO - BRESTANICA,3759,Podzemna - brez vpliva površinske vode,054,Krško,4
+1500,SOLČAVA,OBČINA SOLČAVA,SOLČAVA,280,Podzemna - brez vpliva površinske vode,180,Solčava,2
+1501,GABROVKA,JP KSP Litija d.o.o.,VODOVOD GABROVKA,600,pod vplivom površinske vode,060,Litija,4
+1502,RIBČE - HOTIČ,JP KSP Litija d.o.o.,VODOVOD RIBČE - HOTIČ,750,pod vplivom površinske vode,060,Litija,4
+1503,VODOVOD DOLE,JP KSP Litija d.o.o.,VODOVOD DOLE,350,Podzemna - brez vpliva površinske vode,060,Litija,2
+1504,LOGARSKA DOLINA,OBČINA SOLČAVA,PLEST LOGARSKA DOLINA,50,pod vplivom površinske vode,180,Solčava,4
+1505,Hotel Jakec,Hotel Jakec,Hotel  Jakec,50,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1506,IG,JP VOKA SNAGA d.o.o.,IG,4640,Podzemna - brez vpliva površinske vode,037,Ig,4
+1507,ŠMARNA GORA,JP VOKA SNAGA d.o.o.,ŠMARNA GORA,1,Podzemna - brez vpliva površinske vode,061,Ljubljana,2
+151,DOLENJSKE TOPLICE,Komunala Novo mesto,DOLENJSKE TOPLICE,3340,pod vplivom površinske vode,157,Dolenjske Toplice,4
+1510,SVETA GORA,VIK NG,LOKATONCI SVETA GORA,8,pod vplivom površinske vode,084,Nova Gorica,2
+1511,DIMNK TRENTA,Vodovod DIMNK,DIMNK TRENTA,50,pod vplivom površinske vode,006,Bovec,2
+1512,TKK SRPENICA,TKK d.o.o.,TKK SRPENICA,150,pod vplivom površinske vode,006,Bovec,2
+1513,MLEKARNA PLANIKA,MLEKARNA PLANIKA,MLEKARNA PLANIKA,50,pod vplivom površinske vode,046,Kobarid,2
+1514,ČADRG,ČADRG,ČADRG,45,pod vplivom površinske vode,128,Tolmin,2
+1516,VAČE,JP KSP Litija d.o.o.,VAČE,584,Podzemna - brez vpliva površinske vode,060,Litija,4
+1517,ČATEŠKA GORA,JP KSP Litija d.o.o.,ČATEŠKA GORA,200,Podzemna - brez vpliva površinske vode,060,Litija,2
+1518,BREZOVO,KS Gabrovka,BEZOVO,150,Podzemna - brez vpliva površinske vode,060,Litija,2
+1519,VODICE (Litija),JP KSP Litija d.o.o.,VODICE 2,100,Podzemna - brez vpliva površinske vode,060,Litija,2
+1520,SPODNJI LOG,KS Spodnji Log,SPODNJI LOG 2,80,Podzemna - brez vpliva površinske vode,060,Litija,2
+1522,Grčarevec,KP Logatec d.o.o.,Grčarevec,264,Podzemna - brez vpliva površinske vode,064,Logatec,2
+1523,POLJČANE-ROGAŠKA-ROGATEC,OKP Rogaška Slatina,POLJČANE - ROGAŠKA - ROGATEC,15615,Podzemna - brez vpliva površinske vode,106,Rogaška Slatina,3
+1523,POLJČANE-ROGAŠKA-ROGATEC,OKP Rogaška Slatina,POLJČANE - ROGAŠKA - ROGATEC,15615,Podzemna - brez vpliva površinske vode,107,Rogatec,4
+1524,Cerovica - Selšek,VO CEROVICA - SELŠEK,Cerovica - Selšek,241,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+1526,Gradiške Laze - Spodnja Jablanica,JP KSP Litija d.o.o.,Gradiške Laze - Spodnja Jablanica,155,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+1527,Leskovica - Vrata,JP KSP Litija d.o.o.,Leskovica -Vrata,143,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+1528,Račica - Velika Štanga,JP KSP Litija d.o.o.,Račica - Velika Štanga,139,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+1530,Štangarske Poljane,Šmartno pri Litiji,Štangarske Poljane,50,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+1531,Velika Kostrevnica - Obla Gorica,JP KSP Litija d.o.o.,Velika Kostrevnica - Obla Gorica,520,Podzemna - brez vpliva površinske vode,194,Šmartno pri Litiji,4
+1532,Vintarjevec,JP KSP Litija d.o.o.,Vintarjevec,137,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+1533,Zavrstnik,VO ZAVRSTNIK,Zavrstnik,350,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+1535,KANALSKI VRH,Občina Kanal ob Soči,KANALSKI VRH,69,pod vplivom površinske vode,044,Kanal,2
+1536,KAL NAD KANALOM,Občina Kanal ob Soči,KAL NAD KANALOM - LEVPA,151,pod vplivom površinske vode,044,Kanal,2
+1537,DOLGA GORA - ŠMARJE PRI JELŠAH,OKP Rogaška Slatina,DOLGA GORA - ŠMARJE PRI JELŠAH,575,Podzemna - brez vpliva površinske vode,124,Šmarje pri Jelšah,4
+1538,MUKOVEC - VRH - LASTNIČ,OKP Rogaška Slatina,MUKOVEC - VRH - LASTNIČ,421,pod vplivom površinske vode,092,Podčetrtek,2
+1539,JELENDOL,Komunala Novo mesto,JELENDOL,173,pod vplivom površinske vode,121,Škocjan,2
+154,Celje  - osrednje območje,"VOKA CELJE, d.o.o.",CELJE,55177,pod vplivom površinske vode,011,Celje,24
+154,Celje  - osrednje območje,"VOKA CELJE, d.o.o.",CELJE,55177,pod vplivom površinske vode,127,Štore,5
+154,Celje  - osrednje območje,"VOKA CELJE, d.o.o.",CELJE,55177,pod vplivom površinske vode,139,Vojnik,5
+1541,TINJSKA GORA I ,KS TINJE,TINJE,368,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1542,URH,KS TINJE,URH,45,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1543,Primskovo,JP KSP Litija d.o.o.,PRIMSKOVO,240,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+1544,Žigrski Vrh,KOMUNALA d.o.o. SEVNICA,Žigrski Vrh,170,pod vplivom površinske vode,110,Sevnica,2
+1545,Ledina (Sevnica),KOMUNALA d.o.o. SEVNICA,Cirje - Ledina,101,pod vplivom površinske vode,110,Sevnica,2
+1546,Skrovnik,KOMUNALA d.o.o. SEVNICA,Skrovnik,65,pod vplivom površinske vode,110,Sevnica,2
+1548,Mrzlavski Gaj Vitovec Stankovo,Komunala Brežice,Mrzlavski Gaj â€“ Vitovec â€“ Stankovo,67,pod vplivom površinske vode,009,Brežice,2
+1549,Peške- Kandrše,Komunala Zagorje,Peške - Kandrše,53,pod vplivom površinske vode,142,Zagorje ob Savi,2
+155,Toplica,"VOKA CELJE, d.o.o.",CELJE,934,pod vplivom površinske vode,011,Celje,4
+1550,Potoška vas,Komunala Zagorje,Potoška vas,111,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+1551,SOBRAČE,KS Sobrače,SOBRAČE,65,Podzemna - brez vpliva površinske vode,039,Ivančna Gorica,2
+1552,Spodnje Krnice,JP Komunala Hrastnik d.o.o.,Spodnje Krnice,53,Podzemna - brez vpliva površinske vode,034,Hrastnik,2
+1553,OKOŠKA GORA,VODOVODNA ZADRUGA POHORSKI IZVIRI,OKOŠKA GORA,350,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1554,Begunje,JP Komunala Cerknica d.o.o.,Begunje,1161,pod vplivom površinske vode,013,Cerknica,5
+1555,Cajnarje,JP Komunala Cerknica d.o.o.,Cajnarje,243,Podzemna - brez vpliva površinske vode,013,Cerknica,2
+1556,Podslivnica,JP Komunala Cerknica d.o.o.,Podslivnica,170,pod vplivom površinske vode,013,Cerknica,1
+1557,KRIŽNA KAPELA,Občina Hoče - Slivnica,KRIŽNA KAPELA,100,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1558,TISA,Občina Hoče - Slivnica,TISA,5,pod vplivom površinske vode,160,Hoče - Slivnica,2
+156,Laška vas - Bojansko,"VOKA CELJE, d.o.o.",CELJE,462,pod vplivom površinske vode,127,Štore,4
+1560,Rakov Škocjan,JP Komunala Cerknica d.o.o.,Rakov Škocjan,2,pod vplivom površinske vode,013,Cerknica,2
+1561,ZGO Železarna Ravne,Petrol,ZGO Železarna Ravne,50,Podzemna - brez vpliva površinske vode,103,Ravne na Koroškem,2
+1562,"Spodnje Jesenovo, Spodnje Znojile",Zagorje ob Savi,SPODNJE JESENOVO,80,pod vplivom površinske vode,142,Zagorje ob Savi,2
+1563,Dobrljevo,Zagorje ob Savi,DOBRLJEVO,80,pod vplivom površinske vode,142,Zagorje ob Savi,2
+1564,ČOLNIŠČE,DRUŠTVO ZA VARSTVO VODA-OKOLJA ČOLNIŠČE,ČOLNIŠČE,272,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+1565,ŠENTLAMBERT,DRUŠTVO ZA VAROVANJE VODA IN OKOLJA ŠENTLAMBERT,ŠENTLAMBERT,281,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+1566,TIRNA II,Zagorje ob Savi,TIRNA II,86,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+1568,TIRNA - ROVIŠČE,Tirna,TIRNA - ROVIŠČE,257,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+1569,VIDRGA,Zagorje ob Savi,VIDRGA,82,pod vplivom površinske vode,142,Zagorje ob Savi,2
+1570,LEPIŠ,Zagorje ob Savi,LEPIŠ,79,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+1571,PRVINE,Komunala Zagorje,PRVINE,60,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+1573,BREZJE - Zagorje,Zagorje ob Savi,BREZJE - Zagorje,77,pod vplivom površinske vode,142,Zagorje ob Savi,2
+1574,ROVE - TESEN,Zagorje ob Savi,ROVE - TESEN,100,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+1575,Polica - Gradišče,Polica ,Polica - Gradišče,700,pod vplivom površinske vode,032,Grosuplje,4
+1579,Sr. vrh - Rovt,DOBROVA -POLHOV GRADEC,Sr. Vrh - Rovt,98,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+1580,DOLNJE BREZOVO  - INPLET,KOMUNALA d.o.o. SEVNICA,DOLNJE BREZOVO  - INPLET,129,Podzemna - brez vpliva površinske vode,110,Sevnica,2
+1582,Sinji vrh,Komunala Črnomelj,Sinji vrh,80,Podzemna - brez vpliva površinske vode,017,Črnomelj,2
+1583,Zapadni vodovod Brezovica,JKP Brezovica d.o.o.,Zapadni vodovod Brezovica,98,pod vplivom površinske vode,008,Brezovica,2
+1585,OO3-Lancova vas,Komunala Ptuj d.d.,PTUJ,8100,Podzemna - brez vpliva površinske vode,135,Videm,3
+1585,OO3-Lancova vas,Komunala Ptuj d.d.,PTUJ,8100,Podzemna - brez vpliva površinske vode,191,Žetale,4
+1586,OO-4 - Slovenske gorice,Komunala Ptuj d.d.,PTUJ,7900,Podzemna - brez vpliva površinske vode,018,Destrnik,4
+1586,OO-4 - Slovenske gorice,Komunala Ptuj d.d.,PTUJ,7900,Podzemna - brez vpliva površinske vode,153,Cerkvenjak,3
+1587,"OO5- Juršinci, Dornava, Gorišnica",Komunala Ptuj d.d.,PTUJ,9300,Podzemna - brez vpliva površinske vode,028,Gorišnica,2
+1587,"OO5- Juršinci, Dornava, Gorišnica",Komunala Ptuj d.d.,PTUJ,9300,Podzemna - brez vpliva površinske vode,042,Juršinci,4
+1588,OO-6- Dravsko polje in Majšperk,Komunala Ptuj d.d.,PTUJ,12100,Podzemna - brez vpliva površinske vode,069,Majšperk,2
+1588,OO-6- Dravsko polje in Majšperk,Komunala Ptuj d.d.,PTUJ,12100,Podzemna - brez vpliva površinske vode,115,Starše,4
+1589,"OO-7- Ptuj, Grajenščak",Komunala Ptuj d.d.,PTUJ,8400,Podzemna - brez vpliva površinske vode,096,Ptuj,6
+1591,JEVŠA-REŠTANJ-MALI KAMEN-ŠEDEM,Mali Kamen,JELŠA-REŠTANJ-MALI KAMEN-ŠEDEM,230,Podzemna - brez vpliva površinske vode,054,Krško,2
+1592,CŠOD Ajda,CSOD,CŠOD Ajda,50,Podzemna - brez vpliva površinske vode,025,Dravograd,2
+1593,CŠOD Škorpijon,CSOD,CŠOD Škorpijon,50,pod vplivom površinske vode,178,Selnica ob Dravi,2
+1594,Troščine,JKP Grosuplje,Troščine,220,pod vplivom površinske vode,032,Grosuplje,2
+1595,Nekdanja vojašnica Puščava Mokronog, DOB- MIRNA,Vodovod nekdanje vojašnice Puščava Mokronog,25,pod vplivom površinske vode,199,Mokronog - Trebelno,2
+1596,Brezje na Dolenjskem,KS Velika Dolina,Brezje ,128,Podzemna - brez vpliva površinske vode,009,Brežice,2
+1598,Ponikve,KS Velika Dolina,Ponikve,111,pod vplivom površinske vode,009,Brežice,2
+1601,Vodovodna zadruga Duplo Pišece,VO Pišece,Center Pišece,60,pod vplivom površinske vode,009,Brežice,2
+1603,Gorče - Libeliče,JKP Dravograd,Gorče - Libeliče,177,pod vplivom površinske vode,025,Dravograd,2
+1604,Povezava Ilirska Bistrica,KRAŠKI VODOVOD SEŽANA D.O.O.,Povezava Ilirska Bistrica,350,pod vplivom površinske vode,035,Hrpelje - Kozina,2
+1605,Ločica,Ločica,Ločica,50,Podzemna - brez vpliva površinske vode,189,Vransko,2
+1606,Bioterme Mala Nedelja,Segrap,Vodovod Bioterme Mala Nedelja,580,Podzemna - brez vpliva površinske vode,063,Ljutomer,2
+1607,Ligojna,KOMUNALNO PODJETJE VRHNIKA,Ligojna,574,Podzemna - brez vpliva površinske vode,140,Vrhnika,4
+161,BRUSNICE - RATEŽ,Komunala Novo mesto,BRUSNICE - RATEŽ,1839,pod vplivom površinske vode,085,Novo mesto,4
+1610,Zavodnje - center,KS Zavodnje,Zavodnje - Vrhi,180,Podzemna - brez vpliva površinske vode,126,Šoštanj,2
+1611,Trnovec - Govejek,Občina Medvode,Trnovec - Govejek,100,pod vplivom površinske vode,071,Medvode,2
+1612,Jeromščica Višnja gora,KS Višnja gora,Jeromščica,600,Podzemna - brez vpliva površinske vode,039,Ivančna Gorica,4
+1613,Počitniško naselje Partizanka,JKP SLOVENJ GRADEC,PARTIZANKA - počitniško naselje,45,Podzemna - brez vpliva površinske vode,112,Slovenj Gradec,2
+1615,Zgornje Jesenovo,Zagorje ob Savi,VV ZGORNJE JESENOVO,132,pod vplivom površinske vode,142,Zagorje ob Savi,2
+1616,OŠ Davča,Občina Železniki,OŠ Davča,20,Podzemna - brez vpliva površinske vode,146,Železniki,2
+1617,Studor,Studor,Studor,120,pod vplivom površinske vode,004,Bohinj,2
+1619,Kope,JKP SLOVENJ GRADEC,VS Kope,50,Podzemna - brez vpliva površinske vode,177,Ribnica na Pohorju,2
+162,GABRJE,Komunala Novo mesto,GABRJE,599,pod vplivom površinske vode,085,Novo mesto,4
+1620,"Bohinjska Češnjica, Spodnje Pojelje",OBČINA BOHINJ,"Bohinjska Češnjica, Spodnje Podjelje",410,Podzemna - brez vpliva površinske vode,004,Bohinj,2
+1621,Šešče,Občina Prebold,Šešče,110,pod vplivom površinske vode,174,Prebold,2
+1622,Radulja,Komunala Trebnje,MIRNA PEČ- del Radulja,116,pod vplivom površinske vode,199,Mokronog - Trebelno,2
+1624,Trojane,Občina Lukovica,Vodovod Trojane,100,pod vplivom površinske vode,068,Lukovica,1
+1625,Vrhi,KS Zavodnje,Zavodnje - Vrhi,70,Podzemna - brez vpliva površinske vode,126,Šoštanj,2
+1628,Trebeljevo,JP VOKA SNAGA d.o.o.,Trebeljevo,828,Podzemna - brez vpliva površinske vode,061,Ljubljana,4
+1629,Mengeš,Prodnik d.o.o.,MENGEŠ (M-1),2628,Podzemna - brez vpliva površinske vode,072,Mengeš,3
+163,G. SUHADOL,Komunala Novo mesto,G. SUHADOL,60,Podzemna - brez vpliva površinske vode,085,Novo mesto,2
+1634,Leše - Hudi graben,VZ Leše,Leše,309,Podzemna - brez vpliva površinske vode,131,Tržič,2
+1635,NJIVICE,JP KOMUNALA RADEČE d.o.o.,NJIVICE,240,Podzemna - brez vpliva površinske vode,099,Radeče,2
+1636,Šobec,Infrastruktura Bled,Šobec,300,Podzemna - brez vpliva površinske vode,102,Radovljica,2
+1638,Mala Goba,JP KSP Litija d.o.o.,Mala Goba,80,Podzemna - brez vpliva površinske vode,060,Litija,2
+1639,Konjšica,JP KSP Litija d.o.o.,Konjšica,130,Podzemna - brez vpliva površinske vode,060,Litija,2
+1640,območje 13-Mariborski otok,Mariborski vodovod,MARIBORSKI VODOVOD,1,pod vplivom površinske vode,070,Maribor,2
+1643,Štefanja gora,"Komunala Kranj, d.o.o.",Štefanja gora,133,pod vplivom površinske vode,012,Cerklje na Gorenjskem,2
+1645,Zabrdje Praprotnica,Komunala Trebnje,Zabrdje Praprotnica,60,Podzemna - brez vpliva površinske vode,212,Mirna,2
+1646,Vrh Svetih Treh Kraljev,KP Logatec d.o.o.,Vrh Svetih Treh Kraljev,102,Podzemna - brez vpliva površinske vode,064,Logatec,2
+1648,Podvrh - Zapreval,OBČINA GORENJA VAS - POLJANE,Podvrh - Zapreval,130,pod vplivom površinske vode,027,Gorenja vas - Poljane,2
+1650,Paloviče,Komunala Tržič d.o.o.,Vodovod Paloviče,81,Podzemna - brez vpliva površinske vode,131,Tržič,2
+1651,Podbukovica,Zasebni vodovod Ernest Pinter Zabukovica,Zasebni vodovod Ernest Pinter Zabukovica,62,Podzemna - brez vpliva površinske vode,190,Žalec,2
+1652,ZREČE 2 (spodnji sistem),Komunala Slovenska Bistrica d.o.o.,ZREČE,1160,Podzemna - brez vpliva površinske vode,144,Zreče,4
+1653,Sistem za oskrbo s pitno vodo FIJAVŽ,Komunala Slovenska Bistrica d.o.o.,ZREČE,92,Podzemna - brez vpliva površinske vode,144,Zreče,2
+1654,Zatrnik,Infrastruktura Bled,Zatrnik,30,Podzemna - brez vpliva površinske vode,003,Bled,2
+1655,STUDENČICE,JP VOKA SNAGA d.o.o.,STUDENČICE,154,Podzemna - brez vpliva površinske vode,071,Medvode,2
+1659,KRIVČEVO-PODSTUDENEC,Občina Kamnik,VODOVOD KRIVČEVO-PODSTUDENEC,250,nedoločeno,043,Kamnik,2
+1660,STOLNIK,Stolnik - Zakal,VODOVOD STOLNIK,120,pod vplivom površinske vode,043,Kamnik,2
+1661,SOVINJA PEČ-ROŽIČNO,Sovinja peč - Rožično,VODOVOD SOVINJA PEČ-ROŽIČNO,350,nedoločeno,043,Kamnik,2
+1662,MARKOVO-VIR-PODHRUŠKA,Markovo - Podhruška,VODOVOD MARKOVO-VIR-PODHRUŠKA,330,nedoločeno,043,Kamnik,2
+1663,SREDNJA VAS,Srednja vas,VODOVOD SREDNJA VAS ,430,nedoločeno,043,Kamnik,2
+1664,SNOVIK-PIRŠEVO,Občina Kamnik,VODOVOD SNOVIK-PIRŠEVO,70,nedoločeno,043,Kamnik,2
+1665,ŠMARTNO-BUČ,Šmartno - Buč,ŠMARTNO BUČ,320,nedoločeno,043,Kamnik,2
+1666,BUČ,Občina Kamnik,VODOVOD BUČ,70,nedoločeno,043,Kamnik,2
+1667,TUHINJ,Tuhinj,VODOVOD TUHINJ,470,nedoločeno,043,Kamnik,2
+1668,SOMEŠCA,Somešca,VODOVOD SOMEŠCA,570,nedoločeno,043,Kamnik,4
+1669,CIRKUŠE,Občina Kamnik,VODOVOD CIRKUŠE,210,nedoločeno,043,Kamnik,2
+1670,HRUŠEVKA,Hruševka,VODOVOD HRUŠEVKA,46,nedoločeno,043,Kamnik,2
+1671,RAKITOVEC,Občina Kamnik,VODOVOD RAKITOVEC,70,nedoločeno,068,Lukovica,2
+1672,MOTNIK,Občina Kamnik,VODOVOD MOTNIK,189,nedoločeno,043,Kamnik,2
+1675,Konjščica- Uskovnica- Praprotnica,Agrarna skupnost,Konjščica - Uskovnica,80,pod vplivom površinske vode,004,Bohinj,2
+1678,"Božje, Koritno, Kovaški vrh, Brezje",VODOVODNA ZADRUGA POHORSKI IZVIRI,"Božje, Koritno, Kovaški vrh, Brezje",240,pod vplivom površinske vode,171,Oplotnica,2
+1679,Gaberje,EKO-PARK,Pomurski vodovod - sistem A,12250,Podzemna - brez vpliva površinske vode,059,Lendava/Lendva,7
+1681,ROBIDIŠČE,"Komunala Tolmin, d.o.o.",ROBIDIŠČE,13,pod vplivom površinske vode,046,Kobarid,2
+1682,Padeški vrh,KS Gorenje - Padeški vrh,Padeški vrh,122,pod vplivom površinske vode,144,Zreče,2
+1683,Jepihovec,JP Komunala Hrastnik d.o.o.,JEPIHOVEC,686,Podzemna - brez vpliva površinske vode,034,Hrastnik,4
+1684,Rakovec,JP Komunala Hrastnik d.o.o.,RAKOVEC,372,pod vplivom površinske vode,034,Hrastnik,2
+1685,Golte,Golte,Golte,43,Podzemna - brez vpliva površinske vode,209,Rečica ob Savinji,2
+1687,Ribniška koča,PD Paloma,Ribniška koča,50,pod vplivom površinske vode,076,Mislinja,1
+1688,VELIKE LAŠČE IN BOROVEC KARLOVICA,"VODOKOMUNALNI SISTEMI, d.o.o.",VELIKE LAŠČE IN BOROVEC KARLOVICA,2568,Podzemna - brez vpliva površinske vode,134,Velike Lašče,4
+1689,TINJSKA GORA 2,KS TINJE,TINJE,50,pod vplivom površinske vode,113,Slovenska Bistrica,2
+1692,DOBROVLJE PRI MOZIRJU,JP KOMUNALA p.o. Mozirje,Dobrovlje,26,Podzemna - brez vpliva površinske vode,079,Mozirje,2
+1698,ŽUŽEMBERK VISOKA CONA - HYDROVOD,Komunala Novo mesto,VS ŽBK VC Hydrovod,1440,pod vplivom površinske vode,193,Žužemberk,4
+1699,ŽUŽEMBERK NIZKA CONA VINKOV VRH,Komunala Novo mesto,VS ŽBK NC ViV,2681,Podzemna - brez vpliva površinske vode,193,Žužemberk,8
+1700,KOMENDA,Komunalno podjetje Kamnik,KAMNIK - IVERJE,6419,pod vplivom površinske vode,164,Komenda,4
+1701,KLEČE  - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,138695,Podzemna - brez vpliva površinske vode,061,Ljubljana,48
+1702,ŠENTVID - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,37633,Podzemna - brez vpliva površinske vode,061,Ljubljana,25
+1703,JARŠKI PROD  - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,19041,Podzemna - brez vpliva površinske vode,022,Dol pri Ljubljani,4
+1703,JARŠKI PROD  - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,19041,Podzemna - brez vpliva površinske vode,060,Litija,8
+1703,JARŠKI PROD  - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,19041,Podzemna - brez vpliva površinske vode,061,Ljubljana,4
+1705,BREST - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,28423,Podzemna - brez vpliva površinske vode,008,Brezovica,4
+1705,BREST - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,28423,Podzemna - brez vpliva površinske vode,061,Ljubljana,11
+1706,KLEČE/BREST - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,17666,Podzemna - brez vpliva površinske vode,061,Ljubljana,27
+1706,KLEČE/BREST - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,17666,Podzemna - brez vpliva površinske vode,123,Škofljica,8
+1707,JARŠKI PROD/HRASTJE/KLEČE - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,4171,Podzemna - brez vpliva površinske vode,061,Ljubljana,4
+1708,KLEČE/HRASTJE - 1,JP VOKA SNAGA d.o.o.,LJUBLJANA,14987,Podzemna - brez vpliva površinske vode,061,Ljubljana,37
+1709,HRASTJE/KLEČE -1,JP VOKA SNAGA d.o.o.,LJUBLJANA,38347,Podzemna - brez vpliva površinske vode,061,Ljubljana,16
+171,HRASTJE,Komunala Novo mesto,HRASTJE _NM,2135,pod vplivom površinske vode,119,Šentjernej,4
+172,RIŽANSKI VODOVOD,Rižanski vodovod Koper,RIŽANSKI VODOVOD,89433,pod vplivom površinske vode,040,Izola/Isola,9
+172,RIŽANSKI VODOVOD,Rižanski vodovod Koper,RIŽANSKI VODOVOD,89433,pod vplivom površinske vode,050,Koper/Capodistria,30
+172,RIŽANSKI VODOVOD,Rižanski vodovod Koper,RIŽANSKI VODOVOD,89433,pod vplivom površinske vode,090,Piran/Pirano,11
+172,RIŽANSKI VODOVOD,Rižanski vodovod Koper,RIŽANSKI VODOVOD,89433,pod vplivom površinske vode,,,5
+1726,STRAŽIŠČE,JKP Ravne na Koroškem,STRAŽIŠČE,96,pod vplivom površinske vode,175,Prevalje,2
+175,VODICE,"JP Komunala Vodice d.o.o.,",VODICE,4798,Podzemna - brez vpliva površinske vode,138,Vodice,7
+177,TURJAK,"VODOKOMUNALNI SISTEMI, d.o.o.",TURJAK,831,Podzemna - brez vpliva površinske vode,134,Velike Lašče,4
+178,PIJAVA GORICA,JP VOKA SNAGA d.o.o.,PIJAVA GORICA,3488,Podzemna - brez vpliva površinske vode,123,Škofljica,4
+179,GOLO-ZAPOTOK,JP VOKA SNAGA d.o.o.,ZAPOTOK-GOLO,1558,Podzemna - brez vpliva površinske vode,037,Ig,4
+1795,AVČE,Občina Kanal ob Soči,KANAL,197,pod vplivom površinske vode,044,Kanal,2
+180,RAKITNA,JP VOKA SNAGA d.o.o.,RAKITNA,807,pod vplivom površinske vode,008,Brezovica,4
+1800,ČRETA,Mariborski vodovod,MARIBORSKI VODOVOD,427,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1801,POLANA,Občina Hoče - Slivnica,POLANA 3,145,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1802,VRHI,Občina Hoče - Slivnica,POLANA 1,375,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1803,ŽELEZNIČAR,Občina Hoče - Slivnica,ŠC. POHORJE in UPORABNIKI,50,pod vplivom površinske vode,160,Hoče - Slivnica,2
+1804,PRILESJE,Občina Kanal ob Soči,DESKLE,55,pod vplivom površinske vode,044,Kanal,2
+1808,MOZIRJE,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,6688,Podzemna - brez vpliva površinske vode,079,Mozirje,3
+1808,MOZIRJE,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,6688,Podzemna - brez vpliva površinske vode,209,Rečica ob Savinji,4
+1809,GNEČ - SLATINA,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,280,Podzemna - brez vpliva površinske vode,151,Braslovče,2
+181,LIPOGLAV,JP VOKA SNAGA d.o.o.,LIPOGLAV,632,Podzemna - brez vpliva površinske vode,032,Grosuplje,4
+1810,LJUBNO OB SAVINJI,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,1263,Podzemna - brez vpliva površinske vode,062,Ljubno,4
+1811,RADMIRJE,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,462,Podzemna - brez vpliva površinske vode,062,Ljubno,2
+1812,LETOŠČ - ŠMARTNO - VOLOG,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,71,nedoločeno,083,Nazarje,2
+1813,LETOŠČ - ŠMARTNO - BRDO,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,72,Podzemna - brez vpliva površinske vode,083,Nazarje,2
+1814,LETOŠČ - ŠMARTNO OB DRETI,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,473,Podzemna - brez vpliva površinske vode,083,Nazarje,2
+1817,OKONINA,JP KOMUNALA p.o. Mozirje,VODOVOD LETOŠČ,219,Podzemna - brez vpliva površinske vode,062,Ljubno,2
+1818,VODARNA MOTA,PRLEŠKA KOMUNALA D.O.O.,JAVNI VODOVOD MOTA - LUKAVCI,2700,Podzemna - brez vpliva površinske vode,063,Ljutomer,2
+1818,VODARNA MOTA,PRLEŠKA KOMUNALA D.O.O.,JAVNI VODOVOD MOTA - LUKAVCI,2700,Podzemna - brez vpliva površinske vode,116,Sveti Jurij ob Ščavnici,2
+1819,DEBENEC - STAN,DRUŠTVO ZA RAZVOJ DEBENCA IN STANA,VODOVOD DEBENEC,160,Podzemna - brez vpliva površinske vode,212,Mirna,1
+1820,SKUK,Komunalno stanovanjska družba d.o.o.,"PREDMEJA, OTLICA, COL",2277,pod vplivom površinske vode,001,Ajdovščina,4
+1824,VODARNA PODGRAD - SEGOVCI (OMREŽJE RADENCI),Komunala Radgona d.o.o.,VODOVOD SISTEM C,5600,Podzemna - brez vpliva površinske vode,100,Radenci,2
+1825,"VODARNA PODGRAD - SEGOVCI (OMREŽJE APAČE, GORNJA RADGONA)",Komunala Radgona d.o.o.,VODOVOD SISTEM C,10500,Podzemna - brez vpliva površinske vode,195,Apače,4
+1827,LAHKA PEČ,"VOKA CELJE, d.o.o.",CELJE,127,Izviri podzemne vode s površinskim dotokom,139,Vojnik,2
+1837,VODARNA LUKAVCI,PRLEŠKA KOMUNALA D.O.O.,JAVNI VODOVOD MOTA - LUKAVCI,13800,Podzemna - brez vpliva površinske vode,063,Ljutomer,10
+185,JAVOROVICA,Komunala Novo mesto,JAVOROVICA,1204,pod vplivom površinske vode,119,Šentjernej,4
+186,VODOVOD OBČINE VELIKA POLANA,Občina Velika Polana,JVS OBČINE VELIKA POLANA,1433,Podzemna - brez vpliva površinske vode,187,Velika Polana,4
+187,ŠKOCJAN,Komunala Novo mesto,ŠKOCJAN 2,2014,pod vplivom površinske vode,121,Škocjan,4
+188,KAMENJE,Komunala Novo mesto,KAMENJE,163,pod vplivom površinske vode,085,Novo mesto,2
+193,VODOVOD ILIRSKA BISTRICA,KOMUNALA ILIRSKA BISTRICA,VODOVOD ILIRSKA BISTRICA,10226,pod vplivom površinske vode,038,Ilirska Bistrica,22
+196,STRANE-HRUŠEVJE - ŠMIHEL,"Kovod Postojna, d.o.o",POSTOJNA - PIVKA,1917,pod vplivom površinske vode,094,Postojna,4
+197,Osrednji del VS Postojna-Pivka,"Kovod Postojna, d.o.o",POSTOJNA - PIVKA,19851,pod vplivom površinske vode,091,Pivka,8
+197,Osrednji del VS Postojna-Pivka,"Kovod Postojna, d.o.o",POSTOJNA - PIVKA,19851,pod vplivom površinske vode,094,Postojna,14
+2,SADINJA VAS,MOL,SADINJA VAS,450,Podzemna - brez vpliva površinske vode,061,Ljubljana,2
+209,R1 Velenje,KOMUNALNO PODJETJE VELENJE d.o.o.,VELENJE - ŠOŠTANJ - ŠMARTNO OB PAKI,16765,pod vplivom površinske vode,133,Velenje,10
+21,MEŽICA,JKP Ravne na Koroškem,ŠUMC,3154,Podzemna - brez vpliva površinske vode,074,Mežica,4
+211,Paški Kozjak,KOMUNALNO PODJETJE VELENJE d.o.o.,VELENJE - ŠOŠTANJ - ŠMARTNO OB PAKI,315,pod vplivom površinske vode,155,Dobrna,2
+212,Grmov vrh,KOMUNALNO PODJETJE VELENJE d.o.o.,VELENJE - ŠOŠTANJ - ŠMARTNO OB PAKI,21265,pod vplivom površinske vode,126,Šoštanj,8
+212,Grmov vrh,KOMUNALNO PODJETJE VELENJE d.o.o.,VELENJE - ŠOŠTANJ - ŠMARTNO OB PAKI,21265,pod vplivom površinske vode,133,Velenje,8
+213,Mazej- Topolšica,KOMUNALNO PODJETJE VELENJE d.o.o.,VELENJE - ŠOŠTANJ - ŠMARTNO OB PAKI,4408,pod vplivom površinske vode,126,Šoštanj,4
+214,Bele vode,KOMUNALNO PODJETJE VELENJE d.o.o.,VELENJE - ŠOŠTANJ - ŠMARTNO OB PAKI,325,pod vplivom površinske vode,126,Šoštanj,2
+218,KOŠNICA - TREMERJE,"VOKA CELJE, d.o.o.",CELJE,963,pod vplivom površinske vode,011,Celje,4
+22,PREVALJE,JKP Ravne na Koroškem,ŠUMC,4399,Podzemna - brez vpliva površinske vode,175,Prevalje,4
+220,BREZJE PRI LIPOGLAVU,MOL,BREZJE PRI LIPOGLAVU,101,Podzemna - brez vpliva površinske vode,061,Ljubljana,2
+221,ČEŠNJICE - ZAGRADIŠČE,MOL,ČEŠNJICE - ZAGRADIŠČE,205,Podzemna - brez vpliva površinske vode,061,Ljubljana,2
+222,DOKLEŽOVJE,Vodovod sistema B,DOKLEŽOVJE,795,Podzemna - brez vpliva površinske vode,002,Beltinci,4
+225,KOSTANJEVICA,Kostak,KOSTANJEVICA 2,2453,Podzemna - brez vpliva površinske vode,197,Kostanjevica na Krki,4
+227,MOKRONOG ,Komunala Trebnje,MOKRONOG,1865,Podzemna - brez vpliva površinske vode,199,Mokronog - Trebelno,4
+228,DOLENJA VAS,Kostak,DOLENJA VAS 2,720,Podzemna - brez vpliva površinske vode,054,Krško,4
+229,PODBOČJE,Kostak,PODBOČJE,956,Podzemna - brez vpliva površinske vode,054,Krško,4
+23,RAVNE,JKP Ravne na Koroškem,ŠUMC,4553,Podzemna - brez vpliva površinske vode,103,Ravne na Koroškem,4
+231,ŠENTRUPERT,Komunala Trebnje,ŠENTRUPERT 2,580,Podzemna - brez vpliva površinske vode,211,Šentrupert,4
+24,STIČNA,JKP Grosuplje,STIČNA,13150,Podzemna - brez vpliva površinske vode,039,Ivančna Gorica,10
+241,KANAL,Občina Kanal ob Soči,KANAL,1832,pod vplivom površinske vode,044,Kanal,4
+242,ZADLAŠČICA,"Komunala Tolmin, d.o.o.",ZADLAŠČICA,5429,pod vplivom površinske vode,128,Tolmin,7
+243,BRDA,VIK NG,MRZLEK,5553,pod vplivom površinske vode,007,Brda,7
+244,ČEPOVAN - TRNOVO,VIK NG,ČEPOVAN - TRNOVO,850,pod vplivom površinske vode,084,Nova Gorica,4
+245,DESKLE - ANHOVO,Občina Kanal ob Soči,DESKLE,1030,pod vplivom površinske vode,044,Kanal,3
+246,GRGAR,VIK NG,GRGAR,782,pod vplivom površinske vode,084,Nova Gorica,4
+247,KAMNO - VOLARJE,"Komunala Tolmin, d.o.o.",KAMNO - VOLARJE,514,pod vplivom površinske vode,128,Tolmin,4
+249,BREGINJ - LOGJE,"Komunala Tolmin, d.o.o.",BREGINJ - LOGJE,315,pod vplivom površinske vode,006,Bovec,2
+25,KOTLJE,JKP Ravne na Koroškem,RAVNE - LOKALNI VODOVOD,4319,Podzemna - brez vpliva površinske vode,103,Ravne na Koroškem,4
+250,ŽAGA,"Komunala Tolmin, d.o.o.",ŽAGA 2,330,pod vplivom površinske vode,006,Bovec,2
+251,DREŽNICA,"Komunala Tolmin, d.o.o.",DREŽNICA,256,pod vplivom površinske vode,046,Kobarid,2
+252,SEDLO - STARO SELO,"Komunala Tolmin, d.o.o.",SEDLO - STARO SELO,800,pod vplivom površinske vode,046,Kobarid,4
+253,ŠENTVIŠKA PLANOTA,"Komunala Tolmin, d.o.o.",ŠENTVIŠKA PLANOTA,677,pod vplivom površinske vode,128,Tolmin,4
+257,KNEŽA,"Komunala Tolmin, d.o.o.",KNEŽA,213,pod vplivom površinske vode,128,Tolmin,2
+259,SRPENICA,"Komunala Tolmin, d.o.o.",SRPENICA,177,pod vplivom površinske vode,006,Bovec,2
+261,GRAHOVO OB BAČI,"Komunala Tolmin, d.o.o.",GRAHOVO OB BAČI,153,pod vplivom površinske vode,128,Tolmin,2
+264,SOČA,"Komunala Tolmin, d.o.o.",SOČA,130,pod vplivom površinske vode,006,Bovec,2
+265,TRNOVO OB SOČI,"Komunala Tolmin, d.o.o.",TRNOVO OB SOČI,143,pod vplivom površinske vode,046,Kobarid,2
+267,LIVEK,"Komunala Tolmin, d.o.o.",LIVEK,146,pod vplivom površinske vode,046,Kobarid,2
+268,LJUBINJ,"Komunala Tolmin, d.o.o.",LJUBINJ,138,pod vplivom površinske vode,128,Tolmin,2
+270,VRSNO - SELCE,"Komunala Tolmin, d.o.o.",VRSNO - SELCE,155,pod vplivom površinske vode,128,Tolmin,2
+271,SUŽID,"Komunala Tolmin, d.o.o.",SUŽID,129,pod vplivom površinske vode,046,Kobarid,2
+274,LIVŠKE RAVNE,"Komunala Tolmin, d.o.o.",LIVŠKE RAVNE,21,pod vplivom površinske vode,046,Kobarid,2
+275,AJBA,Občina Kanal ob Soči,AJBA,70,pod vplivom površinske vode,044,Kanal,2
+279,SVINO,"Komunala Tolmin, d.o.o.",SVINO,85,pod vplivom površinske vode,046,Kobarid,2
+28,GLOBOČEC,JKP Grosuplje,GLOBOČEC,1000,pod vplivom površinske vode,193,Žužemberk,4
+281,HRASTNIK,JP Komunala Hrastnik d.o.o.,HRASTNIK,5800,Podzemna - brez vpliva površinske vode,034,Hrastnik,7
+282,LOGARŠČE,"Komunala Tolmin, d.o.o.",LOGARŠČE,35,pod vplivom površinske vode,128,Tolmin,2
+284,PLUŽNA,"Komunala Tolmin, d.o.o.",PLUŽNA,53,pod vplivom površinske vode,006,Bovec,2
+29,MUTA,JKP RADLJE,MUTA - GORTINA,2164,pod vplivom površinske vode,141,Vuzenica,4
+293,GOLO BRDO (zajetje v Italiji),VIK NG,GOLO BRDO (zajetje v Italiji),54,Podzemna - brez vpliva površinske vode,,,2
+30,GORTINA,JKP RADLJE,MUTA - GORTINA,501,pod vplivom površinske vode,081,Muta,4
+305,RAKA,Kostak,RAKA,1929,Podzemna - brez vpliva površinske vode,054,Krško,4
+307,JANČE - GABERJE,MOL,JANČE - GABERJE,110,Podzemna - brez vpliva površinske vode,061,Ljubljana,2
+31,JOSIPDOL,JKP RADLJE,JOSIPDOL,190,Podzemna - brez vpliva površinske vode,177,Ribnica na Pohorju,2
+310,V. TRN,Kostak,V. TRN,910,Podzemna - brez vpliva površinske vode,054,Krško,4
+313,SLOM ILOVEC,Slom Pihovec,SLOM PIHOVEC,250,Podzemna - brez vpliva površinske vode,054,Krško,2
+314,KOPRIVNICA,Kostak,KOPRIVNICA,314,Podzemna - brez vpliva površinske vode,051,Kozje,2
+315,METLIKA - HRAST,Komunala Metlika,METLIKA - HRAST,570,pod vplivom površinske vode,073,Metlika,2
+316,BREŽICE,Komunala Brežice,BREŽICE,18031,Podzemna - brez vpliva površinske vode,009,Brežice,13
+317,RADULJE,Radulje,RADULJE,274,pod vplivom površinske vode,121,Škocjan,2
+318,ŽELIMLJE ,JP VOKA SNAGA d.o.o.,ŽELIMLJE ,721,Podzemna - brez vpliva površinske vode,123,Škofljica,4
+32,TURNIŠČE,EKO-PARK,Pomurski vodovod - sistem A,3240,Podzemna - brez vpliva površinske vode,132,Turnišče,4
+323,HRASTJE MOTA,Komunala Radgona d.o.o.,HRASTJE MOTA,254,Podzemna - brez vpliva površinske vode,100,Radenci,2
+326,KNEŽAK,KOMUNALA ILIRSKA BISTRICA,KNEŽAK,1042,pod vplivom površinske vode,038,Ilirska Bistrica,4
+327,PODSTENJŠEK,KOMUNALA ILIRSKA BISTRICA,PODSTENJŠEK,382,pod vplivom površinske vode,038,Ilirska Bistrica,2
+328,VODOVOD BRESTOVICA,KRAŠKI VODOVOD SEŽANA D.O.O.,VODOVOD BRESTOVICA,19000,pod vplivom površinske vode,019,Divača,4
+328,VODOVOD BRESTOVICA,KRAŠKI VODOVOD SEŽANA D.O.O.,VODOVOD BRESTOVICA,19000,pod vplivom površinske vode,035,Hrpelje - Kozina,4
+328,VODOVOD BRESTOVICA,KRAŠKI VODOVOD SEŽANA D.O.O.,VODOVOD BRESTOVICA,19000,pod vplivom površinske vode,049,Komen,5
+328,VODOVOD BRESTOVICA,KRAŠKI VODOVOD SEŽANA D.O.O.,VODOVOD BRESTOVICA,19000,pod vplivom površinske vode,111,Sežana,9
+329,VODOVOD NANOS,KRAŠKI VODOVOD SEŽANA D.O.O.,VODOVOD NANOS,1000,pod vplivom površinske vode,019,Divača,4
+334,DOMŽALE - TRZIN - MENGEŠ,Prodnik d.o.o.,DOMŽALE - MENGEŠ - TRZIN,36909,Podzemna - brez vpliva površinske vode,023,Domžale,24
+334,DOMŽALE - TRZIN - MENGEŠ,Prodnik d.o.o.,DOMŽALE - MENGEŠ - TRZIN,36909,Podzemna - brez vpliva površinske vode,072,Mengeš,5
+335,PLES - MORAVČE - DRTIJA - STRAŽA,Prodnik d.o.o.,PLES - PODOREH - KRULC,4432,Podzemna - brez vpliva površinske vode,077,Moravče,4
+336,TATERMAN - KAMRCA - ŽIROVŠE (Črni graben),Prodnik d.o.o.,ČRNI GRABEN,7843,Podzemna - brez vpliva površinske vode,023,Domžale,4
+336,TATERMAN - KAMRCA - ŽIROVŠE (Črni graben),Prodnik d.o.o.,ČRNI GRABEN,7843,Podzemna - brez vpliva površinske vode,068,Lukovica,3
+337,DEŠEN - MIKLAVŽ - KATARIJA,Prodnik d.o.o.,DEŠEN,119,Podzemna - brez vpliva površinske vode,060,Litija,2
+338,MEDVODE,JP VOKA SNAGA d.o.o.,MEDVODE,14369,Podzemna - brez vpliva površinske vode,071,Medvode,10
+339,CERKLJE,"Komunala Kranj, d.o.o.",CERKLJE,6803,pod vplivom površinske vode,012,Cerklje na Gorenjskem,6
+34,RIBNICA NA POHORJU,JKP RADLJE,RIBNICA NA POHORJU,400,pod vplivom površinske vode,177,Ribnica na Pohorju,2
+340,KOVOR - NAKLO,"Komunala Kranj, d.o.o.",KOVOR - NAKLO,3270,Podzemna - brez vpliva površinske vode,082,Naklo,4
+342,AMBROŽ POD KRVAVCEM,"Komunala Kranj, d.o.o.",AMBROŽ POD KRVAVCEM,212,pod vplivom površinske vode,012,Cerklje na Gorenjskem,2
+345,TOPOL,JP VOKA SNAGA d.o.o.,TOPOL ,204,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+346,KAMNIK - IVERJE,Komunalno podjetje Kamnik,KAMNIK - IVERJE,21617,Podzemna - brez vpliva površinske vode,043,Kamnik,9
+347,POREBER - MARKOVO,Komunalno podjetje Kamnik,POREBER - MARKOVO,180,pod vplivom površinske vode,043,Kamnik,2
+35,ŠEMNIK - STRAHOVLJE,Komunala Zagorje,ŠEMNIK - STRAHOVLJE,7224,pod vplivom površinske vode,142,Zagorje ob Savi,7
+350,ZALOŠE,Komunala Radovljica,ZALOŠE,91,pod vplivom površinske vode,102,Radovljica,2
+352,BRODE ,KREK,BRODE ,106,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+353,BUKOVŠČICA,"Strojne inštalacije, Klemen Berce s.p.",BUKOVŠČICA,120,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+354,GABRK,Ogrevanje Starman,GABRK,73,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+358,KRIŽNA GORA,KRIŽNA GORA,KRIŽNA GORA,74,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+359,ROVTE - LENART - LUŠA,Komunala Škofja Loka d.o.o. ,JAVNI VODOVOD ROVTE - LENART - LUŠA (JVRLL),183,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+36,Vrhnika - Borovnica,KOMUNALNO PODJETJE VRHNIKA,VRHNIKA - BOROVNICA- LOG - DRAGOMER,20522,Podzemna - brez vpliva površinske vode,005,Borovnica,5
+36,Vrhnika - Borovnica,KOMUNALNO PODJETJE VRHNIKA,VRHNIKA - BOROVNICA- LOG - DRAGOMER,20522,Podzemna - brez vpliva površinske vode,140,Vrhnika,8
+361,PEVNO,OBČINA ŠKOFJA LOKA,PEVNO,80,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+362,PRAPROTNO 2 (ŠIFRER),VZ PRAPROTNO II Z.O.O.,PRAPROTNO ,68,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+365,ŠEVLJE,VO Ševlje,ŠEVLJE,100,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+366,HUBELJ NG,VIK NG,HUBELJ NG,8295,pod vplivom površinske vode,084,Nova Gorica,1
+366,HUBELJ NG,VIK NG,HUBELJ NG,8295,pod vplivom površinske vode,201,Renče - Vogrsko,3
+367,NOVA GORICA,VIK NG,MRZLEK,29670,pod vplivom površinske vode,084,Nova Gorica,2
+368,BOVEC - ČEZSOČA,"Komunala Tolmin, d.o.o.",BOVEC - ČEZSOČA,1929,pod vplivom površinske vode,006,Bovec,4
+373,KOBARID,"Komunala Tolmin, d.o.o.",KOBARID,1489,pod vplivom površinske vode,046,Kobarid,4
+374,KROMBERK,VIK NG,KROMBERK,899,pod vplivom površinske vode,084,Nova Gorica,2
+375,OSEK - VITOVLJE,VIK NG,OSEK - VITOVLJE,2053,Podzemna - brez vpliva površinske vode,084,Nova Gorica,4
+377,"VIPAVA, BUDANJE, PODNANOS",Komunalno stanovanjska družba d.o.o.,"VIPAVA, BUDANJE, PODNANOS",6423,pod vplivom površinske vode,136,Vipava,7
+38,CENTER ,OBČINA ČRNA,ČRNA,1850,pod vplivom površinske vode,016,Črna na Koroškem,4
+386,ČIGINJ,"Komunala Tolmin, d.o.o.",ČIGINJ,176,pod vplivom površinske vode,128,Tolmin,2
+395,KAL KORITNICA,"Komunala Tolmin, d.o.o.",KAL KORITNICA,145,pod vplivom površinske vode,006,Bovec,2
+396,KAMBREŠKO,Občina Kanal ob Soči,KAMBREŠKO,60,pod vplivom površinske vode,044,Kanal,2
+400,KORITNICA,"Komunala Tolmin, d.o.o.",KORITNICA,179,pod vplivom površinske vode,128,Tolmin,2
+401,KOZARŠČE,"Komunala Tolmin, d.o.o.",KOZARŠČE,98,pod vplivom površinske vode,128,Tolmin,2
+402,LADRA - SMAST,"Komunala Tolmin, d.o.o.",LADRA - SMAST,375,pod vplivom površinske vode,046,Kobarid,2
+409,LOG ČEZSOŠKI,"Komunala Tolmin, d.o.o.",LOG ČEZSOŠKI,56,pod vplivom površinske vode,006,Bovec,2
+41,ZGORNJA VIŽINGA,JKP RADLJE,RADLJE,160,Podzemna - brez vpliva površinske vode,101,Radlje ob Dravi,2
+410,LOG POD MANGARTOM,"Komunala Tolmin, d.o.o.",LOG POD MANGARTOM,139,pod vplivom površinske vode,006,Bovec,2
+412,LOŽICE,Občina Kanal ob Soči,LOŽICE,264,pod vplivom površinske vode,044,Kanal,2
+414,PETROVO BRDO,"Komunala Tolmin, d.o.o.",PETROVO BRDO,126,pod vplivom površinske vode,128,Tolmin,2
+417,PODBRDO,"Komunala Tolmin, d.o.o.",PODBRDO,752,pod vplivom površinske vode,128,Tolmin,4
+418,PODMELEC - KLAVŽE,"Komunala Tolmin, d.o.o.",PODMELEC - KLAVŽE,172,pod vplivom površinske vode,128,Tolmin,2
+419,ROČINJ - DOBLAR,Občina Kanal ob Soči,ROČINJ - DOBLAR,369,pod vplivom površinske vode,044,Kanal,2
+42,RADLJE OB DRAVI,JKP RADLJE,RADLJE,5500,Podzemna - brez vpliva površinske vode,101,Radlje ob Dravi,6
+422,SELA PRI VOLČAH,"Komunala Tolmin, d.o.o.",SELA PRI VOLČAH,89,pod vplivom površinske vode,128,Tolmin,2
+424,SLAP OB IDRIJCI,"Komunala Tolmin, d.o.o.",SLAP OB IDRIJCI,306,pod vplivom površinske vode,128,Tolmin,2
+43,VUHRED,JKP RADLJE,RADLJE,530,Podzemna - brez vpliva površinske vode,101,Radlje ob Dravi,4
+435,TRENTA,"Komunala Tolmin, d.o.o.",TRENTA,80,pod vplivom površinske vode,006,Bovec,2
+437,VOLČE,"Komunala Tolmin, d.o.o.",VOLČE,589,pod vplivom površinske vode,128,Tolmin,4
+44,Osrednji del Trbovelj,J.P. Komunala Trbovlje d.o.o.,TRBOVLJE,10820,pod vplivom površinske vode,129,Trbovlje,7
+440,JAVOR VAS,MOL,JAVOR VAS,100,Podzemna - brez vpliva površinske vode,061,Ljubljana,2
+444,NOVINCI- SLAVŠINA - GALUŠAK ,Občina Sv. Andraž v Slovenskih goricah,NOVINCI - SLAVŠINA - GALUŠAK ,160,Podzemna - brez vpliva površinske vode,182,Sveti Andraž v Slov. goricah,2
+446,G. LESKOVEC - LOŽICE,Gorenji Leskovec,G. LESKOVEC - LOŽICE,150,pod vplivom površinske vode,054,Krško,2
+447,MALI KAMEN,Mali Kamen,REŠTANJ-MALI KAMEN,175,pod vplivom površinske vode,054,Krško,2
+45,VAS - KOZJI VRH,JKP RADLJE,RADLJE,250,Podzemna - brez vpliva površinske vode,101,Radlje ob Dravi,2
+451,V. KAMEN,Kostak,V. KAMEN,185,pod vplivom površinske vode,054,Krško,2
+453,ROŽNO - DOLENJI LESKOVEC,Rožno Dolenji Leskovec,ROŽNO - DOLENJI LESKOVEC,220,pod vplivom površinske vode,054,Krško,2
+455,S. LAKNICE - VRH PRI MOKRONOGU,S. Laknice - Vrh pri Mokronogu,S. LAKNICE - VRH PRI MOKRONOGU,198,Podzemna - brez vpliva površinske vode,119,Šentjernej,2
+46,BREZNO,JKP RADLJE,RADLJE,360,Podzemna - brez vpliva površinske vode,093,Podvelka,2
+461,MIRNA VAS - V. STRMICA,Komunala Trebnje,MIRNA VAS - V. STRMICA,300,pod vplivom površinske vode,206,Šmarješke Toplice,2
+462,G. JESENICE,G. Jesenice,G. JESENICE,164,pod vplivom površinske vode,084,Nova Gorica,2
+467,ČEŠNJICE PRI TREBELNEM,Komunala Trebnje,ČEŠNJICE PRI TREBELNEM,100,pod vplivom površinske vode,199,Mokronog - Trebelno,2
+468,G. PIJAVŠKO,G. Pijavško,G. PIJAVŠKO,90,pod vplivom površinske vode,054,Krško,2
+47,PODVELKA - RADLJE,JKP RADLJE,RADLJE,320,Podzemna - brez vpliva površinske vode,093,Podvelka,2
+472,DOL PRI TREBNJEM,Komunala Trebnje,DOL PRI TREBNJEM,96,pod vplivom površinske vode,130,Trebnje,2
+479,NOVA GORA,KOMUNALA d.o.o. SEVNICA,NOVA GORA,750,Podzemna - brez vpliva površinske vode,110,Sevnica,4
+480,ARDRO PRI RAKI,Kostak,ARDRO PRI RAKI,70,pod vplivom površinske vode,054,Krško,2
+484,BOGNEČA VAS,Komunala Trebnje,BOGNEČA VAS,80,pod vplivom površinske vode,199,Mokronog - Trebelno,2
+485,BREZJE PRI TREBELNEM,Komunala Trebnje,BREZJE PRI TREBELNEM,78,pod vplivom površinske vode,199,Mokronog - Trebelno,2
+486,G. LAKNICE,G. Laknice,G. LAKNICE,76,pod vplivom površinske vode,199,Mokronog - Trebelno,2
+49,MISLINJSKA DOBRAVA,JKP SLOVENJ GRADEC,MISLINJSKA DOBRAVA,350,pod vplivom površinske vode,112,Slovenj Gradec,2
+491,ROŽNO,Vodovod Rožno,ROŽNO,68,pod vplivom površinske vode,054,Krško,2
+496,KOSTANJEK - ŠAPOLA,VO Kostanjek - Šapola,KOSTANJEK - ŠAPOLA,60,pod vplivom površinske vode,054,Krško,2
+499,CIRNIK - RAVNE,FRANC ŠTEPIC,CIRNIK - RAVNE,49,pod vplivom površinske vode,212,Mirna,2
+50,TURIŠKA VAS,JKP SLOVENJ GRADEC,MISLINJSKA DOBRAVA,700,pod vplivom površinske vode,112,Slovenj Gradec,4
+51,MISLINJA,JKP SLOVENJ GRADEC,MISLINJA,1140,pod vplivom površinske vode,076,Mislinja,4
+517,PRESLADOL I.- KOZOLE #2,Presladol,PRESLADOL I.- KOZOLE,62,pod vplivom površinske vode,054,Krško,2
+524,ROŽIČKI VRH (skupinski) - SMOLKO IGOR,Občina Sveti Jurij ob Ščavnici,ROŽIČKI VRH (skupinski) - SMOLKO IGOR,200,Podzemna - brez vpliva površinske vode,116,Sveti Jurij ob Ščavnici,2
+55,PLAVŠKI ROVT,JEKO,PLAVŠKI ROVT,75,pod vplivom površinske vode,057,Laško,2
+563,ZMINEC 2,Društvo za zdravo pitno vodo Zminec II Livar,ZMINEC 2,67,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+566,DOBROVA,DOBROVA -POLHOV GRADEC,DOBROVA,2807,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,4
+567,POLHOV GRADEC,DOBROVA -POLHOV GRADEC,POLHOV GRADEC,998,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,4
+569,BUTAJNOVA,DOBROVA -POLHOV GRADEC,BUTAJNOVA,219,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+57,PLANINA POD GOLICO1,JEKO,PLANINA POD GOLICO - PRIHODI,373,pod vplivom površinske vode,041,Jesenice,2
+570,ČRNI VRH - SMOLNIK,DOBROVA -POLHOV GRADEC,ČRNI VRH - SMOLNIK,296,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+571,DVOR - DOLENJA VAS,DOBROVA -POLHOV GRADEC,DVOR - DOLENJA VAS,376,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+573,HRUŠEVO,DOBROVA -POLHOV GRADEC,HRUŠEVO,52,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+574,KURJA VAS,DOBROVA -POLHOV GRADEC,KURJA VAS,52,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+575,OSREDEK PRI DOBROVI,DOBROVA -POLHOV GRADEC,OSREDEK PRI DOBROVI,73,Podzemna - brez vpliva površinske vode,021,Dobrova - Polhov Gradec,2
+576,PLANINA NAD HORJULOM,DOBROVA -POLHOV GRADEC,PLANINA NAD HORJULOM,45,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+577,PODREBER,DOBROVA -POLHOV GRADEC,PODREBER,150,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+578,PRAPROČE,DOBROVA -POLHOV GRADEC,PRAPROČE,98,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+58,KOČNA,JEKO,KOČNA,274,Podzemna - brez vpliva površinske vode,041,Jesenice,2
+581,ŠENTJOŠT,DOBROVA -POLHOV GRADEC,ŠENTJOŠT,378,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+582,BREZJE PRI DOBROVI,DOBROVA -POLHOV GRADEC,BREZJE PRI DOBROVI,399,pod vplivom površinske vode,021,Dobrova - Polhov Gradec,2
+583,HORJUL- LJUBGOJNA,OBČINA HORJUL,HORJUL - LJUBGOJNA,1496,Podzemna - brez vpliva površinske vode,162,Horjul,4
+584,KORENO - SAMOTORICA,OBČINA HORJUL,KORENO - SAMOTORICA,166,pod vplivom površinske vode,162,Horjul,2
+587,VRZDENEC - ŽAŽAR,OBČINA HORJUL,VRZDENEC - ŽAŽAR,703,Podzemna - brez vpliva površinske vode,162,Horjul,4
+589,KRIŽEVSKA VAS,Občina Dol pri Ljubljani,KRIŽEVSKA VAS,54,pod vplivom površinske vode,077,Moravče,2
+59,TRSTENIK,"Komunala Kranj, d.o.o.",TRSTENIK,1289,Podzemna - brez vpliva površinske vode,052,Kranj,4
+590,PODGORA,Občina Dol pri Ljubljani,PODGORA,108,pod vplivom površinske vode,022,Dol pri Ljubljani,2
+592,NOVO MESTO - STOPIČE,Komunala Novo mesto,NOVO MESTO - STOPIČE,13513,pod vplivom površinske vode,085,Novo mesto,13
+595,VRHPOLJE,Komunala Novo mesto,VRHPOLJE,2058,Podzemna - brez vpliva površinske vode,119,Šentjernej,4
+60,BESNICA,"Komunala Kranj, d.o.o.",BESNICA,927,Podzemna - brez vpliva površinske vode,052,Kranj,4
+61,ŠENTURŠKA GORA,"Komunala Kranj, d.o.o.",ŠENTURŠKA GORA,436,pod vplivom površinske vode,012,Cerklje na Gorenjskem,2
+610,HODOŠ,Vodovod sistema B,HODOŠ,267,Podzemna - brez vpliva površinske vode,161,Hodoš/Hodos,2
+616,TRDKOVA - ROGAN,Občina Kuzma,TRDKOVA - ROGAN,220,Podzemna - brez vpliva površinske vode,031,Gornji Petrovci,2
+62,ŽEGNANI STUDENC,Komunala Tržič d.o.o.,ŽEGNANI STUDENEC,4708,Podzemna - brez vpliva površinske vode,131,Tržič,4
+621,ŽIRI,OBČINA ŽIRI,ŽIRI,3602,Podzemna - brez vpliva površinske vode,147,Žiri,4
+622,BREZNICA NAD ŽIRMI,OBČINA ŽIRI,BREZNICA NAD ŽIRMI,50,Podzemna - brez vpliva površinske vode,147,Žiri,2
+623,GOROPEKE,OBČINA ŽIRI,GOROPEKE,73,Podzemna - brez vpliva površinske vode,147,Žiri,2
+624,RAKULK,OBČINA ŽIRI,RAKULK,100,Podzemna - brez vpliva površinske vode,147,Žiri,2
+625,DOBRAČEVA (ŽIRI),VVS Dobračeva,DOBRAČEVA (ŽIRI),50,Podzemna - brez vpliva površinske vode,147,Žiri,2
+626,BEDRIH (ŽIRI),OBČINA ŽIRI,BEDRIH (ŽIRI),73,Podzemna - brez vpliva površinske vode,147,Žiri,2
+627,SELO 1 PRI ŽIREH,OBČINA ŽIRI,SELO 1 PRI ŽIREH,100,Podzemna - brez vpliva površinske vode,147,Žiri,2
+63,ČRNI GOZD,Komunala Tržič d.o.o.,ČRNI GOZD,4396,Podzemna - brez vpliva površinske vode,131,Tržič,4
+632,BESNICA (ZGORNJA),VZ Zg. Besnica,BESNICA (ZGORNJA),700,Podzemna - brez vpliva površinske vode,052,Kranj,4
+633,JEZERSKO - ZGORNJE,"Komunala Kranj, d.o.o.",JEZERSKO - ZGORNJE,649,pod vplivom površinske vode,163,Jezersko,4
+634,MENINA KAMNIK,MENINA KAMNIK,MENINA KAMNIK,104,Podzemna - brez vpliva površinske vode,043,Kamnik,2
+640,BESNICA ŠOLA,MOL,BESNICA ŠOLA,37,nedoločeno,061,Ljubljana,2
+642,CERKNICA - RAKEK,JP Komunala Cerknica d.o.o.,CERKNICA,9716,pod vplivom površinske vode,013,Cerknica,7
+65,VETRNO,Komunala Tržič d.o.o.,VETRNO,164,Podzemna - brez vpliva površinske vode,131,Tržič,2
+66,TRŽIČ MESTNI - RAVNE IN MARKOV,Komunala Tržič d.o.o.,TRŽIČ MESTNI VODOVOD,2221,Podzemna - brez vpliva površinske vode,131,Tržič,4
+660,DOVŽE,JKP SLOVENJ GRADEC,DOVŽE,100,Podzemna - brez vpliva površinske vode,076,Mislinja,1
+661,ZAVRŠE,JKP SLOVENJ GRADEC,ZAVRŠE,200,Podzemna - brez vpliva površinske vode,076,Mislinja,2
+671,BREZOVICA - VIMOLJ,Hydrovod d.o.o.,BREZOVICA - VIMOLJ,146,pod vplivom površinske vode,048,Kočevje,2
+672,GORA,Hydrovod d.o.o.,GORA,141,Podzemna - brez vpliva površinske vode,179,Sodražica,2
+674,JAKŠIČI - FARA,Hydrovod d.o.o.,JAKŠIČI - FARA,281,Podzemna - brez vpliva površinske vode,,,2
+675,DOLIČ #2,JKP SLOVENJ GRADEC,DOLIČ,400,pod vplivom površinske vode,076,Mislinja,2
+677,KOČEVSKA REKA,Hydrovod d.o.o.,KOČEVSKA REKA,313,Podzemna - brez vpliva površinske vode,048,Kočevje,2
+678,KOPRIVNIK_,Hydrovod d.o.o.,KOPRIVNIK,65,pod vplivom površinske vode,048,Kočevje,2
+679,KOSTEL - KAPTOL - DELAČ,Hydrovod d.o.o.,KOSTEL - KAPTOL - DELAČ,168,pod vplivom površinske vode,165,Kostel,2
+68,ŠKOFJA LOKA,Komunala Škofja Loka d.o.o. ,Javni loški vodovod (JLV),19573,Podzemna - brez vpliva površinske vode,122,Škofja Loka,13
+680,KOT - JURJEVICA - BREŽE,Hydrovod d.o.o.,KOT - JURJEVICA - BREŽE,540,pod vplivom površinske vode,104,Ribnica,4
+681,LOŠKI POTOK,Hydrovod d.o.o.,LOŠKI POTOK,1805,pod vplivom površinske vode,066,Loški Potok,4
+684,PREDGRAD - DOL,Hydrovod d.o.o.,PREDGRAD - DOL,188,Podzemna - brez vpliva površinske vode,017,Črnomelj,2
+685,SAJEVEC - DANE,Hydrovod d.o.o.,SAJEVEC - DANE,304,pod vplivom površinske vode,104,Ribnica,2
+687,TRAVA - SREDNJA VAS,Hydrovod d.o.o.,TRAVA - SREDNJA VAS,78,pod vplivom površinske vode,066,Loški Potok,2
+688,VRH - KRKOVO,Hydrovod d.o.o.,VRH - KRKOVO,77,pod vplivom površinske vode,165,Kostel,2
+69,RATEČE,Komunala Kranjska Gora,RATEČE,667,Podzemna - brez vpliva površinske vode,053,Kranjska Gora,4
+690,ŽIMARICE,Hydrovod d.o.o.,ŽIMARICE,288,Podzemna - brez vpliva površinske vode,179,Sodražica,2
+691,KOČEVJE,Hydrovod d.o.o.,KOČEVJE - RIBNICA - SODRAŽICA,20462,pod vplivom površinske vode,048,Kočevje,12
+691,KOČEVJE,Hydrovod d.o.o.,KOČEVJE - RIBNICA - SODRAŽICA,20462,pod vplivom površinske vode,104,Ribnica,4
+692,RIBNICA,Hydrovod d.o.o.,KOČEVJE - RIBNICA - SODRAŽICA,9259,pod vplivom površinske vode,104,Ribnica,7
+693,SODRAŽICA,Hydrovod d.o.o.,KOČEVJE - RIBNICA - SODRAŽICA,2414,pod vplivom površinske vode,179,Sodražica,4
+694,MIRNA,Dana d.o.o.,MIRNA,2401,pod vplivom površinske vode,212,Mirna,4
+699,GORICA,Občina Puconci,GORICA,279,Podzemna - brez vpliva površinske vode,097,Puconci,2
+71,JASNA,Komunala Kranjska Gora,JASNA,250,Podzemna - brez vpliva površinske vode,053,Kranjska Gora,2
+711,DOBREPOLJE - ROB,JKP Grosuplje,DOBREPOLJE - ROB,3705,Podzemna - brez vpliva površinske vode,020,Dobrepolje,4
+714,DOL PRI HRASTNIKU,JP Komunala Hrastnik d.o.o.,DOL PRI HRASTNIKU,1211,Podzemna - brez vpliva površinske vode,034,Hrastnik,4
+715,RIBNIK,JP Komunala Hrastnik d.o.o.,RIBNIK,1066,Podzemna - brez vpliva površinske vode,034,Hrastnik,4
+718,SVETINA,"VOKA CELJE, d.o.o.",CELJE,289,pod vplivom površinske vode,011,Celje,2
+719,Kapelca,"VOKA CELJE, d.o.o.",CELJE,661,Podzemna - brez vpliva površinske vode,139,Vojnik,4
+720,Beli potok,"VOKA CELJE, d.o.o.",CELJE,626,pod vplivom površinske vode,139,Vojnik,4
+721,Hudičev graben - Landšperg,"VOKA CELJE, d.o.o.",DOBRNA,1209,pod vplivom površinske vode,155,Dobrna,4
+723,SELCA,Občina Železniki,SELCA,800,Podzemna - brez vpliva površinske vode,146,Železniki,4
+727,TRŽIČ PRESKA,Komunala Tržič d.o.o.,PRESKA - BPT,288,Podzemna - brez vpliva površinske vode,131,Tržič,2
+73,ZG. RADOVNA,Komunala Kranjska Gora,ZG. RADOVNA,70,Podzemna - brez vpliva površinske vode,207,Gorje,2
+732,ROVE,Komunala Zagorje,ROVE,991,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,4
+736,KOTREDEŽ - LOŠČ (del Zagorja),Komunala Zagorje,KOTREDEŽ - LOŠČ,695,pod vplivom površinske vode,142,Zagorje ob Savi,4
+738,ŠMARJE SAP,JKP Grosuplje,ŠMARJE SAP,2808,Podzemna - brez vpliva površinske vode,032,Grosuplje,4
+739,KLOPCE VRH - ZAGORIC,Občina Dol pri Ljubljani,KLOPCE VRH,207,pod vplivom površinske vode,022,Dol pri Ljubljani,2
+74,BELCA,Komunala Kranjska Gora,BELCA,84,Podzemna - brez vpliva površinske vode,053,Kranjska Gora,2
+745,BARKA,KRAŠKI VODOVOD SEŽANA D.O.O.,BARKA,101,pod vplivom površinske vode,019,Divača,2
+747,BRANICA,KRAŠKI VODOVOD SEŽANA D.O.O.,BRANICA,176,pod vplivom površinske vode,049,Komen,2
+75,DOVJE,Komunala Kranjska Gora,DOVJE,622,Podzemna - brez vpliva površinske vode,053,Kranjska Gora,4
+752,HOTIČNA,KRAŠKI VODOVOD SEŽANA D.O.O.,HOTIČNA,60,pod vplivom površinske vode,035,Hrpelje - Kozina,2
+755,KUTEŽEVO,OBČINA ILIRSKA BISTRICA,KUTEŽEVO,342,pod vplivom površinske vode,038,Ilirska Bistrica,2
+756,LOKA,MESTNA OBČINA KOPER,LOKA PRI ČRNEM KALU,76,pod vplivom površinske vode,050,Koper/Capodistria,2
+757,MALO UBELJSKO,KS V. Ubeljsko,MALO UBELJSKO,54,pod vplivom površinske vode,094,Postojna,2
+76,RADOVLJICA,Komunala Radovljica,RADOVLJICA,11982,Podzemna - brez vpliva površinske vode,102,Radovljica,10
+761,PODGRAJE,OBČINA ILIRSKA BISTRICA,PODGRAJE,270,pod vplivom površinske vode,038,Ilirska Bistrica,2
+765,RAZDRTO,KS Razdrto,RAZDRTO,168,pod vplivom površinske vode,094,Postojna,2
+766,SELA,OBČINA SEŽANA,SELA,50,pod vplivom površinske vode,111,Sežana,2
+767,SLIVJE,OBČINA HRPELJE - KOZINA,SLIVJE,108,pod vplivom površinske vode,035,Hrpelje - Kozina,2
+769,SUHORJE,"Kovod Postojna, d.o.o",SUHORJE,62,pod vplivom površinske vode,091,Pivka,2
+771,TRPČANE,OBČINA ILIRSKA BISTRICA,TRPČANE,122,pod vplivom površinske vode,038,Ilirska Bistrica,2
+772,VELIKO UBELJSKO,KS V. Ubeljsko,VELIKO UBELJSKO,79,pod vplivom površinske vode,094,Postojna,2
+776,VRBICA,KS Vrbovo,VRBICA,153,pod vplivom površinske vode,038,Ilirska Bistrica,2
+777,VRBOVO,KS Vrbovo,VRBOVO,315,pod vplivom površinske vode,038,Ilirska Bistrica,2
+778,ZABIČE,OBČINA ILIRSKA BISTRICA,ZABIČE,314,pod vplivom površinske vode,038,Ilirska Bistrica,2
+781,ŠTJAK,KRAŠKI VODOVOD SEŽANA D.O.O.,ŠTJAK,156,pod vplivom površinske vode,111,Sežana,2
+782,Ptuj_OO1 in OO2,Komunala Ptuj d.d.,PTUJ,28100,Podzemna - brez vpliva površinske vode,096,Ptuj,5
+782,Ptuj_OO1 in OO2,Komunala Ptuj d.d.,PTUJ,28100,Podzemna - brez vpliva površinske vode,143,Zavrč,4
+782,Ptuj_OO1 in OO2,Komunala Ptuj d.d.,PTUJ,28100,Podzemna - brez vpliva površinske vode,159,Hajdina,5
+782,Ptuj_OO1 in OO2,Komunala Ptuj d.d.,PTUJ,28100,Podzemna - brez vpliva površinske vode,196,Cirkulane,4
+783,VELIKE LIPLJENE,JKP Grosuplje,VELIKE LIPLJENE,406,pod vplivom površinske vode,032,Grosuplje,2
+785,ŽALNA,JKP Grosuplje,ŽALNA,375,Podzemna - brez vpliva površinske vode,032,Grosuplje,2
+786,SEVNIK,JKP Grosuplje,SEVNIK,358,pod vplivom površinske vode,032,Grosuplje,2
+787,METNAJ,JKP Grosuplje,METNAJ,422,pod vplivom površinske vode,039,Ivančna Gorica,2
+788,GRAŠKA GORA,JKP SLOVENJ GRADEC,GRAŠKA GORA,100,Podzemna - brez vpliva površinske vode,133,Velenje,2
+79,KROPA - KAMNA GORICA,Komunala Radovljica,KROPA - KAMNA GORICA,2522,pod vplivom površinske vode,102,Radovljica,4
+790,LEŠE - PREVALJE,JKP LOG,LEŠE - PREVALJE,430,pod vplivom površinske vode,175,Prevalje,2
+792,JABLANICA #2,KS Vrbovo,JABLANICA,149,pod vplivom površinske vode,038,Ilirska Bistrica,2
+795,POLŠNIK,JP KSP Litija d.o.o.,POLŠNIK,450,Podzemna - brez vpliva površinske vode,060,Litija,2
+796,ČRNOMELJ-DOBLIČE,Komunala Črnomelj,ČRNOMELJ (BLATNIK IN DOBLIČE),12713,pod vplivom površinske vode,017,Črnomelj,10
+796,ČRNOMELJ-DOBLIČE,Komunala Črnomelj,ČRNOMELJ (BLATNIK IN DOBLIČE),12713,pod vplivom površinske vode,,,3
+797,ČRNOMELJ-SEMIČ,Komunala Črnomelj,ČRNOMELJ (BLATNIK IN DOBLIČE),2912,pod vplivom površinske vode,109,Semič,4
+798,ZAJETJE OTOK,Komunala Ormož d.o.o.,ORMOŽ,18000,pod vplivom površinske vode,087,Ormož,2
+798,ZAJETJE OTOK,Komunala Ormož d.o.o.,ORMOŽ,18000,pod vplivom površinske vode,202,Središče ob Dravi,4
+798,ZAJETJE OTOK,Komunala Ormož d.o.o.,ORMOŽ,18000,pod vplivom površinske vode,205,Sveti Tomaž,4
+799,območje 1-MARIBOR,Mariborski vodovod,MARIBORSKI VODOVOD,84503,Podzemna - brez vpliva površinske vode,070,Maribor,53
+8,DRAVOGRAD - ČRNEČE,JKP Dravograd,DRAVOGRAD - ČRNEČE,4770,pod vplivom površinske vode,025,Dravograd,12
+800,območje 2-HOČE-MIKLAVŽ,Mariborski vodovod,MARIBORSKI VODOVOD,27331,Podzemna - brez vpliva površinske vode,070,Maribor,10
+800,območje 2-HOČE-MIKLAVŽ,Mariborski vodovod,MARIBORSKI VODOVOD,27331,Podzemna - brez vpliva površinske vode,160,Hoče - Slivnica,7
+800,območje 2-HOČE-MIKLAVŽ,Mariborski vodovod,MARIBORSKI VODOVOD,27331,Podzemna - brez vpliva površinske vode,169,Miklavž na Dravskem polju,8
+801,območje 3-RUŠE-SELNICA,Mariborski vodovod,MARIBORSKI VODOVOD,9276,Podzemna - brez vpliva površinske vode,178,Selnica ob Dravi,3
+802,območje 4-DUPLEK,Mariborski vodovod,MARIBORSKI VODOVOD,7796,Podzemna - brez vpliva površinske vode,026,Duplek,7
+803,območje 5-SLOVENSKE GORICE,Mariborski vodovod,MARIBORSKI VODOVOD,31048,Podzemna - brez vpliva površinske vode,089,Pesnica,8
+803,območje 5-SLOVENSKE GORICE,Mariborski vodovod,MARIBORSKI VODOVOD,31048,Podzemna - brez vpliva površinske vode,148,Benedikt,4
+803,območje 5-SLOVENSKE GORICE,Mariborski vodovod,MARIBORSKI VODOVOD,31048,Podzemna - brez vpliva površinske vode,181,Sveta Ana,4
+804,območje 6 - CERŠAK,Mariborski vodovod,MARIBORSKI VODOVOD,3329,Podzemna - brez vpliva površinske vode,118,Šentilj,4
+806,območje 7 - KAMNICA -BRESTERNICA,Mariborski vodovod,MARIBORSKI VODOVOD,4002,Podzemna - brez vpliva površinske vode,070,Maribor,7
+809,PODNART,Komunala Radovljica,OVSIŠE - PODNART,587,pod vplivom površinske vode,102,Radovljica,4
+816,PODGORJE - SG,JKP SLOVENJ GRADEC,SLOVENJ GRADEC,1000,Podzemna - brez vpliva površinske vode,112,Slovenj Gradec,4
+817,ŠMARTNO,JKP SLOVENJ GRADEC,SLOVENJ GRADEC,2000,Podzemna - brez vpliva površinske vode,112,Slovenj Gradec,4
+818,SLOVENJ GRADEC,JKP SLOVENJ GRADEC,SLOVENJ GRADEC,7500,Podzemna - brez vpliva površinske vode,112,Slovenj Gradec,10
+821,RADOVNA ,Infrastruktura Bled,RADOVNA,9564,Podzemna - brez vpliva površinske vode,003,Bled,5
+821,RADOVNA ,Infrastruktura Bled,RADOVNA,9564,Podzemna - brez vpliva površinske vode,102,Radovljica,5
+823,ARTIČE,Artiče,ARTIČE,350,Podzemna - brez vpliva površinske vode,009,Brežice,2
+826,BEZOVJE,OBČINA ŠENTJUR,BEZOVJE,80,Podzemna - brez vpliva površinske vode,120,Šentjur,2
+827,BIZELJSKO,Komunala Brežice,BIZELJSKO,1697,Podzemna - brez vpliva površinske vode,009,Brežice,4
+828,BLANCA,KOMUNALA d.o.o. SEVNICA,BLANCA,690,Podzemna - brez vpliva površinske vode,110,Sevnica,4
+829,BOBOVO,OKP Rogaška Slatina,BOBOVO,149,Podzemna - brez vpliva površinske vode,124,Šmarje pri Jelšah,2
+83,VOJE - RIBČEV LAZ,OBČINA BOHINJ,VOJE - RIBČEV LAZ,1333,Podzemna - brez vpliva površinske vode,004,Bohinj,4
+830,BOČNA,Komunala d.o.o. Gornji Grad,BOČNA,650,Podzemna - brez vpliva površinske vode,030,Gornji Grad,4
+831,BOŠTANJ,KS Boštanj,BOŠTANJ,1100,Podzemna - brez vpliva površinske vode,110,Sevnica,4
+835,MOKRICE,Komunala Brežice,MOKRICE,1857,Podzemna - brez vpliva površinske vode,009,Brežice,4
+838,SROMLJE,Komunala Brežice,SROMLJE,544,Podzemna - brez vpliva površinske vode,009,Brežice,4
+839,ELEKTROELEMENT,Elektroelement,ELEKTROELEMENT,1000,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,4
+84,NEMŠKI ROVT,OBČINA BOHINJ,NEMŠKI ROVT,117,Podzemna - brez vpliva površinske vode,004,Bohinj,2
+841,Dobovec,Trbovlje,Dobovec,800,Podzemna - brez vpliva površinske vode,129,Trbovlje,4
+842,IZLAKE,Komunala Zagorje,IZLAKE,1032,pod vplivom površinske vode,142,Zagorje ob Savi,4
+843,ČEČE,J.P. Komunala Trbovlje d.o.o.,ČEČE,259,pod vplivom površinske vode,034,Hrastnik,2
+847,JELOVEC - MAKOLE - DOLINA LOŽNICE,Komunala Slovenska Bistrica d.o.o.,JAVNI VODOVODNI SISTEM JELOVEC- MAKOLE- DOLINA LOŽNICE,4074,pod vplivom površinske vode,198,Makole,2
+848,ZG. NOVA VAS- NOVA GORA (Kovača vas),Komunala Slovenska Bistrica d.o.o.,JAVNI VODOVODNI SISTEM KOVAČA VAS,870,pod vplivom površinske vode,113,Slovenska Bistrica,4
+849,OPLOTNICA- KEBELJ,Komunala Slovenska Bistrica d.o.o.,JAVNI VODOVODNI SISTEM OPLOTNICA-KEBELJ,1984,pod vplivom površinske vode,171,Oplotnica,3
+850,VISOLE,Komunala Slovenska Bistrica d.o.o.,JAVNI VODOVODNI SISTEM VISOLE,1099,pod vplivom površinske vode,113,Slovenska Bistrica,4
+851,ŠMARTNO NA POHORJU - BOJTINA- ZG. PREBUKOVJE,Komunala Slovenska Bistrica d.o.o.,JAVNI VODOVODNI SISTEM ŠMARTNO NA POHORJU - ZG. PREBUKOVJE,458,pod vplivom površinske vode,113,Slovenska Bistrica,2
+853,BRINJEVA GORA,Komunala Slovenska Bistrica d.o.o.,BRINJEVA GORA,168,Podzemna - brez vpliva površinske vode,144,Zreče,2
+854,JESENICE - PERIČNIK,JEKO,JESENICE - PERIČNIK,12117,pod vplivom površinske vode,041,Jesenice,9
+855,BRITNO SELO - GRIŽE,OBČINA ŽALEC,BRITNO SELO - GRIŽE,150,Podzemna - brez vpliva površinske vode,190,Žalec,2
+857,Brunk in Brunška gora,JP KOMUNALA RADEČE d.o.o.,BRUNK GORELJCE,270,Podzemna - brez vpliva površinske vode,110,Sevnica,2
+859,BUČE,OKP Rogaška Slatina,BUČE,94,pod vplivom površinske vode,051,Kozje,2
+861,DOBJE,OBČINA DOBJE,DOBJE,300,Podzemna - brez vpliva površinske vode,154,Dobje,2
+863,DOLGA GORA,OBČINA ŠENTJUR,DOLGA GORA,65,Podzemna - brez vpliva površinske vode,120,Šentjur,2
+869,GORNJI GRAD,Komunala d.o.o. Gornji Grad,GORNJI GRAD,1050,pod vplivom površinske vode,030,Gornji Grad,4
+870,GRAČIČ - BEZINA,KRAJEVNA SKUPNOST BEZINA,GRAČIČ - BEZINA,550,Podzemna - brez vpliva površinske vode,114,Slovenske Konjice,4
+874,HUDA JAMA,Komunala Laško,HUDA JAMA,348,Podzemna - brez vpliva površinske vode,057,Laško,2
+878,JURKLOŠTER,Komunala Laško,JURKLOŠTER,110,Podzemna - brez vpliva površinske vode,057,Laško,2
+879,BREZOVICA,OBČINA HRPELJE - KOZINA,BREZOVICA,86,pod vplivom površinske vode,035,Hrpelje - Kozina,2
+88,OBRNE,Infrastruktura Bled,OBRNE,71,Podzemna - brez vpliva površinske vode,003,Bled,2
+881,PAROŽ,"VOKA CELJE, d.o.o.",DOBRNA,789,Podzemna - brez vpliva površinske vode,155,Dobrna,4
+882,KONJIŠKA VAS,Skrbinšek,KONJIŠKA VAS,450,Podzemna - brez vpliva površinske vode,114,Slovenske Konjice,2
+887,AJDNA,JEKO,AJDNA,1168,Podzemna - brez vpliva površinske vode,192,Žirovnica,4
+889,JESENICE ZAVRŠNICA,JEKO,JESENICE-ZAVRŠNICA,10779,pod vplivom površinske vode,041,Jesenice,6
+889,JESENICE ZAVRŠNICA,JEKO,JESENICE-ZAVRŠNICA,10779,pod vplivom površinske vode,192,Žirovnica,5
+890,KRMELJ,KOMUNALA d.o.o. SEVNICA,KRMELJ,1195,Podzemna - brez vpliva površinske vode,110,Sevnica,4
+892,KUNŠPERK,OBČINA BISTRICA OB SOTLI,KUNŠPERK,70,Podzemna - brez vpliva površinske vode,149,Bistrica ob Sotli,2
+893,LANDEK,Landek,LANDEK,48,Podzemna - brez vpliva površinske vode,139,Vojnik,2
+895,SLOV. BISTRICA- KIDRIČEVO,Komunala Slovenska Bistrica d.o.o.,ŠIKOLE - SLOVENSKA BISTRICA,17000,pod vplivom površinske vode,113,Slovenska Bistrica,12
+897,BOHINJSKA BELA - ŽP,Infrastruktura Bled,BOHINJSKA BELA - ŽP,107,Podzemna - brez vpliva površinske vode,003,Bled,2
+899,STUDENICE - POLJČANE,OKP Rogaška Slatina,STUDENICE - POLJČANE,1057,pod vplivom površinske vode,200,Poljčane,4
+900,LOG PRI SEVNICI,KOMUNALA d.o.o. SEVNICA,LOG PRI SEVNICI,322,pod vplivom površinske vode,110,Sevnica,2
+906,ZG.POLSKAVA,KS ZGORNJA POLSKAVA,LV ZGORNJA POLSKAVA,1234,Podzemna - brez vpliva površinske vode,113,Slovenska Bistrica,4
+910,območje 12 - DUH NA OSTREM VRHU,Mariborski vodovod,MARIBORSKI VODOVOD,33,pod vplivom površinske vode,178,Selnica ob Dravi,2
+912,LUČE,JP KOMUNALA p.o. Mozirje,LUČE,577,Podzemna - brez vpliva površinske vode,067,Luče,4
+915,PŠAJNOVICA #2,Komunalno podjetje Kamnik,PŠAJNOVICA,123,Podzemna - brez vpliva površinske vode,043,Kamnik,2
+916,GRABONOŠ,Občina Sveti Jurij ob Ščavnici,GRABONOŠ,60,Podzemna - brez vpliva površinske vode,116,Sveti Jurij ob Ščavnici,2
+921,območje 8 - SREDNJE,Mariborski vodovod,MARIBORSKI VODOVOD,75,Podzemna - brez vpliva površinske vode,070,Maribor,2
+922,DOM MILOŠA ZIDANŠKA-POHORJE,Občina Hoče - Slivnica,ZPM - DOM MILOŠA ZIDANŠKA,30,Podzemna - brez vpliva površinske vode,160,Hoče - Slivnica,1
+924,FRAM,OBČ.RAČE-FRAM,FRAM,3678,pod vplivom površinske vode,098,Rače - Fram,4
+926,RANČE,OBČ.RAČE-FRAM,RANČE,201,pod vplivom površinske vode,098,Rače - Fram,2
+930,ZBELOVSKA GORA - PEČICA (NUNSKA GORA),OKP Rogaška Slatina,ZBELOVSKA GORA - PEČICA (NUNSKA GORA),262,Podzemna - brez vpliva površinske vode,124,Šmarje pri Jelšah,2
+932,OKROG,OBČINA ŠENTJUR,OKROG,80,pod vplivom površinske vode,120,Šentjur,2
+933,VUZENICA,JKP RADLJE,VUZENICA,2000,pod vplivom površinske vode,141,Vuzenica,4
+935,KOLOVEC,Prodnik d.o.o.,KOLOVEC,7079,Podzemna - brez vpliva površinske vode,023,Domžale,7
+937,PODLIPOGLAV,MOL,PODLIPOGLAV,182,Podzemna - brez vpliva površinske vode,061,Ljubljana,2
+94,BOHINJSKA BISTRICA #2,OBČINA BOHINJ,BOHINJSKA BISTRICA,1868,pod vplivom površinske vode,004,Bohinj,4
+942,MEŽICA - SP. BREG,Komunala Mežica,MEŽICA - BREG,43,Podzemna - brez vpliva površinske vode,074,Mežica,2
+943,ŽERJAV,OBČINA ČRNA,ŽERJAV,353,Podzemna - brez vpliva površinske vode,016,Črna na Koroškem,2
+944,MEŽICA - ZG. BREG,Komunala Mežica,MEŽICA - ZG. BREG,60,pod vplivom površinske vode,074,Mežica,2
+946,LIBELIČE,JKP Dravograd,LIBELIČE,112,pod vplivom površinske vode,025,Dravograd,2
+947,KAPLA,JKP RADLJE,KAPLA,70,Podzemna - brez vpliva površinske vode,093,Podvelka,2
+948,LEHEN,JKP RADLJE,LEHEN,100,pod vplivom površinske vode,093,Podvelka,2
+949,PAMEČE - NOVO NASELJE,JKP SLOVENJ GRADEC,PAMEČE - NOVO NASELJE,600,pod vplivom površinske vode,112,Slovenj Gradec,4
+952,SELO - DEDNIK - NAREDI,"VODOKOMUNALNI SISTEMI, d.o.o.",SELO - DEDNIK - NAREDI,129,Podzemna - brez vpliva površinske vode,134,Velike Lašče,2
+954,DOLŠČAKI,DRUŠTVO ZA OHRANITEV ČISTE VODE,DOLŠČAKI,82,Podzemna - brez vpliva površinske vode,134,Velike Lašče,2
+955,DOM TISJE,JP KSP Litija d.o.o.,DOM TISJE,250,pod vplivom površinske vode,194,Šmartno pri Litiji,2
+956,GOLO BRDO,JP VOKA SNAGA d.o.o.,GOLO BRDO,54,pod vplivom površinske vode,071,Medvode,2
+957,OŽBALT,JKP RADLJE,OŽBALT,250,pod vplivom površinske vode,167,Lovrenc na Pohorju,2
+959,REMŠNIK,JKP RADLJE,REMŠNIK,180,pod vplivom površinske vode,101,Radlje ob Dravi,2
+960,ŠMELC,OBČINA ČRNA,ŠMELC,50,pod vplivom površinske vode,016,Črna na Koroškem,2
+961,PAMEČE - STARO NASELJE,JKP SLOVENJ GRADEC,PAMEČE - STARO NASELJE,200,pod vplivom površinske vode,112,Slovenj Gradec,2
+962,TROBLJE,JKP SLOVENJ GRADEC,TROBLJE,250,pod vplivom površinske vode,112,Slovenj Gradec,2
+968,RAZBOR,JKP SLOVENJ GRADEC,RAZBOR,130,Podzemna - brez vpliva površinske vode,112,Slovenj Gradec,1
+973,GRAJSKA VAS - ST. TRG,JKP SLOVENJ GRADEC,GRAJSKA VAS - ST. TRG,150,Podzemna - brez vpliva površinske vode,112,Slovenj Gradec,2
+975,OSREDEK,OKP Rogaška Slatina,OSREDEK,40,Podzemna - brez vpliva površinske vode,051,Kozje,2
+981,MLINŠE - KOLOVRAT,Zagorje ob Savi,MLINŠE - KOLOVRAT,167,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+982,ŠENTGOTARD,Zagorje ob Savi,ŠENTGOTARD,110,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+983,ČEMŠENIK,Zagorje ob Savi,ČEMŠENIK,126,Podzemna - brez vpliva površinske vode,142,Zagorje ob Savi,2
+984,PIJOVCI - PRELOGE,OKP Rogaška Slatina,PIJOVCI - PRELOGE,289,Podzemna - brez vpliva površinske vode,124,Šmarje pri Jelšah,2
+985,VINJE ŽABJA VAS,Občina Dol pri Ljubljani,VINJE ŽABJA VAS,108,pod vplivom površinske vode,022,Dol pri Ljubljani,2
+987,GOLO BRDO - POLANA,Občina Medvode,GOLO BRDO-POLANA,142,pod vplivom površinske vode,071,Medvode,2
+988,"KRANJSKA GORA, LOG, GOZD MARTULJEK",Komunala Kranjska Gora,KRANJSKA GORA,3256,Podzemna - brez vpliva površinske vode,053,Kranjska Gora,7
+989,MOJSTRANA,Komunala Kranjska Gora,MOJSTRANA,1086,Podzemna - brez vpliva površinske vode,053,Kranjska Gora,3
+992,BUKOVICA,Klemen Berce in Klemen Štibelj,BUKOVICA,93,Podzemna - brez vpliva površinske vode,122,Škofja Loka,2
+994,SELE - VRHE,JKP SLOVENJ GRADEC,SELE - VRHE,70,Podzemna - brez vpliva površinske vode,112,Slovenj Gradec,2
+999,TRNOVEC,KOMUNALA d.o.o. SEVNICA,TRNOVEC,80,pod vplivom površinske vode,110,Sevnica,2

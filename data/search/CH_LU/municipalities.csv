@@ -1,0 +1,88 @@
+lau_id,name,population,is_lake_area
+CH1061,Luzern,82257,0
+CH1024,Emmen,31043,0
+CH1059,Kriens,27847,0
+CH1058,Horw,14243,0
+CH1054,Ebikon,13849,0
+CH1103,Sursee,10195,0
+CH1031,Hochdorf,9884,0
+CH1151,Willisau,7811,0
+CH1040,Rothenburg,7678,0
+CH1063,Meggen,7436,0
+CH1062,Malters,7432,0
+CH1140,Reiden,7186,0
+CH1093,Neuenkirch,7163,0
+CH1098,Ruswil,7046,0
+CH1081,Beromünster,6624,0
+CH1052,Buchrain,6361,0
+CH1125,Dagmersellen,5608,0
+CH1051,Adligenswil,5460,0
+CH1030,Hitzkirch,5428,0
+CH1065,Root,5126,0
+CH1095,Oberkirch,4794,0
+CH1104,Triengen,4640,0
+CH1143,Schötz,4530,0
+CH1010,Escholzmatt-Marbach,4351,0
+CH1069,Weggis,4317,0
+CH1107,Wolhusen,4308,0
+CH1102,Sempach,4208,0
+CH1008,Schüpfheim,4206,0
+CH1094,Nottwil,3965,0
+CH1026,Eschenbach (LU),3627,0
+CH1097,Rickenbach (LU),3398,0
+CH1083,Buttisholz,3333,0
+CH1002,Entlebuch,3280,0
+CH1086,Grosswangen,3249,0
+CH1099,Schenkon,3024,0
+CH1136,Menznau,2888,0
+CH1085,Geuensee,2874,0
+CH1037,Rain,2831,0
+CH1128,Ettiswil,2730,0
+CH1023,Ballwil,2710,0
+CH1137,Nebikon,2695,0
+CH1139,Pfaffnau,2665,0
+CH1033,Inwil,2641,0
+CH1082,Büron,2559,0
+CH1032,Hohenrain,2403,0
+CH1088,Hildisrieden,2343,0
+CH1067,Udligenswil,2294,0
+CH1089,Knutwil,2275,0
+CH1146,Wauwil,2261,0
+CH1009,Werthenstein,2180,0
+CH1150,Zell (LU),2097,0
+CH1123,Altishofen,1959,0
+CH1004,Flühli,1929,0
+CH1132,Hergiswil bei Willisau,1905,0
+CH1039,Römerswil,1788,0
+CH1005,Hasle (LU),1736,0
+CH1066,Schwarzenberg,1726,0
+CH1084,Eich,1630,0
+CH1147,Wikon,1520,0
+CH1127,Egolzwil,1514,0
+CH1053,Dierikon,1484,0
+CH1091,Mauensee,1460,0
+CH1064,Meierskappel,1451,0
+CH1055,Gisikon,1412,0
+CH1068,Vitznau,1402,0
+CH1021,Aesch (LU),1259,0
+CH1135,Luthern,1238,0
+CH1056,Greppen,1165,0
+CH1130,Gettnau,1159,0
+CH1041,Schongau,1030,0
+CH1122,Altbüron,1012,0
+CH1025,Ermensee,989,0
+CH1100,Schlierbach,921,0
+CH1145,Ufhusen,888,0
+CH1131,Grossdietwil,854,0
+CH1001,Doppleschwand,789,0
+CH1129,Fischbach,700,0
+CH1142,Roggliswil,698,0
+CH1007,Romoos,659,0
+CH1121,Alberswil,659,0
+CH1022,Altwis,430,0
+CH1057,Honau,401,0
+CH9157,Baldeggersee,0,1
+CH9163,Sempachersee,0,1
+CH9173,Hallwilersee (LU),0,1
+CH9176,Zugersee (LU),0,1
+CH9180,Vierwaldstättersee (LU),0,1

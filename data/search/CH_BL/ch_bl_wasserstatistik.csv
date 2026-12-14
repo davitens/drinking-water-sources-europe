@@ -1,0 +1,87 @@
+gem_id,municipality,year,spring_m3,ground_m3,bought_m3,sold_m3,total_m3,own_works,own_works_m3,bought_from,sold_to
+1,Aesch,2024,,,1902385.0,852509.0,1049876.0,spring,,Einwohnergemeinde Dornach=20740; Einwohnergemeinde Duggingen=251259; Wasserwerk Reinach und Umgebung=150233; Zweckverband Regionale Wasserversorgung Aesch-Dornach-Pfeffingen=1480153,Einwohnergemeinde Dornach=690138; Einwohnergemeinde Duggingen=9260; Einwohnergemeinde Pfeffingen=148959; Wasserwerk Reinach und Umgebung=4152
+2,Allschwil,2024,54668.0,38476.0,1507365.0,54351.0,1546158.0,ground,38476.0,Industrielle Werke Basel=1507365,Einwohnergemeinde Schönenbuch=54351
+3,Anwil,2024,25054.0,,35392.0,722.0,59724.0,spring,25054.0,Einwohnergemeinde Oltingen=35392,Einwohnergemeinde Kienberg=722
+4,Arboldswil,2024,,,27452.0,,27452.0,spring,,Wasserversorgung Waldenburgertal AG=27452,
+5,Arisdorf,2024,77497.0,,22026.0,,99523.0,spring,125812.0,Einwohnergemeinde Füllinsdorf=7953; Einwohnergemeinde Liestal=14073,
+6,Arlesheim,2024,,782445.0,209631.0,181442.0,810634.0,ground,782445.0,Einwohnergemeinde Dornach=158423; Einwohnergemeinde Münchenstein=21140; Wasserwerk Reinach und Umgebung=30068,Einwohnergemeinde Dornach=157147; Einwohnergemeinde Münchenstein=21061; Wasserwerk Reinach und Umgebung=3234
+7,Augst,2024,,,103293.0,6246.0,97047.0,ground,,Einwohnergemeinde Kaiseraugst=1091; Einwohnergemeinde Pratteln=102202,Einwohnergemeinde Kaiseraugst=6246
+8,Bennwil,2024,37879.0,,12155.0,,50034.0,spring,46873.0,Wasserversorgung Waldenburgertal AG=12155,
+9,Biel-Benken,2024,,,278349.0,,278349.0,spring,,Wasserwerk Reinach und Umgebung=278349,
+10,Binningen,2024,,,1101082.0,,1101082.0,spring,,Industrielle Werke Basel=1101082,
+11,Birsfelden,2024,,454974.0,412077.0,8876.0,858175.0,ground,454974.0,Einwohnergemeinde Muttenz=3242; Hardwasser AG=47940; Industrielle Werke Basel=360895,Einwohnergemeinde Muttenz=8876
+12,Blauen,2024,,,45393.0,,45393.0,spring,,Wasserverbund Birstal=45393,
+13,Böckten,2024,58869.0,,13309.0,,72178.0,spring,121288.0,Regionale Wasserversorgung Wühre=13309,
+14,Bottmingen,2024,,,496049.0,,496049.0,spring,,Wasserwerk Reinach und Umgebung=496049,
+15,Bretzwil,2024,55740.0,,,,55740.0,spring,478772.0,,
+16,Brislach,2024,,12000.0,125542.0,,137542.0,ground,12000.0,Lüsseltaler Wasserversorgung=123147; Regionale Wasserversorgung Birstal-Thierstein AG=2395,
+17,Bubendorf,2024,,649855.0,4365.0,98940.0,555280.0,ground,649855.0,Einwohnergemeinde Hölstein=481; Wasserversorgung Waldenburgertal AG=3884,Einwohnergemeinde Hölstein=6394; Einwohnergemeinde Liestal=565; Einwohnergemeinde Seltisberg=91981
+18,Buckten,2024,19377.0,,34614.0,81.0,53910.0,spring,52229.0,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=34614,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=81
+19,Burg im Leimental,2024,32047.0,2182.0,,,34229.0,ground,2182.0,,
+20,Buus,2024,9259.0,177458.0,,48826.0,137891.0,ground,177458.0,,Einwohnergemeinde Hellikon=2462; Einwohnergemeinde Hemmiken=18254; Einwohnergemeinde Maisprach=18656; Einwohnergemeinde Ormalingen=4887; Einwohnergemeinde Rickenbach=1351; Einwohnergemeinde Wintersingen=3216
+21,Diegten,2024,,112154.0,,,112154.0,ground,112154.0,Einwohnergemeinde Eptingen=21060,
+22,Diepflingen,2024,,69073.0,1902.0,2858.0,68117.0,ground,69073.0,Einwohnergemeinde Thürnen=1902,Einwohnergemeinde Thürnen=2858
+23,Dittingen,2024,51592.0,,16827.0,,68419.0,spring,227789.0,Einwohnergemeinde Laufen=15443; Einwohnergemeinde Zwingen=1384,
+24,Duggingen,2024,134905.0,384813.0,9690.0,406433.0,122975.0,ground,384813.0,Einwohnergemeinde Aesch=9260; Einwohnergemeinde Grellingen=125; Wasserversorgung Dorneck=305,Einwohnergemeinde Aesch=251259; Einwohnergemeinde Grellingen=142363; Wasserversorgung Dorneck=12811
+25,Eptingen,2024,48031.0,,,,48031.0,spring,194922.0,,Einwohnergemeinde Diegten=21060
+26,Ettingen,2024,,,322765.0,,322765.0,spring,,Wasserwerk Reinach und Umgebung=322765,
+27,Frenkendorf,2024,405275.0,162001.0,31859.0,11332.0,587803.0,ground,162001.0,Einwohnergemeinde Pratteln=31859,Einwohnergemeinde Füllinsdorf=3753; Einwohnergemeinde Liestal=7579
+28,Füllinsdorf,2024,,484530.0,4164.0,49842.0,438852.0,ground,484530.0,Einwohnergemeinde Frenkendorf=3753; Einwohnergemeinde Giebenach=411,Einwohnergemeinde Arisdorf=7953; Einwohnergemeinde Giebenach=41889
+29,Gelterkinden,2024,293430.0,118207.0,2954.0,1995.0,412596.0,ground,118207.0,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=2954,Einwohnergemeinde Ormalingen=313; Einwohnergemeinde Rothenfluh=1682
+30,Giebenach,2024,,,79482.0,10978.0,68504.0,spring,,Einwohnergemeinde Füllinsdorf=41889; Einwohnergemeinde Kaiseraugst=37593,Einwohnergemeinde Füllinsdorf=411; Einwohnergemeinde Olsberg=10567
+31,Grellingen,2024,,,142363.0,125.0,142238.0,ground,,Einwohnergemeinde Duggingen=142363,Einwohnergemeinde Duggingen=125
+32,Häfelfingen,2024,11622.0,,1707.0,,13329.0,spring,41400.0,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=1707,
+33,Hemmiken,2024,19425.0,,18254.0,12818.0,24861.0,spring,165240.0,Einwohnergemeinde Buus=18254,Einwohnergemeinde Hellikon=12065; Einwohnergemeinde Wegenstetten=753
+34,Hersberg,2024,,,29986.0,,29986.0,spring,,Wasserversorgungs-Genossenschaft Sissach und Umgebung=29986,
+35,Hölstein,2024,,171456.0,10891.0,481.0,181866.0,ground,171456.0,Einwohnergemeinde Bubendorf=6394; Wasserversorgung Waldenburgertal AG=4497,Einwohnergemeinde Bubendorf=481
+36,Itingen,2024,58423.0,95881.0,1811.0,338.0,155777.0,ground,95881.0,Einwohnergemeinde Lausen=902; Wasserversorgungs-Genossenschaft Sissach und Umgebung=909,Einwohnergemeinde Lausen=338
+37,Känerkinden,2024,29154.0,,3064.0,,32218.0,spring,73502.0,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=3064,
+38,Kilchberg,2024,17562.0,,,6099.0,11463.0,spring,77414.0,,Einwohnergemeinde Rünenberg=935; Einwohnergemeinde Zeglingen=5164
+39,Lampenberg,2024,,,39554.0,,39554.0,spring,,Wasserversorgung Waldenburgertal AG=39554,
+40,Langenbruck,2024,,63463.0,1697.0,105.0,65055.0,ground,63463.0,Einwohnergemeinde Holderbank=1697,Einwohnergemeinde Holderbank=105
+41,Läufelfingen,2024,95345.0,,1385.0,5248.0,91482.0,spring,264128.0,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=1385,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=5248
+42,Laufen,2024,,568715.0,222349.0,51387.0,739677.0,ground,568715.0,Einwohnergemeinde Röschenz=857; Wasserverbund Birstal=221492,Einwohnergemeinde Bärschwil=867; Einwohnergemeinde Dittingen=15443; Einwohnergemeinde Röschenz=6681; Einwohnergemeinde Wahlen=27236; Wasserverbund Birstal=1160
+43,Lausen,2024,,423698.0,2485.0,3044.0,423139.0,ground,423698.0,Einwohnergemeinde Itingen=338; Einwohnergemeinde Liestal=2147,Einwohnergemeinde Itingen=902; Einwohnergemeinde Liestal=2142
+44,Lauwil,2024,19618.0,,,,19618.0,spring,222353.0,,
+45,Liedertswil,2024,12201.0,,2868.0,1855.0,13214.0,spring,17542.0,Einwohnergemeinde Reigoldswil=2207; Einwohnergemeinde Titterten=661,Einwohnergemeinde Oberdorf=318; Einwohnergemeinde Reigoldswil=264; Einwohnergemeinde Titterten=1273
+46,Liesberg,2024,68089.0,14687.0,,1041.0,81735.0,ground,14687.0,,
+47,Liestal,2024,168337.0,1286556.0,10290.0,48647.0,1416536.0,ground,1286556.0,Einwohnergemeinde Bubendorf=565; Einwohnergemeinde Frenkendorf=7579; Einwohnergemeinde Lausen=2142; Einwohnergemeinde Seltisberg=4,Einwohnergemeinde Arisdorf=14073; Einwohnergemeinde Lausen=2147; Einwohnergemeinde Nuglar-St. Pantaleon=8918; Einwohnergemeinde Seltisberg=23509
+48,Lupsingen,2024,62425.0,,29248.0,,91673.0,spring,62425.0,Einwohnergemeinde Seltisberg=29248,
+49,Maisprach,2024,58942.0,,18656.0,,77598.0,spring,108992.0,Einwohnergemeinde Buus=18656,
+50,Münchenstein,2024,,999610.0,44251.0,31026.0,1012835.0,ground,999610.0,Einwohnergemeinde Arlesheim=21061; Industrielle Werke Basel=23190,Einwohnergemeinde Arlesheim=21140; Wasserwerk Reinach und Umgebung=9886
+51,Muttenz,2024,,3700107.0,1205422.0,15152.0,4890377.0,ground,3700107.0,Einwohnergemeinde Birsfelden=8876; Hardwasser AG=1196546,Einwohnergemeinde Birsfelden=3242; Einwohnergemeinde Pratteln=11910
+52,Nenzlingen,2024,33295.0,,8157.0,,41452.0,spring,49766.0,Wasserverbund Birstal=8157,
+53,Niederdorf,2024,131773.0,,19667.0,,151440.0,spring,519607.0,Wasserversorgung Waldenburgertal AG=19667,
+54,Nusshof,2024,,,17051.0,,17051.0,spring,,Wasserversorgungs-Genossenschaft Sissach und Umgebung=17051,
+55,Oberdorf,2024,364864.0,,2351.0,117939.0,249276.0,spring,549246.0,Einwohnergemeinde Liedertswil=318; Wasserversorgung Waldenburgertal AG=2033,Einwohnergemeinde Waldenburg=1065; Wasserversorgung Waldenburgertal AG=116874
+56,Oberwil,2024,,,815770.0,,815770.0,spring,,Wasserwerk Reinach und Umgebung=815770,
+57,Oltingen,2024,139748.0,,170.0,73218.0,66700.0,spring,570010.0,Einwohnergemeinde Wenslingen=170,Einwohnergemeinde Anwil=35392; Einwohnergemeinde Wenslingen=37826
+58,Ormalingen,2024,152937.0,30740.0,5200.0,,188877.0,ground,30740.0,Einwohnergemeinde Buus=4887; Einwohnergemeinde Gelterkinden=313,
+59,Pfeffingen,2024,,,148959.0,,148959.0,spring,,Einwohnergemeinde Aesch=148959,
+60,Pratteln,2024,,1809385.0,11910.0,134061.0,1687234.0,ground,1809385.0,Einwohnergemeinde Muttenz=11910,Einwohnergemeinde Augst=102202; Einwohnergemeinde Frenkendorf=31859
+61,Ramlinsburg,2024,,,36904.0,,36904.0,spring,,Wasserversorgung Waldenburgertal AG=36904,
+62,Reigoldswil,2024,207725.0,,264.0,97184.0,110805.0,spring,507891.0,Einwohnergemeinde Liedertswil=264,Einwohnergemeinde Liedertswil=2207; Einwohnergemeinde Ziefen=94977
+63,Reinach,2024,,18911.0,1342016.0,,1360927.0,ground,18911.0,Wasserwerk Reinach und Umgebung=1342016,
+64,Rickenbach,2024,33659.0,,1351.0,,35010.0,spring,132567.0,Einwohnergemeinde Buus=1351,
+65,Roggenburg,2024,,,22273.0,,22273.0,spring,,Gemeindeverband WV Ederswiler-Roggenburg=22273,
+66,Röschenz,2024,174915.0,,6681.0,857.0,180739.0,spring,179815.0,Einwohnergemeinde Laufen=6681,Einwohnergemeinde Laufen=857
+67,Rothenfluh,2024,40878.0,,1682.0,,42560.0,spring,168794.0,Einwohnergemeinde Gelterkinden=1682,
+68,Rümlingen,2024,,,29867.0,,29867.0,spring,,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=29867,
+69,Rünenberg,2024,46543.0,,935.0,,47478.0,spring,199930.0,Einwohnergemeinde Kilchberg=935,
+70,Schönenbuch,2024,,49454.0,54351.0,,103805.0,ground,49454.0,Einwohnergemeinde Allschwil=54351,
+71,Seltisberg,2024,13799.0,,115490.0,29252.0,100037.0,ground,,Einwohnergemeinde Bubendorf=91981; Einwohnergemeinde Liestal=23509,Einwohnergemeinde Liestal=4; Einwohnergemeinde Lupsingen=29248
+72,Sissach,2024,,,747038.0,212819.0,534219.0,spring,,Einwohnergemeinde Zunzgen=62; Regionale Wasserversorgung Wühre=674785; Wasserversorgungs-Genossenschaft Sissach und Umgebung=72191,Einwohnergemeinde Zunzgen=43605; Wasserversorgungs-Genossenschaft Sissach und Umgebung=169214
+73,Tecknau,2024,31589.0,18064.0,,,49653.0,ground,18064.0,,
+74,Tenniken,2024,46455.0,14516.0,,,60971.0,ground,14516.0,,
+75,Therwil,2024,,,655902.0,,655902.0,spring,,Wasserwerk Reinach und Umgebung=655902,
+76,Thürnen,2024,,,146443.0,1902.0,144541.0,spring,,Einwohnergemeinde Diepflingen=2858; Regionale Wasserversorgung Wühre=143585,Einwohnergemeinde Diepflingen=1902
+77,Titterten,2024,36049.0,,1273.0,661.0,36661.0,spring,231597.0,Einwohnergemeinde Liedertswil=1273,Einwohnergemeinde Liedertswil=661
+78,Wahlen,2024,77472.0,,27236.0,,104708.0,spring,122772.0,Einwohnergemeinde Laufen=27236,
+79,Waldenburg,2024,119272.0,,1065.0,,120337.0,spring,197665.0,Einwohnergemeinde Oberdorf=1065,
+80,Wenslingen,2024,19051.0,,37826.0,356.0,56521.0,spring,19051.0,Einwohnergemeinde Oltingen=37826,Einwohnergemeinde Oltingen=170; Einwohnergemeinde Zeglingen=186
+81,Wintersingen,2024,31106.0,,20240.0,,51346.0,spring,48292.0,Einwohnergemeinde Buus=3216; Wasserversorgungs-Genossenschaft Sissach und Umgebung=17024,
+82,Wittinsburg,2024,29711.0,,3197.0,,32908.0,spring,29711.0,Zweckverband Regionale Wasserversorgung Oberes Homburgertal=3197,
+83,Zeglingen,2024,28855.0,,5350.0,,34205.0,spring,216260.0,Einwohnergemeinde Kilchberg=5164; Einwohnergemeinde Wenslingen=186,
+84,Ziefen,2024,,,94977.0,,94977.0,spring,,Einwohnergemeinde Reigoldswil=94977,
+85,Zunzgen,2024,41365.0,101849.0,43605.0,62.0,186757.0,ground,101849.0,Einwohnergemeinde Sissach=43605,Einwohnergemeinde Sissach=62
+86,Zwingen,2024,,,196335.0,1384.0,194951.0,spring,,Wasserverbund Birstal=196335,Einwohnergemeinde Dittingen=1384

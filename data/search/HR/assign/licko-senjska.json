@@ -1,0 +1,122 @@
+{
+ "03131": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Komunalac“ iz Otočca pokriva šire područje grada Otočca i općine Vrhovine, a vodu koristi iz sustava rijeke Gacke, odnosno s Tonkovića vrela. Zahvaćaju se količine od 110 l/s, dok je min. izdašnost izvora 1500 l/s.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Karst spring."
+ },
+ "05126": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Komunalac“ iz Otočca pokriva šire područje grada Otočca i općine Vrhovine, a vodu koristi iz sustava rijeke Gacke, odnosno s Tonkovića vrela.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Karst spring."
+ },
+ "01309": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbu Gospića i Perušića pokriva \"Usluga\" iz Gospića. U sustavu se koristi više izvorišta na gospićkom području, od kojih je u ovom trenutku najznačajniji izvor Mrdenovac.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Springs."
+ },
+ "03239": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbu Gospića i Perušića pokriva \"Usluga\" iz Gospića. U sustavu se koristi više izvorišta na gospićkom području … najznačajniji izvor Mrdenovac.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Springs."
+ },
+ "00370": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„\"Vodovod\" Brinje je mali sustav koji koristi tri izvorišta: Žižići, Maljkovac i Lončarevo Vrelo.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Springs."
+ },
+ "03875": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Na području Senja vodoopskrbu stanovništva obavlja \"Komunalac\" Senj koji koristi vodu iz sustava Gacke (vodozahvat Hrmotine 40 l/s) i Senjske Drage sa više malih izvorišta ukupne količine zahvata od 6 l/s.“",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "River intake Hrmotine, plus small springs."
+ },
+ "01783": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„\"Vodovod Hrvatsko primorje - južni ogranak\" iz Senja koristi vode rijeke Like i Gacke, objedinjene u hidroenergetski sustav HE Senj (vodozahvat Hrmotine) … distribuira u priobalno podvelebitsko područje prema Senju, Karlobagu, te otocima Rabu i Pagu“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "River intake Hrmotine."
+ },
+ "02887": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "The Hrmotine intake „distribuira u priobalno podvelebitsko područje prema Senju, Karlobagu, te otocima Rabu i Pagu“, with further delivery by „Komunalije“ iz Novalje.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Island town supplied through the Hrmotine river intake; no local statement."
+ },
+ "02402": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The plan's system list includes „Vodoopskrbni sustav Otočac – Perušić – Gospić – Lovinac“, fed from the Gospić-area springs (izvor Mrdenovac).",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "System-level; the detailed chapter is beyond the OCR extract."
+ },
+ "04677": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The plan lists a separate „Vodoopskrbni sustav Udbina“ run by the Udbina municipal office; supply comes from local springs and wells.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Local system; no intake named in the extract."
+ },
+ "00841": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The plan lists a separate „Vodoopskrbni sustav Donji Lapac“ run by „Komunalac“ d.o.o. Donji Lapac, supplied from local springs.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Local system; no intake named in the extract."
+ },
+ "04553": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The plan lists a „Vodoopskrbni sustav Plitvice – Korenica“; the area's supply is from karst springs and the lakes.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Ličko-senjske županije (Hidroconsult, Rijeka)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/licko-senjska.pdf",
+  "year": "2001",
+  "status": "found",
+  "note": "Local system; no intake named in the extract."
+ }
+}

@@ -1,0 +1,7082 @@
+{
+"003001": {
+"ato": 1,
+"name": "Agrate Conturbia",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003002": {
+"ato": 1,
+"name": "Ameno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103001": {
+"ato": 1,
+"name": "Antrona Schieranco",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103002": {
+"ato": 1,
+"name": "Anzola d'Ossola",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"103003": {
+"ato": 1,
+"name": "Arizzano",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003006": {
+"ato": 1,
+"name": "Armeno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103004": {
+"ato": 1,
+"name": "Arola",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003008": {
+"ato": 1,
+"name": "Arona",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103005": {
+"ato": 1,
+"name": "Aurano",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103006": {
+"ato": 1,
+"name": "Baceno",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"103007": {
+"ato": 1,
+"name": "Bannio Anzino",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003012": {
+"ato": 1,
+"name": "Barengo",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103008": {
+"ato": 1,
+"name": "Baveno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103009": {
+"ato": 1,
+"name": "Bee",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103010": {
+"ato": 1,
+"name": "Belgirate",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003016": {
+"ato": 1,
+"name": "Bellinzago Novarese",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103011": {
+"ato": 1,
+"name": "Beura-Cardezza",
+"cell": "S.p.A. depurazione Idrablu S.p.A. - Acqua Novara.VCO",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003018": {
+"ato": 1,
+"name": "Biandrate",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003019": {
+"ato": 1,
+"name": "Boca",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103012": {
+"ato": 1,
+"name": "Bognanco",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003021": {
+"ato": 1,
+"name": "Bogogno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003022": {
+"ato": 1,
+"name": "Bolzano Novarese",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003025": {
+"ato": 1,
+"name": "Borgo Ticino",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003023": {
+"ato": 1,
+"name": "Borgolavezzaro",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003024": {
+"ato": 1,
+"name": "Borgomanero",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103078": {
+"ato": 1,
+"name": "Borgomezzavalle",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003026": {
+"ato": 1,
+"name": "Briga Novarese",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003027": {
+"ato": 1,
+"name": "Briona",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103013": {
+"ato": 1,
+"name": "Brovello-Carpugnino",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103014": {
+"ato": 1,
+"name": "Calasca-Castiglione",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003030": {
+"ato": 1,
+"name": "Caltignaga",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103015": {
+"ato": 1,
+"name": "Cambiasca",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003032": {
+"ato": 1,
+"name": "Cameri",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103016": {
+"ato": 1,
+"name": "Cannero Riviera",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103017": {
+"ato": 1,
+"name": "Cannobio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103018": {
+"ato": 1,
+"name": "Caprezzo",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003036": {
+"ato": 1,
+"name": "Carpignano Sesia",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003037": {
+"ato": 1,
+"name": "Casalbeltrame",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103019": {
+"ato": 1,
+"name": "Casale Corte Cerro",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003039": {
+"ato": 1,
+"name": "Casaleggio Novara",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003040": {
+"ato": 1,
+"name": "Casalino",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003041": {
+"ato": 1,
+"name": "Casalvolone",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003042": {
+"ato": 1,
+"name": "Castellazzo Novarese",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003043": {
+"ato": 1,
+"name": "Castelletto sopra Ticino",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003044": {
+"ato": 1,
+"name": "Cavaglietto",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003045": {
+"ato": 1,
+"name": "Cavaglio d'Agogna",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003047": {
+"ato": 1,
+"name": "Cavallirio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103021": {
+"ato": 1,
+"name": "Ceppo Morelli",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003049": {
+"ato": 1,
+"name": "Cerano",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103022": {
+"ato": 1,
+"name": "Cesara",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003051": {
+"ato": 1,
+"name": "Colazza",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003052": {
+"ato": 1,
+"name": "Comignago",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103023": {
+"ato": 1,
+"name": "Cossogno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103024": {
+"ato": 1,
+"name": "Craveggia",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003055": {
+"ato": 1,
+"name": "Cressa",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103025": {
+"ato": 1,
+"name": "Crevoladossola",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"103026": {
+"ato": 1,
+"name": "Crodo",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003058": {
+"ato": 1,
+"name": "Cureggio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003060": {
+"ato": 1,
+"name": "Divignano",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103028": {
+"ato": 1,
+"name": "Domodossola",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003062": {
+"ato": 1,
+"name": "Dormelletto",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103029": {
+"ato": 1,
+"name": "Druogno",
+"cell": "Consiglio Comunale n. 37 del",
+"gestore": "Consiglio Comunale n. 37 del"
+},
+"003065": {
+"ato": 1,
+"name": "Fara Novarese",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003066": {
+"ato": 1,
+"name": "Fontaneto d'Agogna",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103031": {
+"ato": 1,
+"name": "Formazza",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"003068": {
+"ato": 1,
+"name": "Galliate",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003069": {
+"ato": 1,
+"name": "Garbagna Novarese",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003070": {
+"ato": 1,
+"name": "Gargallo",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003166": {
+"ato": 1,
+"name": "Gattico-Veruno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103032": {
+"ato": 1,
+"name": "Germagno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003073": {
+"ato": 1,
+"name": "Ghemme",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103033": {
+"ato": 1,
+"name": "Ghiffa",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103034": {
+"ato": 1,
+"name": "Gignese",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003076": {
+"ato": 1,
+"name": "Gozzano",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003077": {
+"ato": 1,
+"name": "Granozzo con Monticello",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103035": {
+"ato": 1,
+"name": "Gravellona Toce",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003079": {
+"ato": 1,
+"name": "Grignasco",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103036": {
+"ato": 1,
+"name": "Gurro",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"103037": {
+"ato": 1,
+"name": "Intragna",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003082": {
+"ato": 1,
+"name": "Invorio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003083": {
+"ato": 1,
+"name": "Landiona",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003084": {
+"ato": 1,
+"name": "Lesa",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103038": {
+"ato": 1,
+"name": "Loreglia",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103039": {
+"ato": 1,
+"name": "Macugnaga",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103040": {
+"ato": 1,
+"name": "Madonna del Sasso",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003088": {
+"ato": 1,
+"name": "Maggiora",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103041": {
+"ato": 1,
+"name": "Malesco",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003090": {
+"ato": 1,
+"name": "Mandello Vitta",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003091": {
+"ato": 1,
+"name": "Marano Ticino",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103042": {
+"ato": 1,
+"name": "Masera",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003093": {
+"ato": 1,
+"name": "Massino Visconti",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103043": {
+"ato": 1,
+"name": "Massiola",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003095": {
+"ato": 1,
+"name": "Meina",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103044": {
+"ato": 1,
+"name": "Mergozzo",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003097": {
+"ato": 1,
+"name": "Mezzomerico",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003098": {
+"ato": 1,
+"name": "Miasino",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103045": {
+"ato": 1,
+"name": "Miazzina",
+"cell": "economia fognatura e depurazione Acqua Novara.VCO S.p.A.- in",
+"gestore": "Comune in economia"
+},
+"003100": {
+"ato": 1,
+"name": "Momo",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103046": {
+"ato": 1,
+"name": "Montecrestese",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"103047": {
+"ato": 1,
+"name": "Montescheno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003103": {
+"ato": 1,
+"name": "Nebbiuno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003104": {
+"ato": 1,
+"name": "Nibbiola",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103048": {
+"ato": 1,
+"name": "Nonio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003106": {
+"ato": 1,
+"name": "NOVARA",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103049": {
+"ato": 1,
+"name": "Oggebbio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003108": {
+"ato": 1,
+"name": "Oleggio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003109": {
+"ato": 1,
+"name": "Oleggio Castello",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103050": {
+"ato": 1,
+"name": "Omegna",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103051": {
+"ato": 1,
+"name": "Ornavasso",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003112": {
+"ato": 1,
+"name": "Orta San Giulio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103052": {
+"ato": 1,
+"name": "Pallanzeno",
+"cell": "S.p.A. depurazione Idrablu S.p.A. - Acqua Novara.VCO",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003114": {
+"ato": 1,
+"name": "Paruzzaro",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003115": {
+"ato": 1,
+"name": "Pella",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003116": {
+"ato": 1,
+"name": "Pettenasco",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103053": {
+"ato": 1,
+"name": "Piedimulera",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103054": {
+"ato": 1,
+"name": "Pieve Vergonte",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003119": {
+"ato": 1,
+"name": "Pisano",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003120": {
+"ato": 1,
+"name": "Pogno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003121": {
+"ato": 1,
+"name": "Pombia",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003122": {
+"ato": 1,
+"name": "Prato Sesia",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103055": {
+"ato": 1,
+"name": "Premeno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103056": {
+"ato": 1,
+"name": "Premia",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"103057": {
+"ato": 1,
+"name": "Premosello-Chiovenda",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103058": {
+"ato": 1,
+"name": "Quarna sopra",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103059": {
+"ato": 1,
+"name": "Quarna sotto",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103060": {
+"ato": 1,
+"name": "Re",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003129": {
+"ato": 1,
+"name": "Recetto",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003130": {
+"ato": 1,
+"name": "Romagnano Sesia",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003131": {
+"ato": 1,
+"name": "Romentino",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103061": {
+"ato": 1,
+"name": "San Bernardino Verbano",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003133": {
+"ato": 1,
+"name": "San Maurizio d'Opaglio",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003134": {
+"ato": 1,
+"name": "San Nazzaro Sesia",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003135": {
+"ato": 1,
+"name": "San Pietro Mosezzo",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103062": {
+"ato": 1,
+"name": "Santa Maria Maggiore",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003138": {
+"ato": 1,
+"name": "Sillavengo",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003139": {
+"ato": 1,
+"name": "Sizzano",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003140": {
+"ato": 1,
+"name": "Soriso",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003141": {
+"ato": 1,
+"name": "Sozzago",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103064": {
+"ato": 1,
+"name": "Stresa",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003143": {
+"ato": 1,
+"name": "Suno",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003144": {
+"ato": 1,
+"name": "Terdobbiate",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103065": {
+"ato": 1,
+"name": "Toceno",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"003146": {
+"ato": 1,
+"name": "Tornaco",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103066": {
+"ato": 1,
+"name": "Trarego Viggiona",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103067": {
+"ato": 1,
+"name": "Trasquera",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"003149": {
+"ato": 1,
+"name": "Trecate",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103068": {
+"ato": 1,
+"name": "Trontano",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"103079": {
+"ato": 1,
+"name": "Valle Cannobina",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103069": {
+"ato": 1,
+"name": "Valstrona",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103070": {
+"ato": 1,
+"name": "Vanzone con San Carlo",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"003153": {
+"ato": 1,
+"name": "Vaprio d'Agogna",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003154": {
+"ato": 1,
+"name": "Varallo Pombia",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103071": {
+"ato": 1,
+"name": "Varzo",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"103072": {
+"ato": 1,
+"name": "VERBANIA",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003158": {
+"ato": 1,
+"name": "Vespolate",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"003159": {
+"ato": 1,
+"name": "Vicolungo",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103074": {
+"ato": 1,
+"name": "Vignone",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103075": {
+"ato": 1,
+"name": "Villadossola",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"103076": {
+"ato": 1,
+"name": "Villette",
+"cell": "Idrablu S.p.A.",
+"gestore": "Idrablu S.p.A."
+},
+"103077": {
+"ato": 1,
+"name": "Vogogna",
+"cell": "Acqua Novara.VCO S.p.A.",
+"gestore": "Acqua Novara.VCO S.p.A."
+},
+"096001": {
+"ato": 2,
+"name": "Ailoche",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002002": {
+"ato": 2,
+"name": "Alagna Valsesia",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002003": {
+"ato": 2,
+"name": "Albano Vercellese",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002004": {
+"ato": 2,
+"name": "Alice Castello",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"002170": {
+"ato": 2,
+"name": "Alto Sermenza",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"096002": {
+"ato": 2,
+"name": "Andorno Micca",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002006": {
+"ato": 2,
+"name": "Arborio",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002007": {
+"ato": 2,
+"name": "Asigliano Vercellese",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"001014": {
+"ato": 2,
+"name": "Azeglio",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002008": {
+"ato": 2,
+"name": "Balmuccia",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002009": {
+"ato": 2,
+"name": "Balocco",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006011": {
+"ato": 2,
+"name": "Balzola",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"006013": {
+"ato": 2,
+"name": "Bassignana",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096003": {
+"ato": 2,
+"name": "Benna",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002011": {
+"ato": 2,
+"name": "Bianzè",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"096004": {
+"ato": 2,
+"name": "Biella",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096005": {
+"ato": 2,
+"name": "Bioglio",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002014": {
+"ato": 2,
+"name": "Boccioleto",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002015": {
+"ato": 2,
+"name": "Borgo d'Ale",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006020": {
+"ato": 2,
+"name": "Borgo San Martino",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"002017": {
+"ato": 2,
+"name": "Borgo Vercelli",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"002016": {
+"ato": 2,
+"name": "Borgosesia",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096006": {
+"ato": 2,
+"name": "Borriana",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006023": {
+"ato": 2,
+"name": "Bozzole",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096007": {
+"ato": 2,
+"name": "Brusnengo",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002021": {
+"ato": 2,
+"name": "Buronzo",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096008": {
+"ato": 2,
+"name": "Callabiana",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096009": {
+"ato": 2,
+"name": "Camandona",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096010": {
+"ato": 2,
+"name": "Camburzano",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002025": {
+"ato": 2,
+"name": "Campertogno",
+"cell": "148, D.lgs. 152/2006)",
+"gestore": "148, D.lgs. 152/2006)"
+},
+"096086": {
+"ato": 2,
+"name": "Campiglia Cervo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096012": {
+"ato": 2,
+"name": "Candelo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096013": {
+"ato": 2,
+"name": "Caprile",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002029": {
+"ato": 2,
+"name": "Carcoforo",
+"cell": "148, D.lgs. 152/2006)",
+"gestore": "148, D.lgs. 152/2006)"
+},
+"002030": {
+"ato": 2,
+"name": "Caresana",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"002031": {
+"ato": 2,
+"name": "Caresanablot",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002032": {
+"ato": 2,
+"name": "Carisio",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006039": {
+"ato": 2,
+"name": "Casale Monferrato",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"002033": {
+"ato": 2,
+"name": "Casanova Elvo",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"096014": {
+"ato": 2,
+"name": "Casapinta",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096015": {
+"ato": 2,
+"name": "Castelletto Cervo",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096016": {
+"ato": 2,
+"name": "Cavaglià",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002171": {
+"ato": 2,
+"name": "Cellio con Breia",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"096018": {
+"ato": 2,
+"name": "Cerrione",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002041": {
+"ato": 2,
+"name": "Cervatto",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002042": {
+"ato": 2,
+"name": "Cigliano",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"002043": {
+"ato": 2,
+"name": "Civiasco",
+"cell": "148, D.lgs. 152/2006)",
+"gestore": "148, D.lgs. 152/2006)"
+},
+"096019": {
+"ato": 2,
+"name": "Coggiola",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002045": {
+"ato": 2,
+"name": "Collobiano",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096020": {
+"ato": 2,
+"name": "Cossato",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002047": {
+"ato": 2,
+"name": "Costanzana",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"002048": {
+"ato": 2,
+"name": "Cravagliana",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002049": {
+"ato": 2,
+"name": "Crescentino",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096021": {
+"ato": 2,
+"name": "Crevacuore",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002052": {
+"ato": 2,
+"name": "Crova",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096023": {
+"ato": 2,
+"name": "Curino",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002054": {
+"ato": 2,
+"name": "Desana",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"096024": {
+"ato": 2,
+"name": "Donato",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096025": {
+"ato": 2,
+"name": "Dorzano",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002057": {
+"ato": 2,
+"name": "Fobello",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002058": {
+"ato": 2,
+"name": "Fontanetto Po",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002059": {
+"ato": 2,
+"name": "Formigliana",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006073": {
+"ato": 2,
+"name": "Frassineto Po",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096026": {
+"ato": 2,
+"name": "Gaglianico",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002061": {
+"ato": 2,
+"name": "Gattinara",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002062": {
+"ato": 2,
+"name": "Ghislarengo",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006082": {
+"ato": 2,
+"name": "Giarole",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096027": {
+"ato": 2,
+"name": "Gifflenga",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096028": {
+"ato": 2,
+"name": "Graglia",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002065": {
+"ato": 2,
+"name": "Greggio",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002066": {
+"ato": 2,
+"name": "Guardabosone",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002067": {
+"ato": 2,
+"name": "Lamporo",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"002068": {
+"ato": 2,
+"name": "Lenta",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096085": {
+"ato": 2,
+"name": "Lessona",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002070": {
+"ato": 2,
+"name": "Lignana",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002071": {
+"ato": 2,
+"name": "Livorno Ferraris",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002072": {
+"ato": 2,
+"name": "Lozzolo",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096030": {
+"ato": 2,
+"name": "Magnano",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096031": {
+"ato": 2,
+"name": "Massazza",
+"cell": "depurazione",
+"gestore": "depurazione"
+},
+"096032": {
+"ato": 2,
+"name": "Masserano",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096033": {
+"ato": 2,
+"name": "Mezzana Mortigliengo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096034": {
+"ato": 2,
+"name": "Miagliano",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002078": {
+"ato": 2,
+"name": "Mollia",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002079": {
+"ato": 2,
+"name": "Moncrivello",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096035": {
+"ato": 2,
+"name": "Mongrando",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006109": {
+"ato": 2,
+"name": "Morano sul Po",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"002082": {
+"ato": 2,
+"name": "Motta de' Conti",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096037": {
+"ato": 2,
+"name": "Mottalciata",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096038": {
+"ato": 2,
+"name": "Muzzano",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096039": {
+"ato": 2,
+"name": "Netro",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096040": {
+"ato": 2,
+"name": "Occhieppo Inferiore",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096041": {
+"ato": 2,
+"name": "Occhieppo Superiore",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002088": {
+"ato": 2,
+"name": "Olcenengo",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"002089": {
+"ato": 2,
+"name": "Oldenico",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002090": {
+"ato": 2,
+"name": "Palazzolo Vercellese",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"006128": {
+"ato": 2,
+"name": "Pecetto di Valenza",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"002091": {
+"ato": 2,
+"name": "Pertengo",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096042": {
+"ato": 2,
+"name": "Pettinengo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002093": {
+"ato": 2,
+"name": "Pezzana",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096043": {
+"ato": 2,
+"name": "Piatto",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096044": {
+"ato": 2,
+"name": "Piedicavallo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002096": {
+"ato": 2,
+"name": "Pila",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002097": {
+"ato": 2,
+"name": "Piode",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"001196": {
+"ato": 2,
+"name": "Piverone",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096046": {
+"ato": 2,
+"name": "Pollone",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096047": {
+"ato": 2,
+"name": "Ponderano",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096048": {
+"ato": 2,
+"name": "Portula",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002102": {
+"ato": 2,
+"name": "Postua",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"096049": {
+"ato": 2,
+"name": "Pralungo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002104": {
+"ato": 2,
+"name": "Prarolo",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"096050": {
+"ato": 2,
+"name": "Pray",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"096087": {
+"ato": 2,
+"name": "Quaregna Cerreto",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002107": {
+"ato": 2,
+"name": "Quarona",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002108": {
+"ato": 2,
+"name": "Quinto Vercellese",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002110": {
+"ato": 2,
+"name": "Rassa",
+"cell": "148, D.lgs. 152/2006)",
+"gestore": "148, D.lgs. 152/2006)"
+},
+"002113": {
+"ato": 2,
+"name": "Rimella",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002115": {
+"ato": 2,
+"name": "Rive",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"002116": {
+"ato": 2,
+"name": "Roasio",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096053": {
+"ato": 2,
+"name": "Ronco Biellese",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002118": {
+"ato": 2,
+"name": "Ronsecco",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096054": {
+"ato": 2,
+"name": "Roppolo",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096055": {
+"ato": 2,
+"name": "Rosazza",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002121": {
+"ato": 2,
+"name": "Rossa",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002122": {
+"ato": 2,
+"name": "Rovasenda",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096056": {
+"ato": 2,
+"name": "Sagliano Micca",
+"cell": "Consorzio CAP acquedotto",
+"gestore": "Consorzio CAP acquedotto"
+},
+"096057": {
+"ato": 2,
+"name": "Sala Biellese",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002126": {
+"ato": 2,
+"name": "Salasco",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002127": {
+"ato": 2,
+"name": "Sali Vercellese",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002128": {
+"ato": 2,
+"name": "Saluggia",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"096058": {
+"ato": 2,
+"name": "Salussola",
+"cell": "depurazione",
+"gestore": "depurazione"
+},
+"002131": {
+"ato": 2,
+"name": "San Germano Vercellese",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002035": {
+"ato": 2,
+"name": "San Giacomo Vercellese",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096059": {
+"ato": 2,
+"name": "Sandigliano",
+"cell": "depurazione",
+"gestore": "depurazione"
+},
+"002133": {
+"ato": 2,
+"name": "Santhià",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002134": {
+"ato": 2,
+"name": "Scopa",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002135": {
+"ato": 2,
+"name": "Scopello",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002137": {
+"ato": 2,
+"name": "Serravalle Sesia",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"096063": {
+"ato": 2,
+"name": "Sordevolo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096064": {
+"ato": 2,
+"name": "Sostegno",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096065": {
+"ato": 2,
+"name": "Strona",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002142": {
+"ato": 2,
+"name": "Stroppiana",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096066": {
+"ato": 2,
+"name": "Tavigliano",
+"cell": "CUARAP acquedotto",
+"gestore": "CUARAP acquedotto"
+},
+"096067": {
+"ato": 2,
+"name": "Ternengo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"006173": {
+"ato": 2,
+"name": "Ticineto",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096068": {
+"ato": 2,
+"name": "Tollegno",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096069": {
+"ato": 2,
+"name": "Torrazzo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002147": {
+"ato": 2,
+"name": "Tricerro",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002148": {
+"ato": 2,
+"name": "Trino",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"002150": {
+"ato": 2,
+"name": "Tronzano Vercellese",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"096071": {
+"ato": 2,
+"name": "Valdengo",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096088": {
+"ato": 2,
+"name": "Valdilana",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"002152": {
+"ato": 2,
+"name": "Valduggia",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"006177": {
+"ato": 2,
+"name": "Valenza",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"096072": {
+"ato": 2,
+"name": "Vallanzengo",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096074": {
+"ato": 2,
+"name": "Valle San Nicolao",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006178": {
+"ato": 2,
+"name": "Valmacca",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"002156": {
+"ato": 2,
+"name": "Varallo",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"096075": {
+"ato": 2,
+"name": "Veglio",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"002158": {
+"ato": 2,
+"name": "VERCELLI",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"096076": {
+"ato": 2,
+"name": "Verrone",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096077": {
+"ato": 2,
+"name": "Vigliano Biellese",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096078": {
+"ato": 2,
+"name": "Villa del Bosco",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096079": {
+"ato": 2,
+"name": "Villanova Biellese",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"006185": {
+"ato": 2,
+"name": "Villanova Monferrato",
+"cell": "AM+ S.p.A.",
+"gestore": "AM+ S.p.A."
+},
+"002163": {
+"ato": 2,
+"name": "Villarboit",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002164": {
+"ato": 2,
+"name": "Villata",
+"cell": "ASM Vercelli S.p.A.",
+"gestore": "ASM Vercelli S.p.A."
+},
+"003164": {
+"ato": 2,
+"name": "Vinzaglio",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096080": {
+"ato": 2,
+"name": "Viverone",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"002166": {
+"ato": 2,
+"name": "Vocca",
+"cell": "Cordar Valsesia S.p.A.",
+"gestore": "Cordar Valsesia S.p.A."
+},
+"096081": {
+"ato": 2,
+"name": "Zimone",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"096082": {
+"ato": 2,
+"name": "Zubiena",
+"cell": "SII S.p.A.",
+"gestore": "SII S.p.A."
+},
+"096083": {
+"ato": 2,
+"name": "Zumaglia",
+"cell": "Cordar Biella Servizi S.p.A.",
+"gestore": "Cordar Biella Servizi S.p.A."
+},
+"001001": {
+"ato": 3,
+"name": "Agliè",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001002": {
+"ato": 3,
+"name": "Airasca",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001003": {
+"ato": 3,
+"name": "Ala di Stura",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001004": {
+"ato": 3,
+"name": "Albiano d'Ivrea",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001006": {
+"ato": 3,
+"name": "Almese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001007": {
+"ato": 3,
+"name": "Alpette",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001008": {
+"ato": 3,
+"name": "Alpignano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001009": {
+"ato": 3,
+"name": "Andezeno",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001010": {
+"ato": 3,
+"name": "Andrate",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001011": {
+"ato": 3,
+"name": "Angrogna",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001012": {
+"ato": 3,
+"name": "Arignano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001013": {
+"ato": 3,
+"name": "Avigliana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001015": {
+"ato": 3,
+"name": "Bairo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001016": {
+"ato": 3,
+"name": "Balangero",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001017": {
+"ato": 3,
+"name": "Baldissero Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001018": {
+"ato": 3,
+"name": "Baldissero Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001019": {
+"ato": 3,
+"name": "Balme",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001020": {
+"ato": 3,
+"name": "Banchette",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001021": {
+"ato": 3,
+"name": "Barbania",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001022": {
+"ato": 3,
+"name": "Bardonecchia",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001023": {
+"ato": 3,
+"name": "Barone Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001024": {
+"ato": 3,
+"name": "Beinasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001025": {
+"ato": 3,
+"name": "Bibiana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001026": {
+"ato": 3,
+"name": "Bobbio Pellice",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001027": {
+"ato": 3,
+"name": "Bollengo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001028": {
+"ato": 3,
+"name": "Borgaro Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001029": {
+"ato": 3,
+"name": "Borgiallo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001030": {
+"ato": 3,
+"name": "Borgofranco d'Ivrea",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001031": {
+"ato": 3,
+"name": "Borgomasino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001032": {
+"ato": 3,
+"name": "Borgone Susa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001033": {
+"ato": 3,
+"name": "Bosconero",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001034": {
+"ato": 3,
+"name": "Brandizzo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001035": {
+"ato": 3,
+"name": "Bricherasio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001036": {
+"ato": 3,
+"name": "Brosso",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001038": {
+"ato": 3,
+"name": "Bruino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001040": {
+"ato": 3,
+"name": "Bruzolo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001041": {
+"ato": 3,
+"name": "Buriasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001042": {
+"ato": 3,
+"name": "Burolo",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+},
+"001043": {
+"ato": 3,
+"name": "Busano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001044": {
+"ato": 3,
+"name": "Bussoleno",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001045": {
+"ato": 3,
+"name": "Buttigliera Alta",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001046": {
+"ato": 3,
+"name": "Cafasse",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001047": {
+"ato": 3,
+"name": "Caluso",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001048": {
+"ato": 3,
+"name": "Cambiano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001049": {
+"ato": 3,
+"name": "Campiglione Fenile",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001050": {
+"ato": 3,
+"name": "Candia Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001051": {
+"ato": 3,
+"name": "Candiolo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001052": {
+"ato": 3,
+"name": "Canischio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001053": {
+"ato": 3,
+"name": "Cantalupa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001054": {
+"ato": 3,
+"name": "Cantoira",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001055": {
+"ato": 3,
+"name": "Caprie",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001056": {
+"ato": 3,
+"name": "Caravino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001057": {
+"ato": 3,
+"name": "Carema",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001058": {
+"ato": 3,
+"name": "Carignano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001059": {
+"ato": 3,
+"name": "Carmagnola",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001060": {
+"ato": 3,
+"name": "Casalborgone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001061": {
+"ato": 3,
+"name": "Cascinette d'Ivrea",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001062": {
+"ato": 3,
+"name": "Caselette",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001063": {
+"ato": 3,
+"name": "Caselle Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001064": {
+"ato": 3,
+"name": "Castagneto Po",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001065": {
+"ato": 3,
+"name": "Castagnole Piemonte",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001066": {
+"ato": 3,
+"name": "Castellamonte",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001067": {
+"ato": 3,
+"name": "Castelnuovo Nigra",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001068": {
+"ato": 3,
+"name": "Castiglione Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001070": {
+"ato": 3,
+"name": "Cavour",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001071": {
+"ato": 3,
+"name": "Cercenasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001072": {
+"ato": 3,
+"name": "Ceres",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001073": {
+"ato": 3,
+"name": "Ceresole Reale",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001074": {
+"ato": 3,
+"name": "Cesana Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001075": {
+"ato": 3,
+"name": "Chialamberto",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001076": {
+"ato": 3,
+"name": "Chianocco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001077": {
+"ato": 3,
+"name": "Chiaverano",
+"cell": "Società Cooperativa Acqua Potabile di SMAT S.p.A.- Società Cooperativa Acqua Potabile di Chiaverano e",
+"gestore": "Società Cooperativa Acqua Potabile di Chiaverano e Bienca"
+},
+"001078": {
+"ato": 3,
+"name": "Chieri",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001079": {
+"ato": 3,
+"name": "Chiesanuova",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001080": {
+"ato": 3,
+"name": "Chiomonte",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001081": {
+"ato": 3,
+"name": "Chiusa di San Michele",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001082": {
+"ato": 3,
+"name": "Chivasso",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001083": {
+"ato": 3,
+"name": "Ciconio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001084": {
+"ato": 3,
+"name": "Cintano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001085": {
+"ato": 3,
+"name": "Cinzano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001086": {
+"ato": 3,
+"name": "Ciriè",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001087": {
+"ato": 3,
+"name": "Claviere",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001088": {
+"ato": 3,
+"name": "Coassolo Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001089": {
+"ato": 3,
+"name": "Coazze",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001090": {
+"ato": 3,
+"name": "Collegno",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001091": {
+"ato": 3,
+"name": "Colleretto Castelnuovo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001092": {
+"ato": 3,
+"name": "Colleretto Giacosa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001093": {
+"ato": 3,
+"name": "Condove",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001094": {
+"ato": 3,
+"name": "Corio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001095": {
+"ato": 3,
+"name": "Cossano Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001096": {
+"ato": 3,
+"name": "Cuceglio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001097": {
+"ato": 3,
+"name": "Cumiana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001098": {
+"ato": 3,
+"name": "Cuorgnè",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001099": {
+"ato": 3,
+"name": "Druento",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001100": {
+"ato": 3,
+"name": "Exilles",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001101": {
+"ato": 3,
+"name": "Favria",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001102": {
+"ato": 3,
+"name": "Feletto",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001103": {
+"ato": 3,
+"name": "Fenestrelle",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"001104": {
+"ato": 3,
+"name": "Fiano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001105": {
+"ato": 3,
+"name": "Fiorano Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001106": {
+"ato": 3,
+"name": "Foglizzo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001107": {
+"ato": 3,
+"name": "Forno Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001108": {
+"ato": 3,
+"name": "Frassinetto",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001109": {
+"ato": 3,
+"name": "Front",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001110": {
+"ato": 3,
+"name": "Frossasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001111": {
+"ato": 3,
+"name": "Garzigliana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001112": {
+"ato": 3,
+"name": "Gassino Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001113": {
+"ato": 3,
+"name": "Germagnano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001114": {
+"ato": 3,
+"name": "Giaglione",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001115": {
+"ato": 3,
+"name": "Giaveno",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001116": {
+"ato": 3,
+"name": "Givoletto",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001117": {
+"ato": 3,
+"name": "Gravere",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001118": {
+"ato": 3,
+"name": "Groscavallo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001119": {
+"ato": 3,
+"name": "Grosso",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001120": {
+"ato": 3,
+"name": "Grugliasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001121": {
+"ato": 3,
+"name": "Ingria",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001122": {
+"ato": 3,
+"name": "Inverso Pinasca",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001123": {
+"ato": 3,
+"name": "Isolabella",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001124": {
+"ato": 3,
+"name": "Issiglio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001125": {
+"ato": 3,
+"name": "Ivrea",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001126": {
+"ato": 3,
+"name": "La Cassa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001127": {
+"ato": 3,
+"name": "La Loggia",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001128": {
+"ato": 3,
+"name": "Lanzo Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001130": {
+"ato": 3,
+"name": "Leini",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001131": {
+"ato": 3,
+"name": "Lemie",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001132": {
+"ato": 3,
+"name": "Lessolo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001133": {
+"ato": 3,
+"name": "Levone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001134": {
+"ato": 3,
+"name": "Locana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001135": {
+"ato": 3,
+"name": "Lombardore",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001136": {
+"ato": 3,
+"name": "Lombriasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001137": {
+"ato": 3,
+"name": "Loranzè",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001139": {
+"ato": 3,
+"name": "Luserna San Giovanni",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001140": {
+"ato": 3,
+"name": "Lusernetta",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001141": {
+"ato": 3,
+"name": "Lusigliè",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001142": {
+"ato": 3,
+"name": "Macello",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001143": {
+"ato": 3,
+"name": "Maglione",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001316": {
+"ato": 3,
+"name": "Mappano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001144": {
+"ato": 3,
+"name": "Marentino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001145": {
+"ato": 3,
+"name": "Massello",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001146": {
+"ato": 3,
+"name": "Mathi",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001147": {
+"ato": 3,
+"name": "Mattie",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001148": {
+"ato": 3,
+"name": "Mazzè",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001149": {
+"ato": 3,
+"name": "Meana di Susa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001150": {
+"ato": 3,
+"name": "Mercenasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001152": {
+"ato": 3,
+"name": "Mezzenile",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001153": {
+"ato": 3,
+"name": "Mombello di Torino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001154": {
+"ato": 3,
+"name": "Mompantero",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001155": {
+"ato": 3,
+"name": "Monastero di Lanzo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001156": {
+"ato": 3,
+"name": "Moncalieri",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001157": {
+"ato": 3,
+"name": "Moncenisio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001158": {
+"ato": 3,
+"name": "Montaldo Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001159": {
+"ato": 3,
+"name": "Montalenghe",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001160": {
+"ato": 3,
+"name": "Montalto Dora",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001161": {
+"ato": 3,
+"name": "Montanaro",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001164": {
+"ato": 3,
+"name": "Nichelino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001165": {
+"ato": 3,
+"name": "Noasca",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001166": {
+"ato": 3,
+"name": "Nole",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001167": {
+"ato": 3,
+"name": "Nomaglio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001168": {
+"ato": 3,
+"name": "None",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001169": {
+"ato": 3,
+"name": "Novalesa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001170": {
+"ato": 3,
+"name": "Oglianico",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001171": {
+"ato": 3,
+"name": "Orbassano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001172": {
+"ato": 3,
+"name": "Orio Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001173": {
+"ato": 3,
+"name": "Osasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001174": {
+"ato": 3,
+"name": "Osasio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001175": {
+"ato": 3,
+"name": "Oulx",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001176": {
+"ato": 3,
+"name": "Ozegna",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001177": {
+"ato": 3,
+"name": "Palazzo Canavese",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+},
+"001178": {
+"ato": 3,
+"name": "Pancalieri",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001179": {
+"ato": 3,
+"name": "Parella",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001180": {
+"ato": 3,
+"name": "Pavarolo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001181": {
+"ato": 3,
+"name": "Pavone Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001183": {
+"ato": 3,
+"name": "Pecetto Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001184": {
+"ato": 3,
+"name": "Perosa Argentina",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001185": {
+"ato": 3,
+"name": "Perosa Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001186": {
+"ato": 3,
+"name": "Perrero",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"001187": {
+"ato": 3,
+"name": "Pertusio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001188": {
+"ato": 3,
+"name": "Pessinetto",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001189": {
+"ato": 3,
+"name": "Pianezza",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001190": {
+"ato": 3,
+"name": "Pinasca",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001191": {
+"ato": 3,
+"name": "Pinerolo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001192": {
+"ato": 3,
+"name": "Pino Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001193": {
+"ato": 3,
+"name": "Piobesi Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001194": {
+"ato": 3,
+"name": "Piossasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001195": {
+"ato": 3,
+"name": "Piscina",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001197": {
+"ato": 3,
+"name": "Poirino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001198": {
+"ato": 3,
+"name": "Pomaretto",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001199": {
+"ato": 3,
+"name": "Pont Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001200": {
+"ato": 3,
+"name": "Porte",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001201": {
+"ato": 3,
+"name": "Pragelato",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001202": {
+"ato": 3,
+"name": "Prali",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"001203": {
+"ato": 3,
+"name": "Pralormo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001204": {
+"ato": 3,
+"name": "Pramollo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001205": {
+"ato": 3,
+"name": "Prarostino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001206": {
+"ato": 3,
+"name": "Prascorsano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001207": {
+"ato": 3,
+"name": "Pratiglione",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001208": {
+"ato": 3,
+"name": "Quagliuzzo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001209": {
+"ato": 3,
+"name": "Quassolo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001210": {
+"ato": 3,
+"name": "Quincinetto",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001211": {
+"ato": 3,
+"name": "Reano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001212": {
+"ato": 3,
+"name": "Ribordone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001215": {
+"ato": 3,
+"name": "Riva presso Chieri",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001213": {
+"ato": 3,
+"name": "Rivalba",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001214": {
+"ato": 3,
+"name": "Rivalta di Torino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001216": {
+"ato": 3,
+"name": "Rivara",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001217": {
+"ato": 3,
+"name": "Rivarolo Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001218": {
+"ato": 3,
+"name": "Rivarossa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001219": {
+"ato": 3,
+"name": "Rivoli",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001220": {
+"ato": 3,
+"name": "Robassomero",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001221": {
+"ato": 3,
+"name": "Rocca Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001222": {
+"ato": 3,
+"name": "Roletto",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001223": {
+"ato": 3,
+"name": "Romano Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001224": {
+"ato": 3,
+"name": "Ronco Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001225": {
+"ato": 3,
+"name": "Rondissone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001226": {
+"ato": 3,
+"name": "Rorà",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001228": {
+"ato": 3,
+"name": "Rosta",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001227": {
+"ato": 3,
+"name": "Roure",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"001229": {
+"ato": 3,
+"name": "Rubiana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001230": {
+"ato": 3,
+"name": "Rueglio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001231": {
+"ato": 3,
+"name": "Salassa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001232": {
+"ato": 3,
+"name": "Salbertrand",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001233": {
+"ato": 3,
+"name": "Salerano Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001234": {
+"ato": 3,
+"name": "Salza di Pinerolo",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"001235": {
+"ato": 3,
+"name": "Samone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001236": {
+"ato": 3,
+"name": "San Benigno Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001237": {
+"ato": 3,
+"name": "San Carlo Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001238": {
+"ato": 3,
+"name": "",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001239": {
+"ato": 3,
+"name": "San Didero",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001240": {
+"ato": 3,
+"name": "San Francesco al Campo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001242": {
+"ato": 3,
+"name": "San Germano Chisone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001243": {
+"ato": 3,
+"name": "San Gillio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001244": {
+"ato": 3,
+"name": "San Giorgio Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001245": {
+"ato": 3,
+"name": "San Giorio di Susa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001246": {
+"ato": 3,
+"name": "San Giusto Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001247": {
+"ato": 3,
+"name": "San Martino Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001248": {
+"ato": 3,
+"name": "San Maurizio Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001249": {
+"ato": 3,
+"name": "San Mauro Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001250": {
+"ato": 3,
+"name": "San Pietro Val Lemina",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001251": {
+"ato": 3,
+"name": "San Ponso",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001252": {
+"ato": 3,
+"name": "San Raffaele Cimena",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001253": {
+"ato": 3,
+"name": "San Sebastiano da Po",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001254": {
+"ato": 3,
+"name": "San Secondo di Pinerolo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001241": {
+"ato": 3,
+"name": "Sangano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001255": {
+"ato": 3,
+"name": "Sant'Ambrogio di Torino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001256": {
+"ato": 3,
+"name": "Sant'Antonino di Susa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001257": {
+"ato": 3,
+"name": "Santena",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001258": {
+"ato": 3,
+"name": "Sauze di Cesana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001259": {
+"ato": 3,
+"name": "Sauze d'Oulx",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001260": {
+"ato": 3,
+"name": "Scalenghe",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001261": {
+"ato": 3,
+"name": "Scarmagno",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001262": {
+"ato": 3,
+"name": "Sciolze",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001263": {
+"ato": 3,
+"name": "Sestriere",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001264": {
+"ato": 3,
+"name": "Settimo Rottaro",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001265": {
+"ato": 3,
+"name": "Settimo Torinese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001266": {
+"ato": 3,
+"name": "Settimo Vittone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001267": {
+"ato": 3,
+"name": "Sparone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001268": {
+"ato": 3,
+"name": "Strambinello",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+},
+"001269": {
+"ato": 3,
+"name": "Strambino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001270": {
+"ato": 3,
+"name": "Susa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001271": {
+"ato": 3,
+"name": "Tavagnasco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001272": {
+"ato": 3,
+"name": "Torino",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001273": {
+"ato": 3,
+"name": "Torrazza Piemonte",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001274": {
+"ato": 3,
+"name": "Torre Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001275": {
+"ato": 3,
+"name": "Torre Pellice",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001276": {
+"ato": 3,
+"name": "Trana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001278": {
+"ato": 3,
+"name": "Traversella",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001279": {
+"ato": 3,
+"name": "Traves",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001280": {
+"ato": 3,
+"name": "Trofarello",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001281": {
+"ato": 3,
+"name": "Usseaux",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001282": {
+"ato": 3,
+"name": "Usseglio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001283": {
+"ato": 3,
+"name": "Vaie",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001284": {
+"ato": 3,
+"name": "Val della Torre",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001317": {
+"ato": 3,
+"name": "Val di Chy",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001318": {
+"ato": 3,
+"name": "Valchiusa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001285": {
+"ato": 3,
+"name": "Valgioie",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001286": {
+"ato": 3,
+"name": "Vallo Torinese",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"001287": {
+"ato": 3,
+"name": "Valperga",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001288": {
+"ato": 3,
+"name": "Valprato Soana",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001289": {
+"ato": 3,
+"name": "Varisella",
+"cell": "ECONOMIA (ex comma 5, art. 148,",
+"gestore": "Comune in economia"
+},
+"001290": {
+"ato": 3,
+"name": "Vauda Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001292": {
+"ato": 3,
+"name": "Venaria Reale",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001291": {
+"ato": 3,
+"name": "Venaus",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001293": {
+"ato": 3,
+"name": "Verolengo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001295": {
+"ato": 3,
+"name": "Vestignè",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001296": {
+"ato": 3,
+"name": "Vialfrè",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001298": {
+"ato": 3,
+"name": "Vidracco",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001299": {
+"ato": 3,
+"name": "Vigone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001300": {
+"ato": 3,
+"name": "Villafranca Piemonte",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001301": {
+"ato": 3,
+"name": "Villanova Canavese",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001303": {
+"ato": 3,
+"name": "Villar Dora",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001305": {
+"ato": 3,
+"name": "Villar Focchiardo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001306": {
+"ato": 3,
+"name": "Villar Pellice",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001307": {
+"ato": 3,
+"name": "Villar Perosa",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001302": {
+"ato": 3,
+"name": "Villarbasse",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001304": {
+"ato": 3,
+"name": "Villareggia",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001308": {
+"ato": 3,
+"name": "Villastellone",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001309": {
+"ato": 3,
+"name": "Vinovo",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001310": {
+"ato": 3,
+"name": "Virle Piemonte",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001311": {
+"ato": 3,
+"name": "Vische",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001312": {
+"ato": 3,
+"name": "Vistrorio",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001313": {
+"ato": 3,
+"name": "Viù",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001314": {
+"ato": 3,
+"name": "Volpiano",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"001315": {
+"ato": 3,
+"name": "Volvera",
+"cell": "SMAT S.p.A.",
+"gestore": "SMAT S.p.A."
+},
+"004001": {
+"ato": 4,
+"name": "Acceglio",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004002": {
+"ato": 4,
+"name": "Aisone",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004003": {
+"ato": 4,
+"name": "Alba",
+"cell": "S.r.l.) fognatura e depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004004": {
+"ato": 4,
+"name": "Albaretto della Torre",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004005": {
+"ato": 4,
+"name": "Alto",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004006": {
+"ato": 4,
+"name": "Argentera",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004007": {
+"ato": 4,
+"name": "Arguello",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004008": {
+"ato": 4,
+"name": "Bagnasco",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004009": {
+"ato": 4,
+"name": "Bagnolo Piemonte",
+"cell": "Co.Ge.S.I. (INFERNOTTO ACQUA S.r.l.)",
+"gestore": "Infernotto Acqua S.r.l. (Co.Ge.S.I.)"
+},
+"004010": {
+"ato": 4,
+"name": "Baldissero d'Alba",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004011": {
+"ato": 4,
+"name": "Barbaresco",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004012": {
+"ato": 4,
+"name": "Barge",
+"cell": "Co.Ge.S.I. (INFERNOTTO ACQUA S.r.l.)",
+"gestore": "Infernotto Acqua S.r.l. (Co.Ge.S.I.)"
+},
+"004013": {
+"ato": 4,
+"name": "Barolo",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004014": {
+"ato": 4,
+"name": "Bastia Mondovì",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004015": {
+"ato": 4,
+"name": "Battifollo",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004016": {
+"ato": 4,
+"name": "Beinette",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004017": {
+"ato": 4,
+"name": "Bellino",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004018": {
+"ato": 4,
+"name": "Belvedere Langhe",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004019": {
+"ato": 4,
+"name": "Bene Vagienna",
+"cell": "Co.Ge.S.I. Scrl (Mondo Acqua S.p.A.)",
+"gestore": "Mondo Acqua S.p.A. (Co.Ge.S.I.)"
+},
+"004020": {
+"ato": 4,
+"name": "Benevello",
+"cell": "Co.Ge.S.I. Scrl (SISI S.r.l.)",
+"gestore": "SISI S.r.l. (Co.Ge.S.I.)"
+},
+"004021": {
+"ato": 4,
+"name": "Bergolo",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004022": {
+"ato": 4,
+"name": "Bernezzo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004023": {
+"ato": 4,
+"name": "Bonvicino",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004025": {
+"ato": 4,
+"name": "Borgo San Dalmazzo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004024": {
+"ato": 4,
+"name": "Borgomale",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004026": {
+"ato": 4,
+"name": "Bosia",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004027": {
+"ato": 4,
+"name": "Bossolasco",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004028": {
+"ato": 4,
+"name": "Boves",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004029": {
+"ato": 4,
+"name": "Bra",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004030": {
+"ato": 4,
+"name": "Briaglia",
+"cell": "Co.Ge.S.I. Scrl (Mondo Acqua S.p.A.)",
+"gestore": "Mondo Acqua S.p.A. (Co.Ge.S.I.)"
+},
+"004031": {
+"ato": 4,
+"name": "Briga Alta",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004032": {
+"ato": 4,
+"name": "Brondello",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004033": {
+"ato": 4,
+"name": "Brossasco",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004034": {
+"ato": 4,
+"name": "Busca",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004035": {
+"ato": 4,
+"name": "Camerana",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004037": {
+"ato": 4,
+"name": "Canale",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004038": {
+"ato": 4,
+"name": "Canosio",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004039": {
+"ato": 4,
+"name": "Caprauna",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004040": {
+"ato": 4,
+"name": "Caraglio",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004041": {
+"ato": 4,
+"name": "",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004042": {
+"ato": 4,
+"name": "Cardè",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004043": {
+"ato": 4,
+"name": "Carrù",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004044": {
+"ato": 4,
+"name": "Cartignano",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004045": {
+"ato": 4,
+"name": "Casalgrasso",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004046": {
+"ato": 4,
+"name": "Castagnito",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004047": {
+"ato": 4,
+"name": "Casteldelfino",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004049": {
+"ato": 4,
+"name": "Castelletto Stura",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004050": {
+"ato": 4,
+"name": "Castelletto Uzzone",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004051": {
+"ato": 4,
+"name": "Castellinaldo d'Alba",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004052": {
+"ato": 4,
+"name": "Castellino Tanaro",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004053": {
+"ato": 4,
+"name": "Castelmagno",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004054": {
+"ato": 4,
+"name": "Castelnuovo di Ceva",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004055": {
+"ato": 4,
+"name": "Castiglione Falletto",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004056": {
+"ato": 4,
+"name": "Castiglione Tinella",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004057": {
+"ato": 4,
+"name": "Castino",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004058": {
+"ato": 4,
+"name": "Cavallerleone",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004059": {
+"ato": 4,
+"name": "Cavallermaggiore",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004060": {
+"ato": 4,
+"name": "Celle di Macra",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004061": {
+"ato": 4,
+"name": "Centallo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004062": {
+"ato": 4,
+"name": "",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004063": {
+"ato": 4,
+"name": "Cerretto Langhe",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004064": {
+"ato": 4,
+"name": "Cervasca",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004065": {
+"ato": 4,
+"name": "Cervere",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004066": {
+"ato": 4,
+"name": "Ceva",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004067": {
+"ato": 4,
+"name": "Cherasco",
+"cell": "Consortile AETA Scarl - Egea Acque S.p.A.",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004068": {
+"ato": 4,
+"name": "Chiusa di Pesio",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004069": {
+"ato": 4,
+"name": "Cigliè",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004070": {
+"ato": 4,
+"name": "Cissone",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004071": {
+"ato": 4,
+"name": "Clavesana",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004072": {
+"ato": 4,
+"name": "Corneliano d'Alba",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004073": {
+"ato": 4,
+"name": "Cortemilia",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004074": {
+"ato": 4,
+"name": "Cossano Belbo",
+"cell": "Co.Ge.S.I. Scrl (SISI S.r.l.)",
+"gestore": "SISI S.r.l. (Co.Ge.S.I.)"
+},
+"004075": {
+"ato": 4,
+"name": "Costigliole Saluzzo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004076": {
+"ato": 4,
+"name": "Cravanzana",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004077": {
+"ato": 4,
+"name": "Crissolo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004078": {
+"ato": 4,
+"name": "CUNEO",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004079": {
+"ato": 4,
+"name": "Demonte",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004080": {
+"ato": 4,
+"name": "Diano d'Alba",
+"cell": "Ge.S.I. Scrl (CALSO S.p.A.) - Consortile AETA Scarl Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004081": {
+"ato": 4,
+"name": "Dogliani",
+"cell": "cnoedil S.p.A.) depurazione Ge.S.I. Scrl (CALSO S.p.A.) - Consortile AETA Scarl",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004082": {
+"ato": 4,
+"name": "Dronero",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004083": {
+"ato": 4,
+"name": "Elva",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004084": {
+"ato": 4,
+"name": "Entracque",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004085": {
+"ato": 4,
+"name": "Envie",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004086": {
+"ato": 4,
+"name": "Farigliano",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004087": {
+"ato": 4,
+"name": "Faule",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004088": {
+"ato": 4,
+"name": "Feisoglio",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004089": {
+"ato": 4,
+"name": "Fossano",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004090": {
+"ato": 4,
+"name": "Frabosa Soprana",
+"cell": "Co.Ge.S.I. Scrl (Mondo Acqua S.p.A.)",
+"gestore": "Mondo Acqua S.p.A. (Co.Ge.S.I.)"
+},
+"004091": {
+"ato": 4,
+"name": "Frabosa Sottana",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004092": {
+"ato": 4,
+"name": "Frassino",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004093": {
+"ato": 4,
+"name": "Gaiola",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004094": {
+"ato": 4,
+"name": "Gambasca",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004095": {
+"ato": 4,
+"name": "Garessio",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004096": {
+"ato": 4,
+"name": "Genola",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004097": {
+"ato": 4,
+"name": "Gorzegno",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004098": {
+"ato": 4,
+"name": "Gottasecca",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004099": {
+"ato": 4,
+"name": "Govone",
+"cell": "Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004100": {
+"ato": 4,
+"name": "Grinzane Cavour",
+"cell": "Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004101": {
+"ato": 4,
+"name": "Guarene",
+"cell": "Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004102": {
+"ato": 4,
+"name": "Igliano",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004103": {
+"ato": 4,
+"name": "Isasca",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004105": {
+"ato": 4,
+"name": "La Morra",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004104": {
+"ato": 4,
+"name": "Lagnasco",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004106": {
+"ato": 4,
+"name": "Lequio Berria",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004107": {
+"ato": 4,
+"name": "Lequio Tanaro",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004108": {
+"ato": 4,
+"name": "Lesegno",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004109": {
+"ato": 4,
+"name": "Levice",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004110": {
+"ato": 4,
+"name": "Limone Piemonte",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004111": {
+"ato": 4,
+"name": "Lisio",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004112": {
+"ato": 4,
+"name": "Macra",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004113": {
+"ato": 4,
+"name": "Magliano Alfieri",
+"cell": "o.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004114": {
+"ato": 4,
+"name": "Magliano Alpi",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004115": {
+"ato": 4,
+"name": "Mango",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004116": {
+"ato": 4,
+"name": "Manta",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004117": {
+"ato": 4,
+"name": "Marene",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004118": {
+"ato": 4,
+"name": "Margarita",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004119": {
+"ato": 4,
+"name": "Marmora",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004120": {
+"ato": 4,
+"name": "Marsaglia",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004121": {
+"ato": 4,
+"name": "Martiniana Po",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004122": {
+"ato": 4,
+"name": "Melle",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004123": {
+"ato": 4,
+"name": "Moiola",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004124": {
+"ato": 4,
+"name": "Mombarcaro",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004125": {
+"ato": 4,
+"name": "Mombasiglio",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004126": {
+"ato": 4,
+"name": "Monastero di Vasco",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004127": {
+"ato": 4,
+"name": "Monasterolo Casotto",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004128": {
+"ato": 4,
+"name": "",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004129": {
+"ato": 4,
+"name": "Monchiero",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.) - Consortile AETA Scarl",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004130": {
+"ato": 4,
+"name": "Mondovì",
+"cell": "Co.Ge.S.I. Scrl (Mondo Acqua S.p.A.)",
+"gestore": "Mondo Acqua S.p.A. (Co.Ge.S.I.)"
+},
+"004131": {
+"ato": 4,
+"name": "Monesiglio",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004132": {
+"ato": 4,
+"name": "Monforte d'Alba",
+"cell": "o.Ge.S.I. Scrl (CALSO S.p.A.) - SISI s.r.l fognatura e",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004133": {
+"ato": 4,
+"name": "Montà",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004134": {
+"ato": 4,
+"name": "",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004135": {
+"ato": 4,
+"name": "Montaldo Roero",
+"cell": "o.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004136": {
+"ato": 4,
+"name": "Montanera",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004137": {
+"ato": 4,
+"name": "Montelupo Albese",
+"cell": "Co.Ge.S.I. Scrl (SISI S.r.l.)",
+"gestore": "SISI S.r.l. (Co.Ge.S.I.)"
+},
+"004138": {
+"ato": 4,
+"name": "Montemale di Cuneo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004139": {
+"ato": 4,
+"name": "Monterosso Grana",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004140": {
+"ato": 4,
+"name": "Monteu Roero",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004141": {
+"ato": 4,
+"name": "Montezemolo",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004142": {
+"ato": 4,
+"name": "Monticello d'Alba",
+"cell": "o.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004143": {
+"ato": 4,
+"name": "Moretta",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004144": {
+"ato": 4,
+"name": "Morozzo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004145": {
+"ato": 4,
+"name": "Murazzano",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004146": {
+"ato": 4,
+"name": "Murello",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004147": {
+"ato": 4,
+"name": "Narzole",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004148": {
+"ato": 4,
+"name": "Neive",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004149": {
+"ato": 4,
+"name": "Neviglie",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004150": {
+"ato": 4,
+"name": "Niella Belbo",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004151": {
+"ato": 4,
+"name": "Niella Tanaro",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004152": {
+"ato": 4,
+"name": "Novello",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004153": {
+"ato": 4,
+"name": "Nucetto",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004154": {
+"ato": 4,
+"name": "Oncino",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004155": {
+"ato": 4,
+"name": "Ormea",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004156": {
+"ato": 4,
+"name": "Ostana",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004157": {
+"ato": 4,
+"name": "Paesana",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004158": {
+"ato": 4,
+"name": "Pagno",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004159": {
+"ato": 4,
+"name": "Pamparato",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004160": {
+"ato": 4,
+"name": "Paroldo",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004161": {
+"ato": 4,
+"name": "Perletto",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004162": {
+"ato": 4,
+"name": "Perlo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004163": {
+"ato": 4,
+"name": "Peveragno",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004164": {
+"ato": 4,
+"name": "Pezzolo valle Uzzone",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004165": {
+"ato": 4,
+"name": "Pianfei",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004166": {
+"ato": 4,
+"name": "Piasco",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004167": {
+"ato": 4,
+"name": "Pietraporzio",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004168": {
+"ato": 4,
+"name": "Piobesi d'Alba",
+"cell": "S.r.l.) fognatura e depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004169": {
+"ato": 4,
+"name": "Piozzo",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004170": {
+"ato": 4,
+"name": "Pocapaglia",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004171": {
+"ato": 4,
+"name": "Polonghera",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004172": {
+"ato": 4,
+"name": "Pontechianale",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004173": {
+"ato": 4,
+"name": "Pradleves",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004174": {
+"ato": 4,
+"name": "Prazzo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004175": {
+"ato": 4,
+"name": "Priero",
+"cell": "S.p.A.) fognatura e depurazione Acquedotto in economia - Co.Ge.S.I. Scrl (ACDA",
+"gestore": "Comune in economia"
+},
+"004176": {
+"ato": 4,
+"name": "Priocca",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004177": {
+"ato": 4,
+"name": "Priola",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004178": {
+"ato": 4,
+"name": "Prunetto",
+"cell": "Consortile AETA Scarl - Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004179": {
+"ato": 4,
+"name": "Racconigi",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004180": {
+"ato": 4,
+"name": "Revello",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004181": {
+"ato": 4,
+"name": "Rifreddo",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004182": {
+"ato": 4,
+"name": "Rittana",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004183": {
+"ato": 4,
+"name": "Roaschia",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004184": {
+"ato": 4,
+"name": "Roascio",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004185": {
+"ato": 4,
+"name": "Robilante",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004186": {
+"ato": 4,
+"name": "Roburent",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004189": {
+"ato": 4,
+"name": "Rocca Cigliè",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004187": {
+"ato": 4,
+"name": "Rocca de' Baldi",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004188": {
+"ato": 4,
+"name": "Roccabruna",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004190": {
+"ato": 4,
+"name": "Roccaforte Mondovì",
+"cell": "Co.Ge.S.I. Scrl (Mondo Acqua S.p.A.)",
+"gestore": "Mondo Acqua S.p.A. (Co.Ge.S.I.)"
+},
+"004191": {
+"ato": 4,
+"name": "Roccasparvera",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004192": {
+"ato": 4,
+"name": "Roccavione",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004193": {
+"ato": 4,
+"name": "Rocchetta Belbo",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004194": {
+"ato": 4,
+"name": "Roddi",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004195": {
+"ato": 4,
+"name": "Roddino",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004196": {
+"ato": 4,
+"name": "Rodello",
+"cell": "Co.Ge.S.I. Scrl (SISI S.r.l.)",
+"gestore": "SISI S.r.l. (Co.Ge.S.I.)"
+},
+"004197": {
+"ato": 4,
+"name": "Rossana",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004198": {
+"ato": 4,
+"name": "Ruffia",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004199": {
+"ato": 4,
+"name": "Sale delle Langhe",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004200": {
+"ato": 4,
+"name": "Sale San Giovanni",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004201": {
+"ato": 4,
+"name": "Saliceto",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004202": {
+"ato": 4,
+"name": "Salmour",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004203": {
+"ato": 4,
+"name": "Saluzzo",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004204": {
+"ato": 4,
+"name": "Sambuco",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004205": {
+"ato": 4,
+"name": "Sampeyre",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004206": {
+"ato": 4,
+"name": "San Benedetto Belbo",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004207": {
+"ato": 4,
+"name": "San Damiano Macra",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004209": {
+"ato": 4,
+"name": "",
+"cell": "Co.Ge.S.I. Scrl (Mondo Acqua S.p.A.)",
+"gestore": "Mondo Acqua S.p.A. (Co.Ge.S.I.)"
+},
+"004210": {
+"ato": 4,
+"name": "Sanfrè",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004208": {
+"ato": 4,
+"name": "Sanfront",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004212": {
+"ato": 4,
+"name": "Santa Vittoria d'Alba",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004211": {
+"ato": 4,
+"name": "Sant'Albano Stura",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004213": {
+"ato": 4,
+"name": "Santo Stefano Belbo",
+"cell": "Co.Ge.S.I. Scrl (SISI S.r.l.)",
+"gestore": "SISI S.r.l. (Co.Ge.S.I.)"
+},
+"004214": {
+"ato": 4,
+"name": "Santo Stefano Roero",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004215": {
+"ato": 4,
+"name": "Savigliano",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004216": {
+"ato": 4,
+"name": "Scagnello",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004217": {
+"ato": 4,
+"name": "Scarnafigi",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004218": {
+"ato": 4,
+"name": "Serralunga d'Alba",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004219": {
+"ato": 4,
+"name": "Serravalle Langhe",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004220": {
+"ato": 4,
+"name": "Sinio",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004221": {
+"ato": 4,
+"name": "Somano",
+"cell": "Co.Ge.S.I. Scrl (Alse S.p.A.)",
+"gestore": "ALSE S.p.A. (Co.Ge.S.I.)"
+},
+"004222": {
+"ato": 4,
+"name": "",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004223": {
+"ato": 4,
+"name": "Sommariva Perno",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004224": {
+"ato": 4,
+"name": "Stroppo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004225": {
+"ato": 4,
+"name": "Tarantasca",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004226": {
+"ato": 4,
+"name": "Torre Bormida",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004227": {
+"ato": 4,
+"name": "Torre Mondovì",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004228": {
+"ato": 4,
+"name": "Torre San Giorgio",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004229": {
+"ato": 4,
+"name": "Torresina",
+"cell": "Co.Ge.S.I. Scrl (CALSO S.p.A.)",
+"gestore": "CALSO S.p.A. (Co.Ge.S.I.)"
+},
+"004230": {
+"ato": 4,
+"name": "Treiso",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004231": {
+"ato": 4,
+"name": "Trezzo Tinella",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004232": {
+"ato": 4,
+"name": "Trinità",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004233": {
+"ato": 4,
+"name": "Valdieri",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004234": {
+"ato": 4,
+"name": "Valgrana",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004235": {
+"ato": 4,
+"name": "Valloriate",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004237": {
+"ato": 4,
+"name": "Venasca",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004238": {
+"ato": 4,
+"name": "Verduno",
+"cell": "S.r.l.) depurazione Co.Ge.S.I. Scrl (Egea Acque S.p.A.) - Co.Ge.S.I. (SISI",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004239": {
+"ato": 4,
+"name": "Vernante",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004240": {
+"ato": 4,
+"name": "Verzuolo",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004241": {
+"ato": 4,
+"name": "Vezza d'Alba",
+"cell": "Consortile AETA Scarl (Egea Acque S.p.A.)",
+"gestore": "Egea Acque S.p.A. (AETA)"
+},
+"004242": {
+"ato": 4,
+"name": "Vicoforte",
+"cell": "Co.Ge.S.I. Scrl (Mondo Acqua S.p.A.)",
+"gestore": "Mondo Acqua S.p.A. (Co.Ge.S.I.)"
+},
+"004243": {
+"ato": 4,
+"name": "Vignolo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004244": {
+"ato": 4,
+"name": "Villafalletto",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004245": {
+"ato": 4,
+"name": "Villanova Mondovì",
+"cell": "Co.Ge.S.I. Scrl (Mondo Acqua S.p.A.)",
+"gestore": "Mondo Acqua S.p.A. (Co.Ge.S.I.)"
+},
+"004246": {
+"ato": 4,
+"name": "Villanova Solaro",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"004247": {
+"ato": 4,
+"name": "Villar San Costanzo",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004248": {
+"ato": 4,
+"name": "Vinadio",
+"cell": "ECONOMIA (ex comma 5, art. 148, D.lgs. 152/2006)",
+"gestore": "Comune in economia"
+},
+"004249": {
+"ato": 4,
+"name": "Viola",
+"cell": "Co.Ge.S.I. Scrl (ACDA S.p.A.)",
+"gestore": "ACDA S.p.A. (Co.Ge.S.I.)"
+},
+"004250": {
+"ato": 4,
+"name": "Vottignasco",
+"cell": "Co.Ge.S.I. Scrl (Alpi Acque S.p.A.)",
+"gestore": "Alpi Acque S.p.A. (Co.Ge.S.I.)"
+},
+"001037": {
+"ato": 5,
+"name": "Brozolo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"001039": {
+"ato": 5,
+"name": "Brusasco",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"001069": {
+"ato": 5,
+"name": "Cavagnolo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"001129": {
+"ato": 5,
+"name": "Lauriano",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"001162": {
+"ato": 5,
+"name": "Monteu da Po",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"001163": {
+"ato": 5,
+"name": "Moriondo Torinese",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"001294": {
+"ato": 5,
+"name": "Verrua Savoia",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005001": {
+"ato": 5,
+"name": "Agliano Terme",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005002": {
+"ato": 5,
+"name": "Albugnano",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005003": {
+"ato": 5,
+"name": "Antignano",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005004": {
+"ato": 5,
+"name": "Aramengo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005005": {
+"ato": 5,
+"name": "ASTI",
+"cell": "ASP S.p.A.",
+"gestore": "ASP S.p.A. (Asti)"
+},
+"005006": {
+"ato": 5,
+"name": "Azzano d'Asti",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005007": {
+"ato": 5,
+"name": "Baldichieri d'Asti",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005008": {
+"ato": 5,
+"name": "Belveglio",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005009": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005010": {
+"ato": 5,
+"name": "Bruno",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005012": {
+"ato": 5,
+"name": "Buttigliera d'Asti",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005013": {
+"ato": 5,
+"name": "Calamandrana",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005014": {
+"ato": 5,
+"name": "Calliano",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005015": {
+"ato": 5,
+"name": "Calosso",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005016": {
+"ato": 5,
+"name": "Camerano Casasco",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005017": {
+"ato": 5,
+"name": "Canelli",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005018": {
+"ato": 5,
+"name": "Cantarana",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005019": {
+"ato": 5,
+"name": "Capriglio",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005020": {
+"ato": 5,
+"name": "Casorzo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005022": {
+"ato": 5,
+"name": "",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005023": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005024": {
+"ato": 5,
+"name": "Castel Boglione",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005025": {
+"ato": 5,
+"name": "Castell'Alfero",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005026": {
+"ato": 5,
+"name": "Castellero",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005027": {
+"ato": 5,
+"name": "Castelletto Molina",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005028": {
+"ato": 5,
+"name": "Castello di Annone",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+},
+"005029": {
+"ato": 5,
+"name": "Castelnuovo Belbo",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005030": {
+"ato": 5,
+"name": "",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005031": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005032": {
+"ato": 5,
+"name": "Castel Rocchero",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005033": {
+"ato": 5,
+"name": "Cellarengo",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005034": {
+"ato": 5,
+"name": "Celle Enomondo",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005035": {
+"ato": 5,
+"name": "Cerreto d'Asti",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005036": {
+"ato": 5,
+"name": "Cerro Tanaro",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005038": {
+"ato": 5,
+"name": "Chiusano d'Asti",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005039": {
+"ato": 5,
+"name": "Cinaglio",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005040": {
+"ato": 5,
+"name": "A    Cisterna d'Asti",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005041": {
+"ato": 5,
+"name": "Coazzolo",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005042": {
+"ato": 5,
+"name": "Cocconato",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005044": {
+"ato": 5,
+"name": "Corsione",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005045": {
+"ato": 5,
+"name": "Cortandone",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005046": {
+"ato": 5,
+"name": "Cortanze",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005047": {
+"ato": 5,
+"name": "Cortazzone",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005048": {
+"ato": 5,
+"name": "Cortiglione",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005049": {
+"ato": 5,
+"name": "Cossombrato",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005050": {
+"ato": 5,
+"name": "Costigliole d'Asti",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005051": {
+"ato": 5,
+"name": "Cunico",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005052": {
+"ato": 5,
+"name": "",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005053": {
+"ato": 5,
+"name": "Ferrere",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005054": {
+"ato": 5,
+"name": "Fontanile",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005055": {
+"ato": 5,
+"name": "Frinco",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005056": {
+"ato": 5,
+"name": "Grana",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005057": {
+"ato": 5,
+"name": "Grazzano Badoglio",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005058": {
+"ato": 5,
+"name": "Incisa Scapaccino",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005059": {
+"ato": 5,
+"name": "Isola d'Asti",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005061": {
+"ato": 5,
+"name": "Maranzana",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005062": {
+"ato": 5,
+"name": "Maretto",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005063": {
+"ato": 5,
+"name": "Moasca",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005065": {
+"ato": 5,
+"name": "Mombaruzzo",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005066": {
+"ato": 5,
+"name": "Mombercelli",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005067": {
+"ato": 5,
+"name": "Monale",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005069": {
+"ato": 5,
+"name": "Moncalvo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005070": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005071": {
+"ato": 5,
+"name": "Mongardino",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005073": {
+"ato": 5,
+"name": "Montafia",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005074": {
+"ato": 5,
+"name": "",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005075": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005076": {
+"ato": 5,
+"name": "",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005077": {
+"ato": 5,
+"name": "Montemagno",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005080": {
+"ato": 5,
+"name": "Nizza Monferrato",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005082": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005083": {
+"ato": 5,
+"name": "Penango",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005084": {
+"ato": 5,
+"name": "Piea",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005085": {
+"ato": 5,
+"name": "Pino d'Asti",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005086": {
+"ato": 5,
+"name": "Piovà Massaia",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005087": {
+"ato": 5,
+"name": "Portacomaro",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005088": {
+"ato": 5,
+"name": "Quaranti",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005089": {
+"ato": 5,
+"name": "Refrancore",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005090": {
+"ato": 5,
+"name": "Revigliasco d'Asti",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005091": {
+"ato": 5,
+"name": "Roatto",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005092": {
+"ato": 5,
+"name": "Robella",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005093": {
+"ato": 5,
+"name": "Rocca d'Arazzo",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005096": {
+"ato": 5,
+"name": "Rocchetta Tanaro",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005097": {
+"ato": 5,
+"name": "",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005099": {
+"ato": 5,
+"name": "San Martino Alfieri",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005100": {
+"ato": 5,
+"name": "",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005101": {
+"ato": 5,
+"name": "San Paolo Solbrito",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005103": {
+"ato": 5,
+"name": "Scurzolengo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005106": {
+"ato": 5,
+"name": "Settime",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005107": {
+"ato": 5,
+"name": "Soglio",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005108": {
+"ato": 5,
+"name": "Tigliole",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005109": {
+"ato": 5,
+"name": "Tonco",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005111": {
+"ato": 5,
+"name": "Vaglio Serra",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005112": {
+"ato": 5,
+"name": "Valfenera",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005114": {
+"ato": 5,
+"name": "Viale",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005115": {
+"ato": 5,
+"name": "Viarigi",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005116": {
+"ato": 5,
+"name": "Vigliano d'Asti",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005117": {
+"ato": 5,
+"name": "Villafranca d'Asti",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005118": {
+"ato": 5,
+"name": "Villanova d'Asti",
+"cell": "Acquedotto della Piana S.p.A.",
+"gestore": "Acquedotto della Piana S.p.A."
+},
+"005119": {
+"ato": 5,
+"name": "Villa San Secondo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005120": {
+"ato": 5,
+"name": "Vinchio",
+"cell": "Acquedotto Valtiglione S.p.A.",
+"gestore": "Acquedotto Valtiglione S.p.A."
+},
+"005121": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"005122": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006004": {
+"ato": 5,
+"name": "Alfiano Natta",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006007": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006026": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006027": {
+"ato": 5,
+"name": "Camino",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006050": {
+"ato": 5,
+"name": "Castelletto Merli",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006051": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006056": {
+"ato": 5,
+"name": "Cella Monte",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006057": {
+"ato": 5,
+"name": "Cereseto",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006059": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006060": {
+"ato": 5,
+"name": "Coniolo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006061": {
+"ato": 5,
+"name": "Conzano",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006068": {
+"ato": 5,
+"name": "Felizzano",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006072": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006076": {
+"ato": 5,
+"name": "Fubine Monferrato",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006077": {
+"ato": 5,
+"name": "Gabiano",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006094": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006097": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006099": {
+"ato": 5,
+"name": "Moncestino",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006113": {
+"ato": 5,
+"name": "Murisengo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006115": {
+"ato": 5,
+"name": "Occimiano",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006116": {
+"ato": 5,
+"name": "Odalengo Grande",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006117": {
+"ato": 5,
+"name": "Odalengo Piccolo",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006118": {
+"ato": 5,
+"name": "Olivola",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006120": {
+"ato": 5,
+"name": "Ottiglio",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006123": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006131": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006133": {
+"ato": 5,
+"name": "Pontestura",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006135": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006141": {
+"ato": 5,
+"name": "Quargnento",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006142": {
+"ato": 5,
+"name": "Quattordio",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006149": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006150": {
+"ato": 5,
+"name": "Sala Monferrato",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006153": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006154": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006159": {
+"ato": 5,
+"name": "Serralunga di Crea",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006164": {
+"ato": 5,
+"name": "Solonghello",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006171": {
+"ato": 5,
+"name": "Terruggia",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006175": {
+"ato": 5,
+"name": "Treville",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006179": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006182": {
+"ato": 5,
+"name": "Villadeati",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006184": {
+"ato": 5,
+"name": "Villamiroglio",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006193": {
+"ato": 5,
+"name": "",
+"cell": "Consorzio Comuni Acquedotto Monferrato",
+"gestore": "Consorzio Comuni Acquedotto Monferrato"
+},
+"006001": {
+"ato": 6,
+"name": "Acqui Terme",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006002": {
+"ato": 6,
+"name": "Albera Ligure",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006003": {
+"ato": 6,
+"name": "ALESSANDRIA",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006005": {
+"ato": 6,
+"name": "Alice Bel Colle",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006192": {
+"ato": 6,
+"name": "Alluvioni Piovera",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006008": {
+"ato": 6,
+"name": "Alzano Scrivia",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006009": {
+"ato": 6,
+"name": "Arquata Scrivia",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006010": {
+"ato": 6,
+"name": "Avolasca",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006012": {
+"ato": 6,
+"name": "Basaluzzo",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006014": {
+"ato": 6,
+"name": "",
+"cell": "Comuni Riuniti Belforte Monferrato S.r.l.",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006015": {
+"ato": 6,
+"name": "Bergamasco",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006016": {
+"ato": 6,
+"name": "Berzano di Tortona",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006017": {
+"ato": 6,
+"name": "Bistagno",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006018": {
+"ato": 6,
+"name": "",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006019": {
+"ato": 6,
+"name": "",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006021": {
+"ato": 6,
+"name": "Bosco Marengo",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006022": {
+"ato": 6,
+"name": "Bosio",
+"cell": "Comuni Riuniti Belforte Monferrato S.r.l.",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006024": {
+"ato": 6,
+"name": "Brignano-Frascata",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005011": {
+"ato": 6,
+"name": "Bubbio",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006025": {
+"ato": 6,
+"name": "Cabella Ligure",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006028": {
+"ato": 6,
+"name": "Cantalupo Ligure",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006029": {
+"ato": 6,
+"name": "Capriata d'Orba",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006030": {
+"ato": 6,
+"name": "Carbonara Scrivia",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006031": {
+"ato": 6,
+"name": "Carentino",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006032": {
+"ato": 6,
+"name": "Carezzano",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006033": {
+"ato": 6,
+"name": "Carpeneto",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006034": {
+"ato": 6,
+"name": "Carrega Ligure",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+},
+"006035": {
+"ato": 6,
+"name": "Carrosio",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+},
+"006036": {
+"ato": 6,
+"name": "Cartosio",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006037": {
+"ato": 6,
+"name": "Casal Cermelli",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006038": {
+"ato": 6,
+"name": "Casaleggio Boiro",
+"cell": "S.r.l. depurazione Comuni Riuniti Belforte Monferrato S.r.l.- Valle Orba",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006040": {
+"ato": 6,
+"name": "Casalnoceto",
+"cell": "Comuni Riuniti Belforte Monferrato S.r.l.",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006041": {
+"ato": 6,
+"name": "Casasco",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006191": {
+"ato": 6,
+"name": "Cassano Spinola",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005021": {
+"ato": 6,
+"name": "Cassinasco",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006043": {
+"ato": 6,
+"name": "Cassine",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006044": {
+"ato": 6,
+"name": "Cassinelle",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006045": {
+"ato": 6,
+"name": "Castellania",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006046": {
+"ato": 6,
+"name": "",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006047": {
+"ato": 6,
+"name": "",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006048": {
+"ato": 6,
+"name": "Castelletto d'Erro",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006049": {
+"ato": 6,
+"name": "Castelletto d'Orba",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006052": {
+"ato": 6,
+"name": "",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006053": {
+"ato": 6,
+"name": "Castelnuovo Scrivia",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006054": {
+"ato": 6,
+"name": "Castelspina",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006055": {
+"ato": 6,
+"name": "Cavatore",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006058": {
+"ato": 6,
+"name": "Cerreto Grue",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005037": {
+"ato": 6,
+"name": "Cessole",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006062": {
+"ato": 6,
+"name": "Costa Vescovato",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+},
+"006063": {
+"ato": 6,
+"name": "Cremolino",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006065": {
+"ato": 6,
+"name": "Denice",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006066": {
+"ato": 6,
+"name": "Dernice",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006067": {
+"ato": 6,
+"name": "Fabbrica Curone",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006069": {
+"ato": 6,
+"name": "Fraconalto",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006070": {
+"ato": 6,
+"name": "Francavilla Bisio",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006071": {
+"ato": 6,
+"name": "Frascaro",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006074": {
+"ato": 6,
+"name": "Fresonara",
+"cell": "S.r.l. depurazione Comuni Riuniti Belforte Monferrato S.r.l.- Valle Orba",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006075": {
+"ato": 6,
+"name": "Frugarolo",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006078": {
+"ato": 6,
+"name": "Gamalero",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006079": {
+"ato": 6,
+"name": "Garbagna",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006081": {
+"ato": 6,
+"name": "Gavi",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006083": {
+"ato": 6,
+"name": "Gremiasco",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006084": {
+"ato": 6,
+"name": "Grognardo",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006085": {
+"ato": 6,
+"name": "Grondona",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006086": {
+"ato": 6,
+"name": "Guazzora",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006087": {
+"ato": 6,
+"name": "Isola Sant'Antonio",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006088": {
+"ato": 6,
+"name": "Lerma",
+"cell": "S.r.l. depurazione Comuni Riuniti Belforte Monferrato S.r.l.- Valle Orba",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"005060": {
+"ato": 6,
+"name": "Loazzolo",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006090": {
+"ato": 6,
+"name": "Malvicino",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006091": {
+"ato": 6,
+"name": "Masio",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006092": {
+"ato": 6,
+"name": "Melazzo",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006093": {
+"ato": 6,
+"name": "Merana",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006095": {
+"ato": 6,
+"name": "Molare",
+"cell": "Amag S.p.A. – Gestione Acqua per depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006096": {
+"ato": 6,
+"name": "Molino dei Torti",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005064": {
+"ato": 6,
+"name": "Mombaldone",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006098": {
+"ato": 6,
+"name": "Momperone",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005068": {
+"ato": 6,
+"name": "Monastero Bormida",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006100": {
+"ato": 6,
+"name": "Mongiardino Ligure",
+"cell": "Acqua per fognatura e depurazione Comune in ECONOMIA per acquedotto – Gestione",
+"gestore": "Comune in economia"
+},
+"006101": {
+"ato": 6,
+"name": "Monleale",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005072": {
+"ato": 6,
+"name": "Montabone",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006102": {
+"ato": 6,
+"name": "Montacuto",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006103": {
+"ato": 6,
+"name": "Montaldeo",
+"cell": "S.r.l. depurazione Comuni Riuniti Belforte Monferrato S.r.l.- Valle Orba",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006104": {
+"ato": 6,
+"name": "Montaldo Bormida",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006105": {
+"ato": 6,
+"name": "Montecastello",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006106": {
+"ato": 6,
+"name": "",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006107": {
+"ato": 6,
+"name": "Montegioco",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006108": {
+"ato": 6,
+"name": "Montemarzino",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006110": {
+"ato": 6,
+"name": "Morbello",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006111": {
+"ato": 6,
+"name": "Mornese",
+"cell": "S.r.l. depurazione Comuni Riuniti Belforte Monferrato S.r.l.- Valle Orba",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006112": {
+"ato": 6,
+"name": "Morsasco",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006114": {
+"ato": 6,
+"name": "Novi Ligure",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005081": {
+"ato": 6,
+"name": "Olmo Gentile",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006119": {
+"ato": 6,
+"name": "Orsara Bormida",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006121": {
+"ato": 6,
+"name": "Ovada",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006122": {
+"ato": 6,
+"name": "Oviglio",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006124": {
+"ato": 6,
+"name": "Paderna",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006125": {
+"ato": 6,
+"name": "Pareto",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006126": {
+"ato": 6,
+"name": "Parodi Ligure",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006127": {
+"ato": 6,
+"name": "Pasturana",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006129": {
+"ato": 6,
+"name": "Pietra Marazzi",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006132": {
+"ato": 6,
+"name": "Pontecurone",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006134": {
+"ato": 6,
+"name": "Ponti",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006136": {
+"ato": 6,
+"name": "Ponzone",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006137": {
+"ato": 6,
+"name": "Pozzol Groppo",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006138": {
+"ato": 6,
+"name": "Pozzolo Formigaro",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006139": {
+"ato": 6,
+"name": "Prasco",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006140": {
+"ato": 6,
+"name": "Predosa",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006143": {
+"ato": 6,
+"name": "Ricaldone",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006144": {
+"ato": 6,
+"name": "Rivalta Bormida",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006145": {
+"ato": 6,
+"name": "Rivarone",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006147": {
+"ato": 6,
+"name": "Rocca Grimalda",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006146": {
+"ato": 6,
+"name": "Roccaforte Ligure",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+},
+"005094": {
+"ato": 6,
+"name": "Roccaverano",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006148": {
+"ato": 6,
+"name": "Rocchetta Ligure",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005095": {
+"ato": 6,
+"name": "Rocchetta Palafea",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006151": {
+"ato": 6,
+"name": "Sale",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006152": {
+"ato": 6,
+"name": "San Cristoforo",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005098": {
+"ato": 6,
+"name": "",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006155": {
+"ato": 6,
+"name": "",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006156": {
+"ato": 6,
+"name": "Sant'Agata Fossili",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006157": {
+"ato": 6,
+"name": "Sardigliano",
+"cell": "Comuni Riuniti Belforte Monferrato S.r.l.",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006158": {
+"ato": 6,
+"name": "Sarezzano",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005104": {
+"ato": 6,
+"name": "Serole",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006160": {
+"ato": 6,
+"name": "Serravalle Scrivia",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"005105": {
+"ato": 6,
+"name": "Sessame",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006161": {
+"ato": 6,
+"name": "Sezzadio",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006162": {
+"ato": 6,
+"name": "Silvano d'Orba",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006163": {
+"ato": 6,
+"name": "Solero",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006165": {
+"ato": 6,
+"name": "Spigno Monferrato",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006166": {
+"ato": 6,
+"name": "Spineto Scrivia",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006167": {
+"ato": 6,
+"name": "Stazzano",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006168": {
+"ato": 6,
+"name": "Strevi",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006169": {
+"ato": 6,
+"name": "Tagliolo Monferrato",
+"cell": "Comuni Riuniti Belforte Monferrato S.r.l.- Gestione",
+"gestore": "Comuni Riuniti Belforte Monferrato S.r.l."
+},
+"006170": {
+"ato": 6,
+"name": "Tassarolo",
+"cell": "Gestione Acqua S.p.A.- Valle Orba S.r.l. depurazione",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006172": {
+"ato": 6,
+"name": "Terzo",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006174": {
+"ato": 6,
+"name": "Tortona",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006176": {
+"ato": 6,
+"name": "Trisobbio",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"005113": {
+"ato": 6,
+"name": "Vesime",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006180": {
+"ato": 6,
+"name": "Vignole Borbera",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006181": {
+"ato": 6,
+"name": "Viguzzolo",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006183": {
+"ato": 6,
+"name": "Villalvernia",
+"cell": "omuni Riuniti Belforte Monferrato S.r.l. - Gestione",
+"gestore": "omuni Riuniti Belforte Monferrato S.r.l. - Gestione"
+},
+"006186": {
+"ato": 6,
+"name": "Villaromagnano",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006187": {
+"ato": 6,
+"name": "Visone",
+"cell": "Amag S.p.A.",
+"gestore": "Amag S.p.A."
+},
+"006188": {
+"ato": 6,
+"name": "Volpedo",
+"cell": "Gestione Acqua S.p.A.",
+"gestore": "Gestione Acqua S.p.A."
+},
+"006189": {
+"ato": 6,
+"name": "Volpeglino",
+"cell": "omuni Riuniti Belforte Monferrato S.r.l. - Gestione",
+"gestore": "omuni Riuniti Belforte Monferrato S.r.l. - Gestione"
+},
+"006190": {
+"ato": 6,
+"name": "Voltaggio",
+"cell": "Comune in ECONOMIA",
+"gestore": "Comune in economia"
+}
+}

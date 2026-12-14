@@ -1,0 +1,557 @@
+lau_id,municipality,county,population
+00019,Andrijaševci,Vukovarsko-srijemska,4075.0
+00027,Antunovac,Osječko-baranjska,3703.0
+00035,Babina Greda,Vukovarsko-srijemska,3572.0
+00043,Bakar,Primorsko-goranska,8279.0
+00051,Bale - Valle,Istarska,1127.0
+00060,Barban,Istarska,2721.0
+00078,Barilović,Karlovačka,2990.0
+00086,Baška,Primorsko-goranska,1674.0
+00094,Baška Voda,Splitsko-dalmatinska,2775.0
+00108,Bebrina,Brodsko-posavska,3252.0
+00116,Bedekovčina,Krapinsko-zagorska,8041.0
+00124,Bednja,Varaždinska,3992.0
+00132,Beli Manastir,Osječko-baranjska,10068.0
+00159,Belica,Međimurska,3176.0
+00167,Belišće,Osječko-baranjska,10825.0
+00175,Benkovac,Zadarska,11026.0
+00183,Berek,Bjelovarsko-bilogorska,1443.0
+00191,Beretinec,Varaždinska,2176.0
+00205,Bibinje,Zadarska,3985.0
+00213,Bilje,Osječko-baranjska,5642.0
+00221,Biograd Na Moru,Zadarska,5569.0
+00230,Bizovac,Osječko-baranjska,4507.0
+00248,Bjelovar,Bjelovarsko-bilogorska,40276.0
+00256,Blato,Dubrovačko-neretvanska,3593.0
+00264,Bogdanovci,Vukovarsko-srijemska,1960.0
+00272,Bol,Splitsko-dalmatinska,1630.0
+00299,Borovo,Vukovarsko-srijemska,5056.0
+00302,Bosiljevo,Karlovačka,1284.0
+00329,Bošnjaci,Vukovarsko-srijemska,3901.0
+00337,Brckovljani,Zagrebačka,6837.0
+00345,Brdovec,Zagrebačka,11134.0
+00353,Brestovac,Požeško-slavonska,3726.0
+00361,Breznica,Varaždinska,2200.0
+00370,Brinje,Ličko-senjska,3256.0
+00388,Brod Moravice,Primorsko-goranska,866.0
+00396,Brodski Stupnik,Brodsko-posavska,3036.0
+00400,Brtonigla - Verteneglio,Istarska,1626.0
+00418,Budinščina,Krapinsko-zagorska,2503.0
+00426,Buje - Buie,Istarska,5182.0
+00434,Buzet,Istarska,6133.0
+00442,Cerna,Vukovarsko-srijemska,4595.0
+00469,Cernik,Brodsko-posavska,3640.0
+00477,Cerovlje,Istarska,1677.0
+00485,Cestica,Varaždinska,5806.0
+00493,Cetingrad,Karlovačka,2027.0
+00507,Cista Provo,Splitsko-dalmatinska,2335.0
+00515,Civljane,Šibensko-kninska,239.0
+00523,Cres,Primorsko-goranska,2879.0
+00531,Crikvenica,Primorsko-goranska,11122.0
+00540,Crnac,Virovitičko-podravska,1456.0
+00558,Čabar,Primorsko-goranska,3770.0
+00566,Čačinci,Virovitičko-podravska,2802.0
+00574,Čađavica,Virovitičko-podravska,2009.0
+00582,Čaglin,Požeško-slavonska,2723.0
+00604,Čakovec,Međimurska,27104.0
+00612,Čavle,Primorsko-goranska,7220.0
+00639,Čazma,Bjelovarsko-bilogorska,8077.0
+00647,Čeminac,Osječko-baranjska,2909.0
+00655,Čepin,Osječko-baranjska,11599.0
+00663,Darda,Osječko-baranjska,6908.0
+00671,Daruvar,Bjelovarsko-bilogorska,11633.0
+00680,Davor,Brodsko-posavska,3015.0
+00698,Delnice,Primorsko-goranska,5952.0
+00701,Desinić,Krapinsko-zagorska,2933.0
+00710,Dežanovac,Bjelovarsko-bilogorska,2715.0
+00728,Dicmo,Splitsko-dalmatinska,2802.0
+00744,Dobrinj,Primorsko-goranska,2078.0
+00752,Domašinec,Međimurska,2251.0
+00779,Brela,Splitsko-dalmatinska,1703.0
+00787,Donja Dubrava,Međimurska,1920.0
+00795,Donja Stubica,Krapinsko-zagorska,5680.0
+00809,Donja Voća,Varaždinska,2443.0
+00817,Donji Andrijevci,Brodsko-posavska,3709.0
+00825,Donji Kraljevec,Međimurska,4659.0
+00833,Donji Kukuruzari,Sisačko-moslavačka,1634.0
+00841,Donji Lapac,Ličko-senjska,2113.0
+00850,Martijanec,Varaždinska,3843.0
+00868,Donji Miholjac,Osječko-baranjska,9491.0
+00876,Muć,Splitsko-dalmatinska,3882.0
+00884,Proložac,Splitsko-dalmatinska,3802.0
+00892,Donji Vidovec,Međimurska,1399.0
+00906,Draganić,Karlovačka,2741.0
+00914,Draž,Osječko-baranjska,2767.0
+00922,Drenovci,Vukovarsko-srijemska,5174.0
+00949,Drenje,Osječko-baranjska,2700.0
+00957,Drniš,Šibensko-kninska,7498.0
+00965,Drnje,Koprivničko-križevačka,1863.0
+00973,Dubrava,Zagrebačka,5245.0
+00981,Dubrovnik,Dubrovačko-neretvanska,42615.0
+00990,Duga Resa,Karlovačka,11180.0
+01007,Dugi Rat,Splitsko-dalmatinska,7092.0
+01015,Dugo Selo,Zagrebačka,17466.0
+01023,Dvor,Sisačko-moslavačka,5570.0
+01031,Đakovo,Osječko-baranjska,27745.0
+01040,Đelekovec,Koprivničko-križevačka,1533.0
+01058,Đulovac,Bjelovarsko-bilogorska,3245.0
+01066,Đurđenovac,Osječko-baranjska,6750.0
+01074,Đurđevac,Koprivničko-križevačka,8264.0
+01082,Đurmanec,Krapinsko-zagorska,4235.0
+01104,Erdut,Osječko-baranjska,7308.0
+01112,Ernestinovo,Osječko-baranjska,2189.0
+01139,Ervenik,Šibensko-kninska,1105.0
+01147,Farkaševac,Zagrebačka,1937.0
+01155,Ferdinandovac,Koprivničko-križevačka,1750.0
+01163,Feričanci,Osječko-baranjska,2134.0
+01171,Fužine,Primorsko-goranska,1592.0
+01180,Garčin,Brodsko-posavska,4806.0
+01198,Garešnica,Bjelovarsko-bilogorska,10472.0
+01201,Generalski Stol,Karlovačka,2642.0
+01210,Glina,Sisačko-moslavačka,9283.0
+01228,Gola,Koprivničko-križevačka,2431.0
+01236,Goričan,Međimurska,2823.0
+01244,Gorjani,Osječko-baranjska,1591.0
+01252,Gornja Stubica,Krapinsko-zagorska,5284.0
+01279,Gornji Bogićevci,Brodsko-posavska,1975.0
+01295,Gornji Kneginec,Varaždinska,5349.0
+01309,Gospić,Ličko-senjska,12745.0
+01317,Gračac,Zadarska,4690.0
+01325,Gračišće,Istarska,1419.0
+01333,Grad Zagreb,Grad Zagreb,790017.0
+01341,Gradac,Splitsko-dalmatinska,3261.0
+01350,Gradec,Zagrebačka,3681.0
+01368,Gradina,Virovitičko-podravska,3850.0
+01376,Gradište,Vukovarsko-srijemska,2773.0
+01384,Grožnjan - Grisignana,Istarska,736.0
+01392,Grubišno Polje,Bjelovarsko-bilogorska,6478.0
+01406,Gundinci,Brodsko-posavska,2027.0
+01414,Gunja,Vukovarsko-srijemska,3732.0
+01449,Hercegovac,Bjelovarsko-bilogorska,2383.0
+01457,Hlebine,Koprivničko-križevačka,1304.0
+01465,Hrašćina,Krapinsko-zagorska,1617.0
+01481,Hrvace,Splitsko-dalmatinska,3617.0
+01490,Hrvatska Dubica,Sisačko-moslavačka,2089.0
+01503,Hrvatska Kostajnica,Sisačko-moslavačka,2756.0
+01511,Breznički Hum,Varaždinska,1356.0
+01520,Hum Na Sutli,Krapinsko-zagorska,5060.0
+01538,Hvar,Splitsko-dalmatinska,4251.0
+01546,Ilok,Vukovarsko-srijemska,6767.0
+01554,Imotski,Splitsko-dalmatinska,10764.0
+01562,Ivanec,Varaždinska,13758.0
+01589,Ivanić-Grad,Zagrebačka,14548.0
+01597,Ivankovo,Vukovarsko-srijemska,8006.0
+01619,Ivanska,Bjelovarsko-bilogorska,2911.0
+01635,Jakovlje,Zagrebačka,3930.0
+01643,Jakšić,Požeško-slavonska,4058.0
+01651,Jalžabet,Varaždinska,3615.0
+01660,Jarmina,Vukovarsko-srijemska,2458.0
+01678,Jasenice,Zadarska,1398.0
+01686,Jasenovac,Sisačko-moslavačka,1997.0
+01694,Jastrebarsko,Zagrebačka,15866.0
+01708,Jelenje,Primorsko-goranska,5344.0
+01716,Jelsa,Splitsko-dalmatinska,3582.0
+01724,Josipdol,Karlovačka,3773.0
+01732,Kali,Zadarska,1638.0
+01759,Kanfanar,Istarska,1543.0
+01767,Kapela,Bjelovarsko-bilogorska,2984.0
+01775,Kaptol,Požeško-slavonska,3472.0
+01783,Karlobag,Ličko-senjska,917.0
+01791,Karlovac,Karlovačka,55705.0
+01805,Kastav,Primorsko-goranska,10440.0
+01813,Kaštela,Splitsko-dalmatinska,38667.0
+01830,Kijevo,Šibensko-kninska,417.0
+01848,Kistanje,Šibensko-kninska,3481.0
+01856,Klakar,Brodsko-posavska,2319.0
+01864,Klana,Primorsko-goranska,1975.0
+01872,Klanjec,Krapinsko-zagorska,2915.0
+01899,Klenovnik,Varaždinska,2022.0
+01902,Klinča Sela,Zagrebačka,5231.0
+01929,Klis,Splitsko-dalmatinska,4801.0
+01937,Kloštar Ivanić,Zagrebačka,6091.0
+01945,Kloštar Podravski,Koprivničko-križevačka,3306.0
+01953,Kneževi Vinogradi,Osječko-baranjska,4614.0
+01961,Knin,Šibensko-kninska,15407.0
+01970,Komiža,Splitsko-dalmatinska,1526.0
+01988,Konavle,Dubrovačko-neretvanska,8577.0
+01996,Končanica,Bjelovarsko-bilogorska,2360.0
+02003,Konjščina,Krapinsko-zagorska,3790.0
+02011,Koprivnica,Koprivničko-križevačka,30854.0
+02020,Koprivnički Bregi,Koprivničko-križevačka,2381.0
+02038,Koprivnički Ivanec,Koprivničko-križevačka,2121.0
+02046,Korčula,Dubrovačko-neretvanska,5663.0
+02054,Koška,Osječko-baranjska,3980.0
+02062,Kotoriba,Međimurska,3224.0
+02089,Kraljevec Na Sutli,Krapinsko-zagorska,1727.0
+02097,Kraljevica,Primorsko-goranska,4618.0
+02119,Krapina,Krapinsko-zagorska,12480.0
+02127,Krapinske Toplice,Krapinsko-zagorska,5367.0
+02135,Križ,Zagrebačka,6963.0
+02143,Križevci,Koprivničko-križevačka,21122.0
+02151,Krk,Primorsko-goranska,6281.0
+02160,Krnjak,Karlovačka,1985.0
+02178,Kršan,Istarska,2951.0
+02194,Kula Norinska,Dubrovačko-neretvanska,1748.0
+02208,Kutina,Sisačko-moslavačka,22760.0
+02216,Kutjevo,Požeško-slavonska,6247.0
+02224,Labin,Istarska,11642.0
+02232,Lanišće,Istarska,329.0
+02259,Lasinja,Karlovačka,1624.0
+02267,Lastovo,Dubrovačko-neretvanska,792.0
+02275,Legrad,Koprivničko-križevačka,2241.0
+02283,Lekenik,Sisačko-moslavačka,6032.0
+02291,Lepoglava,Varaždinska,8283.0
+02305,Levanjska Varoš,Osječko-baranjska,1194.0
+02313,Lipik,Požeško-slavonska,6170.0
+02321,Lipovljani,Sisačko-moslavačka,3455.0
+02348,Lišane Ostrovičke,Zadarska,698.0
+02356,Ližnjan - Lisignano,Istarska,3965.0
+02364,Lobor,Krapinsko-zagorska,3188.0
+02372,Lokve,Primorsko-goranska,1049.0
+02399,Lovas,Vukovarsko-srijemska,1214.0
+02402,Lovinac,Ličko-senjska,1007.0
+02429,Lovran,Primorsko-goranska,4101.0
+02437,Lovreć,Splitsko-dalmatinska,1699.0
+02445,Ludbreg,Varaždinska,8478.0
+02453,Lukač,Virovitičko-podravska,3634.0
+02461,Lupoglav,Istarska,924.0
+02470,Ljubešćica,Varaždinska,1858.0
+02488,Mače,Krapinsko-zagorska,2534.0
+02496,Makarska,Splitsko-dalmatinska,13834.0
+02500,Mala Subotica,Međimurska,5452.0
+02518,Mali Bukovec,Varaždinska,2212.0
+02526,Mali Lošinj,Primorsko-goranska,8116.0
+02534,Malinska-Dubašnica,Primorsko-goranska,3134.0
+02542,Marčana,Istarska,4253.0
+02569,Marija Bistrica,Krapinsko-zagorska,5976.0
+02577,Marijanci,Osječko-baranjska,2405.0
+02585,Marina,Splitsko-dalmatinska,4595.0
+02593,Martinska Ves,Sisačko-moslavačka,3488.0
+02607,Maruševec,Varaždinska,6381.0
+02615,Matulji,Primorsko-goranska,11246.0
+02631,Medulin,Istarska,6481.0
+02640,Metković,Dubrovačko-neretvanska,16788.0
+02658,Mihovljan,Krapinsko-zagorska,1938.0
+02666,Mikleuš,Virovitičko-podravska,1464.0
+02674,Milna,Splitsko-dalmatinska,1034.0
+02682,Mljet,Dubrovačko-neretvanska,1088.0
+02704,Molve,Koprivničko-križevačka,2189.0
+02712,Podravska Moslavina,Osječko-baranjska,1202.0
+02739,Mošćenička Draga,Primorsko-goranska,1535.0
+02747,Motovun - Montona,Istarska,1004.0
+02755,Mrkopalj,Primorsko-goranska,1214.0
+02763,Mursko Središće,Međimurska,6307.0
+02780,Našice,Osječko-baranjska,16224.0
+02798,Nedelišće,Međimurska,11975.0
+02801,Nerežišća,Splitsko-dalmatinska,862.0
+02810,Netretić,Karlovačka,2862.0
+02828,Nin,Zadarska,2744.0
+02836,Nova Bukovica,Virovitičko-podravska,1771.0
+02844,Nova Gradiška,Brodsko-posavska,14229.0
+02852,Nova Kapela,Brodsko-posavska,4227.0
+02879,Nova Rača,Bjelovarsko-bilogorska,3433.0
+02887,Novalja,Ličko-senjska,3663.0
+02895,Novi Marof,Varaždinska,13246.0
+02909,Novi Vinodolski,Primorsko-goranska,5113.0
+02917,Novigrad - Cittanova,Istarska,4345.0
+02925,Novigrad Podravski,Koprivničko-križevačka,2872.0
+02933,Novska,Sisačko-moslavačka,13518.0
+02941,Nuštar,Vukovarsko-srijemska,5793.0
+02950,Nijemci,Vukovarsko-srijemska,4705.0
+02968,Obrovac,Zadarska,4323.0
+02976,Ogulin,Karlovačka,13915.0
+02984,Promina,Šibensko-kninska,1136.0
+02992,Okučani,Brodsko-posavska,3447.0
+03000,Omiš,Splitsko-dalmatinska,14936.0
+03018,Omišalj,Primorsko-goranska,2983.0
+03026,Opatija,Primorsko-goranska,11659.0
+03034,Oprisavci,Brodsko-posavska,2508.0
+03042,Oprtalj - Portole,Istarska,850.0
+03069,Opuzen,Dubrovačko-neretvanska,3254.0
+03077,Orahovica,Virovitičko-podravska,5304.0
+03085,Orebić,Dubrovačko-neretvanska,4122.0
+03093,Oriovac,Brodsko-posavska,5824.0
+03107,Biskupija,Šibensko-kninska,1699.0
+03115,Oroslavje,Krapinsko-zagorska,6138.0
+03123,Osijek,Osječko-baranjska,108048.0
+03131,Otočac,Ličko-senjska,9778.0
+03140,Otok,Splitsko-dalmatinska,5474.0
+03158,Ozalj,Karlovačka,6817.0
+03166,Pag,Zadarska,3846.0
+03174,Pakoštane,Zadarska,4123.0
+03182,Pakrac,Požeško-slavonska,8460.0
+03204,Pašman,Zadarska,2082.0
+03212,Pazin,Istarska,8638.0
+03239,Perušić,Ličko-senjska,2638.0
+03247,Peteranec,Koprivničko-križevačka,2704.0
+03255,Petlovac,Osječko-baranjska,2405.0
+03263,Petrijanec,Varaždinska,4812.0
+03271,Petrijevci,Osječko-baranjska,2870.0
+03280,Petrinja,Sisačko-moslavačka,24671.0
+03298,Petrovsko,Krapinsko-zagorska,2656.0
+03301,Pićan,Istarska,1827.0
+03310,Pisarovina,Zagrebačka,3689.0
+03328,Pitomača,Virovitičko-podravska,10059.0
+03336,Plaški,Karlovačka,2090.0
+03344,Pleternica,Požeško-slavonska,11323.0
+03352,Ploče,Dubrovačko-neretvanska,10135.0
+03379,Podbablje,Splitsko-dalmatinska,4680.0
+03387,Podcrkavlje,Brodsko-posavska,2553.0
+03395,Podgora,Splitsko-dalmatinska,2518.0
+03409,Podgorač,Osječko-baranjska,2877.0
+03417,Podstrana,Splitsko-dalmatinska,9129.0
+03425,Podturen,Međimurska,3873.0
+03433,Pojezerje,Dubrovačko-neretvanska,991.0
+03441,Polača,Zadarska,1468.0
+03450,Poličnik,Zadarska,4469.0
+03468,Popovac,Osječko-baranjska,2084.0
+03476,Popovača,Sisačko-moslavačka,11905.0
+03484,Poreč - Parenzo,Istarska,16696.0
+03492,Posedarje,Zadarska,3607.0
+03506,Postira,Splitsko-dalmatinska,1559.0
+03514,Požega,Požeško-slavonska,26248.0
+03522,Pregrada,Krapinsko-zagorska,6594.0
+03549,Preko,Zadarska,3805.0
+03557,Prelog,Međimurska,7815.0
+03565,Preseka,Zagrebačka,1448.0
+03573,Primošten,Šibensko-kninska,2828.0
+03581,Pučišća,Splitsko-dalmatinska,2171.0
+03590,Pula - Pola,Istarska,57460.0
+03603,Punat,Primorsko-goranska,1973.0
+03611,Punitovci,Osječko-baranjska,1803.0
+03620,Pušća,Zagrebačka,2700.0
+03638,Rab,Primorsko-goranska,8065.0
+03646,Radoboj,Krapinsko-zagorska,3387.0
+03654,Rakovica,Karlovačka,2387.0
+03662,Rasinja,Koprivničko-križevačka,3267.0
+03689,Raša,Istarska,3183.0
+03697,Ravna Gora,Primorsko-goranska,2430.0
+03719,Ražanac,Zadarska,2940.0
+03727,Rešetari,Brodsko-posavska,4753.0
+03735,Rijeka,Primorsko-goranska,128624.0
+03743,Rovinj - Rovigno,Istarska,14294.0
+03751,Rovišće,Bjelovarsko-bilogorska,4822.0
+03760,Rugvica,Zagrebačka,7871.0
+03778,Ružić,Šibensko-kninska,1591.0
+03786,Saborsko,Karlovačka,632.0
+03794,Sali,Zadarska,1698.0
+03808,Samobor,Zagrebačka,37633.0
+03816,Satnica Đakovačka,Osječko-baranjska,2123.0
+03824,Seget,Splitsko-dalmatinska,4854.0
+03832,Selca,Splitsko-dalmatinska,1804.0
+03859,Selnica,Međimurska,2991.0
+03867,Semeljci,Osječko-baranjska,4362.0
+03875,Senj,Ličko-senjska,7182.0
+03883,Sibinj,Brodsko-posavska,6895.0
+03891,Sinj,Splitsko-dalmatinska,24826.0
+03905,Sirač,Bjelovarsko-bilogorska,2218.0
+03913,Sisak,Sisačko-moslavačka,47768.0
+03930,Skrad,Primorsko-goranska,1062.0
+03948,Skradin,Šibensko-kninska,3825.0
+03956,Slatina,Virovitičko-podravska,13686.0
+03964,Slavonski Brod,Brodsko-posavska,59141.0
+03972,Slavonski Šamac,Brodsko-posavska,2169.0
+03999,Slivno,Dubrovačko-neretvanska,1999.0
+04006,Slunj,Karlovačka,5076.0
+04022,Smokvica,Dubrovačko-neretvanska,916.0
+04057,Sokolovac,Koprivničko-križevačka,3417.0
+04065,Solin,Splitsko-dalmatinska,23926.0
+04073,Sopje,Virovitičko-podravska,2320.0
+04090,Split,Splitsko-dalmatinska,178102.0
+04103,Sračinec,Varaždinska,4842.0
+04111,Stankovci,Zadarska,2003.0
+04120,Stara Gradiška,Brodsko-posavska,1363.0
+04138,Stari Grad,Splitsko-dalmatinska,2781.0
+04146,Stari Jankovci,Vukovarsko-srijemska,4405.0
+04154,Stari Mikanovci,Vukovarsko-srijemska,2956.0
+04162,Starigrad,Zadarska,1876.0
+04189,Staro Petrovo Selo,Brodsko-posavska,5186.0
+04197,Ston,Dubrovačko-neretvanska,2407.0
+04219,Strizivojna,Osječko-baranjska,2525.0
+04227,Stubičke Toplice,Krapinsko-zagorska,2805.0
+04235,Sućuraj,Splitsko-dalmatinska,463.0
+04243,Suhopolje,Virovitičko-podravska,6683.0
+04251,Sukošan,Zadarska,4583.0
+04260,Sunja,Sisačko-moslavačka,5748.0
+04278,Supetar,Splitsko-dalmatinska,4074.0
+04286,Sveti Filip I Jakov,Zadarska,4606.0
+04294,Sveti Ivan Zelina,Zagrebačka,15959.0
+04308,Sveti Križ Začretje,Krapinsko-zagorska,6165.0
+04316,Sveti Lovreč,Istarska,1015.0
+04324,Sveta Nedelja,Istarska,2987.0
+04332,Sveti Petar U Šumi,Istarska,1065.0
+04359,Svetvinčenat,Istarska,2202.0
+04367,Sveta Nedelja,Zagrebačka,18059.0
+04375,Sveti Đurđ,Varaždinska,3804.0
+04383,Sveti Ilija,Varaždinska,3511.0
+04391,Sveti Ivan Žabno,Koprivničko-križevačka,5222.0
+04405,Sveti Juraj Na Bregu,Međimurska,5090.0
+04413,Sveti Martin Na Muri,Međimurska,2605.0
+04421,Sveti Petar Orehovec,Koprivničko-križevačka,4583.0
+04430,Šestanovac,Splitsko-dalmatinska,1958.0
+04448,Šibenik,Šibensko-kninska,46332.0
+04456,Škabrnja,Zadarska,1776.0
+04472,Šolta,Splitsko-dalmatinska,1700.0
+04499,Špišić Bukovica,Virovitičko-podravska,4221.0
+04502,Štefanje,Bjelovarsko-bilogorska,2030.0
+04529,Štrigova,Međimurska,2766.0
+04537,Tinjan,Istarska,1684.0
+04545,Tisno,Šibensko-kninska,3094.0
+04553,Plitvička Jezera,Ličko-senjska,4373.0
+04561,Tompojevci,Vukovarsko-srijemska,1565.0
+04570,Topusko,Sisačko-moslavačka,2985.0
+04588,Tordinci,Vukovarsko-srijemska,2032.0
+04596,Tovarnik,Vukovarsko-srijemska,2775.0
+04600,Trilj,Splitsko-dalmatinska,9109.0
+04618,Trnava,Osječko-baranjska,1600.0
+04626,Trnovec Bartolovečki,Varaždinska,6884.0
+04634,Trogir,Splitsko-dalmatinska,13192.0
+04642,Trpinja,Vukovarsko-srijemska,5572.0
+04669,Tuhelj,Krapinsko-zagorska,2104.0
+04677,Udbina,Ličko-senjska,1874.0
+04685,Umag - Umago,Istarska,13467.0
+04693,Unešić,Šibensko-kninska,1686.0
+04715,Valpovo,Osječko-baranjska,11563.0
+04723,Varaždin,Varaždinska,46946.0
+04731,Varaždinske Toplice,Varaždinska,6364.0
+04740,Vela Luka,Dubrovačko-neretvanska,4137.0
+04758,Velika,Požeško-slavonska,5607.0
+04766,Velika Kopanica,Brodsko-posavska,3308.0
+04774,Velika Ludina,Sisačko-moslavačka,2625.0
+04782,Velika Pisanica,Bjelovarsko-bilogorska,1781.0
+04804,Veliki Grđevac,Bjelovarsko-bilogorska,2849.0
+04812,Veliko Trgovišće,Krapinsko-zagorska,4945.0
+04839,Veliko Trojstvo,Bjelovarsko-bilogorska,2741.0
+04847,Vidovec,Varaždinska,5425.0
+04855,Viljevo,Osječko-baranjska,2065.0
+04863,Vinica,Varaždinska,3389.0
+04871,Vinkovci,Vukovarsko-srijemska,35312.0
+04880,Vinodolska Općina,Primorsko-goranska,3577.0
+04898,Vir,Zadarska,3000.0
+04901,Virje,Koprivničko-križevačka,4587.0
+04910,Virovitica,Virovitičko-podravska,21291.0
+04928,Vis,Splitsko-dalmatinska,1934.0
+04936,Visoko,Varaždinska,1518.0
+04944,Viškovci,Osječko-baranjska,1906.0
+04952,Viškovo,Primorsko-goranska,14445.0
+04979,Višnjan - Visignano,Istarska,2274.0
+04987,Vižinada - Visinada,Istarska,1158.0
+04995,Voćin,Virovitičko-podravska,2382.0
+05002,Vodice,Šibensko-kninska,8875.0
+05029,Vodnjan - Dignano,Istarska,6119.0
+05037,Vojnić,Karlovačka,4764.0
+05045,Vratišinec,Međimurska,1984.0
+05053,Vrbanja,Vukovarsko-srijemska,3940.0
+05061,Vrbje,Brodsko-posavska,2215.0
+05070,Vrbnik,Primorsko-goranska,1260.0
+05088,Vrbovec,Zagrebačka,14797.0
+05096,Vrbovsko,Primorsko-goranska,5076.0
+05100,Gvozd,Sisačko-moslavačka,2970.0
+05118,Vrgorac,Splitsko-dalmatinska,6572.0
+05126,Vrhovine,Ličko-senjska,1381.0
+05134,Vrlika,Splitsko-dalmatinska,2177.0
+05142,Vrpolje,Brodsko-posavska,3521.0
+05169,Vrsar - Orsera,Istarska,2162.0
+05177,Vuka,Osječko-baranjska,1200.0
+05185,Vukovar,Vukovarsko-srijemska,27683.0
+05193,Zabok,Krapinsko-zagorska,8994.0
+05207,Zadar,Zadarska,75062.0
+05215,Zagorska Sela,Krapinsko-zagorska,996.0
+05223,Zagvozd,Splitsko-dalmatinska,1188.0
+05231,Zažablje,Dubrovačko-neretvanska,757.0
+05240,Zdenci,Virovitičko-podravska,1904.0
+05258,Zemunik Donji,Zadarska,2060.0
+05266,Zlatar,Krapinsko-zagorska,6096.0
+05274,Zlatar Bistrica,Krapinsko-zagorska,2600.0
+05282,Zmijavci,Splitsko-dalmatinska,2048.0
+05304,Žakanje,Karlovačka,1889.0
+05312,Žminj,Istarska,3483.0
+05339,Krašić,Zagrebačka,2640.0
+05347,Županja,Vukovarsko-srijemska,12090.0
+05355,Otok,Vukovarsko-srijemska,6343.0
+05363,Rakovec,Zagrebačka,1252.0
+05371,Novigrad,Zadarska,2375.0
+05380,Kostrena,Primorsko-goranska,4180.0
+05398,Marija Gorica,Zagrebačka,2233.0
+05401,Žumberak,Zagrebačka,883.0
+05410,Velika Gorica,Zagrebačka,63517.0
+05428,Orle,Zagrebačka,1975.0
+05436,Zaprešić,Zagrebačka,25223.0
+05444,Pokupsko,Zagrebačka,2224.0
+05452,Kravarsko,Zagrebačka,1987.0
+05479,Bistra,Zagrebačka,6632.0
+05487,Luka,Zagrebačka,1351.0
+05495,Dubravica,Zagrebačka,1437.0
+05509,Bedenica,Zagrebačka,1432.0
+05517,Stupnik,Zagrebačka,3735.0
+05525,Jesenje,Krapinsko-zagorska,1560.0
+05533,Kumrovec,Krapinsko-zagorska,1588.0
+05541,Novi Golubovec,Krapinsko-zagorska,996.0
+05550,Majur,Sisačko-moslavačka,1185.0
+05568,Ribnik,Karlovačka,475.0
+05576,Tounj,Karlovačka,1150.0
+05584,Veliki Bukovec,Varaždinska,1438.0
+05592,Kalinovac,Koprivničko-križevačka,1597.0
+05606,Kalnik,Koprivničko-križevačka,1351.0
+05614,Novo Virje,Koprivničko-križevačka,1216.0
+05622,Severin,Bjelovarsko-bilogorska,877.0
+05649,Šandrovac,Bjelovarsko-bilogorska,1776.0
+05657,Velika Trnovitica,Bjelovarsko-bilogorska,1370.0
+05665,Zrinski Topolovac,Bjelovarsko-bilogorska,890.0
+05673,Bukovlje,Brodsko-posavska,3108.0
+05681,Dragalić,Brodsko-posavska,1361.0
+05690,Gornja Vrba,Brodsko-posavska,2512.0
+05703,Sikirevci,Brodsko-posavska,2476.0
+05711,Galovac,Zadarska,1234.0
+05720,Kukljica,Zadarska,714.0
+05738,Povljana,Zadarska,759.0
+05746,Privlaka,Zadarska,2253.0
+05754,Tkon,Zadarska,763.0
+05762,Donja Motičina,Osječko-baranjska,1652.0
+05789,Magadenovac,Osječko-baranjska,1936.0
+05797,Vladislavci,Osječko-baranjska,1882.0
+05819,Pirovac,Šibensko-kninska,1930.0
+05827,Rogoznica,Šibensko-kninska,2345.0
+05835,Privlaka,Vukovarsko-srijemska,2954.0
+05843,Vođinci,Vukovarsko-srijemska,1966.0
+05851,Dugopolje,Splitsko-dalmatinska,3469.0
+05860,Lećevica,Splitsko-dalmatinska,583.0
+05878,Lokvičići,Splitsko-dalmatinska,807.0
+05886,Okrug,Splitsko-dalmatinska,3349.0
+05894,Prgomet,Splitsko-dalmatinska,673.0
+05908,Primorski Dolac,Splitsko-dalmatinska,770.0
+05916,Runovići,Splitsko-dalmatinska,2416.0
+05924,Sutivan,Splitsko-dalmatinska,822.0
+05932,Tučepi,Splitsko-dalmatinska,1931.0
+05959,Zadvarje,Splitsko-dalmatinska,289.0
+05967,Karojba,Istarska,1438.0
+05975,Kaštelir-Labinci - Castelliere-S. Domenica,Istarska,1463.0
+05983,Dubrovačko Primorje,Dubrovačko-neretvanska,2170.0
+05991,Janjina,Dubrovačko-neretvanska,551.0
+06009,Lumbarda,Dubrovačko-neretvanska,1213.0
+06017,Trpanj,Dubrovačko-neretvanska,721.0
+06025,Župa Dubrovačka,Dubrovačko-neretvanska,8331.0
+06033,Dekanovec,Međimurska,774.0
+06041,Gornji Mihaljevec,Međimurska,1917.0
+06050,Orehovica,Međimurska,2685.0
+06068,Strahoninec,Međimurska,2682.0
+06076,Sveta Marija,Međimurska,2317.0
+06084,Šenkovec,Međimurska,2879.0
+06092,Jagodnjak,Osječko-baranjska,2023.0
+06106,Markušica,Vukovarsko-srijemska,2555.0
+06122,Negoslavci,Vukovarsko-srijemska,1463.0
+06149,Šodolovci,Osječko-baranjska,1653.0
+06165,Podravske Sesvete,Koprivničko-križevačka,1630.0
+06173,Murter - Kornati,Šibensko-kninska,2044.0
+06181,Gornja Rijeka,Koprivničko-križevačka,1779.0
+06190,Fažana - Fasana,Istarska,3635.0
+06203,Pribislavec,Međimurska,3136.0
+06211,Bilice,Šibensko-kninska,2307.0
+06220,Kolan,Zadarska,791.0
+06238,Kamanje,Karlovačka,891.0
+06246,Lopar,Primorsko-goranska,1263.0
+06254,Vrsi,Zadarska,2053.0
+06262,Tribunj,Šibensko-kninska,1536.0
+06289,Štitar,Vukovarsko-srijemska,2129.0
+06297,Funtana - Fontane,Istarska,907.0
+06319,Tar-Vabriga - Torre-Abrega,Istarska,1990.0

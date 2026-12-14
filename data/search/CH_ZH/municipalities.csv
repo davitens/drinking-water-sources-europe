@@ -1,0 +1,165 @@
+lau_id,name,population,is_lake_area
+CH0261,Zürich,420217,0
+CH0230,Winterthur,113173,0
+CH0198,Uster,35007,0
+CH0191,Dübendorf,29303,0
+CH0243,Dietikon,27746,0
+CH0121,Wetzikon (ZH),24990,0
+CH0293,Wädenswil,24624,0
+CH0295,Horgen,22992,0
+CH0053,Bülach,21372,0
+CH0066,Opfikon,21014,0
+CH0062,Kloten,20130,0
+CH0131,Adliswil,18944,0
+CH0247,Schlieren,18791,0
+CH0199,Volketswil,18640,0
+CH0096,Regensdorf,18540,0
+CH0141,Thalwil,18139,0
+CH0296,Illnau-Effretikon,17333,0
+CH0069,Wallisellen,16841,0
+CH0158,Stäfa,14718,0
+CH0154,Küsnacht (ZH),14564,0
+CH0156,Meilen,14335,0
+CH0138,Richterswil,13632,0
+CH0161,Zollikon,13067,0
+CH0002,Affoltern am Albis,12303,0
+CH0118,Rüti (ZH),12286,0
+CH0177,Pfäffikon,12164,0
+CH0052,Bassersdorf,11824,0
+CH0155,Männedorf,11359,0
+CH0117,Hinwil,11277,0
+CH0195,Maur,10468,0
+CH0115,Gossau (ZH),10280,0
+CH0120,Wald (ZH),10096,0
+CH0250,Urdorf,9981,0
+CH0056,Embrach,9421,0
+CH0090,Niederhasli,9345,0
+CH0135,Kilchberg (ZH),8923,0
+CH0192,Egg,8796,0
+CH0153,Hombrechtikon,8775,0
+CH0193,Fällanden,8689,0
+CH0097,Rümlang,8233,0
+CH0200,Wangen-Brüttisellen,7967,0
+CH0054,Dietlikon,7847,0
+CH0136,Langnau am Albis,7727,0
+CH0113,Dürnten,7606,0
+CH0227,Seuzach,7440,0
+CH0112,Bubikon,7344,0
+CH0092,Oberglatt,7228,0
+CH0245,Oberengstringen,6738,0
+CH0242,Birmensdorf (ZH),6724,0
+CH0298,Wiesendangen,6594,0
+CH0083,Buchs (ZH),6565,0
+CH0172,Fehraltorf,6485,0
+CH0152,Herrliberg,6460,0
+CH0231,Zell (ZH),6299,0
+CH0159,Uetikon am See,6201,0
+CH0139,Rüschlikon,6092,0
+CH0086,Dielsdorf,5966,0
+CH0010,Obfelden,5721,0
+CH0223,Neftenbach,5718,0
+CH0176,Lindau,5605,0
+CH0064,Nürensdorf,5602,0
+CH0151,Erlenbach (ZH),5592,0
+CH0003,Bonstetten,5572,0
+CH0160,Zumikon,5486,0
+CH0194,Greifensee,5385,0
+CH0055,Eglisau,5339,0
+CH0014,Wettswil am Albis,5240,0
+CH0058,Glattfelden,5217,0
+CH0009,Mettmenstetten,5200,0
+CH0197,Schwerzenbach,5170,0
+CH0111,Bäretswil,5053,0
+CH0137,Oberrieden,5002,0
+CH0089,Niederglatt,4993,0
+CH0294,Elgg,4942,0
+CH0244,Geroldswil,4934,0
+CH0228,Turbenthal,4883,0
+CH0297,Bauma,4873,0
+CH0157,Oetwil am See,4840,0
+CH0251,Weiningen (ZH),4813,0
+CH0248,Uitikon,4668,0
+CH0067,Rafz,4661,0
+CH0072,Winkel,4535,0
+CH0178,Russikon,4393,0
+CH0051,Bachenbülach,4180,0
+CH0084,Dällikon,4177,0
+CH0249,Unterengstringen,3934,0
+CH0224,Pfungen,3900,0
+CH0196,Mönchaltorf,3898,0
+CH0005,Hedingen,3778,0
+CH0013,Stallikon,3755,0
+CH0004,Hausen am Albis,3751,0
+CH0173,Hittnau,3664,0
+CH0219,Elsau,3647,0
+CH0116,Grüningen,3641,0
+CH0027,Feuerthalen,3614,0
+CH0101,Steinmaur,3609,0
+CH0180,Weisslingen,3364,0
+CH0088,Neerach,3175,0
+CH0221,Hettlingen,3169,0
+CH0091,Niederweningen,3073,0
+CH0094,Otelfingen,2982,0
+CH0068,Rorbas,2885,0
+CH0060,Höri,2872,0
+CH0292,Stammheim,2790,0
+CH0225,Rickenbach (ZH),2749,0
+CH0011,Ottenbach,2588,0
+CH0114,Fischenthal,2516,0
+CH0246,Oetwil an der Limmat,2515,0
+CH0063,Lufingen,2417,0
+CH0057,Freienstein-Teufen,2389,0
+CH0007,Knonau,2378,0
+CH0100,Stadel,2293,0
+CH0030,Andelfingen,2247,0
+CH0031,Henggart,2234,0
+CH0033,Kleinandelfingen,2074,0
+CH0213,Brütten,2067,0
+CH0059,Hochfelden,1982,0
+CH0001,Aeugst am Albis,1981,0
+CH0181,Wila,1977,0
+CH0035,Marthalen,1918,0
+CH0025,Dachsen,1916,0
+CH0102,Weiach,1903,0
+CH0085,Dänikon,1861,0
+CH0093,Oberweningen,1790,0
+CH0034,Laufen-Uhwiesen,1761,0
+CH0216,Dinhard,1684,0
+CH0241,Aesch (ZH),1669,0
+CH0037,Ossingen,1668,0
+CH0029,Flurlingen,1477,0
+CH0071,Wil (ZH),1474,0
+CH0082,Boppelsen,1432,0
+CH0119,Seegräben,1430,0
+CH0028,Flaach,1420,0
+CH0099,Schöfflisdorf,1377,0
+CH0038,Rheinau,1316,0
+CH0006,Kappel am Albis,1221,0
+CH0012,Rifferswil,1129,0
+CH0065,Oberembrach,1121,0
+CH0220,Hagenbuch,1085,0
+CH0040,Trüllikon,1061,0
+CH0061,Hüntwangen,1057,0
+CH0214,Dägerlen,1037,0
+CH0182,Wildberg,985,0
+CH0024,Buch am Irchel,979,0
+CH0087,Hüttikon,952,0
+CH0039,Thalheim an der Thur,938,0
+CH0218,Ellikon an der Thur,901,0
+CH0022,Benken (ZH),845,0
+CH0226,Schlatt (ZH),789,0
+CH0215,Dättlikon,776,0
+CH0098,Schleinikon,758,0
+CH0211,Altikon,698,0
+CH0021,Adlikon,698,0
+CH0026,Dorf,658,0
+CH0008,Maschwanden,645,0
+CH0081,Bachs,592,0
+CH0023,Berg am Irchel,577,0
+CH0070,Wasterkingen,563,0
+CH0032,Humlikon,485,0
+CH0095,Regensberg,469,0
+CH0041,Truttikon,463,0
+CH0043,Volken,380,0
+CH9040,Greifensee,0,1
+CH9051,Zürichsee (ZH),0,1

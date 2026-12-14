@@ -1,0 +1,595 @@
+{
+ "Allein": {
+  "n_springs": 9,
+  "springs": [
+   "Fontanin",
+   "Voullentze 1",
+   "Voullentze 2"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Antey-Saint-André": {
+  "n_springs": 10,
+  "springs": [
+   "Chessin",
+   "Cerian",
+   "Fontaney"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Arnad": {
+  "n_springs": 10,
+  "springs": [
+   "Poya",
+   "Ronchas",
+   "Bresoncio a monte"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Arvier": {
+  "n_springs": 7,
+  "springs": [
+   "Ciamon (2 sorgenti)",
+   "Boregne Ovest (6 sorgenti)",
+   "Les Combes"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Ayas": {
+  "n_springs": 9,
+  "springs": [
+   "Leustry",
+   "Granon",
+   "Neal"
+  ],
+  "n_wells": 2,
+  "wells": [
+   "Periasc",
+   "Champoluc - Piazzale Mercato"
+  ]
+ },
+ "Aymavilles": {
+  "n_springs": 12,
+  "springs": [
+   "Poignon",
+   "Pont d'Ael",
+   "Pozzo"
+  ],
+  "n_wells": 1,
+  "wells": [
+   "Fraz. Moulin - Loc. Lillaz"
+  ]
+ },
+ "Bard": {
+  "n_springs": 1,
+  "springs": [
+   "Altobard 1"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Bionaz": {
+  "n_springs": 13,
+  "springs": [
+   "Balmes (Verney)",
+   "Ru",
+   "Berrier"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Brissogne": {
+  "n_springs": 5,
+  "springs": [
+   "Ponte Strada Regionale",
+   "Pre de la Pesse",
+   "Vieille"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Brusson": {
+  "n_springs": 9,
+  "springs": [
+   "Crepin",
+   "Fontanasc comune di Ayas",
+   "RUBATOT"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Châtillon": {
+  "n_springs": 8,
+  "springs": [
+   "Bois de Brusonclioz",
+   "Boettes",
+   "Mont Ros"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Challand-Saint-Victor": {
+  "n_springs": 3,
+  "springs": [
+   "Sorgente Chataigner",
+   "Viran",
+   "Vervaz"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Chambave": {
+  "n_springs": 3,
+  "springs": [
+   "Champandry",
+   "Taglia",
+   "Fontana di Ban"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Chamois": {
+  "n_springs": 4,
+  "springs": [
+   "Crepin",
+   "Ponteille-Moulin",
+   "Fontaine Blanche"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Champdepraz": {
+  "n_springs": 8,
+  "springs": [
+   "Praz-Oursie 1",
+   "Praz-Oursie 2",
+   "Praz-Oursie (villaggio)"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Charvensod": {
+  "n_springs": 11,
+  "springs": [
+   "Raffort",
+   "L'Anvy",
+   "Sainte Colombe"
+  ],
+  "n_wells": 1,
+  "wells": [
+   "Plan Felinaz"
+  ]
+ },
+ "Cogne": {
+  "n_springs": 23,
+  "springs": [
+   "Praz Soppia 1",
+   "Praz Soppia 3",
+   "Praz Soppia 2"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Courmayeur": {
+  "n_springs": 11,
+  "springs": [
+   "Freyney",
+   "Peuterey",
+   "Plan des Eves"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Emarèse": {
+  "n_springs": 10,
+  "springs": [
+   "Eva Nera",
+   "Verney",
+   "Tre Tchampeille di sotto"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Etroubles": {
+  "n_springs": 25,
+  "springs": [
+   "Barasson",
+   "Tza-Nouva",
+   "Teppa Moan"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Fénis": {
+  "n_springs": 11,
+  "springs": [
+   "Preylet",
+   "Bayette 1",
+   "Bayette 2"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Fontainemore": {
+  "n_springs": 22,
+  "springs": [
+   "Endret Valle",
+   "Endret Media",
+   "Endret Monte"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Gignod": {
+  "n_springs": 4,
+  "springs": [
+   "Tardiva",
+   "Rebiache 2",
+   "Rebiache 1"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Gressan": {
+  "n_springs": 13,
+  "springs": [
+   "Liautaysaz",
+   "Pozzo",
+   "Grand Grimod"
+  ],
+  "n_wells": 1,
+  "wells": [
+   "Area Sport Tradizionali - Les Iles"
+  ]
+ },
+ "Gressoney-La-Trinité": {
+  "n_springs": 15,
+  "springs": [
+   "Sitten",
+   "sitten",
+   "Bettolina"
+  ],
+  "n_wells": 1,
+  "wells": [
+   "Tschaval"
+  ]
+ },
+ "Gressoney-Saint-Jean": {
+  "n_springs": 17,
+  "springs": [
+   "Montil",
+   "Gros Albezo",
+   "TSCHIEFLER"
+  ],
+  "n_wells": 2,
+  "wells": [
+   "Dresal",
+   "Champsil (Al Servizio Acquedotto Di Gaby)"
+  ]
+ },
+ "Hône": {
+  "n_springs": 8,
+  "springs": [
+   "Del confine",
+   "Pian Palaz Courtil",
+   "Fontanette"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Introd": {
+  "n_springs": 6,
+  "springs": [
+   "La Gollietta",
+   "Chenallier",
+   "Fontaine II"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Issime": {
+  "n_springs": 5,
+  "springs": [
+   "S. Margherita",
+   "Fontaineclaire",
+   "Bioley"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Jovençan": {
+  "n_springs": 4,
+  "springs": [
+   "Savoyon",
+   "Pera Verde",
+   "Pozzo La Fournaise"
+  ],
+  "n_wells": 1,
+  "wells": [
+   "Fornaise"
+  ]
+ },
+ "La Magdeleine": {
+  "n_springs": 6,
+  "springs": [
+   "Vieux Alta",
+   "La Tzenoletta",
+   "Artaz Sopra"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "La Salle": {
+  "n_springs": 14,
+  "springs": [
+   "Fontana Favre 2",
+   "Bettex",
+   "Lazey"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "La Thuile": {
+  "n_springs": 25,
+  "springs": [
+   "Piccolo San Bernardo",
+   "Touriasse 2",
+   "Touriasse 1"
+  ],
+  "n_wells": 1,
+  "wells": [
+   "Pierre Carrée"
+  ]
+ },
+ "Lillianes": {
+  "n_springs": 6,
+  "springs": [
+   "Grande Fontaine",
+   "balmetta",
+   "Stouba"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Montjovet": {
+  "n_springs": 6,
+  "springs": [
+   "Rodoz",
+   "Duy",
+   "Ciseran"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Morgex": {
+  "n_springs": 18,
+  "springs": [
+   "Lago d'Arpy 1",
+   "Plan Semana 1",
+   "Plan Semana 2"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Ollomont": {
+  "n_springs": 9,
+  "springs": [
+   "Faudery 2",
+   "Faudery 1",
+   "Faudery 4"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Pollein": {
+  "n_springs": 1,
+  "springs": [
+   "Arpisson"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Quart": {
+  "n_springs": 7,
+  "springs": [
+   "Monastero",
+   "Chavod",
+   "Planes"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Rhêmes-Notre-Dame": {
+  "n_springs": 10,
+  "springs": [
+   "Sauches",
+   "Fos",
+   "Le Thumel"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Rhêmes-Saint-Georges": {
+  "n_springs": 7,
+  "springs": [
+   "Felumaz",
+   "Melignon",
+   "Grand Couta"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Saint-Christophe": {
+  "n_springs": 4,
+  "springs": [
+   "Parleaz",
+   "aeroporto"
+  ],
+  "n_wells": 1,
+  "wells": [
+   "Les Iles"
+  ]
+ },
+ "Saint-Denis": {
+  "n_springs": 1,
+  "springs": [
+   "Sary"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Saint-Nicolas": {
+  "n_springs": 2,
+  "springs": [
+   "CROIX DE CLAVEL",
+   "Petit-Sarriod"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Saint-Oyen": {
+  "n_springs": 2,
+  "springs": [
+   "Flassin",
+   "Prenoud"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Saint-Pierre": {
+  "n_springs": 18,
+  "springs": [
+   "Chatelanaz",
+   "Gerbore",
+   "Verdjouan"
+  ],
+  "n_wells": 1,
+  "wells": [
+   "Area artigianale sud"
+  ]
+ },
+ "Saint-Rhémy-en-Bosses": {
+  "n_springs": 10,
+  "springs": [
+   "TSA MERDEUX",
+   "Saint Michel",
+   "Crevacol"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Saint-Vincent": {
+  "n_springs": 12,
+  "springs": [
+   "Tensoz",
+   "Diseille",
+   "Perriere"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Torgnon": {
+  "n_springs": 4,
+  "springs": [
+   "Grand raye",
+   "Grand Raye",
+   "Chavacour"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Valgrisenche": {
+  "n_springs": 9,
+  "springs": [
+   "Surier",
+   "Acqua Fredda",
+   "Lanec"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Valsavarenche": {
+  "n_springs": 8,
+  "springs": [
+   "Ploriond",
+   "Meyes",
+   "Bios-de-Clin"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Valtournenche": {
+  "n_springs": 54,
+  "springs": [
+   "tzanton",
+   "Eaux Noire A",
+   "Euax Noire B"
+  ],
+  "n_wells": 9,
+  "wells": [
+   "Anservigne 1",
+   "Anservigne 2",
+   "Anservigne 3"
+  ]
+ },
+ "Verrayes": {
+  "n_springs": 5,
+  "springs": [
+   "Vregnier",
+   "Vieille",
+   "Clapey"
+  ],
+  "n_wells": 0,
+  "wells": []
+ },
+ "Aosta": {
+  "n_springs": 0,
+  "springs": [],
+  "n_wells": 8,
+  "wells": [
+   "Cogne 19",
+   "Pozzo N. 3/Bis",
+   "Solarolo"
+  ]
+ },
+ "Donnas": {
+  "n_springs": 0,
+  "springs": [],
+  "n_wells": 2,
+  "wells": [
+   "Bec Renon",
+   "La Balma"
+  ]
+ },
+ "Pont-Saint-Martin": {
+  "n_springs": 0,
+  "springs": [],
+  "n_wells": 3,
+  "wells": [
+   "Stazione",
+   "Cascine Vecchio",
+   "Cascine Nuovo"
+  ]
+ },
+ "Sarre": {
+  "n_springs": 0,
+  "springs": [],
+  "n_wells": 2,
+  "wells": [
+   "La Remise",
+   "Sainte-Hélène"
+  ]
+ },
+ "Verrès": {
+  "n_springs": 0,
+  "springs": [],
+  "n_wells": 1,
+  "wells": [
+   "Pozzo Brambilla"
+  ]
+ }
+}

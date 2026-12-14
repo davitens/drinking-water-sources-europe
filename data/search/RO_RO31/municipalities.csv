@@ -1,0 +1,568 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+RO,130534,Municipiul Ploieşti,221689.0
+RO,13169,Municipiul Piteşti,171110.0
+RO,65342,Municipiul Târgovişte,90674.0
+RO,92569,Municipiul Călăraşi,74054.0
+RO,100521,Municipiul Giurgiu,65081.0
+RO,92658,Municipiul Slobozia,50722.0
+RO,151790,Municipiul Alexandria,48679.0
+RO,131256,Municipiul Câmpina,35705.0
+RO,13490,Municipiul Câmpulung,34447.0
+RO,92701,Municipiul Feteşti,34140.0
+RO,13301,Oraş Mioveni,33869.0
+RO,13622,Municipiul Curtea de Arges,31900.0
+RO,151870,Municipiul Roşiori de Vede,29987.0
+RO,151683,Municipiul Turnu Măgurele,27245.0
+RO,100610,Municipiul Olteniţa,26487.0
+RO,65841,Municipiul Moreni,19201.0
+RO,130981,Oraş Băicoi,18589.0
+RO,92765,Oraş Ţăndărei,17555.0
+RO,100683,Municipiul Urziceni,16360.0
+RO,13392,Oraş Ştefăneşti,16036.0
+RO,131407,Oraş Mizil,15954.0
+RO,131103,Oraş Breaza,15847.0
+RO,65921,Oraş Pucioasa,14757.0
+RO,65681,Oraş Găeşti,14714.0
+RO,151978,Oraş Zimnicea,14362.0
+RO,101190,Oraş Bolintin-Vale,13779.0
+RO,131817,Oraş Vălenii de Munte,13407.0
+RO,131336,Oraş Comarnic,11790.0
+RO,130785,Bucov,11483.0
+RO,131069,Oraş Boldeşti-Scăeni,11476.0
+RO,131620,Oraş Urlaţi,11460.0
+RO,130892,Târgşoru Vechi,11156.0
+RO,15108,Călineşti,11132.0
+RO,151905,Oraş Videle,11129.0
+RO,13187,Bascov,10870.0
+RO,131540,Oraş Sinaia,10824.0
+RO,135949,Valea Călugărească,10820.0
+RO,92587,Modelu,10604.0
+RO,133161,Filipeştii de Pădure,10360.0
+RO,134096,Măneciu,10180.0
+RO,66081,Oraş Titu,10078.0
+RO,13668,Oraş Costeşti,10056.0
+RO,130552,Bărcăneşti,9435.0
+RO,131210,Oraş Buşteni,9353.0
+RO,13757,Oraş Topoloveni,9271.0
+RO,130678,Blejoi,9263.0
+RO,68468,Potlogi,9140.0
+RO,66697,Cojasca,9095.0
+RO,67407,Dragomireşti,8986.0
+RO,65431,Răzvad,8748.0
+RO,66198,Băleni,8698.0
+RO,13276,Bradu,8696.0
+RO,131443,Oraş Plopeni,8596.0
+RO,102794,Floreşti-Stoeneşti,8538.0
+RO,93487,Dragalina,8479.0
+RO,130712,Brazi,8309.0
+RO,133214,Filipeştii de Târg,8205.0
+RO,134942,Puchenii Mari,8166.0
+RO,132075,Ariceştii Rahtivani,8085.0
+RO,66857,Corbii Mari,8066.0
+RO,92961,Borcea,7857.0
+RO,92836,Oraş Amara,7838.0
+RO,104831,Roata de Jos,7824.0
+RO,180064,Bărbuleşti,7770.0
+RO,133330,Floreşti,7724.0
+RO,101458,Oraş Budeşti,7467.0
+RO,104136,Oraş Mihăileşti,7403.0
+RO,105623,Ulmi,7375.0
+RO,65609,Oraş Fieni,7290.0
+RO,67595,Gura Ocniţei,7062.0
+RO,65477,Şotânga,7047.0
+RO,101804,Chirnogi,7031.0
+RO,153507,Orbeasca,6982.0
+RO,132404,Brebu,6946.0
+RO,130847,Păuleşti,6918.0
+RO,67737,I. L. Caragiale,6663.0
+RO,66474,Bucşani,6661.0
+RO,17496,Moşoaia,6652.0
+RO,153543,Peretu,6646.0
+RO,67327,Dragodana,6624.0
+RO,93370,Dor Mărunt,6607.0
+RO,136134,Vărbilău,6574.0
+RO,103032,Oraş Fundulea,6542.0
+RO,132681,Ciorani,6512.0
+RO,93888,Oraş Lehliu Gară,6444.0
+RO,94312,Roseti,6436.0
+RO,102106,Comana,6392.0
+RO,130614,Berceni,6383.0
+RO,133795,Izvoarele,6355.0
+RO,65379,Aninoasa,6326.0
+RO,136107,Valea Doftanei,6306.0
+RO,18028,Poiana Lacului,6305.0
+RO,134050,Măgureni,6305.0
+RO,68627,Oraş Răcari,6220.0
+RO,17254,Mihăeşti,6181.0
+RO,101163,Bolintin-Deal,6151.0
+RO,100781,Adunaţii-Copăceni,6137.0
+RO,13819,Albeştii de Argeş,6008.0
+RO,67014,Corneşti,5976.0
+RO,102286,Crevedia,5970.0
+RO,14165,Băiculeşti,5956.0
+RO,131835,Gura Vitioarei,5955.0
+RO,69526,Voineşti,5921.0
+RO,18527,Rucăr,5764.0
+RO,105874,Vărăşti,5702.0
+RO,15741,Corbeni,5677.0
+RO,103238,Ghimpaţi,5531.0
+RO,132315,Băneşti,5507.0
+RO,135244,Sângeru,5501.0
+RO,135164,Scorţeni,5483.0
+RO,13365,Mărăcineni,5466.0
+RO,131933,Albeşti-Paleologu,5406.0
+RO,101662,Calugăreni,5397.0
+RO,102419,Curcani,5391.0
+RO,17851,Pietroşani,5390.0
+RO,135020,Râfov,5379.0
+RO,68002,Măneşti,5363.0
+RO,103087,Găiseni,5361.0
+RO,16757,Leordeni,5361.0
+RO,65752,Petreşti,5345.0
+RO,131577,Oraş Slănic,5322.0
+RO,93575,Făcăeni,5304.0
+RO,67906,Lunguleţu,5300.0
+RO,153605,Plosca,5292.0
+RO,19338,Ţiţeşti,5277.0
+RO,132896,Drajna,5273.0
+RO,14940,Buzoeşti,5250.0
+RO,133964,Lipăneşti,5248.0
+RO,67648,Gura Şuţii,5221.0
+RO,15901,Coşeşti,5219.0
+RO,101840,Ciocăneşti,5209.0
+RO,133722,Iordăcheanu,5206.0
+RO,105534,Tărtăşeşti,5204.0
+RO,135789,Telega,5199.0
+RO,104181,Mânăstirea,5193.0
+RO,94223,Perişoru,5178.0
+RO,18670,Schitu Goleşti,5142.0
+RO,66731,Comişani,5097.0
+RO,67835,Ludeşti,5096.0
+RO,102909,Frăteşti,5080.0
+RO,69250,Văcăreşti,5047.0
+RO,68182,Moroeni,5043.0
+RO,68921,Tătărani,5023.0
+RO,68342,Odobeşti,5007.0
+RO,102945,Frumuşani,4990.0
+RO,179640,Vulcana-Pandele,4979.0
+RO,68048,Mătăsaru,4974.0
+RO,131274,Poiana Câmpina,4921.0
+RO,92989,Borduşani,4915.0
+RO,18778,Stâlpeni,4870.0
+RO,134443,Podenii Noi,4846.0
+RO,133508,Gorgota,4834.0
+RO,17209,Miceşti,4810.0
+RO,105605,Ulmeni,4770.0
+RO,65501,Ulmi,4735.0
+RO,102348,Crevedia Mare,4726.0
+RO,151736,Islaz,4713.0
+RO,133018,Drăgăneşti,4689.0
+RO,65413,Doiceşti,4672.0
+RO,105259,Spanţov,4667.0
+RO,93664,Grădiştea,4663.0
+RO,67256,Dărmăneşti,4650.0
+RO,101001,Băneasa,4641.0
+RO,17101,Merişani,4619.0
+RO,17049,Mălureni,4617.0
+RO,69063,Valea Lungă,4617.0
+RO,154834,Ţigăneşti,4612.0
+RO,103014,Fundeni,4604.0
+RO,104485,Ogrezeni,4598.0
+RO,135431,Şirna,4597.0
+RO,134559,Poienarii Burchii,4573.0
+RO,130954,Oraş Azuga,4569.0
+RO,134014,Măgurele,4566.0
+RO,100736,Manasia,4536.0
+RO,152172,Botoroaga,4524.0
+RO,105972,Vânătorii Mici,4519.0
+RO,132752,Colceag,4504.0
+RO,18741,Slobozia,4473.0
+RO,133090,Dumbrava,4470.0
+RO,102749,Oraş Fierbinţi-Târg,4445.0
+RO,132574,Ceraşu,4382.0
+RO,66768,Conţeşti,4377.0
+RO,16908,Lereşti,4361.0
+RO,132510,Ceptura,4357.0
+RO,18858,Stoeneşti,4335.0
+RO,66330,Bezdead,4295.0
+RO,151834,Poroschia,4290.0
+RO,68324,Ocniţa,4287.0
+RO,66438,Buciumeni,4285.0
+RO,102240,Coşereni,4276.0
+RO,135896,Tomşani,4261.0
+RO,68280,Nucet,4260.0
+RO,14584,Bogaţi,4241.0
+RO,152332,Buzescu,4231.0
+RO,13524,Valea Mare Pravăţ,4226.0
+RO,68128,Mogoşani,4211.0
+RO,104387,Niculeşti,4210.0
+RO,14450,Bârla,4184.0
+RO,132805,Cornu,4184.0
+RO,68716,Runcu,4179.0
+RO,14851,Budeasa,4155.0
+RO,67522,Glodeni,4135.0
+RO,105829,Vasilaţi,4130.0
+RO,66009,Brăneşti,4123.0
+RO,152760,Dobroteşti,4084.0
+RO,132164,Baba Ana,4068.0
+RO,93815,Jegălia,4061.0
+RO,13935,Albota,4005.0
+RO,68976,Ulieşti,3993.0
+RO,104680,Prundu,3988.0
+RO,93281,Cuza Vodă,3972.0
+RO,67470,Finta,3929.0
+RO,100638,Mitreni,3926.0
+RO,101617,Buturugeni,3920.0
+RO,69330,Vişina,3918.0
+RO,65869,Iedera,3907.0
+RO,66152,Braniştea,3905.0
+RO,15830,Corbi,3868.0
+RO,153277,Măldăeni,3866.0
+RO,134194,Măneşti,3864.0
+RO,14272,Bălileşti,3862.0
+RO,152902,Drăgăneşti-Vlaşca,3858.0
+RO,93085,Ciocăneşti,3851.0
+RO,134648,Poseşti,3813.0
+RO,68789,Sălcioara,3768.0
+RO,103997,Joiţa,3747.0
+RO,132271,Bălţeşti,3714.0
+RO,104751,Radovanu,3708.0
+RO,152083,Blejeşti,3695.0
+RO,94429,Scânteia,3677.0
+RO,15233,Căteasca,3663.0
+RO,136198,Vâlcăneşti,3654.0
+RO,94161,Perieţi,3640.0
+RO,67167,Crângurile,3621.0
+RO,179962,Gălbinaşi,3612.0
+RO,154013,Scrioaştea,3602.0
+RO,131461,Dumbrăveşti,3601.0
+RO,103862,Ion Roată,3578.0
+RO,101984,Clejani,3572.0
+RO,135725,Teişani,3551.0
+RO,103283,Gârbovi,3546.0
+RO,135315,Starchiojd,3541.0
+RO,151816,Nanov,3539.0
+RO,17619,Muşăteşti,3509.0
+RO,101378,Bucşani,3492.0
+RO,93067,Oraş Căzăneşti,3491.0
+RO,67292,Dobra,3487.0
+RO,101056,Bărcăneşti,3482.0
+RO,68431,Poiana,3463.0
+RO,152234,Bragadiru,3463.0
+RO,16365,Dârmăneşti,3456.0
+RO,18242,Priboieni,3446.0
+RO,101341,Brezoaele,3443.0
+RO,67121,Costeştii din Vale,3436.0
+RO,153339,Mârzăneşti,3432.0
+RO,14405,Berevoeşti,3431.0
+RO,93771,Independenţa,3417.0
+RO,94376,Săveni,3409.0
+RO,104047,Letca Nouă,3396.0
+RO,19249,Tigveni,3380.0
+RO,68529,Produleşti,3363.0
+RO,153151,Lunca,3359.0
+RO,105384,Şoldanu,3356.0
+RO,19793,Vedea,3334.0
+RO,135547,Şotrile,3326.0
+RO,104635,Plătăreşti,3308.0
+RO,94107,Munteni-Buzău,3280.0
+RO,94562,Ştefan cel Mare,3261.0
+RO,132716,Cocorăştii Mislii,3257.0
+RO,13999,Aninoasa,3249.0
+RO,103960,Jilavele,3243.0
+RO,103639,Hotarele,3236.0
+RO,152948,Furculeşti,3214.0
+RO,103407,Grădinari,3207.0
+RO,93995,Mihail Kogălniceanu,3191.0
+RO,179891,Raciu,3187.0
+RO,17968,Poienarii de Muscel,3186.0
+RO,179702,Traian,3186.0
+RO,131988,Aluniş,3159.0
+RO,104519,Oinacu,3159.0
+RO,93735,Griviţa,3150.0
+RO,19999,Vlădeşti,3141.0
+RO,103899,Izvoarele,3131.0
+RO,101822,Chiselet,3120.0
+RO,67675,Hulubeşti,3115.0
+RO,154585,Tătărăştii de Jos,3106.0
+RO,16285,Davideşti,3102.0
+RO,68404,Pietroşiţa,3094.0
+RO,102071,Colibaşi,3088.0
+RO,14922,Bughea de Jos,3080.0
+RO,102703,Dridu,3064.0
+RO,20063,Bughea de Sus,3062.0
+RO,16454,Domneşti,3047.0
+RO,153473,Olteni,3040.0
+RO,152564,Conţeşti,3027.0
+RO,133394,Fulga,3013.0
+RO,93101,Ciochina,3003.0
+RO,132342,Bertea,2985.0
+RO,103764,Ileana,2977.0
+RO,135501,Şoimari,2964.0
+RO,19631,Valea Danului,2963.0
+RO,69615,Vulcana-Băi,2953.0
+RO,67773,Lucieni,2926.0
+RO,19007,Suseni,2924.0
+RO,68887,Şelaru,2921.0
+RO,66580,Cobia,2920.0
+RO,93931,Lupşanu,2911.0
+RO,179819,Ograda,2908.0
+RO,18331,Răteşti,2899.0
+RO,104886,Săruleşti,2897.0
+RO,154665,Tătărăştii de Sus,2877.0
+RO,136241,Cocoraştii Colt,2869.0
+RO,15402,Cetăţeni,2863.0
+RO,153561,Piatra,2854.0
+RO,179711,Vlădeni,2853.0
+RO,154497,Ştorobăneasa,2850.0
+RO,152350,Călineşti,2838.0
+RO,14085,Băbana,2835.0
+RO,93539,Dragoş Vodă,2823.0
+RO,105106,Singureni,2822.0
+RO,105026,Sineşti,2820.0
+RO,153696,Poeni,2797.0
+RO,16551,Godeni,2775.0
+RO,18938,Stolnici,2766.0
+RO,152038,Băbăiţa,2764.0
+RO,133562,Gornet,2758.0
+RO,154184,Segarcea-Vale,2753.0
+RO,179935,Perşinari,2749.0
+RO,152500,Cervenia,2747.0
+RO,20055,Vultureşti,2735.0
+RO,179748,Cosoba,2722.0
+RO,17824,Oarja,2721.0
+RO,19695,Valea Iaşului,2719.0
+RO,104225,Mârşa,2718.0
+RO,154852,Vedea,2701.0
+RO,105776,Valea Dragului,2694.0
+RO,94651,Unirea,2680.0
+RO,153776,Vităneşti,2669.0
+RO,68253,Morteni,2666.0
+RO,93441,Dorobanţu,2662.0
+RO,179775,Săbăreni,2648.0
+RO,66526,Cândeşti,2648.0
+RO,94125,Alexandru Odobescu,2643.0
+RO,154932,Vârtoape,2633.0
+RO,152252,Brânceni,2624.0
+RO,153295,Mereni,2614.0
+RO,16472,Dragoslavele,2585.0
+RO,154790,Troianul,2580.0
+RO,105909,Vedea,2578.0
+RO,94269,Reviga,2578.0
+RO,152582,Cosmeşti,2553.0
+RO,105295,Stăneşti,2528.0
+RO,153936,Salcia,2528.0
+RO,153589,Pietroşani,2523.0
+RO,93600,Gheorghe Doja,2519.0
+RO,18411,Recea,2514.0
+RO,179784,Boraneşti,2502.0
+RO,180046,Gura Ialomiţei,2501.0
+RO,153062,Gratia,2493.0
+RO,16944,Lunca Corbului,2488.0
+RO,93851,Lehliu,2477.0
+RO,19560,Ungheni,2463.0
+RO,104270,Moviliţa,2449.0
+RO,153240,Măgura,2438.0
+RO,153026,Gălăteni,2436.0
+RO,153400,Năsturelu,2436.0
+RO,93021,Bucu,2436.0
+RO,102446,Daia,2435.0
+RO,152617,Crângeni,2433.0
+RO,105222,Sohatu,2429.0
+RO,105455,Tămădău Mare,2424.0
+RO,94045,Miloşeşti,2419.0
+RO,69303,Văleni-Dâmboviţa,2414.0
+RO,152528,Ciolăneşti,2404.0
+RO,154754,Trivalea-Moşteni,2393.0
+RO,134390,Plopu,2392.0
+RO,151763,Lita,2369.0
+RO,179908,Pietrari,2356.0
+RO,155127,Frăsinet,2354.0
+RO,100852,Alexeni,2354.0
+RO,135850,Tinosu,2339.0
+RO,103372,Gostinari,2334.0
+RO,18475,Rociu,2333.0
+RO,93156,Ciulniţa,2331.0
+RO,16659,Hârtieşti,2309.0
+RO,104118,Mihai Bravu,2309.0
+RO,153623,Plopii-Slăviteşti,2306.0
+RO,132226,Balta Doamnei,2303.0
+RO,105712,Valea Argovei,2300.0
+RO,154380,Smârdioasa,2296.0
+RO,94580,Ştefan Vodă,2284.0
+RO,103194,Găujani,2283.0
+RO,100754,Adâncata,2283.0
+RO,101564,Butimanu,2281.0
+RO,153204,Mavrodin,2281.0
+RO,14673,Boteni,2273.0
+RO,154282,Siliştea-Gumeşti,2273.0
+RO,104323,Nana,2271.0
+RO,19141,Şuici,2268.0
+RO,100549,Slobozia,2262.0
+RO,135618,Ştefeşti,2236.0
+RO,100923,Axintele,2233.0
+RO,154139,Seaca,2230.0
+RO,14049,Arefu,2217.0
+RO,65707,Gura Foii,2214.0
+RO,153106,Izvoarele,2209.0
+RO,93628,Gheorghe Lazăr,2208.0
+RO,19114,Ştefan cel Mare,2204.0
+RO,134853,Proviţa de Jos,2202.0
+RO,134755,Predeal-Sărari,2200.0
+RO,104715,Putineiu,2196.0
+RO,15493,Ciofrângeni,2191.0
+RO,17398,Miroşi,2179.0
+RO,154996,Nenciulesti,2177.0
+RO,179926,Răscăeţi,2161.0
+RO,92872,Andrăşeşti,2161.0
+RO,67942,Malu Cu Flori,2144.0
+RO,15064,Căldăraru,2141.0
+RO,15652,Cocu,2127.0
+RO,16613,Hârseşti,2127.0
+RO,104788,Răsuceni,2122.0
+RO,18554,Sălătrucu,2121.0
+RO,94330,Sălcioara,2119.0
+RO,133615,Gornet-Cricov,2118.0
+RO,103470,Greaca,2118.0
+RO,16739,Izvoru,2108.0
+RO,66223,Bărbuleţu,2094.0
+RO,69170,Valea Mare,2093.0
+RO,152868,Drăgăneşti de Vede,2081.0
+RO,100870,Armăşeşti,2077.0
+RO,133688,Gura Vadului,2077.0
+RO,179757,Herăşti,2067.0
+RO,94795,Vlădeni,2065.0
+RO,153124,Lisa,2064.0
+RO,154228,Siliştea,2053.0
+RO,15313,Cepari,2042.0
+RO,136278,Bătrâni,2039.0
+RO,104083,Luica,2032.0
+RO,101083,Belciugatele,2028.0
+RO,93209,Cocora,2026.0
+RO,155145,Saelele,2024.0
+RO,15448,Cicăneşti,2011.0
+RO,132011,Apostolache,2005.0
+RO,179739,Malu,2004.0
+RO,94535,Sudiţi,1998.0
+RO,16506,Drăganu,1988.0
+RO,154460,Suhaia,1988.0
+RO,105142,Slobozia Moară,1974.0
+RO,131899,Adunaţi,1969.0
+RO,152467,Călmăţuiu de Sus,1961.0
+RO,65645,Moţăieni,1961.0
+RO,152127,Bogdana,1957.0
+RO,134336,Păcureţi,1955.0
+RO,94768,Vlad Ţepeş,1952.0
+RO,133429,Gherghiţa,1945.0
+RO,179828,Roşiori,1942.0
+RO,153865,Rădoieşti,1930.0
+RO,16132,Cuca,1925.0
+RO,133278,Fântânele,1911.0
+RO,17575,Mozăceni,1911.0
+RO,93717,Grindu,1909.0
+RO,180055,Crivăţ,1905.0
+RO,153829,Putineiu,1899.0
+RO,66401,Bilciureşti,1898.0
+RO,134899,Proviţa de Sus,1884.0
+RO,94081,Movila,1864.0
+RO,105348,Stoeneşti,1858.0
+RO,17726,Negraşi,1846.0
+RO,103693,Iepureşti,1840.0
+RO,180000,Platoneşti,1838.0
+RO,136250,Olari,1832.0
+RO,94456,Sfântu Gheorghe,1823.0
+RO,152314,Bujoru,1818.0
+RO,94492,Stelnica,1811.0
+RO,93236,Cosâmbeşti,1800.0
+RO,94688,Valea Ciorii,1799.0
+RO,69447,Vârfuri,1790.0
+RO,152993,Frumoasa,1784.0
+RO,15983,Cotmeana,1778.0
+RO,154521,Talpa,1769.0
+RO,18162,Popeşti,1767.0
+RO,135404,Surani,1764.0
+RO,154709,Toporu,1763.0
+RO,14352,Beleţi-Negreşti,1763.0
+RO,93325,Dichiseni,1742.0
+RO,19392,Uda,1738.0
+RO,17423,Morăreşti,1720.0
+RO,69394,Vişineşti,1712.0
+RO,154415,Stejaru,1711.0
+RO,16427,Dobreşti,1710.0
+RO,135146,Sălciile,1693.0
+RO,103354,Gostinu,1688.0
+RO,14753,Brăduleţ,1672.0
+RO,152412,Călmăţuiu,1671.0
+RO,68565,Pucheni,1671.0
+RO,103309,Gogoşari,1656.0
+RO,132486,Cărbuneşti,1653.0
+RO,154736,Traian,1647.0
+RO,101724,Căscioarele,1634.0
+RO,94731,Vâlcelele,1627.0
+RO,105794,Valea Măcrişului,1619.0
+RO,136269,Vadu Săpat,1607.0
+RO,132379,Boldeşti-Gradiştea,1598.0
+RO,102838,Frăsinet,1593.0
+RO,18581,Săpata,1590.0
+RO,152797,Drăcşenei,1578.0
+RO,179800,Maia,1575.0
+RO,154068,Scurtu Mare,1573.0
+RO,155083,Beciu,1565.0
+RO,179980,Mărculeşti,1565.0
+RO,104341,Nicolae Bălcescu,1558.0
+RO,17334,Mioarele,1530.0
+RO,132645,Chiojdeanca,1522.0
+RO,155109,Dracea,1502.0
+RO,104975,Schitu,1499.0
+RO,154914,Viişoara,1467.0
+RO,151709,Ciuperceni,1466.0
+RO,151996,Balaci,1463.0
+RO,92907,Balaciu,1450.0
+RO,13891,Albeştii de Muscel,1438.0
+RO,179766,Isvoarele,1416.0
+RO,154344,Slobozia Mândra,1410.0
+RO,155118,Fântânele,1401.0
+RO,101519,Bulbucata,1389.0
+RO,155136,Purani,1380.0
+RO,153384,Moşteni,1370.0
+RO,179917,Râu Alb,1357.0
+RO,93646,Giurgeni,1346.0
+RO,152662,Crângu,1340.0
+RO,17771,Nucşoara,1336.0
+RO,66955,Cornăţelu,1336.0
+RO,151932,Crevenicu,1332.0
+RO,155154,Uda-Clocociov,1324.0
+RO,154308,Sârbeni,1305.0
+RO,154978,Zâmbreasca,1300.0
+RO,19212,Teiu,1229.0
+RO,155092,Beuca,1214.0
+RO,94606,Ulmu,1210.0
+RO,135226,Secăria,1174.0
+RO,92783,Albeşti,1173.0
+RO,180019,Sărateni,1163.0
+RO,132137,Ariceştii Zeletin,1133.0
+RO,132459,Călugăreni,1130.0
+RO,154166,Sfinţeşti,1121.0
+RO,152724,Dideşti,1102.0
+RO,133919,Lapoş,1094.0
+RO,101243,Radulesti,1085.0
+RO,179999,Moldoveni,1077.0
+RO,153437,Necşeşti,1071.0
+RO,179971,Colelia,1067.0
+RO,14726,Boţeşti,1064.0
+RO,153972,Săceni,1057.0
+RO,15554,Ciomăgeşti,1049.0
+RO,103568,Gurbănesti,1043.0
+RO,135654,Talea,975.0
+RO,20048,Raca,967.0
+RO,179793,Bueşti,960.0
+RO,17913,Poienarii de Argeş,948.0
+RO,132841,Cosminele,936.0
+RO,135128,Salcia,936.0
+RO,152270,Bujoreni,915.0
+RO,102641,Drăgoeşti,911.0
+RO,16329,Dâmbovicioara,872.0
+RO,153909,Răsmireşti,842.0
+RO,135681,Tătaru,803.0
+RO,100709,Ciocârlia,755.0
+RO,133866,Jugureni,468.0
