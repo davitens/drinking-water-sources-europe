@@ -1,0 +1,68 @@
+lau_id,name,zone,area_share,pop_share,pop
+CH6638,Satigny,Eau du lac et nappe de l'Allondon,0.0365,0.1266,480.0
+CH6638,Satigny,Eau du lac,0.9635,0.8734,3314.0
+CH6639,Soral,Eau du lac et nappe du Genevois,1.0,1.0,792.0
+CH6640,Thônex,Nappe du Genevois,0.485,0.5082,9614.0
+CH6640,Thônex,Eau du lac,0.515,0.4918,9304.0
+CH6641,Troinex,Eau du lac et nappe du Genevois,0.9975,1.0,1680.0
+CH6641,Troinex,Nappe du Genevois,0.0025,0.0,0.0
+CH6642,Vandoeuvres,Nappe du Genevois,0.001,0.0,0.0
+CH6642,Vandoeuvres,Eau du lac,0.999,1.0,3430.0
+CH6643,Vernier,Eau du lac,1.0,1.0,33518.0
+CH6644,Versoix,Eau du lac,1.0,1.0,12465.0
+CH6645,Veyrier,Eau du lac et nappe du Genevois,0.1846,0.22,2804.0
+CH6645,Veyrier,Nappe du Genevois,0.8154,0.78,9942.0
+CH6601,Aire-la-Ville,Eau du lac et nappe de l'Allondon,0.83,0.9962,1309.0
+CH6601,Aire-la-Ville,Eau du lac,0.17,0.0038,5.0
+CH6602,Anières,Eau du lac,1.0,1.0,1954.0
+CH6603,Avully,Eau du lac et nappe du Genevois,0.661,0.4035,528.0
+CH6603,Avully,Eau du lac et nappe de l'Allondon,0.339,0.5965,780.0
+CH6604,Avusy,Eau du lac et nappe du Genevois,1.0,1.0,1574.0
+CH6605,Bardonnex,Eau du lac et nappe du Genevois,1.0,1.0,3808.0
+CH6614,Choulex,Eau du lac,1.0,1.0,814.0
+CH6615,Collex-Bossy,Eau du lac,1.0,1.0,2223.0
+CH6616,Collonge-Bellerive,Eau du lac,1.0,1.0,9516.0
+CH6617,Cologny,Nappe du Genevois,0.1928,0.0,0.0
+CH6617,Cologny,Eau du lac,0.8072,1.0,2826.0
+CH6618,Confignon,Eau du lac et nappe du Genevois,0.4839,0.5129,2090.0
+CH6618,Confignon,Eau du lac,0.5161,0.4871,1984.0
+CH6619,Corsier (GE),Eau du lac,1.0,1.0,1263.0
+CH6620,Dardagny,Eau du lac et nappe de l'Allondon,1.0,1.0,1419.0
+CH6621,Genève,Nappe du Genevois,0.1805,0.1591,32150.0
+CH6621,Genève,Eau du lac,0.8195,0.8409,169905.0
+CH6606,Bellevue,Eau du lac,1.0,1.0,2577.0
+CH6607,Bernex,Eau du lac et nappe du Genevois,0.3054,0.2433,1629.0
+CH6607,Bernex,Eau du lac et nappe de l'Allondon,0.0072,0.0,0.0
+CH6607,Bernex,Eau du lac,0.6874,0.7567,5068.0
+CH6609,Cartigny,Eau du lac et nappe du Genevois,0.0288,0.0,0.0
+CH6609,Cartigny,Eau du lac et nappe de l'Allondon,0.8721,0.4989,412.0
+CH6609,Cartigny,Eau du lac,0.0991,0.5011,414.0
+CH6610,Céligny,(no zone),,,0.0
+CH6611,Chancy,Eau du lac et nappe du Genevois,1.0,1.0,922.0
+CH6612,Chêne-Bougeries,Nappe du Genevois,0.9925,1.0,14113.0
+CH6612,Chêne-Bougeries,Eau du lac,0.0075,0.0,0.0
+CH6613,Chêne-Bourg,Nappe du Genevois,0.9454,1.0,4572.0
+CH6613,Chêne-Bourg,Eau du lac,0.0546,0.0,0.0
+CH6622,Genthod,Eau du lac,1.0,1.0,3887.0
+CH6623,Le Grand-Saconnex,Eau du lac,1.0,1.0,12012.0
+CH6624,Gy,Eau du lac,1.0,1.0,556.0
+CH6625,Hermance,Eau du lac,1.0,1.0,396.0
+CH6626,Jussy,Eau du lac,1.0,1.0,1219.0
+CH6627,Laconnex,Eau du lac et nappe du Genevois,0.8828,0.8396,740.0
+CH6627,Laconnex,Eau du lac,0.1172,0.1604,141.0
+CH6628,Lancy,Eau du lac et nappe du Genevois,0.2819,0.2376,7389.0
+CH6628,Lancy,Eau du lac,0.7181,0.7624,23708.0
+CH6629,Meinier,Eau du lac,1.0,1.0,2039.0
+CH6630,Meyrin,Eau du lac,1.0,1.0,18050.0
+CH6631,Onex,Eau du lac et nappe du Genevois,0.0557,0.0,0.0
+CH6631,Onex,Eau du lac,0.9443,1.0,13158.0
+CH6632,Perly-Certoux,Eau du lac et nappe du Genevois,1.0,1.0,2416.0
+CH6634,Pregny-Chambésy,Eau du lac,1.0,1.0,3834.0
+CH6635,Presinge,Eau du lac,1.0,1.0,630.0
+CH6636,Puplinge,Eau du lac,1.0,1.0,3444.0
+CH6637,Russin,Eau du lac et nappe de l'Allondon,0.9657,0.9967,423.0
+CH6637,Russin,Eau du lac,0.0343,0.0033,1.0
+CH6608,Carouge (GE),Eau du lac et nappe du Genevois,0.3243,0.2736,8544.0
+CH6608,Carouge (GE),Nappe du Genevois,0.0119,0.0,0.0
+CH6608,Carouge (GE),Eau du lac,0.6638,0.7264,22685.0
+CH6633,Plan-les-Ouates,Eau du lac et nappe du Genevois,1.0,1.0,16961.0

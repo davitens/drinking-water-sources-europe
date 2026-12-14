@@ -1,0 +1,12 @@
+{
+ "01333": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Zagreb county water-supply plan, describing the systems around the capital, records that „podsustav „Samobor i Sv. Nedjelja“ temelji se vecim dijelom na korištenju vode crpilišta „Strmec“, kojim se ujedno podmiruju potrebe vode na zapadnim dijelovima Grada Zagreba“ and that the eastern systems take „vodu crpilišta „Petruševec“, koje se koristi i za potrebe istočnih dijelova grada Zagreba“.",
+  "src": "Hrvatske vode — Vodoopskrbni plan Zagrebačke županije, Novelacija (2007); Vodoopskrba i odvodnja d.o.o. Zagreb",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/zagrebacka_zupanija_0.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Well fields (Strmec, Petruševec; the capital's system also includes Mala Mlaka and Jakuševec). Utility-level evidence: the city is supplied from well fields, no surface intake."
+ }
+}

@@ -1,0 +1,29 @@
+name: Validate search files
+
+on:
+  pull_request:
+    paths: ["data/search/**"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas
+      - name: Only data/search/ may change
+        run: |
+          # files changed by the pull request itself (from where it branched off main), so later commits on main,
+          # such as the automatic map rebuild, are not counted
+          other=$(git diff --name-only "${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}" | grep -v '^data/search/' || true)
+          if [ -n "$other" ]; then echo "Files outside data/search/ changed:"; echo "$other"; exit 1; fi
+      - run: python data/search/validate_countries.py
+      - name: Leads file for the countries in this pull request
+        run: |
+          stems=$(git diff --name-only "${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}" \
+            | sed -nE 's#^data/search/([A-Z]{2}(_[A-Za-z0-9]+)?)\.csv$#\1#p' | sort -u)
+          if [ -n "$stems" ]; then python data/search/validate_countries.py --require-leads $stems; fi

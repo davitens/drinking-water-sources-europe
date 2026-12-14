@@ -1,0 +1,170 @@
+{{Demografija Hrvata Bosne i Hercegovine}}
+'''Popis stanovništva u [[BiH|Bosni i Hercegovini]] 2013.''' proveden je u razdoblju od [[1. listopada|1.]] do [[15. listopada|15.]] listopada, prema stanju na dan 1. listopada 2013. godine u 00:00 h, što se smatra referentnim nadnevkom popisa.<ref name="Popis_2013">{{Citiranje časopisa |url=http://www.fzs.ba/popis.htm#_POPIS2013 |title=Uredbe o Popisu stanovništva u Bosni i Hercegovini 2103 godine |archive-url=https://web.archive.org/web/20140111035218/http://fzs.ba/popis.htm#_POPIS2013 |archive-date=11. siječnja 2014. |access-date=2. kolovoza 2013.}}</ref> Popis je trebao biti organiziran od [[1. travnja|1.]] do [[15. travnja|15.]] travnja, prema stanju na dan [[31. ožujka]] 2013. godine, ali je zbog tehničkih manjkavosti opaženih tijekom probnog popisa provedenog [[2012.]],<ref name="T">[http://www.tportal.hr/vijesti/svijet/244889/BiH-priprema-popis-stanovnistva-nejasno-pitanje-o-nacionalnosti.html '''''BiH priprema popis stanovništva, nejasno pitanje o nacionalnosti''''' Članak na portalu tportal.hr o Popisu 2013. godine]</ref> kasnije odgođen za listopad.<ref name="Zakon"></ref><ref>{{Citiranje weba |url=http://www.vijeceministara.gov.ba/saopstenja/sjednice/saopstenja_sa_sjednica/default.aspx?id=14233&langTag=hr-HR |title=Odluke 36. sjednice Ministarskog vijeća Bosne i Hercegovine |access-date=2. kolovoza 2013. |archive-date=23. siječnja 2025. |archive-url=https://web.archive.org/web/20250123094144/https://www.vijeceministara.gov.ba/saopstenja/sjednice/saopstenja_sa_sjednica/default.aspx?id=14233&langTag=hr-HR |url-status=dead }}</ref> Prema konačnim rezultatima popisa iz 2013. u Bosni i Hercegovini živi '''3.531.159.''' stanovnika.Po nacionalnosti, u Bosni i Hercegovini je 
+50,11% Bošnjaka 
+15,43% Hrvata i 
+30,78%. Srba
+Onih koji se nisu izjasnili je 0,77%.
+
+== Organizacija==
+
+Popis stanovništva, kućanstava i stanova najveće je statističko istraživanje koje ima za cilj prikupiti osnovne podatke o broju, teritorijalnom rasporedu i sastavu stanovništva prema njegovim demografskim, gospodarskim, obrazovnim, selidbenim i ostalim obilježjima. Također, Popisom se prikupljaju podatci o kućanstvima i stanovima te njihovim obilježjima. Podatci koji se prikupljaju popisom stanovništva koriste se isključivo u statističke svrhe. Povjerljivost svih podataka i informacija iz ovog popisa zaštićena je prema ''Zakonu o statistici Bosne i Hercegovine'' i ''Zakonu o zaštiti osobnih podataka''.<ref name="Popis_2013"></ref>
+
+Popis 2013. provodi se na osnovi ''Zakona o popisu stanovništva, kućanstava i stanova u Bosni i Hercegovini'' objavljenog u Službenim novinama Federacije BiH, broj 14/12<ref name="Zakon">{{Citiranje časopisa |url=http://sllist.ba/glasnik/2012/broj10/Broj10.pdf |title='''''Zakon o popisu stanovništva, domaćinstava i stanova u Bosni i Hercegovini''''' |archive-url=https://web.archive.org/web/20131004215421/http://sllist.ba/glasnik/2012/broj10/Broj10.pdf |archive-date=4. listopada 2013. |access-date=2. kolovoza 2013.}}</ref> i ''Zakona o izmjenama o popisu stanovništva, kućanstava i stanova u Bosni i Hercegovini 2013. godine'' (Službeni glasnik BiH br.18/13), kojima se uređuju sadržaj, priprema, organizacija i provođenje Popisa, obveze državnih i drugih organa i organizacija uključenih u Popis, obveze i dužnosti državljana kao davatelja popisnih podataka i osoba koje obavljaju poslove popisa, objavljivanje popisnih ishoda i financiranje popisa.
+
+== Popisne informacije ==
+
+=== Podaci o stanovništvu ===
+
+Popisom stanovništva bit će obuhvaćene sljedeće teme:
+* mjesto uobičajenog stanovanja,
+* ime,
+* ime oca ili majke,
+* prezime,
+* spol,
+* nadnevak rođenja i jedinstveni matični broj građana,
+* mjesto rođenja,
+* prisutnost, dužina i namjera prisutnosti/odsutnosti u mjestu popisa,
+* mjesto stanovanja neposredno po rođenju,
+* mjesto stalnog stanovanja osobe u vrijeme popisa iz 1991. godine,
+* je li osoba bila izbjeglica iz Bosne i Hercegovine,
+* je li bila raseljena osoba u Bosni i Hercegovini,
+* ima li osoba formalno-pravno status raseljene osobe i namjerava li se vratiti u mjesto iz kojega je raseljena,
+* naselje Bosne i Hercegovine iz kojega se osoba doselila i godina doseljenja,
+* je li osoba ikada živjela izvan Bosne i Hercegovine godinu i dulje,
+* mjesec i godina doseljenja i država iz koje se osoba doselila,
+* razlozi doseljenja u Bosnu i Hercegovinu,
+* zakonsko bračno stanje,
+* izvanbračna zajednica,
+* broj živorođene djece i mjesec i godina njihova rođenja,
+* državljanstvo,
+* etnička/nacionalna pripadnost,
+* materinski jezik,
+* vjeroispovijest,
+* pismenost,
+* najviša završena škola,
+* stečeno zvanje,
+* škola koju osoba pohađa,
+* trenutačni status aktivnosti, položaj u zaposlenosti,
+* grana gospodarske djelatnosti tvrtke (na glavnom poslu),
+* zanimanje,
+* glavni izvor sredstava za život,
+* je li osoba uzdržavana,
+* aktivnost uzdržavatelja,
+* mjesto rada odnosno pohađanja škole i učestalost vraćanja u mjesto stalnog stanovanja;
+* funkcionalna sposobnost osobe za obavljanje svakodnevnih aktivnosti i uzrok invaliditeta,
+* dužina i zemlja boravka u inozemstvu za civilne osobe na privremenom radu i boravku u drugoj državi i mjesto prebivališta u Bosni i Hercegovini za njih i članove njihovih obitelji;<ref name="Zakon"></ref>
+
+=== Podatci o kućanstvima i poljoprivrednim domaćinstvima ===
+
+U popisu se prikupljaju sljedeći podatci o kućanstvima:
+* ime i prezime osobe na kojoj se vodi kućanstvo,
+* srodnički i obiteljski sastav kućanstva,
+* naziv naselja, ulica i kućni broj u kojoj je kućanstvo nastanjeno,
+* osnova po kojoj kućanstvo koristi stan.<ref name="Zakon"></ref>
+
+=== Podatci o stanovanju ===
+
+== Probni popis 2012. ==
+
+Probni popis održan je od 15. do [[29. listopada|29.]] listopada 2012. u općinama: [[Banja Luka]] ([[Banja Luka]], [[Šarovac]]), [[Bihać]] ([[Bihać]], [[Velika Gata]]), [[Bijeljina]] ([[Bijeljina]], [[Janja (Bijeljina, BiH)|Janja]]), [[Brčko]] ([[Klanac (Brčko)|Klanac]], [[Donji Brezik]], [[Ograđenovac]], [[Bijeljinska Cesta]], [[Bosanska Bijela]]), [[Cazin]] ([[Tržačka Raštela]]), [[Centar (Sarajevo)]], [[Doboj]] ([[Doboj]], [[Osječani Gornji]]), [[Foča]] ([[Foča]], [[Brod Foča)|Brod]]), [[Gacko]], [[Goražde]] ([[Goražde]], [[Vitkovići (Goražde, BiH)|Vitkovići]], [[Zupčići]]), [[Mostar]] ([[Mostar]], [[Vihovići (Mostar, BiH)|Vihovići]]), [[Ilidža]], [[Ilijaš]] ([[Mrakovo (Ilijaš, BiH)|Mrakovo]]), [[Istočno Novo Sarajevo]] ([[Miljevići (Istočno Novo Sarajevo)|Miljevići]]), [[Kakanj]], [[Kozarska Dubica]], [[Livno]] (Livno, [[Veliki Guber]], [[Dobro]]), [[Lukavac]] ([[Krtova]]), [[Neum]], [[Novi Grad (Sarajevo)]], [[Novo Sarajevo]], [[Orašje]] ([[Orašje]], [[Kostrč]], [[Tolisa (Orašje, BiH)|Tolisa]]), [[Pale]], [[Prijedor]] ([[Prijedor]], [[Omarska]]), [[Prnjavor]] ([[Štivor]]), [[Stari Grad (Sarajevo)]], [[Šipovo]], [[Široki Brijeg]] ([[Široki Brijeg]], [[Kočerin]], [[Oklaji]]), [[Teslić]] ([[Barići (Teslić, BiH)|Barići]]), [[Travnik]] ([[Travnik]], [[Turbe (Travnik, BiH)|Turbe]]), [[Trebinje]], [[Tuzla]] ([[Tuzla]], [[Dobrinja (Tuzla)|Dobrinja]]), [[Ugljevik]], [[Zenica]] ([[Zenica]], [[Banloz]]) i [[Zvornik]] ([[Donji Lokanj]]).<ref name="Popis_2013"></ref>
+
+== Kontroverze ==
+
+=== Nacionalno izjašnjavanje ===
+
+Zbog osjetljivosti pitanja o nacionalnoj pripadnosti, političke stranke godinama se nisu mogle dogovoriti o provedbi popisa. Bošnjačke su stranke inzistirale na tome da se on ne provodi sve dok se ne okonča proces povratka izbjeglih i prognanih jer će se u protivnom i zakonski prihvatiti stanje nastalo progonima i ratnim zločinima. Predlagale su i da se popis eventualno provede no bez izjašnjavanja o nacionalnoj i vjerskoj pripadnosti, ali su se tome odlučno protivile stranke iz [[Republika Srpska|Republike Srpske]] koje su tražile da to izjašnjavanje bude obavezno.<ref name="T"></ref> Izjašnjavanje o nacionalnoj pripadnosti moguće je samo s opcijama: [[Bošnjaci]], [[Hrvati]], [[Srbi]], ''Ne izjašnjava se'', te kao ''Ostali''; Opcija ''Ostali'' ima mogućnost upisivanja nacionalne pripadnosti popisanog,<ref name="Diskriminacija">[http://diskriminacija.ba/node/186 '''''Popis stanovništva u BiH 2013. godine: Šansa za Ostale''''' Članak na ''diskriminacija.ba'']</ref> ali zbog zakonske odredbe koja određuje da popisni organ mora biti iz područja popisa, političke udruge u Bosni i Hercegovini smatraju ovu odredbu neprimjerenom.<ref name="SA"></ref> Također izjašnjavanje kao Bosanac ili Hercegovac nije predviđeno, što se od nekih vjerskih institucija podržava, kao uskraćivanje prava na nacionalno ime.<ref name="Rijaset">{{Citiranje časopisa |url=http://www.rijaset.ba/index.php?option=com_content&view=article&id=16393:popis-stanovnistva-u-bosni-i-hercegovini-2013-godine&catid=38&Itemid=629 |title='''''Popis stanovništva u Bosni i Hercegovini 2013.''''' Članak o Popisu na portalu Rijaseta Bosne i Hercegovine |archive-url=https://web.archive.org/web/20131004213032/http://www.rijaset.ba/index.php?option=com_content&view=article&id=16393:popis-stanovnistva-u-bosni-i-hercegovini-2013-godine&catid=38&Itemid=629 |archive-date=4. listopada 2013. |access-date=2. kolovoza 2013.}}</ref>
+
+=== Religijska pripadnost ===
+
+U formularu Popisa u rubrici 24. navedene su mogućnosti za izjašnjavanje o vjeroispovjesti popisanika: ''islamska'', ''katolička'', ''pravoslavna'', ''Ne izjašnjava se'' i opcija ''Ostali''; Opcija ostali ima mogućnost upisivanja pripadnosti nekoj vjeroispovjesti, ali ne postoji opcija Ateist, tako da ''nereligiozne osobe uopće nemaju mogućnost slobodnog izjašnjenja''<ref name="SA">{{Citiranje časopisa |url=http://www.radiosarajevo.ba/novost/82316/diskriminatorni-upitnik-za-popis-stanovnistva-2013 |title='''''Diskriminatorni upitnik za popis stanovništva 2013.''''' Prilog na portalu ''radiosarajevo.ba'' |archive-url=https://web.archive.org/web/20131004212907/http://www.radiosarajevo.ba/novost/82316/diskriminatorni-upitnik-za-popis-stanovnistva-2013 |archive-date=4. listopada 2013. |access-date=2. kolovoza 2013.}}</ref>
+
+=== Materinski jezik ===
+
+Za razliku od odgovora iz rubrike 23. (nacionalna pripadnost) i 24. (vjeroispovjest), po popisnom zakonu, koja su neobvezna, pitanje iz rubrike 25. o materinskom jeziku je obvezno i ako se na njega ne odgovori, moguća je novčana kazna u iznosu od 100 do 10 000 [[konvertibilna marka|KM]]<ref name="SA"></ref> Tako se po preporuci [[Konferencija europskih statističara|Konferencije europskih statističara]] ([[CES]]), koja naglašava potrebnu slobodu za pojedinca ne odgovoriti na pitanja o etničkoj pripadnosti, religiji ili jeziku; ako je baš interes za tim pitanjem, za jezik se preporučuje postaviti najmanje dva odvojena pitanja, jedno o materinskom (prvom), glavnom (jezik kojim se najbolje služi) ili jeziku koji se najviše govori kod kuće ili na poslu, te drugo pitanje o znanju jezika – sposobnost govora ili pisanje na jednom ili više određenih jezika,<ref name="SA"></ref> ovakva formulacija pitanja smatra neprimjernim.
+
+=== Sfera privatnosti ===
+
+Po drugoj stavci članka 11. popisnog zakona osobne podatke o odsutnim članovima kućanstva starijim od 15 godina može dati punoljetni prisutni član kućanstva kojem su podatci najviše poznati,<ref name="Zakon"></ref> što može dovesti do davanja pogrešnih podataka, pogotovo u patrijarhalnim sredinama.<ref name="SA"></ref>
+
+== Rezultati ==
+
+=== Preliminarni rezultati ===
+
+{|class="wikitable" style="float:left; width:300px; font-size: 90%;"
+!  !! Broj <br>stanovnika<ref name="preliminari_5nov">[http://www.bhas.ba/obavjestenja/Preliminarni_rezultati_bos.pdf Agencija za statistiku Bosne i Hercegovine: ''Preliminarni rezultati popisa stanovništva, domaćinstava i stanova u Bosni i Hercegovini 2013.'' Sarajevo 5. novembar 2013.] {{Webarchive|url=https://web.archive.org/web/20181123135507/http://www.bhas.ba/obavjestenja/Preliminarni_rezultati_bos.pdf |date=23. studenoga 2018. }} {{bos oznaka}}{{eng oznaka}}</ref> !! % 
+|-
+| '''[[Bosna i Hercegovina]]''' || align="right" | '''3.791.662'''  || align="right" | '''100,00%'''
+|-
+| [[Federacija Bosne i Hercegovine]] || align="right" | 2.371.603 || align="right" | 62,55%
+|-
+| [[Republika Srpska]] || align="right" | 1.326.991 || align="right" | 35,00%
+|-
+| [[Distrikt Brčko]] || align="right" | 93.028 || align="right" | 2,45%
+|}
+{{Clear}}
+=== Konačni rezultati ===
+
+Objavljivanje konačnih rezultata popisa stanovništva više puta je odgađano zato što zavodi statistike entiteta nisu u suglasnosti s metodologijom popisa. Zapravo, zavodi RS i FBiH različito gledaju na to koji ljudi se smatraju stalnim stanovnicima BiH.<ref>{{Cite web |url=http://www.6yka.com/novost/89962/nista-od-rezultata-popisa-ni-ove-godine |title=Arhivirana kopija |accessdate=2016-11-03 |archiveurl=https://web.archive.org/web/20151001012530/http://www.6yka.com/novost/89962/nista-od-rezultata-popisa-ni-ove-godine |archivedate=2015-10-01 |url-status=dead}}</ref> Prema RS, ljudi koji ne bi ušli u konačne su oni koji žive i rade van BiH, a u njoj su samo rođeni ili provode godišnji odmor. Takva metodologija bi smanjila broj ljudi za nekoliko stotina tisuća, a u suglasnosti je s metodologijom popisa zapadnoeuropskih zemalja.
+
+Agencija za statistiku Bosne i Hercegovine objavila je konačne rezultate popisa stanovništva 1. srpnja 2016. na temelju metodologije po kojoj su u stalno stanovništvo ubrojani i državljani koji više godina žive i rade u inozemstvu. Metodologiju popisa potvrdila je i Europska statistička agencija Eurostat.<ref>[https://www.theguardian.com/world/2016/jul/01/bosnia-herzegovina-has-lost-a-fifth-of-its-pre-war-population-census-shows Bosnia-Herzegovina has lost a fifth of its pre-war population, census shows], The Guardian, pristupljeno 26. veljače 2017.</ref> Takvu metodologiju [[Republika Srpska]] ne priznaje kao ni službene rezultate.
+
+'''Ukupno stanovnika''': 3.531.159
+
+'''Etnički sastav:'''
+
+* [[Bošnjaci]] 1.769.592 (50,1%)
+* [[Srbi]] 1.086.733 (30,8%)
+* [[Hrvati u BiH|Hrvati]] 544.780 (15,4%)
+* ostali: 130.054 (3,7%)
+
+<gallery>
+Datoteka:Bosnia Herzegovina Ethnic 2013.png|Etnički sastav Bosne i Hercegovine po naseljima 2013. godine
+Datoteka:BiH - Etnicki sastav po opstinama 2013 1.gif|Etnički sastav Bosne i Hercegovine po općinama 2013. godine
+Datoteka:BiH - Etnicki sastav po opstinama 2013 2.gif|Etnički sastav Bosne i Hercegovine po općinama 2013. godine
+Datoteka:BiH - Udeo Bosnjaka po opstinama 2013.gif|Udio Bošnjaka u Bosni i Hercegovini po općinama 2013. godine
+Datoteka:BiH - Udeo Srba po opstinama 2013.gif|Udio Srba u Bosni i Hercegovini po općinama 2013. godine
+Datoteka:BiH - Udeo Hrvata po opstinama 2013.gif|Udio Hrvata u Bosni i Hercegovini po općinama 2013. godine
+</gallery>
+
+'''Jezični sastav:'''
+
+* [[:bs:Bosanski_jezik|Bosanski]] 1.866.585 (52,9%)
+* [[Srpski]] 1.086.027 (30,8%)
+* [[Hrvatski]] 515.481 (14,5%)
+* ostali: 63.066 (1,8%)
+
+<gallery> 
+BiH_-_Jezicki_sastav_po_opstinama_2013_1.gif|Jezički sastav Bosne i Hercegovine po općinama 2013. godine
+BiH_-_Jezicki_sastav_po_opstinama_2013_2.gif|Jezički sastav Bosne i Hercegovine po općinama 2013. godine
+BiH - Udeo bosanskog jezika po opstinama 2013.gif|Udio bosanskog jezika u Bosni i Hercegovini po općinama 2013. godine
+BiH - Udeo srpskog jezika po opstinama 2013.gif|Udio srpskog jezika u Bosni i Hercegovini po općinama 2013. godine
+BiH - Udeo hrvatskog jezika po opstinama 2013.gif|Udio hrvatskog jezika u Bosni i Hercegovini po općinama 2013. godine
+</gallery>
+
+'''Vjerski sastav:'''
+
+* [[islam]]ska: 1.790.454 (50,7%)
+* [[Pravoslavlje|pravoslavna]]: 1.085.760 (30,7%)
+* [[Katolička crkva|katolička]]: 536.333 (15,2%)
+* ostali: 118.612 (3,4%)
+
+<gallery> 
+BiH_-_Verski_sastav_po_opstinama_2013_1.gif|Vjerski sastav Bosne i Hercegovine po općinama 2013. godine
+BiH_-_Verski_sastav_po_opstinama_2013_2.gif|Vjerski sastav Bosne i Hercegovine po općinama 2013. godine
+BiH - Udeo muslimana po opstinama 2013.gif|Udio muslimana u Bosni i Hercegovini po općinama 2013. godine
+BiH - Udeo pravoslavaca po opstinama 2013.gif|Udio pravoslavaca u Bosni i Hercegovini po općinama 2013. godine
+BiH - Udeo katolika po opstinama 2013.gif|Udio katolika u Bosni i Hercegovini po općinama 2013. godine
+</gallery>
+
+== Izvori ==
+
+{{izvori|30em}}
+
+== Vanjske poveznice ==
+
+* [http://www.fzs.ba/popis.htm Federalni zavod za statistiku] {{Webarchive|url=https://web.archive.org/web/20140111035218/http://fzs.ba/popis.htm |date=11. siječnja 2014. }}
+
+{{PopisStanovništvaBiH}}
+
+[[Kategorija:Popisi stanovništva u Bosni i Hercegovini‎| 2013]]
+[[Kategorija:Povijest neovisne Bosne i Hercegovine]]

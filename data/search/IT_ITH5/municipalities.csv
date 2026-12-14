@@ -1,0 +1,329 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,033001,Agazzano,1978.0
+IT,033002,Alseno,4640.0
+IT,033003,Besenzone,943.0
+IT,033004,Bettola,2630.0
+IT,033005,Bobbio,3538.0
+IT,033006,Borgonovo Val Tidone,8003.0
+IT,033007,Cadeo,5892.0
+IT,033008,Calendasco,2412.0
+IT,033010,Caorso,4733.0
+IT,033011,Carpaneto Piacentino,7545.0
+IT,033012,Castell'Arquato,4583.0
+IT,033013,Castel San Giovanni,13709.0
+IT,033014,Castelvetro Piacentino,5251.0
+IT,033015,Cerignale,119.0
+IT,033016,Coli,857.0
+IT,033017,Corte Brugnatella,554.0
+IT,033018,Cortemaggiore,4599.0
+IT,033019,Farini,1089.0
+IT,033020,Ferriere,1150.0
+IT,033021,Fiorenzuola d'Arda,14779.0
+IT,033022,Gazzola,2127.0
+IT,033023,Gossolengo,5685.0
+IT,033024,Gragnano Trebbiense,4501.0
+IT,033025,Gropparello,2170.0
+IT,033026,Lugagnano Val d'Arda,3871.0
+IT,033027,Monticelli d'Ongina,5118.0
+IT,033028,Morfasso,927.0
+IT,033030,Ottone,472.0
+IT,033032,Piacenza,103294.0
+IT,033033,Pianello Val Tidone,2169.0
+IT,033034,Piozzano,592.0
+IT,033035,Podenzano,9041.0
+IT,033036,Ponte dell'Olio,4617.0
+IT,033037,Pontenure,6505.0
+IT,033038,Rivergaro,6991.0
+IT,033039,Rottofreno,12172.0
+IT,033040,San Giorgio Piacentino,5612.0
+IT,033041,San Pietro in Cerro,807.0
+IT,033042,Sarmato,2906.0
+IT,033043,Travo,2128.0
+IT,033044,Vernasca,2015.0
+IT,033045,Vigolzone,4209.0
+IT,033046,Villanova sull'Arda,1675.0
+IT,033047,Zerba,69.0
+IT,033048,Ziano Piacentino,2446.0
+IT,033049,Alta Val Tidone,2952.0
+IT,034001,Albareto,2107.0
+IT,034002,Bardi,2077.0
+IT,034003,Bedonia,3214.0
+IT,034004,Berceto,2015.0
+IT,034005,Bore,683.0
+IT,034006,Borgo Val di Taro,6783.0
+IT,034007,Busseto,6852.0
+IT,034008,Calestano,2060.0
+IT,034009,Collecchio,14591.0
+IT,034010,Colorno,9037.0
+IT,034011,Compiano,1079.0
+IT,034012,Corniglio,1776.0
+IT,034013,Felino,9171.0
+IT,034014,Fidenza,26893.0
+IT,034015,Fontanellato,7009.0
+IT,034016,Fontevivo,5543.0
+IT,034017,Fornovo di Taro,5899.0
+IT,034018,Langhirano,10597.0
+IT,034019,Lesignano de' Bagni,5048.0
+IT,034020,Medesano,10829.0
+IT,034022,Monchio delle Corti,841.0
+IT,034023,Montechiarugolo,11098.0
+IT,034024,Neviano degli Arduini,3492.0
+IT,034025,Noceto,13076.0
+IT,034026,Palanzano,1070.0
+IT,034027,Parma,200218.0
+IT,034028,Pellegrino Parmense,966.0
+IT,034030,Roccabianca,2867.0
+IT,034031,Sala Baganza,5731.0
+IT,034032,Salsomaggiore Terme,19517.0
+IT,034033,San Secondo Parmense,5766.0
+IT,034035,Solignano,1724.0
+IT,034036,Soragna,4791.0
+IT,034038,Terenzo,1174.0
+IT,034039,Tizzano Val Parma,2129.0
+IT,034040,Tornolo,895.0
+IT,034041,Torrile,7670.0
+IT,034042,Traversetolo,9601.0
+IT,034044,Valmozzola,511.0
+IT,034045,Varano de' Melegari,2627.0
+IT,034046,Varsi,1164.0
+IT,034049,Sissa Trecasali,7723.0
+IT,034050,Polesine Zibello,3130.0
+IT,034051,Sorbolo Mezzani,12560.0
+IT,035001,Albinea,8773.0
+IT,035002,Bagnolo in Piano,9637.0
+IT,035003,Baiso,3212.0
+IT,035004,Bibbiano,10104.0
+IT,035005,Boretto,5216.0
+IT,035006,Brescello,5682.0
+IT,035008,Cadelbosco di Sopra,10698.0
+IT,035009,Campagnola Emilia,5571.0
+IT,035010,Campegine,5310.0
+IT,035011,Carpineti,3908.0
+IT,035012,Casalgrande,18924.0
+IT,035013,Casina,4492.0
+IT,035014,Castellarano,15316.0
+IT,035015,Castelnovo di Sotto,8406.0
+IT,035016,Castelnovo ne' Monti,10384.0
+IT,035017,Cavriago,9806.0
+IT,035018,Canossa,3690.0
+IT,035020,Correggio,25033.0
+IT,035021,Fabbrico,6641.0
+IT,035022,Gattatico,5706.0
+IT,035023,Gualtieri,6286.0
+IT,035024,Guastalla,14782.0
+IT,035026,Luzzara,8577.0
+IT,035027,Montecchio Emilia,10452.0
+IT,035028,Novellara,13333.0
+IT,035029,Poviglio,7028.0
+IT,035030,Quattro Castella,13159.0
+IT,035032,Reggiolo,9051.0
+IT,035033,Reggio nell'Emilia,169803.0
+IT,035034,Rio Saliceto,5980.0
+IT,035035,Rolo,4017.0
+IT,035036,Rubiera,14844.0
+IT,035037,San Martino in Rio,8163.0
+IT,035038,San Polo d'Enza,6211.0
+IT,035039,Sant'Ilario d'Enza,11100.0
+IT,035040,Scandiano,25765.0
+IT,035041,Toano,4183.0
+IT,035042,Vetto,1808.0
+IT,035043,Vezzano sul Crostolo,4345.0
+IT,035044,Viano,3321.0
+IT,035045,Villa Minozzo,3595.0
+IT,035046,Ventasso,4037.0
+IT,036001,Bastiglia,4156.0
+IT,036002,Bomporto,10027.0
+IT,036003,Campogalliano,8575.0
+IT,036004,Camposanto,3196.0
+IT,036005,Carpi,72569.0
+IT,036006,Castelfranco Emilia,32763.0
+IT,036007,Castelnuovo Rangone,15046.0
+IT,036008,Castelvetro di Modena,11209.0
+IT,036009,Cavezzo,7003.0
+IT,036010,Concordia sulla Secchia,8130.0
+IT,036011,Fanano,2970.0
+IT,036012,Finale Emilia,15062.0
+IT,036013,Fiorano Modenese,16981.0
+IT,036014,Fiumalbo,1193.0
+IT,036015,Formigine,34347.0
+IT,036016,Frassinoro,1821.0
+IT,036017,Guiglia,4013.0
+IT,036018,Lama Mocogno,2661.0
+IT,036019,Maranello,17359.0
+IT,036020,Marano sul Panaro,5298.0
+IT,036021,Medolla,6317.0
+IT,036022,Mirandola,24079.0
+IT,036023,Modena,187977.0
+IT,036024,Montecreto,911.0
+IT,036025,Montefiorino,2112.0
+IT,036026,Montese,3236.0
+IT,036027,Nonantola,15977.0
+IT,036028,Novi di Modena,9880.0
+IT,036029,Palagano,2081.0
+IT,036030,Pavullo nel Frignano,18024.0
+IT,036031,Pievepelago,2272.0
+IT,036032,Polinago,1589.0
+IT,036033,Prignano sulla Secchia,3736.0
+IT,036034,Ravarino,6194.0
+IT,036035,Riolunato,675.0
+IT,036036,San Cesario sul Panaro,6517.0
+IT,036037,San Felice sul Panaro,10740.0
+IT,036038,San Possidonio,3425.0
+IT,036039,San Prospero,5983.0
+IT,036040,Sassuolo,40219.0
+IT,036041,Savignano sul Panaro,9266.0
+IT,036042,Serramazzoni,8436.0
+IT,036043,Sestola,2441.0
+IT,036044,Soliera,15368.0
+IT,036045,Spilamberto,12737.0
+IT,036046,Vignola,25519.0
+IT,036047,Zocca,4582.0
+IT,037001,Anzola dell'Emilia,12347.0
+IT,037002,Argelato,9724.0
+IT,037003,Baricella,7129.0
+IT,037005,Bentivoglio,5733.0
+IT,037006,Bologna,394463.0
+IT,037007,Borgo Tossignano,3236.0
+IT,037008,Budrio,18106.0
+IT,037009,Calderara di Reno,13404.0
+IT,037010,Camugnano,1831.0
+IT,037011,Casalecchio di Reno,35956.0
+IT,037012,Casalfiumanese,3378.0
+IT,037013,Castel d'Aiano,1868.0
+IT,037014,Castel del Rio,1185.0
+IT,037015,Castel di Casio,3349.0
+IT,037016,Castel Guelfo di Bologna,4513.0
+IT,037017,Castello d'Argile,6576.0
+IT,037019,Castel Maggiore,18529.0
+IT,037020,Castel San Pietro Terme,20768.0
+IT,037021,Castenaso,15801.0
+IT,037022,Castiglione dei Pepoli,5462.0
+IT,037024,Crevalcore,13693.0
+IT,037025,Dozza,6595.0
+IT,037026,Fontanelice,1960.0
+IT,037027,Gaggio Montano,4789.0
+IT,037028,Galliera,5525.0
+IT,037030,Granarolo dell'Emilia,12422.0
+IT,037031,Grizzana Morandi,3887.0
+IT,037032,Imola,70392.0
+IT,037033,Lizzano in Belvedere,2184.0
+IT,037034,Loiano,4357.0
+IT,037035,Malalbergo,9094.0
+IT,037036,Marzabotto,6766.0
+IT,037037,Medicina,16504.0
+IT,037038,Minerbio,9009.0
+IT,037039,Molinella,15710.0
+IT,037040,Monghidoro,3722.0
+IT,037041,Monterenzio,6182.0
+IT,037042,Monte San Pietro,10736.0
+IT,037044,Monzuno,6358.0
+IT,037045,Mordano,4649.0
+IT,037046,Ozzano dell'Emilia,14044.0
+IT,037047,Pianoro,17503.0
+IT,037048,Pieve di Cento,7082.0
+IT,037050,Sala Bolognese,8478.0
+IT,037051,San Benedetto Val di Sambro,4256.0
+IT,037052,San Giorgio di Piano,9147.0
+IT,037053,San Giovanni in Persiceto,28002.0
+IT,037054,San Lazzaro di Savena,32616.0
+IT,037055,San Pietro in Casale,12708.0
+IT,037056,Sant'Agata Bolognese,7416.0
+IT,037057,Sasso Marconi,14791.0
+IT,037059,Vergato,7684.0
+IT,037060,Zola Predosa,19153.0
+IT,037061,Valsamoggia,31834.0
+IT,037062,Alto Reno Terme,6933.0
+IT,038001,Argenta,20780.0
+IT,038003,Bondeno,13979.0
+IT,038004,Cento,35296.0
+IT,038005,Codigoro,11398.0
+IT,038006,Comacchio,21709.0
+IT,038007,Copparo,15750.0
+IT,038008,Ferrara,132288.0
+IT,038010,Jolanda di Savoia,2681.0
+IT,038011,Lagosanto,4719.0
+IT,038012,Masi Torello,2305.0
+IT,038014,Mesola,6613.0
+IT,038017,Ostellato,5712.0
+IT,038018,Poggio Renatico,9682.0
+IT,038019,Portomaggiore,11430.0
+IT,038022,Vigarano Mainarda,7608.0
+IT,038023,Voghiera,3633.0
+IT,038025,Goro,3609.0
+IT,038027,Fiscaglia,8446.0
+IT,038028,Terre del Reno,9784.0
+IT,038029,Riva del Po,7634.0
+IT,038030,Tresignana,6911.0
+IT,039001,Alfonsine,11567.0
+IT,039002,Bagnacavallo,16502.0
+IT,039003,Bagnara di Romagna,2418.0
+IT,039004,Brisighella,7237.0
+IT,039005,Casola Valsenio,2504.0
+IT,039006,Castel Bolognese,9519.0
+IT,039007,Cervia,28521.0
+IT,039008,Conselice,9643.0
+IT,039009,Cotignola,7323.0
+IT,039010,Faenza,58335.0
+IT,039011,Fusignano,8117.0
+IT,039012,Lugo,31728.0
+IT,039013,Massa Lombarda,10378.0
+IT,039014,Ravenna,157422.0
+IT,039015,Riolo Terme,5634.0
+IT,039016,Russi,12076.0
+IT,039017,Sant'Agata sul Santerno,2905.0
+IT,039018,Solarolo,4480.0
+IT,040001,Bagno di Romagna,5670.0
+IT,040003,Bertinoro,10991.0
+IT,040004,Borghi,2886.0
+IT,040005,Castrocaro Terme e Terra del Sole,6259.0
+IT,040007,Cesena,97254.0
+IT,040008,Cesenatico,26084.0
+IT,040009,Civitella di Romagna,3667.0
+IT,040011,Dovadola,1579.0
+IT,040012,Forlì,117479.0
+IT,040013,Forlimpopoli,13156.0
+IT,040014,Galeata,2378.0
+IT,040015,Gambettola,10674.0
+IT,040016,Gatteo,9370.0
+IT,040018,Longiano,7205.0
+IT,040019,Meldola,9903.0
+IT,040020,Mercato Saraceno,6860.0
+IT,040022,Modigliana,4360.0
+IT,040028,Montiano,1721.0
+IT,040031,Portico e San Benedetto,745.0
+IT,040032,Predappio,6135.0
+IT,040033,Premilcuore,717.0
+IT,040036,Rocca San Casciano,1763.0
+IT,040037,Roncofreddo,3390.0
+IT,040041,San Mauro Pascoli,12078.0
+IT,040043,Santa Sofia,4065.0
+IT,040044,Sarsina,3329.0
+IT,040045,Savignano sul Rubicone,17803.0
+IT,040046,Sogliano al Rubicone,3125.0
+IT,040049,Tredozio,1145.0
+IT,040050,Verghereto,1765.0
+IT,099001,Bellaria-Igea Marina,19302.0
+IT,099002,Cattolica,16802.0
+IT,099003,Coriano,10474.0
+IT,099004,Gemmano,1113.0
+IT,099005,Misano Adriatico,13629.0
+IT,099006,Mondaino,1340.0
+IT,099008,Montefiore Conca,2222.0
+IT,099009,Montegridolfo,988.0
+IT,099011,Morciano di Romagna,7123.0
+IT,099013,Riccione,34659.0
+IT,099014,Rimini,148688.0
+IT,099015,Saludecio,3018.0
+IT,099016,San Clemente,5624.0
+IT,099017,San Giovanni in Marignano,9463.0
+IT,099018,Santarcangelo di Romagna,22162.0
+IT,099020,Verucchio,10005.0
+IT,099021,Casteldelci,375.0
+IT,099022,Maiolo,784.0
+IT,099023,Novafeltria,7029.0
+IT,099024,Pennabilli,2645.0
+IT,099025,San Leo,2854.0
+IT,099026,Sant'Agata Feltria,2056.0
+IT,099027,Talamello,1073.0
+IT,099028,Poggio Torriana,5181.0
+IT,099029,Montescudo-Monte Colombo,6869.0

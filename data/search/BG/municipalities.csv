@@ -1,0 +1,266 @@
+lau_id,gisco_id,name,population_2021,area_km2,operator_key_note,status
+VAR01,BG_VAR01,Аврен,9819,354.3,Utility-level row (operator territory): Utility-level. The o,found
+BGS01,BG_BGS01,Айтос,27610,402.8,Utility-level row (operator territory): Municipality-level: ,found
+VAR02,BG_VAR02,Аксаково,22319,460.6,Utility-level row (operator territory): Utility-level. The o,found
+SLS01,BG_SLS01,Алфатар,2566,248.5,"Utility-level row (operator territory): 7 municipalities, th",found
+SFO54,BG_SFO54,Антон,1474,76.1,"Utility-level row (operator territory): 22 municipalities, m",needs check
+TGV02,BG_TGV02,Антоново,5431,479.2,Utility-level row (operator territory): Reservoir-fed town.,found
+LOV02,BG_LOV02,Априлци,2797,238.1,Utility-level row (operator territory): Utility-level; the f,found
+KRZ02,BG_KRZ02,Ардино,13618,339.7,Utility-level row (operator territory): Utility-level for th,found
+PDV01,BG_PDV01,Асеновград,60491,653.2,Utility-level row (operator territory): The register is name,needs check
+DOB03,BG_DOB03,Балчик,19256,524.6,"Utility-level row (operator territory): Utility-level, but t",found
+SML02,BG_SML02,Баните,3547,301.2,Utility-level row (operator territory): 10 municipalities. 9,found
+BLG01,BG_BLG01,Банско,13006,475.9,Utility-level row (operator territory): Utility-level only: ,needs check
+PAZ03,BG_PAZ03,Батак,5130,677.7,Town and resort on the Batak reservoir.,found
+PVN03,BG_PVN03,Белене,8006,281.7,"Utility-level row (operator territory): 11 municipalities, t",found
+BLG02,BG_BLG02,Белица,9099,293.4,Utility-level row (operator territory): Utility-level only: ,needs check
+PAZ04,BG_PAZ04,Белово,7427,346.4,Utility-level row (operator territory): 4 of the 12 Пазарджи,found
+VID01,BG_VID01,Белоградчик,5320,410.4,Utility-level row (operator territory): Utility-level: opera,found
+VAR04,BG_VAR04,Белослав,10287,60.0,Utility-level row (operator territory): Utility-level. The o,found
+MON02,BG_MON02,Берковица,15939,463.4,Reservoir for the town plus 6 local groundwater sources; 5 o,found
+BLG03,BG_BLG03,Благоевград,74452,620.1,Utility-level row (operator territory): Utility-level only: ,needs check
+KNL04,BG_KNL04,Бобов дол,7158,206.3,Utility-level row (operator territory): Town and its village,found
+KNL05,BG_KNL05,Бобошево,2577,135.2,Utility-level row (operator territory): River intakes (surfa,found
+SFO06,BG_SFO06,Божурище,9781,142.8,"Utility-level row (operator territory): 22 municipalities, m",needs check
+VID03,BG_VID03,Бойница,823,165.9,Utility-level row (operator territory): Utility-level: opera,found
+MON04,BG_MON04,Бойчиновци,7966,307.3,Utility-level row (operator territory): Utility-level for 10,found
+JAM03,BG_JAM03,Болярово,3461,667.9,"Utility-level row (operator territory): 5 municipalities, wh",found
+SML05,BG_SML05,Борино,3012,172.9,Utility-level row (operator territory): 10 municipalities. 9,found
+VRC05,BG_VRC05,Борован,5039,210.7,Utility-level row (operator territory): Utility-level. Vrats,found
+RSE03,BG_RSE03,Борово,4992,249.7,Utility-level row (operator territory): 8 municipalities. 10,found
+SFO07,BG_SFO07,Ботевград,30665,518.9,"Utility-level row (operator territory): 22 municipalities, m",needs check
+SZR04,BG_SZR04,Братя Даскалови,7897,482.3,Utility-level row (operator territory): 11 municipalities (t,found
+PAZ06,BG_PAZ06,Брацигово,8349,229.4,Small municipal operator; EWRC business plans for these thre,no source found
+VID06,BG_VID06,Брегово,4190,178.1,Utility-level row (operator territory): Utility-level: opera,found
+PER08,BG_PER08,Брезник,6083,402.7,Utility-level row (operator territory): Utility-level. The p,found
+PDV07,BG_PDV07,Брезово,6444,465.3,Utility-level row (operator territory): The register is name,needs check
+MON07,BG_MON07,Брусарци,4174,194.6,Utility-level row (operator territory): Utility-level for 10,found
+BGS04,BG_BGS04,Бургас,205329,560.0,Utility-level row (operator territory): Four reservoirs serv,found
+VAR05,BG_VAR05,Бяла,3402,162.3,Utility-level row (operator territory): Utility-level. The o,found
+RSE04,BG_RSE04,Бяла,11553,340.3,Utility-level row (operator territory): 8 municipalities. 10,found
+VRC08,BG_VRC08,Бяла Слатина,20662,545.8,Utility-level row (operator territory): Utility-level. Vrats,found
+VAR06,BG_VAR06,Варна,341516,238.2,Utility-level row (operator territory): Town water = Kamchia,found
+SHU23,BG_SHU23,Велики Преслав,12148,277.6,Utility-level row (operator territory): Reservoir-fed town; ,found
+VTR04,BG_VTR04,Велико Търново,85484,885.1,Utility-level row (operator territory): Named as a Yovkovtsi,found
+PAZ08,BG_PAZ08,Велинград,33464,604.6,Town on a surface derivation from the Belmeken cascade; 12 o,found
+SHU07,BG_SHU07,Венец,7145,210.1,Utility-level row (operator territory): 10 municipalities. O,found
+RSE05,BG_RSE05,Ветово,11106,327.8,Utility-level row (operator territory): 8 municipalities. 10,found
+VAR08,BG_VAR08,Ветрино,5084,292.9,Utility-level row (operator territory): Utility-level. The o,found
+VID09,BG_VID09,Видин,51600,515.6,Utility-level row (operator territory): Utility-level: opera,found
+VRC10,BG_VRC10,Враца,63033,706.1,Utility-level row (operator territory): Reservoir water plus,found
+MON11,BG_MON11,Вълчедръм,8206,425.9,Utility-level row (operator territory): Utility-level for 10,found
+VAR09,BG_VAR09,Вълчи дол,8973,471.8,Utility-level row (operator territory): Utility-level. The o,found
+SHU10,BG_SHU10,Върбица,10412,457.6,Utility-level row (operator territory): 10 municipalities. O,found
+MON12,BG_MON12,Вършец,6784,240.3,Utility-level row (operator territory): Reservoir-fed munici,found
+GAB05,BG_GAB05,Габрово,55768,555.3,Utility-level row (operator territory): Reservoir + river in,found
+DOB12,BG_DOB12,Генерал Тошево,12558,981.8,"Utility-level row (operator territory): Utility-level, but t",found
+MON14,BG_MON14,Георги Дамяново,2208,297.3,Utility-level row (operator territory): Utility-level for 10,found
+SLS07,BG_SLS07,Главиница,9705,481.4,"Utility-level row (operator territory): 7 municipalities, th",found
+SFO09,BG_SFO09,Годеч,5234,374.3,"Utility-level row (operator territory): 22 municipalities, m",needs check
+SFO10,BG_SFO10,Горна Малина,7536,295.3,"Utility-level row (operator territory): 22 municipalities, m",needs check
+VTR06,BG_VTR06,Горна Оряховица,40751,317.6,Utility-level row (operator territory): Named as a Yovkovtsi,found
+BLG11,BG_BLG11,Гоце Делчев,29686,330.9,Utility-level row (operator territory): Utility-level only: ,needs check
+VID15,BG_VID15,Грамада,1683,184.4,Utility-level row (operator territory): Utility-level: opera,found
+PVN08,BG_PVN08,Гулянци,9969,459.6,"Utility-level row (operator territory): 11 municipalities, t",found
+SZR37,BG_SZR37,Гурково,5093,292.2,Utility-level row (operator territory): 11 municipalities (t,found
+SZR07,BG_SZR07,Гълъбово,11061,347.9,Utility-level row (operator territory): 11 municipalities (t,found
+BLG13,BG_BLG13,Гърмен,14726,388.5,Utility-level row (operator territory): Utility-level only: ,needs check
+RSE08,BG_RSE08,Две могили,7855,342.2,Utility-level row (operator territory): 8 municipalities. 10,found
+SML09,BG_SML09,Девин,10489,573.8,Utility-level row (operator territory): 10 municipalities. 9,found
+VAR14,BG_VAR14,Девня,8540,121.6,Utility-level row (operator territory): Utility-level: the c,found
+KRZ08,BG_KRZ08,Джебел,9696,229.6,Utility-level row (operator territory): Utility-level for th,found
+HKV09,BG_HKV09,Димитровград,45650,567.5,"Utility-level row (operator territory): 11 municipalities, w",found
+VID16,BG_VID16,Димово,5391,404.5,Utility-level row (operator territory): Utility-level: opera,found
+DOB28,BG_DOB28,Добрич,80936,109.0,"Utility-level row (operator territory): Utility-level, but t",found
+DOB15,BG_DOB15,Добрич-селска,20600,1294.9,"Utility-level row (operator territory): Utility-level, but t",found
+PVN10,BG_PVN10,Долна Митрополия,17578,668.2,"Utility-level row (operator territory): 11 municipalities, t",found
+SFO59,BG_SFO59,Долна баня,4427,68.0,"Utility-level row (operator territory): 22 municipalities, m",needs check
+PVN11,BG_PVN11,Долни Дъбник,10628,307.3,"Utility-level row (operator territory): 11 municipalities, t",found
+VAR13,BG_VAR13,Долни чифлик,18433,485.5,Utility-level row (operator territory): Utility-level. The o,found
+SML10,BG_SML10,Доспат,7745,282.5,Utility-level row (operator territory): 10 municipalities. 9,found
+SFO16,BG_SFO16,Драгоман,4993,323.7,"Utility-level row (operator territory): 22 municipalities, m",needs check
+GAB12,BG_GAB12,Дряново,8574,248.5,Utility-level row (operator territory): MOEW lists Дряново a,found
+SLS10,BG_SLS10,Дулово,27217,565.5,"Utility-level row (operator territory): 7 municipalities, th",found
+KNL48,BG_KNL48,Дупница,38480,329.1,Utility-level row (operator territory): Dupnitsa joined the ,found
+VAR16,BG_VAR16,Дългопол,13102,440.9,Utility-level row (operator territory): Utility-level. The o,found
+VTR13,BG_VTR13,Елена,8358,671.3,Utility-level row (operator territory): Municipality-level: ,found
+SFO17,BG_SFO17,Елин Пелин,23570,432.9,"Utility-level row (operator territory): 22 municipalities, m",needs check
+JAM07,BG_JAM07,Елхово,13846,702.2,"Utility-level row (operator territory): 5 municipalities, wh",found
+SFO18,BG_SFO18,Етрополе,11058,371.6,"Utility-level row (operator territory): 22 municipalities, m",needs check
+RAZ11,BG_RAZ11,Завет,8938,273.9,Utility-level row (operator territory): Utility-level for 5 ,found
+PER19,BG_PER19,Земен,2403,247.0,Utility-level row (operator territory): Utility-level. The p,found
+VTR14,BG_VTR14,Златарица,3606,232.7,Utility-level row (operator territory): Municipality-level: ,found
+SFO47,BG_SFO47,Златица,4993,163.3,"Utility-level row (operator territory): 22 municipalities, m",needs check
+SML11,BG_SML11,Златоград,10442,173.6,Utility-level row (operator territory): 10 municipalities. 9,found
+HKV11,BG_HKV11,Ивайловград,5474,813.7,"Utility-level row (operator territory): 11 municipalities, w",found
+RSE13,BG_RSE13,Иваново,8633,498.8,Utility-level row (operator territory): 8 municipalities. 10,found
+PVN23,BG_PVN23,Искър,5839,244.3,"Utility-level row (operator territory): 11 municipalities, t",found
+RAZ14,BG_RAZ14,Исперих,20142,402.1,Utility-level row (operator territory): Two municipalities (,found
+SFO20,BG_SFO20,Ихтиман,17440,541.9,"Utility-level row (operator territory): 22 municipalities, m",needs check
+DOB17,BG_DOB17,Каварна,13773,481.7,"Utility-level row (operator territory): Utility-level, but t",found
+SZR12,BG_SZR12,Казанлък,66903,634.4,Utility-level row (operator territory): 11 municipalities (t,found
+SLS15,BG_SLS15,Кайнарджа,5001,315.1,"Utility-level row (operator territory): 7 municipalities, th",found
+PDV12,BG_PDV12,Калояново,11057,347.6,Utility-level row (operator territory): The register is name,needs check
+BGS08,BG_BGS08,Камено,10970,354.9,Utility-level row (operator territory): Municipality-level: ,found
+SHU18,BG_SHU18,Каолиново,12888,293.6,Utility-level row (operator territory): 10 municipalities. O,found
+PDV13,BG_PDV13,Карлово,47103,1039.4,Utility-level row (operator territory): The register is name,needs check
+BGS09,BG_BGS09,Карнобат,22942,834.3,Utility-level row (operator territory): Municipality-level: ,found
+SHU19,BG_SHU19,Каспичан,7478,275.1,Utility-level row (operator territory): 10 municipalities. O,found
+KRZ14,BG_KRZ14,Кирково,22782,537.2,Utility-level row (operator territory): Utility-level for th,found
+PVN39,BG_PVN39,Кнежа,11894,317.7,"Utility-level row (operator territory): 11 municipalities, t",found
+PER22,BG_PER22,Ковачевци,1496,143.6,Utility-level row (operator territory): Utility-level. The p,found
+VRC20,BG_VRC20,Козлодуй,18546,284.6,Utility-level row (operator territory): Utility-level. Vrats,found
+SFO24,BG_SFO24,Копривщица,1962,138.9,"Utility-level row (operator territory): 22 municipalities, m",needs check
+SFO25,BG_SFO25,Костенец,11064,302.2,"Utility-level row (operator territory): 22 municipalities, m",needs check
+SFO26,BG_SFO26,Костинброд,18688,254.4,"Utility-level row (operator territory): 22 municipalities, m",needs check
+SLV11,BG_SLV11,Котел,17887,858.0,Utility-level row (operator territory): 4 municipalities; on,found
+KNL27,BG_KNL27,Кочериново,4300,182.1,Utility-level row (operator territory): River intakes (surfa,found
+BLG28,BG_BLG28,Кресна,5214,344.6,"Six groundwater sources, no surface intake. Micro operator (",found
+VRC21,BG_VRC21,Криводол,8170,326.9,Utility-level row (operator territory): Reservoir water plus,found
+PDV39,BG_PDV39,Кричим,7752,54.3,Utility-level row (operator territory): The register is name,needs check
+KRZ15,BG_KRZ15,Крумовград,18053,843.0,Utility-level row (operator territory): Utility-level for th,found
+DOB20,BG_DOB20,Крушари,3743,417.5,"Utility-level row (operator territory): Utility-level, but t",found
+RAZ16,BG_RAZ16,Кубрат,15410,433.0,Utility-level row (operator territory): Utility-level for 5 ,found
+PDV42,BG_PDV42,Куклен,6869,147.7,Utility-level row (operator territory): The register is name,needs check
+VID22,BG_VID22,Кула,3405,280.2,Utility-level row (operator territory): Utility-level: opera,found
+KRZ16,BG_KRZ16,Кърджали,71320,574.6,Utility-level row (operator territory): Кърджали has two sur,found
+KNL29,BG_KNL29,Кюстендил,52269,960.2,Utility-level row (operator territory): Springs and wells al,found
+PVN16,BG_PVN16,Левски,16891,414.7,"Utility-level row (operator territory): 11 municipalities, t",found
+PAZ14,BG_PAZ14,Лесичово,5204,209.4,Utility-level row (operator territory): 4 of the 12 Пазарджи,found
+LOV17,BG_LOV17,Летница,3315,177.7,Utility-level row (operator territory): Utility-level; the f,found
+LOV18,BG_LOV18,Ловеч,41527,946.3,Utility-level row (operator territory): Town water is the Ch,found
+RAZ17,BG_RAZ17,Лозница,8263,240.6,Utility-level row (operator territory): Utility-level for 5 ,found
+MON24,BG_MON24,Лом,23528,327.6,Utility-level row (operator territory): Utility-level for 10,found
+LOV19,BG_LOV19,Луковит,16287,453.0,Utility-level row (operator territory): Utility-level; the f,found
+PDV15,BG_PDV15,Лъки,2393,280.8,Utility-level row (operator territory): The register is name,needs check
+HKV17,BG_HKV17,Любимец,9021,344.2,"Utility-level row (operator territory): 11 municipalities, w",found
+VTR20,BG_VTR20,Лясковец,11811,177.3,Utility-level row (operator territory): Named as a Yovkovtsi,found
+SML16,BG_SML16,Мадан,10568,174.9,Utility-level row (operator territory): 10 municipalities. 9,found
+HKV18,BG_HKV18,Маджарово,2025,247.2,"Utility-level row (operator territory): 11 municipalities, w",found
+VID25,BG_VID25,Макреш,1248,228.7,Utility-level row (operator territory): Utility-level: opera,found
+BGS12,BG_BGS12,Малко Търново,3075,783.4,Utility-level row (operator territory): Utility-level infere,found
+PDV17,BG_PDV17,Марица,32371,342.6,Utility-level row (operator territory): The register is name,needs check
+MON26,BG_MON26,Медковец,3382,191.1,Utility-level row (operator territory): Utility-level for 10,found
+VRC27,BG_VRC27,Мездра,17878,518.9,Utility-level row (operator territory): Reservoir water plus,found
+VRC28,BG_VRC28,Мизия,5861,209.1,Utility-level row (operator territory): Utility-level. Vrats,found
+HKV19,BG_HKV19,Минерални бани,6461,214.6,"Utility-level row (operator territory): 11 municipalities, w",found
+SFO56,BG_SFO56,Мирково,2365,207.9,"Utility-level row (operator territory): 22 municipalities, m",needs check
+KRZ21,BG_KRZ21,Момчилград,16530,360.2,Utility-level row (operator territory): Town on the reservoi,found
+MON29,BG_MON29,Монтана,46208,675.9,Utility-level row (operator territory): The operator also ha,found
+SZR22,BG_SZR22,Мъглиж,9962,388.8,Utility-level row (operator territory): 11 municipalities (t,found
+KNL31,BG_KNL31,Невестино,1958,439.6,Utility-level row (operator territory): Inference from the o,found
+SML18,BG_SML18,Неделино,5552,102.2,Utility-level row (operator territory): 10 municipalities. 9,found
+BGS15,BG_BGS15,Несебър,29814,421.6,Utility-level row (operator territory): Reservoir water for ,found
+SHU21,BG_SHU21,Никола Козлево,6310,264.9,Utility-level row (operator territory): 10 municipalities. O,found
+SZR38,BG_SZR38,Николаево,4540,96.6,Utility-level row (operator territory): 11 municipalities (t,found
+PVN21,BG_PVN21,Никопол,7721,414.9,"Utility-level row (operator territory): 11 municipalities, t",found
+SLV16,BG_SLV16,Нова Загора,34758,876.9,Utility-level row (operator territory): 4 municipalities; on,found
+SHU22,BG_SHU22,Нови пазар,15799,317.6,Utility-level row (operator territory): 10 municipalities. O,found
+VID30,BG_VID30,Ново село,2418,107.3,Utility-level row (operator territory): Utility-level: opera,found
+TGV22,BG_TGV22,Омуртаг,20674,400.8,Utility-level row (operator territory): Town on Ticha; the o,found
+TGV23,BG_TGV23,Опака,5755,157.4,Utility-level row (operator territory): Inference from the n,found
+SZR23,BG_SZR23,Опан,2837,257.5,Utility-level row (operator territory): 11 municipalities (t,found
+VRC31,BG_VRC31,Оряхово,9138,329.9,Utility-level row (operator territory): Utility-level. Vrats,found
+SZR24,BG_SZR24,Павел баня,13263,520.3,Utility-level row (operator territory): 11 municipalities (t,found
+VTR22,BG_VTR22,Павликени,20428,622.0,Utility-level row (operator territory): Utility-level: 391 o,found
+PAZ19,BG_PAZ19,Пазарджик,105161,636.8,Utility-level row (operator territory): 4 of the 12 Пазарджи,found
+PAZ20,BG_PAZ20,Панагюрище,21957,598.9,Half surface (Luda Yana reservoir + river) and half groundwa,found
+PER32,BG_PER32,Перник,87683,484.1,Utility-level row (operator territory): Town on the reservoi,found
+PDV40,BG_PDV40,Перущица,4785,48.7,Utility-level row (operator territory): The register is name,needs check
+BLG33,BG_BLG33,Петрич,48593,650.5,"Municipal operator, not in the holding report. 2016 register",found
+PAZ21,BG_PAZ21,Пещера,17329,135.3,Municipal operator „ВКС“ ЕООД – Пещера. Reservoir water is t,found
+SFO55,BG_SFO55,Пирдоп,7192,152.5,"Utility-level row (operator territory): 22 municipalities, m",needs check
+PVN24,BG_PVN24,Плевен,115355,809.8,Utility-level row (operator territory): Pleven is the only m,found
+PDV22,BG_PDV22,Пловдив,342048,101.9,Utility-level row (operator territory): The register is name,needs check
+VTR26,BG_VTR26,Полски Тръмбеш,12363,463.5,Utility-level row (operator territory): Municipality-level: ,found
+BGS17,BG_BGS17,Поморие,27791,414.0,Utility-level row (operator territory): South Black Sea coas,found
+TGV24,BG_TGV24,Попово,24451,832.9,Utility-level row (operator territory): Part of the town's w,found
+PVN27,BG_PVN27,Пордим,5639,238.2,"Utility-level row (operator territory): 11 municipalities, t",found
+SFO34,BG_SFO34,Правец,7570,316.7,"Utility-level row (operator territory): 22 municipalities, m",needs check
+BGS27,BG_BGS27,Приморско,6295,350.5,Utility-level row (operator territory): South Black Sea coas,found
+VAR24,BG_VAR24,Провадия,20845,517.8,Utility-level row (operator territory): Utility-level. The o,found
+PDV23,BG_PDV23,Първомай,23053,533.9,Utility-level row (operator territory): The register is name,needs check
+SZR27,BG_SZR27,Раднево,17615,545.0,Utility-level row (operator territory): 11 municipalities (t,found
+PER36,BG_PER36,Радомир,18887,540.5,Utility-level row (operator territory): Utility-level. The p,found
+RAZ26,BG_RAZ26,Разград,45624,652.7,Utility-level row (operator territory): Utility-level for 5 ,found
+BLG37,BG_BLG37,Разлог,18966,440.2,Utility-level row (operator territory): The only explicitly ,found
+PAZ24,BG_PAZ24,Ракитово,14383,245.8,"Municipal operator, groundwater only.",found
+PDV25,BG_PDV25,Раковски,25423,264.2,Utility-level row (operator territory): The register is name,needs check
+KNL38,BG_KNL38,Рила,2470,362.3,Utility-level row (operator territory): River intakes (surfa,found
+PDV26,BG_PDV26,Родопи,32481,524.8,Utility-level row (operator territory): The register is name,needs check
+VRC32,BG_VRC32,Роман,5261,301.6,Utility-level row (operator territory): Utility-level. Vrats,found
+SML27,BG_SML27,Рудозем,8794,186.1,Utility-level row (operator territory): 10 municipalities. 9,found
+BGS18,BG_BGS18,Руен,27447,689.8,Utility-level row (operator territory): Utility-level infere,found
+VID33,BG_VID33,Ружинци,3454,232.4,Utility-level row (operator territory): Utility-level: opera,found
+RSE27,BG_RSE27,Русе,153833,568.9,Utility-level row (operator territory): Bank-filtration well,found
+PDV28,BG_PDV28,Садово,14841,192.8,Utility-level row (operator territory): The register is name,needs check
+SFO39,BG_SFO39,Самоков,36124,1209.9,"Utility-level row (operator territory): 22 municipalities, m",needs check
+RAZ29,BG_RAZ29,Самуил,6365,250.3,Utility-level row (operator territory): Two municipalities (,found
+BLG40,BG_BLG40,Сандански,36893,996.2,Municipal operator. 10 of 12 sources groundwater; the two su,found
+KNL41,BG_KNL41,Сапарева баня,6639,180.7,Municipal operator (not in the holding report); the company ,found
+BLG42,BG_BLG42,Сатовча,14127,332.3,Utility-level row (operator territory): Water is diverted fr,found
+HKV28,BG_HKV28,Свиленград,21154,700.3,"Utility-level row (operator territory): 11 municipalities, w",found
+VTR28,BG_VTR28,Свищов,33321,629.0,Utility-level row (operator territory): Municipal operator (,found
+SFO43,BG_SFO43,Своге,20395,869.1,"Utility-level row (operator territory): 22 municipalities, m",needs check
+GAB29,BG_GAB29,Севлиево,31660,964.1,Utility-level row (operator territory): Five river intakes w,found
+PAZ29,BG_PAZ29,Септември,23749,349.4,Utility-level row (operator territory): 4 of the 12 Пазарджи,found
+SLS31,BG_SLS31,Силистра,44237,516.4,"Utility-level row (operator territory): 7 municipalities, th",found
+HKV29,BG_HKV29,Симеоновград,8923,223.1,"Utility-level row (operator territory): 11 municipalities, w",found
+BLG44,BG_BLG44,Симитли,12999,553.0,Utility-level row (operator territory): Utility-level only: ,needs check
+SLS32,BG_SLS32,Ситово,4886,271.9,"Utility-level row (operator territory): 7 municipalities, th",found
+SLV20,BG_SLV20,Сливен,116666,1366.6,Utility-level row (operator territory): MOEW confirms яз. Ас,found
+SFO45,BG_SFO45,Сливница,9131,187.4,"Utility-level row (operator territory): 22 municipalities, m",needs check
+RSE33,BG_RSE33,Сливо поле,10017,277.2,Utility-level row (operator territory): 8 municipalities. 10,found
+SML31,BG_SML31,Смолян,35288,849.9,Utility-level row (operator territory): 10 municipalities. 9,found
+SHU25,BG_SHU25,Смядово,6109,353.7,Utility-level row (operator territory): 10 municipalities. O,found
+BGS21,BG_BGS21,Созопол,13859,480.3,Utility-level row (operator territory): South Black Sea coas,found
+PDV43,BG_PDV43,Сопот,9098,56.3,Utility-level row (operator territory): The register is name,needs check
+BGS06,BG_BGS06,Средец,14287,1150.1,Utility-level row (operator territory): Utility-level infere,found
+PDV41,BG_PDV41,Стамболийски,19785,61.3,Utility-level row (operator territory): The register is name,needs check
+HKV30,BG_HKV30,Стамболово,6142,276.7,"Utility-level row (operator territory): 11 municipalities, w",found
+SZR31,BG_SZR31,Стара Загора,152956,1093.7,Utility-level row (operator territory): 11 municipalities (t,found
+SOF46,BG_SOF46,Столична,1308412,1341.8,"Served by Софийска вода АД, not by the state operator. Iskar",found
+VTR31,BG_VTR31,Стражица,11427,508.9,Utility-level row (operator territory): Municipality-level: ,found
+JAM22,BG_JAM22,Стралджа,11699,676.3,"Utility-level row (operator territory): 5 municipalities, wh",found
+PAZ32,BG_PAZ32,Стрелча,4485,224.3,Small municipal operator; EWRC business plans for these thre,no source found
+BLG49,BG_BLG49,Струмяни,4811,357.9,Utility-level row (operator territory): Utility-level only: ,needs check
+VAR26,BG_VAR26,Суворово,7804,215.8,Utility-level row (operator territory): Utility-level. The o,found
+BGS23,BG_BGS23,Сунгурларе,11343,795.4,Utility-level row (operator territory): Municipality-level: ,found
+VTR32,BG_VTR32,Сухиндол,2169,157.5,Utility-level row (operator territory): Utility-level: 391 o,found
+PDV33,BG_PDV33,Съединение,9723,298.0,Utility-level row (operator territory): The register is name,needs check
+PAZ39,BG_PAZ39,Сърница,4662,197.9,Small municipal operator; EWRC business plans for these thre,no source found
+SLV24,BG_SLV24,Твърдица,13240,442.6,Utility-level row (operator territory): 4 municipalities; on,found
+DOB27,BG_DOB27,Тервел,15095,579.8,"Utility-level row (operator territory): Utility-level, but t",found
+LOV33,BG_LOV33,Тетевен,18977,697.1,Utility-level row (operator territory): Utility-level; the f,found
+HKV32,BG_HKV32,Тополовград,9384,710.7,"Utility-level row (operator territory): 11 municipalities, w",found
+KNL50,BG_KNL50,Трекляно,768,257.8,Utility-level row (operator territory): Inference from the o,found
+LOV34,BG_LOV34,Троян,28319,894.0,136 of 139 local sources are groundwater; the town also take,found
+PER51,BG_PER51,Трън,3874,573.9,Utility-level row (operator territory): Utility-level. The p,found
+GAB35,BG_GAB35,Трявна,9786,254.8,Utility-level row (operator territory): River intakes and sp,found
+JAM25,BG_JAM25,Тунджа,23045,1218.9,"Utility-level row (operator territory): 5 municipalities, wh",found
+SLS34,BG_SLS34,Тутракан,13240,452.1,"Utility-level row (operator territory): 7 municipalities, th",found
+TGV35,BG_TGV35,Търговище,53716,840.3,Utility-level row (operator territory): Surface share >50% f,found
+LOV36,BG_LOV36,Угърчин,5526,523.1,Utility-level row (operator territory): Utility-level; the f,found
+BLG52,BG_BLG52,Хаджидимово,8914,327.7,Utility-level row (operator territory): Utility-level only: ,needs check
+VRC35,BG_VRC35,Хайредин,4049,189.0,Utility-level row (operator territory): Utility-level. Vrats,found
+HKV33,BG_HKV33,Харманли,24529,694.6,"Utility-level row (operator territory): 11 municipalities, w",found
+HKV34,BG_HKV34,Хасково,84862,739.7,"Utility-level row (operator territory): 11 municipalities, w",found
+PDV37,BG_PDV37,Хисаря,10681,548.6,Utility-level row (operator territory): The register is name,needs check
+SHU11,BG_SHU11,Хитрино,7105,288.9,Utility-level row (operator territory): 10 municipalities. O,found
+RAZ36,BG_RAZ36,Цар Калоян,5068,161.3,Utility-level row (operator territory): Utility-level for 5 ,found
+BGS13,BG_BGS13,Царево,8988,513.6,Utility-level row (operator territory): South Black Sea coas,found
+RSE37,BG_RSE37,Ценово,4740,259.7,Utility-level row (operator territory): 8 municipalities. 10,found
+SFO57,BG_SFO57,Чавдар,1221,70.8,"Utility-level row (operator territory): 22 municipalities, m",needs check
+SFO58,BG_SFO58,Челопеч,1593,44.4,"Utility-level row (operator territory): 22 municipalities, m",needs check
+SML38,BG_SML38,Чепеларе,6450,387.9,Utility-level row (operator territory): 10 municipalities. 9,found
+PVN37,BG_PVN37,Червен бряг,23918,485.9,"Utility-level row (operator territory): 11 municipalities, t",found
+KRZ35,BG_KRZ35,Черноочене,8782,327.2,Utility-level row (operator territory): Share of reservoir w,found
+MON36,BG_MON36,Чипровци,3121,284.8,Utility-level row (operator territory): Utility-level for 10,found
+SZR36,BG_SZR36,Чирпан,19273,491.4,Utility-level row (operator territory): 11 municipalities (t,found
+VID37,BG_VID37,Чупрене,1680,327.3,Utility-level row (operator territory): Utility-level: opera,found
+DOB29,BG_DOB29,Шабла,4337,330.6,"Utility-level row (operator territory): Utility-level, but t",found
+SHU30,BG_SHU30,Шумен,86387,656.3,Utility-level row (operator territory): Town and its village,found
+LOV38,BG_LOV38,Ябланица,5742,204.1,Utility-level row (operator territory): Utility-level; the f,found
+MON38,BG_MON38,Якимово,3879,220.9,Utility-level row (operator territory): Utility-level for 10,found
+BLG53,BG_BLG53,Якоруда,9652,339.3,"Utility-level row (operator territory): Single reservoir, si",found
+JAM26,BG_JAM26,Ямбол,64435,90.7,"Utility-level row (operator territory): 5 municipalities, wh",found

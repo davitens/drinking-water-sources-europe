@@ -1,0 +1,1871 @@
+{
+ "ACQUAFORMOSA": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 332208.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ACQUAPPESA": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 126144.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ACRI": {
+  "area": "CS",
+  "sorg_n": 13,
+  "sorg_vol": 2829600.0,
+  "pozz_n": 15,
+  "pozz_vol": 669600.0
+ },
+ "AIELLO CALABRO": {
+  "area": "CS",
+  "sorg_n": 10,
+  "sorg_vol": 314096.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "AIETA": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 977000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ALESSANDRIA DEL CARRETTO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 0.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ALTILIA": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 151372.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ALTOMONTE": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 268056.0,
+  "pozz_n": 3,
+  "pozz_vol": 283176.0
+ },
+ "AMANTEA": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 323244.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "APRIGLIANO": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 315000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BELMONTE CALABRO": {
+  "area": "CS",
+  "sorg_n": 6,
+  "sorg_vol": 0.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BELSITO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 47304.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BELVEDERE MARITTIMO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 1290816.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BIANCHI": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 151297.0,
+  "pozz_n": 1,
+  "pozz_vol": 63000.0
+ },
+ "BISIGNANO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 0.0,
+  "pozz_n": 3,
+  "pozz_vol": 187640.0
+ },
+ "BONIFATI": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 362664.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BUONVICINO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 946000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CALOVETO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 25000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CAMPANA": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 283824.0,
+  "pozz_n": 4,
+  "pozz_vol": 189416.0
+ },
+ "CAROLEI": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 236736.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CASTROVILLARI": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 1734480.0,
+  "pozz_n": 1,
+  "pozz_vol": 236520.0
+ },
+ "CELICO": {
+  "area": "CS",
+  "sorg_n": 6,
+  "sorg_vol": 340000.0,
+  "pozz_n": 1,
+  "pozz_vol": 8000.0
+ },
+ "CERVICATI": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 63072.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CERZETO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 63072.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CETRARO": {
+  "area": "CS",
+  "sorg_n": 10,
+  "sorg_vol": 2204000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "COLOSIMI": {
+  "area": "CS",
+  "sorg_n": 7,
+  "sorg_vol": 0.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CORIGLIANO CALABRO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 231552.0,
+  "pozz_n": 11,
+  "pozz_vol": 2458836.0
+ },
+ "COSENZA": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 9573120.0,
+  "pozz_n": 3,
+  "pozz_vol": 475524.0
+ },
+ "DIAMANTE": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 596160.0,
+  "pozz_n": 1,
+  "pozz_vol": 401760.0
+ },
+ "DIPIGNANO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 31536.0,
+  "pozz_n": 3,
+  "pozz_vol": 199476.0
+ },
+ "DOMANICO": {
+  "area": "CS",
+  "sorg_n": 7,
+  "sorg_vol": 394243.0,
+  "pozz_n": 3,
+  "pozz_vol": 17798.0
+ },
+ "FAGNANO CASTELLO": {
+  "area": "CS",
+  "sorg_n": 6,
+  "sorg_vol": 0.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "FIUMEFREDDO BRUZIO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 441504.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "FUSCALDO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 141912.0,
+  "pozz_n": 2,
+  "pozz_vol": 283744.0
+ },
+ "GRIMALDI": {
+  "area": "CS",
+  "sorg_n": 6,
+  "sorg_vol": 189216.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GUARDIA PIEMONTESE": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 27389.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LAGO": {
+  "area": "CS",
+  "sorg_n": 9,
+  "sorg_vol": 384740.0,
+  "pozz_n": 4,
+  "pozz_vol": 17509.0
+ },
+ "LAINO BORGO": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 130000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LATTARICO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 443232.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LONGOBARDI": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 520344.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LONGOBUCCO": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 378432.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LUNGRO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 756864.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LUZZI": {
+  "area": "CS",
+  "sorg_n": 6,
+  "sorg_vol": 148216.0,
+  "pozz_n": 3,
+  "pozz_vol": 206291.0
+ },
+ "MALITO": {
+  "area": "CS",
+  "sorg_n": 7,
+  "sorg_vol": 32007.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MALVITO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 1,
+  "pozz_vol": 63000.0
+ },
+ "MANDATORICCIO": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 94608.0,
+  "pozz_n": 6,
+  "pozz_vol": 357750.0
+ },
+ "MARANO MARCHESATO": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 283824.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MARANO PRINCIPATO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 47304.0,
+  "pozz_n": 1,
+  "pozz_vol": 63072.0
+ },
+ "MENDICINO": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 418623.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MONGRASSANO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 47304.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MONTALTO UFFUGO": {
+  "area": "CS",
+  "sorg_n": 5,
+  "sorg_vol": 930312.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MOTTAFOLLONE": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 37325.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ORIOLO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 52704.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ORSOMARSO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 283824.0,
+  "pozz_n": 1,
+  "pozz_vol": 63072.0
+ },
+ "PANETTIERI": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 14623.0
+ },
+ "PAOLA": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 536104.0,
+  "pozz_n": 2,
+  "pozz_vol": 41904.0
+ },
+ "PAPASIDERO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 57888.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PARENTI": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 81000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PATERNO CALABRO": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 715844.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PEDACE": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 441504.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PEDIVIGLIANO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 4147.0,
+  "pozz_n": 1,
+  "pozz_vol": 11664.0
+ },
+ "PIANE CRATI": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 18965.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PIETRAFITTA": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 63072.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PIETRAPAOLA": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 15768.0,
+  "pozz_n": 2,
+  "pozz_vol": 172260.0
+ },
+ "ROGLIANO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 78840.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ROSE": {
+  "area": "CS",
+  "sorg_n": 8,
+  "sorg_vol": 359078.0,
+  "pozz_n": 2,
+  "pozz_vol": 109620.0
+ },
+ "ROSSANO": {
+  "area": "CS",
+  "sorg_n": 6,
+  "sorg_vol": 264600.0,
+  "pozz_n": 7,
+  "pozz_vol": 391068.0
+ },
+ "ROTA GRECA": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 47304.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN COSMO ALBANESE": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 63072.0,
+  "pozz_n": 1,
+  "pozz_vol": 55156.0
+ },
+ "SAN DONATO DI NINEA": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 331128.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN FILI": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 394200.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN GIORGIO ALBANESE": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 32000.0,
+  "pozz_n": 5,
+  "pozz_vol": 91000.0
+ },
+ "SAN GIOVANNI IN FIORE": {
+  "area": "CS",
+  "sorg_n": 6,
+  "sorg_vol": 583272.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN LORENZO BELLIZZI": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 0.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN LUCIDO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 63000.0
+ },
+ "SAN MARCO ARGENTANO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 2,
+  "pozz_vol": 216810.0
+ },
+ "SAN MARTINO DI FINITA": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 63072.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN PIETRO IN AMANTEA": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 204804.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN PIETRO IN GUARANO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 63072.0,
+  "pozz_n": 3,
+  "pozz_vol": 141912.0
+ },
+ "SAN SOSTI": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 132451.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN VINCENZO LA COSTA": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 346800.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SANGINETO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 220752.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SANTA DOMENICA TALAO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 63072.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SANT'AGATA DI ESARO": {
+  "area": "CS",
+  "sorg_n": 4,
+  "sorg_vol": 741096.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SCIGLIANO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 63072.0,
+  "pozz_n": 1,
+  "pozz_vol": 94608.0
+ },
+ "SERRA D'AIELLO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 31536.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SERRA PEDACE": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 473040.0,
+  "pozz_n": 1,
+  "pozz_vol": 15768.0
+ },
+ "SPEZZANO PICCOLO": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 63000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "TERRANOVA DA SIBARI": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 106315.0,
+  "pozz_n": 2,
+  "pozz_vol": 86130.0
+ },
+ "TORANO CASTELLO": {
+  "area": "CS",
+  "sorg_n": 2,
+  "sorg_vol": 409968.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "TORTORA": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 4,
+  "pozz_vol": 346896.0
+ },
+ "VERBICARO": {
+  "area": "CS",
+  "sorg_n": 3,
+  "sorg_vol": 220752.0,
+  "pozz_n": 1,
+  "pozz_vol": 10378.0
+ },
+ "VILLAPIANA": {
+  "area": "CS",
+  "sorg_n": 1,
+  "sorg_vol": 1680.0,
+  "pozz_n": 7,
+  "pozz_vol": 1174500.0
+ },
+ "CASTIGLIONE COSENTINO": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 3,
+  "pozz_vol": 56765.0
+ },
+ "CASTROLIBERO": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 63072.0
+ },
+ "FRASCINETO": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 75686.0
+ },
+ "LAPPANO": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 10000.0
+ },
+ "PALUDI": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 157600.0
+ },
+ "RENDE": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 85147.0
+ },
+ "SAN LORENZO DEL VALLO": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 48568.0
+ },
+ "SANTA MARIA DEL CEDRO": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 788000.0
+ },
+ "VACCARIZZO ALBANESE": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 3,
+  "pozz_vol": 62640.0
+ },
+ "ZUMPANO": {
+  "area": "CS",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 4,
+  "pozz_vol": 77836.0
+ },
+ "ANOIA": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 252288.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ANTONIMINA": {
+  "area": "RC",
+  "sorg_n": 2,
+  "sorg_vol": 315360.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BAGALADI": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 283824.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BAGNARA CALABRA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 94608.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BOVA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BRUZZANO ZEFFIRO": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 378432.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CAMINI": {
+  "area": "RC",
+  "sorg_n": 2,
+  "sorg_vol": 141912.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CAMPO CALABRO": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 315360.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CANDIDONI": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 12614.4,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CANOLO": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 110376.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CARAFFA DEL BIANCO": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 94608.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CARDETO": {
+  "area": "RC",
+  "sorg_n": 6,
+  "sorg_vol": 378432.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CARERI": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 94608.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CAULONIA": {
+  "area": "RC",
+  "sorg_n": 12,
+  "sorg_vol": 2112912.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CIMIN\u00c1": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 331128.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CINQUEFRONDI": {
+  "area": "RC",
+  "sorg_n": 6,
+  "sorg_vol": 756864.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CITTANOVA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 315360.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CONDOFURI": {
+  "area": "RC",
+  "sorg_n": 4,
+  "sorg_vol": 220752.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "COSOLETO": {
+  "area": "RC",
+  "sorg_n": 4,
+  "sorg_vol": 141912.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "DELIANUOVA": {
+  "area": "RC",
+  "sorg_n": 4,
+  "sorg_vol": 441504.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "FERRUZZANO": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 63072.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GERACE": {
+  "area": "RC",
+  "sorg_n": 2,
+  "sorg_vol": 283824.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GIFFONE": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 504576.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GIOIA TAURO": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 220752.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GROTTERIA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 141912.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LAGANADI": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 126144.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LAUREANA DI BORRELLO": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 126144.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LOCRI": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MAMMOLA": {
+  "area": "RC",
+  "sorg_n": 6,
+  "sorg_vol": 599184.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MAROPATI": {
+  "area": "RC",
+  "sorg_n": 7,
+  "sorg_vol": 567648.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MELITO DI PORTO SALVO": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 63072.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MOLOCHIO": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 252288.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MONTEBELLO JONICO": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 331128.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MOTTA SAN GIOVANNI": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 204984.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "OPPIDO MAMERTINA": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 189216.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PALIZZI": {
+  "area": "RC",
+  "sorg_n": 2,
+  "sorg_vol": 31536.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PLATI'": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 504576.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "POLISTENA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 94608.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "REGGIO CALABRIA": {
+  "area": "RC",
+  "sorg_n": 19,
+  "sorg_vol": 1941355.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "RIZZICONI": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 315360.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ROCCELLA JONICA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAMO": {
+  "area": "RC",
+  "sorg_n": 2,
+  "sorg_vol": 220752.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN GIORGIO MORGETO": {
+  "area": "RC",
+  "sorg_n": 5,
+  "sorg_vol": 394200.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN LORENZO": {
+  "area": "RC",
+  "sorg_n": 2,
+  "sorg_vol": 315360.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN LUCA": {
+  "area": "RC",
+  "sorg_n": 3,
+  "sorg_vol": 1198368.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN ROBERTO": {
+  "area": "RC",
+  "sorg_n": 4,
+  "sorg_vol": 220752.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SCIDO": {
+  "area": "RC",
+  "sorg_n": 5,
+  "sorg_vol": 283824.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SCILLA": {
+  "area": "RC",
+  "sorg_n": 8,
+  "sorg_vol": 94608.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SERRATA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 31536.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "STAITI": {
+  "area": "RC",
+  "sorg_n": 4,
+  "sorg_vol": 378432.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "TAURIANOVA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "TERRANOVA SAPPO MINULIO": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 189216.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "VARAPODIO": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 252288.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CONSORZIO ACQUEDOTTO VINA": {
+  "area": "RC",
+  "sorg_n": 1,
+  "sorg_vol": 1734480.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "AMARONI": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 120000.0,
+  "pozz_n": 2,
+  "pozz_vol": 120000.0
+ },
+ "AMATO": {
+  "area": "CZ",
+  "sorg_n": 6,
+  "sorg_vol": 523841.0,
+  "pozz_n": 1,
+  "pozz_vol": 104137.0
+ },
+ "ANDALI": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 31536.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BADOLATO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 200000.0,
+  "pozz_n": 2,
+  "pozz_vol": 370000.0
+ },
+ "BELCASTRO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 72532.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "BORGIA": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 166960.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CARAFFA DI CATANZARO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 160000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CARDINALE": {
+  "area": "CZ",
+  "sorg_n": 5,
+  "sorg_vol": 384739.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CARLOPOLI": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 119800.0,
+  "pozz_n": 1,
+  "pozz_vol": 88300.0
+ },
+ "CATANZARO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 3468960.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CENADI": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 18920.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CENTRACHE": {
+  "area": "CZ",
+  "sorg_n": 6,
+  "sorg_vol": 217300.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CHIARAVALLE CENTRALE": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 1040688.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CICALA": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 44150.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CONFLENTI": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 88300.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CORTALE": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 63072.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CURINGA": {
+  "area": "CZ",
+  "sorg_n": 9,
+  "sorg_vol": 123070.0,
+  "pozz_n": 6,
+  "pozz_vol": 687937.0
+ },
+ "DAVOLI": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 126000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "DECOLLATURA": {
+  "area": "CZ",
+  "sorg_n": 4,
+  "sorg_vol": 88300.0,
+  "pozz_n": 1,
+  "pozz_vol": 25200.0
+ },
+ "FALERNA": {
+  "area": "CZ",
+  "sorg_n": 4,
+  "sorg_vol": 220752.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "FEROLETO ANTICO": {
+  "area": "CZ",
+  "sorg_n": 4,
+  "sorg_vol": 88300.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "FOSSATO SERRALTA": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 788.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GAGLIATO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 94608.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GASPERINA": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 78840.0,
+  "pozz_n": 1,
+  "pozz_vol": 157680.0
+ },
+ "GIMIGLIANO": {
+  "area": "CZ",
+  "sorg_n": 22,
+  "sorg_vol": 301000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GIRIFALCO": {
+  "area": "CZ",
+  "sorg_n": 28,
+  "sorg_vol": 1043216.0,
+  "pozz_n": 2,
+  "pozz_vol": 50000.0
+ },
+ "GIZZERIA": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "GUARDAVALLE": {
+  "area": "CZ",
+  "sorg_n": 4,
+  "sorg_vol": 236500.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ISCA SULLO IONIO": {
+  "area": "CZ",
+  "sorg_n": 5,
+  "sorg_vol": 252288.0,
+  "pozz_n": 2,
+  "pozz_vol": 31536.0
+ },
+ "JACURSO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 15760.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MARTIRANO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MARTIRANO LOMBRADO": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 116435.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MIGLIERINA": {
+  "area": "CZ",
+  "sorg_n": 4,
+  "sorg_vol": 26136.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MONTAURO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 63072.0,
+  "pozz_n": 1,
+  "pozz_vol": 165564.0
+ },
+ "MOTTA S. LUCIA": {
+  "area": "CZ",
+  "sorg_n": 5,
+  "sorg_vol": 50640.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "NOCERA TIRINESE": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 94608.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "OLIVADI": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 173000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PALERMITI": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 47304.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PENTONE": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 28382.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PETRIZZI": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 87985.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PLATANIA": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 31536.0,
+  "pozz_n": 1,
+  "pozz_vol": 63072.0
+ },
+ "SAN FLORO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 63000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAN MANGO D'AQUINO": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 35040.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "S. PIETRO APOSTOLO": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 78840.0,
+  "pozz_n": 2,
+  "pozz_vol": 44150.0
+ },
+ "S. SOSTENE": {
+  "area": "CZ",
+  "sorg_n": 4,
+  "sorg_vol": 157680.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SANT'ANDREA APOSTOLO DELLO IONIO": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 189200.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "S. VITO SULLO IONIO": {
+  "area": "CZ",
+  "sorg_n": 6,
+  "sorg_vol": 472872.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SATRIANO": {
+  "area": "CZ",
+  "sorg_n": 2,
+  "sorg_vol": 15760.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SERRASTRETTA": {
+  "area": "CZ",
+  "sorg_n": 15,
+  "sorg_vol": 141300.0,
+  "pozz_n": 1,
+  "pozz_vol": 25240.0
+ },
+ "SORBO SAN BASILE": {
+  "area": "CZ",
+  "sorg_n": 5,
+  "sorg_vol": 204984.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SOVERIA MANNELLI": {
+  "area": "CZ",
+  "sorg_n": 3,
+  "sorg_vol": 66226.0,
+  "pozz_n": 3,
+  "pozz_vol": 94608.0
+ },
+ "SQUILLACE": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 630720.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "TAVERNA": {
+  "area": "CZ",
+  "sorg_n": 6,
+  "sorg_vol": 724700.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "TORRE DI RUGGERO": {
+  "area": "CZ",
+  "sorg_n": 4,
+  "sorg_vol": 173000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "VALLEFIORITA": {
+  "area": "CZ",
+  "sorg_n": 8,
+  "sorg_vol": 287165.0,
+  "pozz_n": 2,
+  "pozz_vol": 126277.0
+ },
+ "ZAGARISE": {
+  "area": "CZ",
+  "sorg_n": 1,
+  "sorg_vol": 126144.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ARGUSTO": {
+  "area": "CZ",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 15768.0
+ },
+ "CROPANI": {
+  "area": "CZ",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 315360.0
+ },
+ "PIANOPOLI": {
+  "area": "CZ",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 3,
+  "pozz_vol": 283824.0
+ },
+ "S. PIETRO A MAIDA": {
+  "area": "CZ",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 94608.0
+ },
+ "SELLIA MARINA": {
+  "area": "CZ",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 504576.0
+ },
+ "STALETTI'": {
+  "area": "CZ",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 409968.0
+ },
+ "ACQUARO": {
+  "area": "VV",
+  "sorg_n": 3,
+  "sorg_vol": 530000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ARENA": {
+  "area": "VV",
+  "sorg_n": 3,
+  "sorg_vol": 119836.0,
+  "pozz_n": 1,
+  "pozz_vol": 47304.0
+ },
+ "BRIATICO": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 141912.0,
+  "pozz_n": 1,
+  "pozz_vol": 110376.0
+ },
+ "BROGNATURO": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 3606.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "DINAMI": {
+  "area": "VV",
+  "sorg_n": 4,
+  "sorg_vol": 260164.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "DRAPIA": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 141912.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "FABRIZIA": {
+  "area": "VV",
+  "sorg_n": 3,
+  "sorg_vol": 138954.0,
+  "pozz_n": 0,
+  "pozz_vol": 61758.0
+ },
+ "FILADELFIA": {
+  "area": "VV",
+  "sorg_n": 2,
+  "sorg_vol": 268056.0,
+  "pozz_n": 5,
+  "pozz_vol": 1040688.0
+ },
+ "FRANCICA": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 84096.0,
+  "pozz_n": 34,
+  "pozz_vol": 798912.0
+ },
+ "GEROCARNE": {
+  "area": "VV",
+  "sorg_n": 8,
+  "sorg_vol": 126603.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "LIMBADI": {
+  "area": "VV",
+  "sorg_n": 2,
+  "sorg_vol": 47304.0,
+  "pozz_n": 2,
+  "pozz_vol": 504576.0
+ },
+ "MONGIANA": {
+  "area": "VV",
+  "sorg_n": 2,
+  "sorg_vol": 42026.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "NARDODIPACE": {
+  "area": "VV",
+  "sorg_n": 5,
+  "sorg_vol": 170294.0,
+  "pozz_n": 1,
+  "pozz_vol": 94608.0
+ },
+ "NICOTERA": {
+  "area": "VV",
+  "sorg_n": 3,
+  "sorg_vol": 409968.0,
+  "pozz_n": 1,
+  "pozz_vol": 157680.0
+ },
+ "PARGHELIA": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 157680.0,
+  "pozz_n": 1,
+  "pozz_vol": 126144.0
+ },
+ "PIZZO": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 126144.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PIZZONI": {
+  "area": "VV",
+  "sorg_n": 6,
+  "sorg_vol": 236520.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "POLIA": {
+  "area": "VV",
+  "sorg_n": 24,
+  "sorg_vol": 373382.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ROMBIOLO": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 15768.0,
+  "pozz_n": 5,
+  "pozz_vol": 709560.0
+ },
+ "SAN COSTANTINO CALABRO": {
+  "area": "VV",
+  "sorg_n": 2,
+  "sorg_vol": 141464.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SERRA SAN BRUNO": {
+  "area": "VV",
+  "sorg_n": 3,
+  "sorg_vol": 161584.0,
+  "pozz_n": 1,
+  "pozz_vol": 40996.0
+ },
+ "SIMBARIO": {
+  "area": "VV",
+  "sorg_n": 5,
+  "sorg_vol": 31536.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SORIANELLO": {
+  "area": "VV",
+  "sorg_n": 5,
+  "sorg_vol": 141912.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SPADOLA": {
+  "area": "VV",
+  "sorg_n": 9,
+  "sorg_vol": 186059.0,
+  "pozz_n": 2,
+  "pozz_vol": 31886.0
+ },
+ "STEFANACONI": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 63072.0,
+  "pozz_n": 1,
+  "pozz_vol": 78840.0
+ },
+ "VALLELONGA": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 37637.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "VAZZANO": {
+  "area": "VV",
+  "sorg_n": 3,
+  "sorg_vol": 64650.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ZACCANOPOLI": {
+  "area": "VV",
+  "sorg_n": 1,
+  "sorg_vol": 31536.0,
+  "pozz_n": 2,
+  "pozz_vol": 110376.0
+ },
+ "IMPRESA RESTUCCIA": {
+  "area": "VV",
+  "sorg_n": 5,
+  "sorg_vol": 473040.0,
+  "pozz_n": 14,
+  "pozz_vol": 3237623.0
+ },
+ "FILOGASO": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 12600.0
+ },
+ "FRANCAVILLA ANGITOLA": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 1,
+  "pozz_vol": 252288.0
+ },
+ "JOPPOLO": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 63072.0
+ },
+ "MAIERATO": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 283822.0
+ },
+ "MONTEROSSO CALABRO": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 0,
+  "pozz_vol": 125468.0
+ },
+ "S. GREGORIO D'IPPONA": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 473040.0
+ },
+ "SANT'ONOFRIO": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 236520.0
+ },
+ "SORIANO CALABRO": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 2,
+  "pozz_vol": 189216.0
+ },
+ "SPILINGA": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 0,
+  "pozz_vol": 129297.0
+ },
+ "TROPEA": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 6,
+  "pozz_vol": 431621.0
+ },
+ "VIBO VALENTIA": {
+  "area": "VV",
+  "sorg_n": 0,
+  "sorg_vol": 0.0,
+  "pozz_n": 8,
+  "pozz_vol": 1188896.0
+ },
+ "CACCURI": {
+  "area": "KR",
+  "sorg_n": 1,
+  "sorg_vol": 31536.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CASTELSILANO": {
+  "area": "KR",
+  "sorg_n": 2,
+  "sorg_vol": 5000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "COTRONEI": {
+  "area": "KR",
+  "sorg_n": 2,
+  "sorg_vol": 276000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "ISOLA CAPO RIZZUTO": {
+  "area": "KR",
+  "sorg_n": 1,
+  "sorg_vol": 157000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "MESORACA": {
+  "area": "KR",
+  "sorg_n": 3,
+  "sorg_vol": 721280.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "PETILIA POLICASTRO": {
+  "area": "KR",
+  "sorg_n": 1,
+  "sorg_vol": 317000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "SAVELLI": {
+  "area": "KR",
+  "sorg_n": 1,
+  "sorg_vol": 95000.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ },
+ "CONSORZIO BONIFICA EX BASSA VALLE DEL NETO": {
+  "area": "KR",
+  "sorg_n": 1,
+  "sorg_vol": 95320.0,
+  "pozz_n": 0,
+  "pozz_vol": 0.0
+ }
+}

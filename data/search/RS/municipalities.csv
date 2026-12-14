@@ -1,0 +1,170 @@
+lau_id,municipality,population,district
+70017,Aleksandrovac,24564,Rasinski
+70025,Aleksinac,48087,Nišavski
+70033,Arandjelovac,44197,Šumadijski
+70041,Arilje,18109,Zlatiborski
+70050,Babušnica,10659,
+70068,Bajina Bašta,24539,Zlatiborski
+70076,Batočina,11085,Šumadijski
+70084,Bela Palanka,11065,Pirotski
+70092,Belgrade - Barajevo,26964,Grad Beograd
+70106,Belgrade - Voždovac,168242,Grad Beograd
+70114,Belgrade - Vračar,57483,Grad Beograd
+70122,Belgrade - Grocka,86391,Grad Beograd
+70149,Belgrade - Zvezdara,163542,Grad Beograd
+70157,Belgrade - Zemun,173460,Grad Beograd
+70165,Belgrade - Lazarevac,57136,Grad Beograd
+70173,Belgrade - Mladenovac,52159,Grad Beograd
+70181,Belgrade - Novi Beograd,213985,Grad Beograd
+70190,Belgrade - Obrenovac,72209,Grad Beograd
+70203,Belgrade - Palilula,181414,Grad Beograd
+70211,Belgrade - Rakovica,108477,Grad Beograd
+70220,Belgrade - Savski venac,36222,Grad Beograd
+70238,Belgrade - Sopot,19870,Grad Beograd
+70246,Belgrade - Stari grad,45877,Grad Beograd
+70254,Belgrade - Čukarica,177586,Grad Beograd
+70262,Blace,10651,Toplički
+70289,Bogatić,26941,Mačvanski
+70297,Bojnik,10310,Jablanički
+70319,Boljevac,11560,Zaječarski
+70327,Bor,45834,Borski
+70335,Bosilegrad,7304,Pčinjski
+70343,Brus,15025,Rasinski
+70351,Bujanovac,37769,Pčinjski
+70360,Valjevo,86677,Kolubarski
+70378,Varvarin,16561,Rasinski
+70386,Velika Plana,38423,Podunavski
+70394,Veliko Gradište,16235,Braničevski
+70408,Vladimirci,16057,Mačvanski
+70416,Vladičin Han,19201,Pčinjski
+70424,Vlasotince,28029,Jablanički
+70432,Vranje,72020,Pčinjski
+70459,Vrnjačka Banja,26322,Raški
+70467,Gadžin Han,7098,Nišavski
+70475,Golubac,7541,Braničevski
+70483,Gornji Milanovac,41872,Moravički
+70491,Despotovac,21013,Pomoravski
+70505,Dimitrovgrad,9367,Pirotski
+70513,Doljevac,18030,Nišavski
+70521,Žabari,9832,Braničevski
+70530,Žagubica,11528,Braničevski
+70548,Žitorađa,15197,Toplički
+70556,Zaječar,55205,Zaječarski
+70564,Ivanjica,30161,Moravički
+70572,Kladovo,18926,Borski
+70599,Knić,13080,Šumadijski
+70602,Knjaževac,28402,Zaječarski
+70629,Kosjerić,10996,Zlatiborski
+70637,Koceljeva,12025,Mačvanski
+70645,Kragujevac,177977,Šumadijski
+70653,Kraljevo,119585,Raški
+70661,Krupanj,15825,Mačvanski
+70670,Kruševac,122437,Rasinski
+70688,Kuršumlija,17787,Toplički
+70696,Kučevo,13551,Braničevski
+70700,Lajkovac,14851,Kolubarski
+70718,Lebane,20043,Jablanički
+70726,Leskovac,136888,Jablanički
+70734,Loznica,75846,Mačvanski
+70742,Lučani,18918,Moravički
+70769,Ljig,11549,Kolubarski
+70777,Ljubovija,13045,Mačvanski
+70785,Majdanpek,16752,Borski
+70793,Mali Zvornik,11559,Mačvanski
+70807,Malo Crniće,10150,Braničevski
+70815,Medveđa,6706,Jablanički
+70823,Merošina,13130,Nišavski
+70831,Mionica,13276,Kolubarski
+70840,Negotin,33304,Borski
+70866,Nova Varoš,14883,Zlatiborski
+70874,Novi Pazar,105490,Raški
+70882,Osečina,11317,Kolubarski
+70904,Paraćin,51356,Pomoravski
+70912,Petrovac na Mlavi,28602,Braničevski
+70939,Pirot,54873,Pirotski
+70947,Požarevac,59563,Braničevski
+70955,Požega,27872,Zlatiborski
+70963,Preševo,29886,Pčinjski
+70971,Priboj,24745,Zlatiborski
+70980,Prijepolje,35149,Zlatiborski
+70998,Prokuplje,41652,Toplički
+71005,Ražanj,8176,Nišavski
+71013,Rača,10591,Šumadijski
+71021,Raška,22981,Raški
+71030,Rekovac,9552,Pomoravski
+71048,Jagodina,69842,Pomoravski
+71056,Svilajnac,21690,Pomoravski
+71064,Svrljig,12811,Nišavski
+71072,Sjenica,25907,Zlatiborski
+71099,Smederevo,104125,Podunavski
+71102,Smederevska Palanka,46543,Podunavski
+71129,Sokobanja,14467,Zaječarski
+71137,Surdulica,18930,Pčinjski
+71145,Užice,67649,Zlatiborski
+71153,Topola,20720,Šumadijski
+71161,Trgovište,4620,Pčinjski
+71170,Trstenik,39510,Rasinski
+71188,Tutin,31576,Raški
+71196,Ćićevac,8711,Rasinski
+71200,Ćuprija,28572,Pomoravski
+71218,Ub,27603,Kolubarski
+71226,Crna Trava,1278,Jablanički
+71234,Čajetina,14509,Zlatiborski
+71242,Čačak,111075,Moravički
+71269,Šabac,111709,Mačvanski
+71277,Lapovo,7307,Šumadijski
+71285,Niš - Niška Banja,14262,Nišavski
+71293,Belgrade - Surčin,46115,Grad Beograd
+71307,Niš - Pantelej,53350,Nišavski
+71315,Niš - Crveni Krst,31091,Nišavski
+71323,Niš - Palilula,72942,Nišavski
+71331,Niš - Medijana,85180,Nišavski
+71340,Kostolac,13205,Braničevski
+71358,Vranjska Banja,8941,Pčinjski
+71366,Sevojno,6722,Zlatiborski
+80012,Ada,16093,Severnobanatski
+80039,Alibunar,18771,Južnobanatski
+80047,Apatin,27107,Zapadnobački
+80055,Bač,13439,Južnobački
+80063,Bačka Palanka,52792,Južnobački
+80071,Bačka Topola,31210,Severnobački
+80080,Bački Petrovac,12864,Južnobački
+80098,Bela Crkva,16297,Južnobanatski
+80101,Beočin,15155,Južnobački
+80110,Bečej,35567,Južnobački
+80128,Vršac,49704,Južnobanatski
+80136,Žabalj,25324,Južnobački
+80144,Žitište,15369,Srednjobanatski
+80152,Zrenjanin,117735,Srednjobanatski
+80179,Inđija,46119,Sremski
+80187,Irig,10218,Sremski
+80195,Kanjiža,23992,Severnobanatski
+80209,Kikinda,55318,Severnobanatski
+80217,Kovačica,24054,Južnobanatski
+80225,Kovin,31761,Južnobanatski
+80233,Kula,40055,Zapadnobački
+80241,Mali Iđoš,11386,Severnobački
+80250,Nova Crnja,9421,Srednjobanatski
+80268,Novi Bečej,22762,Srednjobanatski
+80276,Novi Kneževac,10461,Severnobanatski
+80284,Novi Sad,322071,Južnobački
+80292,Opovo,9826,Južnobanatski
+80306,Odžaci,27785,Zapadnobački
+80314,Pančevo,120361,Južnobanatski
+80322,Pećinci,19283,Sremski
+80349,Plandište,10429,Južnobanatski
+80357,Ruma,51935,Sremski
+80365,Senta,22100,Severnobanatski
+80373,Sečanj,12021,Srednjobanatski
+80381,Sombor,80400,Zapadnobački
+80390,Srbobran,15584,Južnobački
+80403,Sremska Mitrovica,76499,Sremski
+80411,Sremski Karlovci,8431,Južnobački
+80420,Stara Pazova,65033,Sremski
+80438,Subotica,137753,Severnobački
+80446,Temerin,27757,Južnobački
+80454,Titel,15089,Južnobački
+80462,Vrbas,39821,Južnobački
+80489,Čoka,10407,Severnobanatski
+80497,Šid,31901,Sremski
+80519,Petrovaradin,34055,Južnobački

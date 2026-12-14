@@ -1,0 +1,324 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021,county_code,county
+RO,9262,Municipiul Arad,174244.0,RO421,Arad
+RO,12091,Oraş Sântana,15603.0,RO421,Arad
+RO,9397,Vladimirescu,14402.0,RO421,Arad
+RO,11584,Oraş Pecica,14110.0,RO421,Arad
+RO,9574,Oraş Lipova,11096.0,RO421,Arad
+RO,9538,Oraş Ineu,9481.0,RO421,Arad
+RO,12368,Şiria,9061.0,RO421,Arad
+RO,9495,Oraş Curtici,8848.0,RO421,Arad
+RO,9654,Oraş Pâncota,8187.0,RO421,Arad
+RO,9459,Oraş Chişineu-Criş,8113.0,RO421,Arad
+RO,9627,Oraş Nădlac,7786.0,RO421,Arad
+RO,11398,Macea,7218.0,RO421,Arad
+RO,12643,Vinga,7160.0,RO421,Arad
+RO,9690,Oraş Sebiş,6270.0,RO421,Arad
+RO,11940,Secusigiu,6155.0,RO421,Arad
+RO,12509,Târnova,6119.0,RO421,Arad
+RO,12876,Zimandu Nou,5050.0,RO421,Arad
+RO,12778,Zăbrani,4426.0,RO421,Arad
+RO,12340,Şimand,4395.0,RO421,Arad
+RO,11539,Păuliş,4346.0,RO421,Arad
+RO,12037,Semlac,4254.0,RO421,Arad
+RO,12144,Şagu,4227.0,RO421,Arad
+RO,12242,Şicula,4201.0,RO421,Arad
+RO,9333,Livada,4060.0,RO421,Arad
+RO,10872,Ghioroc,4015.0,RO421,Arad
+RO,12055,Sintea Mare,3844.0,RO421,Arad
+RO,11423,Mişca,3836.0,RO421,Arad
+RO,10943,Gurahonţ,3713.0,RO421,Arad
+RO,9280,Fântânele,3701.0,RO421,Arad
+RO,10195,Bocsig,3419.0,RO421,Arad
+RO,9798,Apateu,3368.0,RO421,Arad
+RO,10293,Buteni,3305.0,RO421,Arad
+RO,10827,Felnac,3194.0,RO421,Arad
+RO,12206,Şeitin,3111.0,RO421,Arad
+RO,9930,Beliu,2946.0,RO421,Arad
+RO,9360,Şofronea,2929.0,RO421,Arad
+RO,12938,Zădăreni,2928.0,RO421,Arad
+RO,11995,Seleuş,2922.0,RO421,Arad
+RO,10532,Craiva,2904.0,RO421,Arad
+RO,12812,Zărand,2888.0,RO421,Arad
+RO,11842,Săvârşin,2831.0,RO421,Arad
+RO,12224,Şepreuş,2789.0,RO421,Arad
+RO,12920,Frumuşeni,2765.0,RO421,Arad
+RO,10514,Covăsinţ,2680.0,RO421,Arad
+RO,10373,Cermei,2646.0,RO421,Arad
+RO,11352,Iratoşu,2546.0,RO421,Arad
+RO,9743,Almaş,2506.0,RO421,Arad
+RO,10916,Grăniceri,2487.0,RO421,Arad
+RO,12689,Vârfurile,2441.0,RO421,Arad
+RO,10104,Bârzava,2421.0,RO421,Arad
+RO,11058,Hălmagiu,2420.0,RO421,Arad
+RO,12126,Socodor,2289.0,RO421,Arad
+RO,10453,Conop,2193.0,RO421,Arad
+RO,11735,Pilu,2152.0,RO421,Arad
+RO,11502,Olari,2003.0,RO421,Arad
+RO,11637,Peregu Mare,1806.0,RO421,Arad
+RO,10051,Bârsa,1780.0,RO421,Arad
+RO,10006,Birchis,1774.0,RO421,Arad
+RO,12572,Vărădia de Mureş,1584.0,RO421,Arad
+RO,12912,Dorobanţi,1560.0,RO421,Arad
+RO,12457,Tauţ,1490.0,RO421,Arad
+RO,10701,Dieci,1456.0,RO421,Arad
+RO,12849,Zerind,1453.0,RO421,Arad
+RO,9832,Archiş,1446.0,RO421,Arad
+RO,10765,Ususau,1418.0,RO421,Arad
+RO,11664,Petriş,1306.0,RO421,Arad
+RO,10417,Chisindia,1215.0,RO421,Arad
+RO,11236,Hăşmaş,1190.0,RO421,Arad
+RO,10239,Brazii,1190.0,RO421,Arad
+RO,10649,Dezna,1100.0,RO421,Arad
+RO,11174,Hălmăgel,1068.0,RO421,Arad
+RO,9887,Bata,1063.0,RO421,Arad
+RO,10346,Cărand,1060.0,RO421,Arad
+RO,11762,Pleşcuţa,1059.0,RO421,Arad
+RO,12288,Şilindia,844.0,RO421,Arad
+RO,11478,Moneasa,831.0,RO421,Arad
+RO,11307,Igneşti,670.0,RO421,Arad
+RO,12402,Şiştarovăţ,351.0,RO421,Arad
+RO,50790,Municipiul Reşiţa,82969.0,RO422,Caraş-Severin
+RO,51010,Municipiul Caransebeş,29230.0,RO422,Caraş-Severin
+RO,50969,Oraş Bocşa,18648.0,RO422,Caraş-Severin
+RO,51056,Oraş Moldova Nouă,12820.0,RO422,Caraş-Severin
+RO,51118,Oraş Oraviţa,12358.0,RO422,Caraş-Severin
+RO,51207,Oraş Oţelu Roşu,12030.0,RO422,Caraş-Severin
+RO,50889,Oraş Anina,8800.0,RO422,Caraş-Severin
+RO,50923,Oraş Băile Herculane,4622.0,RO422,Caraş-Severin
+RO,54617,Zăvoi,3952.0,RO422,Caraş-Severin
+RO,53274,Mehadia,3938.0,RO422,Caraş-Severin
+RO,51500,Berzovia,3829.0,RO422,Caraş-Severin
+RO,54270,Teregova,3815.0,RO422,Caraş-Severin
+RO,54412,Turnu Ruieni,3454.0,RO422,Caraş-Severin
+RO,53372,Obreja,3406.0,RO422,Caraş-Severin
+RO,54056,Slatina-Timiş,2955.0,RO422,Caraş-Severin
+RO,53247,Măureni,2947.0,RO422,Caraş-Severin
+RO,51804,Caraşova,2860.0,RO422,Caraş-Severin
+RO,51573,Bozovici,2820.0,RO422,Caraş-Severin
+RO,52160,Cornereva,2802.0,RO422,Caraş-Severin
+RO,51751,Bucoşniţa,2775.0,RO422,Caraş-Severin
+RO,51877,Constantin Daicoviciu,2709.0,RO422,Caraş-Severin
+RO,53513,Pojejena,2704.0,RO422,Caraş-Severin
+RO,53167,Lupac,2583.0,RO422,Caraş-Severin
+RO,51449,Berzasca,2522.0,RO422,Caraş-Severin
+RO,54387,Topleţ,2515.0,RO422,Caraş-Severin
+RO,53425,Păltiniş,2402.0,RO422,Caraş-Severin
+RO,51332,Băuţar,2378.0,RO422,Caraş-Severin
+RO,53577,Prigor,2327.0,RO422,Caraş-Severin
+RO,51243,Armeniş,2279.0,RO422,Caraş-Severin
+RO,53130,Luncaviţa,2233.0,RO422,Caraş-Severin
+RO,52696,Dognecea,2191.0,RO422,Caraş-Severin
+RO,54109,Socol,2084.0,RO422,Caraş-Severin
+RO,53675,Răcăşdia,2049.0,RO422,Caraş-Severin
+RO,53023,Iablaniţa,2012.0,RO422,Caraş-Severin
+RO,51699,Buchin,2011.0,RO422,Caraş-Severin
+RO,53853,Sicheviţa,2004.0,RO422,Caraş-Severin
+RO,54305,Ticvaniu Mare,1990.0,RO422,Caraş-Severin
+RO,52990,Grădinari,1977.0,RO422,Caraş-Severin
+RO,53489,Coronini,1976.0,RO422,Caraş-Severin
+RO,52650,Doclin,1874.0,RO422,Caraş-Severin
+RO,52936,Glimboca,1840.0,RO422,Caraş-Severin
+RO,53728,Rusca Montană,1825.0,RO422,Caraş-Severin
+RO,52785,Fârliug,1715.0,RO422,Caraş-Severin
+RO,52856,Forotic,1653.0,RO422,Caraş-Severin
+RO,54350,Târnova,1625.0,RO422,Caraş-Severin
+RO,52115,Cornea,1619.0,RO422,Caraş-Severin
+RO,51305,Bănia,1616.0,RO422,Caraş-Severin
+RO,51948,Ciclova Română,1599.0,RO422,Caraş-Severin
+RO,53103,Lăpuşnicu Mare,1560.0,RO422,Caraş-Severin
+RO,53755,Sacu,1535.0,RO422,Caraş-Severin
+RO,52570,Dalboşeţ,1528.0,RO422,Caraş-Severin
+RO,53639,Ramna,1523.0,RO422,Caraş-Severin
+RO,53700,Eftimie Murgu,1495.0,RO422,Caraş-Severin
+RO,54537,Vermeş,1486.0,RO422,Caraş-Severin
+RO,53791,Sasca Montană,1442.0,RO422,Caraş-Severin
+RO,54500,Vărădia,1396.0,RO422,Caraş-Severin
+RO,52909,Gârnic,1316.0,RO422,Caraş-Severin
+RO,51546,Bolvaşniţa,1313.0,RO422,Caraş-Severin
+RO,52758,Ezeriş,1310.0,RO422,Caraş-Severin
+RO,51387,Berlişte,1244.0,RO422,Caraş-Severin
+RO,52721,Domaşnea,1244.0,RO422,Caraş-Severin
+RO,51626,Brebu,1115.0,RO422,Caraş-Severin
+RO,54573,Vrani,1097.0,RO422,Caraş-Severin
+RO,51984,Ciuchici,1082.0,RO422,Caraş-Severin
+RO,53345,Naidăş,1066.0,RO422,Caraş-Severin
+RO,52062,Copăcele,1060.0,RO422,Caraş-Severin
+RO,54163,Şopotu Nou,1041.0,RO422,Caraş-Severin
+RO,53210,Marga,1027.0,RO422,Caraş-Severin
+RO,54699,Zorlenţu Mare,978.0,RO422,Caraş-Severin
+RO,53069,Lăpuşnicel,909.0,RO422,Caraş-Severin
+RO,51840,Cărbunari,883.0,RO422,Caraş-Severin
+RO,54485,Văliug,786.0,RO422,Caraş-Severin
+RO,52954,Goruia,752.0,RO422,Caraş-Severin
+RO,50987,Ocna de Fier,704.0,RO422,Caraş-Severin
+RO,53327,Mehadica,625.0,RO422,Caraş-Severin
+RO,52035,Ciudanoviţa,600.0,RO422,Caraş-Severin
+RO,51662,Brebu Nou,299.0,RO422,Caraş-Severin
+RO,86810,Municipiul Hunedoara,70648.0,RO423,Hunedoara
+RO,86687,Municipiul Deva,67786.0,RO423,Hunedoara
+RO,86990,Municipiul Petroşani,40269.0,RO423,Hunedoara
+RO,87175,Municipiul Vulcan,27234.0,RO423,Hunedoara
+RO,87059,Municipiul Lupeni,25336.0,RO423,Hunedoara
+RO,87077,Oraş Petrila,23596.0,RO423,Hunedoara
+RO,87638,Municipiul Orăştie,21495.0,RO423,Hunedoara
+RO,87291,Municipiul Brad,15044.0,RO423,Hunedoara
+RO,87665,Oraş Simeria,13447.0,RO423,Hunedoara
+RO,87424,Oraş Călan,12737.0,RO423,Hunedoara
+RO,87576,Oraş Haţeg,10473.0,RO423,Hunedoara
+RO,87139,Oraş Uricani,9181.0,RO423,Hunedoara
+RO,89561,Oraş Geoagiu,5560.0,RO423,Hunedoara
+RO,87219,Oraş Aninoasa,4442.0,RO423,Hunedoara
+RO,90538,Pui,4079.0,RO423,Hunedoara
+RO,87362,Crişcior,3725.0,RO423,Hunedoara
+RO,88261,Beriu,3566.0,RO423,Hunedoara
+RO,91330,Şoimuş,3472.0,RO423,Hunedoara
+RO,89856,Ilia,3450.0,RO423,Hunedoara
+RO,91795,Vaţa de Jos,3425.0,RO423,Hunedoara
+RO,88092,Băiţa,3272.0,RO423,Hunedoara
+RO,89428,Dobra,3183.0,RO423,Hunedoara
+RO,90878,Râu de Mori,3138.0,RO423,Hunedoara
+RO,91232,Sântămăria-Orlea,3063.0,RO423,Hunedoara
+RO,91982,Veţel,2921.0,RO423,Hunedoara
+RO,89240,Certeju de Sus,2854.0,RO423,Hunedoara
+RO,88644,Bretea Română,2801.0,RO423,Hunedoara
+RO,87996,Baru,2780.0,RO423,Hunedoara
+RO,90994,Romos,2650.0,RO423,Hunedoara
+RO,86936,Teliucu Inferior,2463.0,RO423,Hunedoara
+RO,87745,Baia de Criş,2361.0,RO423,Hunedoara
+RO,91116,Sălaşu de Sus,2243.0,RO423,Hunedoara
+RO,90342,Orăştioara de Sus,2135.0,RO423,Hunedoara
+RO,91688,Turdaş,2135.0,RO423,Hunedoara
+RO,89801,Hărău,2112.0,RO423,Hunedoara
+RO,86883,Ghelari,1990.0,RO423,Hunedoara
+RO,90663,Rapoltu Mare,1921.0,RO423,Hunedoara
+RO,91624,Toteşti,1918.0,RO423,Hunedoara
+RO,88449,Boşorod,1855.0,RO423,Hunedoara
+RO,88047,Băcia,1834.0,RO423,Hunedoara
+RO,88788,Buceş,1794.0,RO423,Hunedoara
+RO,90208,Luncoiu de Jos,1689.0,RO423,Hunedoara
+RO,92177,Zam,1571.0,RO423,Hunedoara
+RO,88546,Brănişca,1517.0,RO423,Hunedoara
+RO,88868,Bucureşci,1458.0,RO423,Hunedoara
+RO,89348,Densuş,1404.0,RO423,Hunedoara
+RO,89954,Lăpugiu de Jos,1351.0,RO423,Hunedoara
+RO,89687,Gurasada,1282.0,RO423,Hunedoara
+RO,90805,Ribiţa,1266.0,RO423,Hunedoara
+RO,90725,Răchitova,1238.0,RO423,Hunedoara
+RO,87246,Băniţa,1198.0,RO423,Hunedoara
+RO,91054,Sarmizegetusa,1118.0,RO423,Hunedoara
+RO,91937,Vălişoara,1118.0,RO423,Hunedoara
+RO,90431,Pestişu Mic,1115.0,RO423,Hunedoara
+RO,91447,Tomeşti,1033.0,RO423,Hunedoara
+RO,90262,Mărtineşti,1014.0,RO423,Hunedoara
+RO,88350,Blăjeni,990.0,RO423,Hunedoara
+RO,91731,General Berthelot,935.0,RO423,Hunedoara
+RO,90119,Lunca Cernii de Jos,839.0,RO423,Hunedoara
+RO,87843,Balşa,786.0,RO423,Hunedoara
+RO,91535,Topliţa,752.0,RO423,Hunedoara
+RO,89080,Burjuc,748.0,RO423,Hunedoara
+RO,86749,Cârjiţi,708.0,RO423,Hunedoara
+RO,92097,Vorţa,705.0,RO423,Hunedoara
+RO,89151,Cerbăl,433.0,RO423,Hunedoara
+RO,90066,Lelese,364.0,RO423,Hunedoara
+RO,89026,Bunila,344.0,RO423,Hunedoara
+RO,88920,Bulzeştii de Sus,276.0,RO423,Hunedoara
+RO,88216,Bătrâna,121.0,RO423,Hunedoara
+RO,155243,Municipiul Timişoara,320713.0,RO424,Timiş
+RO,155350,Municipiul Lugoj,45754.0,RO424,Timiş
+RO,155314,Giroc,19613.0,RO424,Timiş
+RO,155261,Dumbrăviţa,16417.0,RO424,Timiş
+RO,155528,Oraş Sânnicolau Mare,14470.0,RO424,Timiş
+RO,155494,Oraş Jimbolia,13313.0,RO424,Timiş
+RO,157834,Moşniţa Nouă,12623.0,RO424,Timiş
+RO,158564,Săcălaz,10374.0,RO424,Timiş
+RO,158314,Oraş Recaş,10107.0,RO424,Timiş
+RO,158699,Sânmihaiu Român,8500.0,RO424,Timiş
+RO,155403,Oraş Buziaş,8385.0,RO424,Timiş
+RO,155289,Ghiroda,8158.0,RO424,Timiş
+RO,157246,Giarmata,7798.0,RO424,Timiş
+RO,158653,Sânandrei,7699.0,RO424,Timiş
+RO,155458,Oraş Deta,7584.0,RO424,Timiş
+RO,156801,Oraş Făget,7574.0,RO424,Timiş
+RO,159213,Variaş,6548.0,RO424,Timiş
+RO,157086,Oraş Gătaia,6509.0,RO424,Timiş
+RO,157451,Lenauheim,6318.0,RO424,Timiş
+RO,156213,Cărpiniş,5766.0,RO424,Timiş
+RO,158065,Peciu Nou,5640.0,RO424,Timiş
+RO,156437,Comloşu Mare,5461.0,RO424,Timiş
+RO,156357,Oraş Ciacova,5452.0,RO424,Timiş
+RO,158109,Periam,5037.0,RO424,Timiş
+RO,158528,Satchinez,5035.0,RO424,Timiş
+RO,156259,Cenad,4782.0,RO424,Timiş
+RO,158010,Orţişoara,4721.0,RO424,Timiş
+RO,158859,Teremia Mare,4690.0,RO424,Timiş
+RO,158779,Şag,4494.0,RO424,Timiş
+RO,156712,Dudeştii Vechi,4347.0,RO424,Timiş
+RO,157530,Lovrin,4207.0,RO424,Timiş
+RO,155911,Biled,4150.0,RO424,Timiş
+RO,157497,Liebling,4104.0,RO424,Timiş
+RO,156473,Coşteiu,3870.0,RO424,Timiş
+RO,159384,Dudeştii Noi,3839.0,RO424,Timiş
+RO,159473,Tomnatic,3771.0,RO424,Timiş
+RO,157424,Jebel,3705.0,RO424,Timiş
+RO,158733,Sânpetru Mare,3613.0,RO424,Timiş
+RO,156623,Darova,3381.0,RO424,Timiş
+RO,155760,Becicherecu Mic,3358.0,RO424,Timiş
+RO,158449,Sacoşu Turcesc,3340.0,RO424,Timiş
+RO,158181,Pişchia,3275.0,RO424,Timiş
+RO,157317,Giulvăz,3256.0,RO424,Timiş
+RO,156669,Denta,3190.0,RO424,Timiş
+RO,159464,Şandra,3104.0,RO424,Timiş
+RO,159142,Uivar,3094.0,RO424,Timiş
+RO,156277,Cenei,3062.0,RO424,Timiş
+RO,155591,Banloc,3037.0,RO424,Timiş
+RO,159455,Saravale,3006.0,RO424,Timiş
+RO,157362,Jamu Mare,2989.0,RO424,Timiş
+RO,158243,Racoviţa,2890.0,RO424,Timiş
+RO,157031,Gavojdia,2889.0,RO424,Timiş
+RO,159035,Tormac,2878.0,RO424,Timiş
+RO,158396,Remetea Mare,2824.0,RO424,Timiş
+RO,155840,Bethausen,2816.0,RO424,Timiş
+RO,159259,Victor Vlad Delamarina,2808.0,RO424,Timiş
+RO,157898,Nădrag,2801.0,RO424,Timiş
+RO,159428,Iecea Mare,2751.0,RO424,Timiş
+RO,157781,Moraviţa,2726.0,RO424,Timiş
+RO,156767,Dumbrava,2723.0,RO424,Timiş
+RO,159419,Gottlob,2641.0,RO424,Timiş
+RO,158966,Topolovăţu Mare,2614.0,RO424,Timiş
+RO,157683,Maşloc,2477.0,RO424,Timiş
+RO,159339,Voiteg,2432.0,RO424,Timiş
+RO,155797,Belinţ,2426.0,RO424,Timiş
+RO,156311,Chevereşu Mare,2413.0,RO424,Timiş
+RO,159437,Parta,2391.0,RO424,Timiş
+RO,159507,Pesac,2374.0,RO424,Timiş
+RO,156106,Boldur,2330.0,RO424,Timiş
+RO,159375,Checea,2270.0,RO424,Timiş
+RO,157585,Margina,2243.0,RO424,Timiş
+RO,158804,Ştiuca,2215.0,RO424,Timiş
+RO,159516,Bucovăţ,2201.0,RO424,Timiş
+RO,159071,Traian Vuia,2185.0,RO424,Timiş
+RO,159400,Ghilad,2095.0,RO424,Timiş
+RO,159366,Birda,2072.0,RO424,Timiş
+RO,159446,Pădureni,1971.0,RO424,Timiş
+RO,158895,Tomeşti,1949.0,RO424,Timiş
+RO,159525,Otelec,1808.0,RO424,Timiş
+RO,157004,Foeni,1744.0,RO424,Timiş
+RO,159393,Fibis,1716.0,RO424,Timiş
+RO,157736,Mănăştiur,1697.0,RO424,Timiş
+RO,159491,Livezile,1686.0,RO424,Timiş
+RO,156927,Fârdea,1630.0,RO424,Timiş
+RO,157923,Niţchidorf,1623.0,RO424,Timiş
+RO,156534,Criciova,1598.0,RO424,Timiş
+RO,155724,Beba Veche,1536.0,RO424,Timiş
+RO,155546,Balint,1524.0,RO424,Timiş
+RO,155957,Bârna,1500.0,RO424,Timiş
+RO,157273,Giera,1463.0,RO424,Timiş
+RO,159482,Valcani,1361.0,RO424,Timiş
+RO,156589,Curtea,1248.0,RO424,Timiş
+RO,157193,Ghizela,1149.0,RO424,Timiş
+RO,158136,Pietroasa,1062.0,RO424,Timiş
+RO,157969,Ohaba Lungă,948.0,RO424,Timiş
+RO,156151,Brestovăţ,700.0,RO424,Timiş
+RO,156035,Bogda,490.0,RO424,Timiş
+RO,158608,Secaş,376.0,RO424,Timiş
+RO,155662,Bara,322.0,RO424,Timiş

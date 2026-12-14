@@ -1,0 +1,252 @@
+{
+ "02011": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbni sustav “Koprivnica”, koji se temelji na korištenju crpilišta “Ivanščak”“.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Well field."
+ },
+ "02020": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Koprivnica system „pored gradskog područja, obuhvaća i područje općine Koprivnički Bregi i Hlebine“, based on crpilište „Ivanščak“.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "System-level."
+ },
+ "01457": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Koprivnica system „pored gradskog područja, obuhvaća i područje općine Koprivnički Bregi i Hlebine“, based on crpilište „Ivanščak“.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "System-level."
+ },
+ "02143": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbni sustav “Križevci” temelji se na korištenju izvorišta “Vratno” i “Trstenik”“.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Springs."
+ },
+ "04421": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„U tijeku je izgradnja vodoopskrbne infrastrukture na području općine Sv. Petar Orehovec, Sv. Ivan Žabno i Gornja Rijeka“ within the Križevci system (izvorišta Vratno and Trstenik).",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "System-level."
+ },
+ "04391": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„U tijeku je izgradnja vodoopskrbne infrastrukture na području općine Sv. Petar Orehovec, Sv. Ivan Žabno i Gornja Rijeka“ within the Križevci system (izvorišta Vratno and Trstenik).",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "System-level."
+ },
+ "06181": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„U tijeku je izgradnja vodoopskrbne infrastrukture na području općine Sv. Petar Orehovec, Sv. Ivan Žabno i Gornja Rijeka“ within the Križevci system (izvorišta Vratno and Trstenik).",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "System-level."
+ },
+ "05606": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Na području općine Kalnik vodoopskrba se obavlja putem nekoliko lokalnih vodovoda.“",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Local waterworks; no intake named."
+ },
+ "01074": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbni sustav “Đurđevac” temelji se na istoimenom crpilištu“.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Well field."
+ },
+ "04901": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Đurđevac system „obuhvaćeno područje grada Đurđevca, te općina Virje, Molve i Gola“, based on crpilište Đurđevac.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "System-level."
+ },
+ "02704": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Đurđevac system covers „općina Virje, Molve i Gola“, based on crpilište Đurđevac.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "System-level."
+ },
+ "01228": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "The Đurđevac system covers „općina Virje, Molve i Gola“, based on crpilište Đurđevac.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "System-level."
+ },
+ "02925": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Rješenje vodoopskrbe na području općine Novigrad Podravski temelji se na korištenju vodocrpilišta “Delovi”“.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Well field."
+ },
+ "05592": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Proširenjem sustava obuhvaća se i prostor općina Kalinovac, Ferdinandovac i Novo Virje“ (Đurđevac system, crpilište Đurđevac).",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Planned extension of the Đurđevac system."
+ },
+ "01155": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Proširenjem sustava obuhvaća se i prostor općina Kalinovac, Ferdinandovac i Novo Virje“ (Đurđevac system, crpilište Đurđevac).",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Planned extension of the Đurđevac system."
+ },
+ "05614": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Proširenjem sustava obuhvaća se i prostor općina Kalinovac, Ferdinandovac i Novo Virje“ (Đurđevac system, crpilište Đurđevac).",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Planned extension of the Đurđevac system."
+ },
+ "06165": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Potrebno je, u ovaj sustav vodoopskrbe, uključiti i područja općina Podravske Sesvete i Kloštar Podravski“ (Đurđevac system).",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Planned extension of the Đurđevac system."
+ },
+ "01945": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Potrebno je, u ovaj sustav vodoopskrbe, uključiti i područja općina Podravske Sesvete i Kloštar Podravski“ (Đurđevac system).",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Planned extension of the Đurđevac system."
+ },
+ "02275": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodoopskrba na području općine Legrad rješena je putem veze s vodoopskrbnim sustavom Međimurske županije.“",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "Imported from the Međimurje system."
+ },
+ "00965": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan bases every public system on well fields („crpilišta“) or captured springs and names no surface-water intake; this municipality is listed inside one of those systems.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "County-level (system inventory)."
+ },
+ "01040": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan bases every public system on well fields („crpilišta“) or captured springs and names no surface-water intake; this municipality is listed inside one of those systems.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "County-level (system inventory)."
+ },
+ "02038": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan bases every public system on well fields („crpilišta“) or captured springs and names no surface-water intake; this municipality is listed inside one of those systems.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "County-level (system inventory)."
+ },
+ "03247": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan bases every public system on well fields („crpilišta“) or captured springs and names no surface-water intake; this municipality is listed inside one of those systems.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "County-level (system inventory)."
+ },
+ "03662": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan bases every public system on well fields („crpilišta“) or captured springs and names no surface-water intake; this municipality is listed inside one of those systems.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "County-level (system inventory)."
+ },
+ "04057": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan bases every public system on well fields („crpilišta“) or captured springs and names no surface-water intake; this municipality is listed inside one of those systems.",
+  "src": "Hrvatske vode — Novelacija studije koncepcije razvitka vodoopskrbe Koprivničko-križevačke županije (Dippold & Gerold – Hidroprojekt 91, Zagreb)",
+  "url": "https://www.voda.hr/sites/default/files/2021-10/koprivnicko-krizevacka.pdf",
+  "year": "2004",
+  "status": "found",
+  "note": "County-level (system inventory)."
+ }
+}

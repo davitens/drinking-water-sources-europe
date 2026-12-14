@@ -1,0 +1,56 @@
+name: Rebuild map
+
+# After a country or region is merged into main, rebuild the search table, the coverage table, the map and the README's
+# progress line (share of Europe's surface done), and commit them back to main.
+# Runs one at a time, so two merges never overwrite each other's map.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/search/**"
+      - "data/places_*_communes.csv"
+      - "data/places_*_zones.gpkg"
+      - "data/municipality_source_search.csv"
+      - "data/eurostat_national_average.csv"
+      - "data/water_bodies.csv"
+      - "data/inputs/**"
+      - "scripts/build_map.py"
+      - "scripts/build_search.py"
+      - ".github/workflows/rebuild-map.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-map
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: data/raw/gisco_lau
+          key: gisco-lau-2021-01m
+      - run: pip install geopandas pyogrio rasterio matplotlib pandas numpy
+      - run: python data/search/validate_countries.py
+      - run: python scripts/build_search.py
+      - run: python scripts/build_map.py
+      - name: Commit the rebuilt map
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add output/map_europe_lau.png data/coverage.csv data/places_search_communes.csv data/places_*_search_zones.gpkg \
+            data/water_body_gaps.csv README.md
+          if git diff --cached --quiet; then echo "map unchanged"; exit 0; fi
+          git commit -m "Rebuild map after merge of ${GITHUB_SHA::7}"
+          git pull --rebase origin main
+          git push origin HEAD:main

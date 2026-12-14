@@ -1,0 +1,132 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,076001,Abriola,1345.0
+IT,076002,Acerenza,2229.0
+IT,076003,Albano di Lucania,1368.0
+IT,076004,Anzi,1585.0
+IT,076005,Armento,576.0
+IT,076006,Atella,3747.0
+IT,076007,Avigliano,10739.0
+IT,076008,Balvano,1767.0
+IT,076009,Banzi,1237.0
+IT,076010,Baragiano,2559.0
+IT,076011,Barile,2671.0
+IT,076012,Bella,4795.0
+IT,076013,Brienza,3890.0
+IT,076014,Brindisi Montagna,830.0
+IT,076015,Calvello,1789.0
+IT,076016,Calvera,361.0
+IT,076017,Campomaggiore,744.0
+IT,076018,Cancellara,1176.0
+IT,076019,Carbone,549.0
+IT,076020,San Paolo Albanese,224.0
+IT,076021,Castelgrande,839.0
+IT,076022,Castelluccio Inferiore,1969.0
+IT,076023,Castelluccio Superiore,734.0
+IT,076024,Castelmezzano,745.0
+IT,076025,Castelsaraceno,1260.0
+IT,076026,Castronuovo di Sant'Andrea,944.0
+IT,076027,Cersosimo,573.0
+IT,076028,Chiaromonte,1798.0
+IT,076029,Corleto Perticara,2375.0
+IT,076030,Episcopia,1309.0
+IT,076031,Fardella,559.0
+IT,076032,Filiano,2819.0
+IT,076033,Forenza,1881.0
+IT,076034,Francavilla in Sinni,4067.0
+IT,076035,Gallicchio,823.0
+IT,076036,Genzano di Lucania,5457.0
+IT,076037,Grumento Nova,1597.0
+IT,076038,Guardia Perticara,521.0
+IT,076039,Lagonegro,5057.0
+IT,076040,Latronico,4226.0
+IT,076041,Laurenzana,1666.0
+IT,076042,Lauria,12126.0
+IT,076043,Lavello,13032.0
+IT,076044,Maratea,4900.0
+IT,076045,Marsico Nuovo,3994.0
+IT,076046,Marsicovetere,5597.0
+IT,076047,Maschito,1539.0
+IT,076048,Melfi,17047.0
+IT,076049,Missanello,534.0
+IT,076050,Moliterno,3711.0
+IT,076051,Montemilone,1458.0
+IT,076052,Montemurro,1150.0
+IT,076053,Muro Lucano,5037.0
+IT,076054,Nemoli,1400.0
+IT,076055,Noepoli,774.0
+IT,076056,Oppido Lucano,3600.0
+IT,076057,Palazzo San Gervasio,4614.0
+IT,076058,Pescopagano,1734.0
+IT,076059,Picerno,5672.0
+IT,076060,Pietragalla,3891.0
+IT,076061,Pietrapertosa,937.0
+IT,076062,Pignola,6834.0
+IT,076063,Potenza,65988.0
+IT,076064,Rapolla,4181.0
+IT,076065,Rapone,902.0
+IT,076066,Rionero in Vulture,12646.0
+IT,076067,Ripacandida,1613.0
+IT,076068,Rivello,2627.0
+IT,076069,Roccanova,1375.0
+IT,076070,Rotonda,3324.0
+IT,076071,Ruoti,3416.0
+IT,076072,Ruvo del Monte,1009.0
+IT,076073,San Chirico Nuovo,1235.0
+IT,076074,San Chirico Raparo,950.0
+IT,076075,San Costantino Albanese,627.0
+IT,076076,San Fele,2680.0
+IT,076077,San Martino d'Agri,685.0
+IT,076078,San Severino Lucano,1444.0
+IT,076079,Sant'Angelo Le Fratte,1353.0
+IT,076080,Sant'Arcangelo,6267.0
+IT,076081,Sarconi,1411.0
+IT,076082,Sasso di Castalda,763.0
+IT,076083,Satriano di Lucania,2254.0
+IT,076084,Savoia di Lucania,1027.0
+IT,076085,Senise,6753.0
+IT,076086,Spinoso,1375.0
+IT,076087,Teana,535.0
+IT,076088,Terranova di Pollino,1067.0
+IT,076089,Tito,7179.0
+IT,076090,Tolve,3050.0
+IT,076091,Tramutola,2965.0
+IT,076092,Trecchina,2001.0
+IT,076093,Trivigno,602.0
+IT,076094,Vaglio Basilicata,1930.0
+IT,076095,Venosa,11209.0
+IT,076096,Vietri di Potenza,2707.0
+IT,076097,Viggianello,2816.0
+IT,076098,Viggiano,3318.0
+IT,076099,Ginestra,714.0
+IT,076100,Paterno,3143.0
+IT,077001,Accettura,1706.0
+IT,077002,Aliano,889.0
+IT,077003,Bernalda,11894.0
+IT,077004,Calciano,673.0
+IT,077005,Cirigliano,299.0
+IT,077006,Colobraro,1098.0
+IT,077007,Craco,650.0
+IT,077008,Ferrandina,8154.0
+IT,077009,Garaguso,1008.0
+IT,077010,Gorgoglione,885.0
+IT,077011,Grassano,4878.0
+IT,077012,Grottole,2125.0
+IT,077013,Irsina,4547.0
+IT,077014,Matera,60295.0
+IT,077015,Miglionico,2405.0
+IT,077016,Montalbano Jonico,6857.0
+IT,077017,Montescaglioso,9442.0
+IT,077018,Nova Siri,6735.0
+IT,077019,Oliveto Lucano,376.0
+IT,077020,Pisticci,16835.0
+IT,077021,Policoro,17868.0
+IT,077022,Pomarico,3904.0
+IT,077023,Rotondella,2501.0
+IT,077024,Salandra,2609.0
+IT,077025,San Giorgio Lucano,1109.0
+IT,077026,San Mauro Forte,1342.0
+IT,077027,Stigliano,3763.0
+IT,077028,Tricarico,4900.0
+IT,077029,Tursi,4802.0
+IT,077030,Valsinni,1394.0
+IT,077031,Scanzano Jonico,7514.0

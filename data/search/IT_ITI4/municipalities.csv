@@ -1,0 +1,379 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,056001,Acquapendente,5336.0
+IT,056002,Arlena di Castro,807.0
+IT,056003,Bagnoregio,3479.0
+IT,056004,Barbarano Romano,977.0
+IT,056005,Bassano Romano,4509.0
+IT,056006,Bassano in Teverina,1252.0
+IT,056007,Blera,3034.0
+IT,056008,Bolsena,3792.0
+IT,056009,Bomarzo,1689.0
+IT,056010,Calcata,880.0
+IT,056011,Canepina,2962.0
+IT,056012,Canino,5145.0
+IT,056013,Capodimonte,1644.0
+IT,056014,Capranica,6405.0
+IT,056015,Caprarola,5236.0
+IT,056016,Carbognano,1926.0
+IT,056017,Castel Sant'Elia,2457.0
+IT,056018,Castiglione in Teverina,2278.0
+IT,056019,Celleno,1304.0
+IT,056020,Cellere,1075.0
+IT,056021,Civita Castellana,15443.0
+IT,056022,Civitella d'Agliano,1509.0
+IT,056023,Corchiano,3559.0
+IT,056024,Fabrica di Roma,8044.0
+IT,056025,Faleria,1986.0
+IT,056026,Farnese,1392.0
+IT,056027,Gallese,2665.0
+IT,056028,Gradoli,1281.0
+IT,056029,Graffignano,2161.0
+IT,056030,Grotte di Castro,2450.0
+IT,056031,Ischia di Castro,2183.0
+IT,056032,Latera,772.0
+IT,056033,Lubriano,882.0
+IT,056034,Marta,3299.0
+IT,056035,Montalto di Castro,8788.0
+IT,056036,Montefiascone,12985.0
+IT,056037,Monte Romano,1920.0
+IT,056038,Monterosi,4653.0
+IT,056039,Nepi,8890.0
+IT,056040,Onano,943.0
+IT,056041,Oriolo Romano,3641.0
+IT,056042,Orte,9171.0
+IT,056043,Piansano,1928.0
+IT,056044,Proceno,502.0
+IT,056045,Ronciglione,8313.0
+IT,056046,Villa San Giovanni in Tuscia,1207.0
+IT,056047,San Lorenzo Nuovo,1985.0
+IT,056048,Soriano nel Cimino,7969.0
+IT,056049,Sutri,6501.0
+IT,056050,Tarquinia,16051.0
+IT,056051,Tessennano,288.0
+IT,056052,Tuscania,8180.0
+IT,056053,Valentano,2702.0
+IT,056054,Vallerano,2450.0
+IT,056055,Vasanello,3920.0
+IT,056056,Vejano,2155.0
+IT,056057,Vetralla,13358.0
+IT,056058,Vignanello,4350.0
+IT,056059,Viterbo,65050.0
+IT,056060,Vitorchiano,5221.0
+IT,057001,Accumoli,549.0
+IT,057002,Amatrice,2296.0
+IT,057003,Antrodoco,2376.0
+IT,057004,Ascrea,210.0
+IT,057005,Belmonte in Sabina,638.0
+IT,057006,Borbona,599.0
+IT,057007,Borgorose,4292.0
+IT,057008,Borgo Velino,928.0
+IT,057009,Cantalice,2491.0
+IT,057010,Cantalupo in Sabina,1648.0
+IT,057011,Casaprota,679.0
+IT,057012,Casperia,1194.0
+IT,057013,Castel di Tora,260.0
+IT,057014,Castelnuovo di Farfa,1020.0
+IT,057015,Castel Sant'Angelo,1220.0
+IT,057016,Cittaducale,6529.0
+IT,057017,Cittareale,412.0
+IT,057018,Collalto Sabino,388.0
+IT,057019,Colle di Tora,354.0
+IT,057020,Collegiove,132.0
+IT,057021,Collevecchio,1528.0
+IT,057022,Colli sul Velino,464.0
+IT,057023,Concerviano,279.0
+IT,057024,Configni,575.0
+IT,057025,Contigliano,3830.0
+IT,057026,Cottanello,530.0
+IT,057027,Fara in Sabina,13568.0
+IT,057028,Fiamignano,1240.0
+IT,057029,Forano,3065.0
+IT,057030,Frasso Sabino,717.0
+IT,057031,Greccio,1481.0
+IT,057032,Labro,377.0
+IT,057033,Leonessa,2174.0
+IT,057034,Longone Sabino,558.0
+IT,057035,Magliano Sabina,3527.0
+IT,057036,Marcetelli,76.0
+IT,057037,Micigliano,110.0
+IT,057038,Mompeo,491.0
+IT,057039,Montasola,377.0
+IT,057040,Montebuono,862.0
+IT,057041,Monteleone Sabino,1185.0
+IT,057042,Montenero Sabino,278.0
+IT,057043,Monte San Giovanni in Sabina,644.0
+IT,057044,Montopoli di Sabina,4150.0
+IT,057045,Morro Reatino,344.0
+IT,057046,Nespolo,186.0
+IT,057047,Orvinio,383.0
+IT,057048,Paganico Sabino,149.0
+IT,057049,Pescorocchiano,1926.0
+IT,057050,Petrella Salto,1047.0
+IT,057051,Poggio Bustone,1899.0
+IT,057052,Poggio Catino,1242.0
+IT,057053,Poggio Mirteto,6181.0
+IT,057054,Poggio Moiano,2789.0
+IT,057055,Poggio Nativo,2509.0
+IT,057056,Poggio San Lorenzo,510.0
+IT,057057,Posta,584.0
+IT,057058,Pozzaglia Sabina,313.0
+IT,057059,Rieti,46193.0
+IT,057060,Rivodutri,1156.0
+IT,057061,Roccantica,544.0
+IT,057062,Rocca Sinibalda,778.0
+IT,057063,Salisano,507.0
+IT,057064,Scandriglia,3099.0
+IT,057065,Selci,1076.0
+IT,057066,Stimigliano,2322.0
+IT,057067,Tarano,1398.0
+IT,057068,Toffia,1038.0
+IT,057069,Torricella in Sabina,1361.0
+IT,057070,Torri in Sabina,1220.0
+IT,057071,Turania,214.0
+IT,057072,Vacone,223.0
+IT,057073,Varco Sabino,176.0
+IT,058001,Affile,1458.0
+IT,058002,Agosta,1697.0
+IT,058003,Albano Laziale,39349.0
+IT,058004,Allumiere,3823.0
+IT,058005,Anguillara Sabazia,19101.0
+IT,058006,Anticoli Corrado,818.0
+IT,058007,Anzio,52373.0
+IT,058008,Arcinazzo Romano,1274.0
+IT,058009,Ariccia,18182.0
+IT,058010,Arsoli,1404.0
+IT,058011,Artena,13670.0
+IT,058012,Bellegra,2744.0
+IT,058013,Bracciano,18787.0
+IT,058014,Camerata Nuova,403.0
+IT,058015,Campagnano di Roma,11186.0
+IT,058016,Canale Monterano,4268.0
+IT,058017,Canterano,355.0
+IT,058018,Capena,10692.0
+IT,058019,Capranica Prenestina,310.0
+IT,058020,Carpineto Romano,4140.0
+IT,058021,Casape,649.0
+IT,058022,Castel Gandolfo,8594.0
+IT,058023,Castel Madama,7147.0
+IT,058024,Castelnuovo di Porto,8366.0
+IT,058025,Castel San Pietro Romano,827.0
+IT,058026,Cave,10673.0
+IT,058027,Cerreto Laziale,1074.0
+IT,058028,Cervara di Roma,432.0
+IT,058029,Cerveteri,37482.0
+IT,058030,Ciciliano,1258.0
+IT,058031,Cineto Romano,587.0
+IT,058032,Civitavecchia,51548.0
+IT,058033,Civitella San Paolo,1941.0
+IT,058034,Colleferro,20728.0
+IT,058035,Colonna,4203.0
+IT,058036,Fiano Romano,15556.0
+IT,058037,Filacciano,422.0
+IT,058038,Formello,13103.0
+IT,058039,Frascati,22286.0
+IT,058040,Gallicano nel Lazio,6271.0
+IT,058041,Gavignano,1898.0
+IT,058042,Genazzano,5688.0
+IT,058043,Genzano di Roma,22915.0
+IT,058044,Gerano,1179.0
+IT,058045,Gorga,686.0
+IT,058046,Grottaferrata,20117.0
+IT,058047,Guidonia Montecelio,86732.0
+IT,058048,Jenne,350.0
+IT,058049,Labico,6401.0
+IT,058050,Lanuvio,13152.0
+IT,058051,Licenza,879.0
+IT,058052,Magliano Romano,1431.0
+IT,058053,Mandela,900.0
+IT,058054,Manziana,7684.0
+IT,058055,Marano Equo,783.0
+IT,058056,Marcellina,6972.0
+IT,058057,Marino,44905.0
+IT,058058,Mazzano Romano,2964.0
+IT,058059,Mentana,23241.0
+IT,058060,Monte Compatri,11746.0
+IT,058061,Monteflavio,1215.0
+IT,058062,Montelanico,2051.0
+IT,058063,Montelibretti,5188.0
+IT,058064,Monte Porzio Catone,8528.0
+IT,058065,Monterotondo,40944.0
+IT,058066,Montorio Romano,1980.0
+IT,058067,Moricone,2448.0
+IT,058068,Morlupo,8280.0
+IT,058069,Nazzano,1350.0
+IT,058070,Nemi,1854.0
+IT,058071,Nerola,1911.0
+IT,058072,Nettuno,47576.0
+IT,058073,Olevano Romano,6495.0
+IT,058074,Palestrina,22038.0
+IT,058075,Palombara Sabina,12678.0
+IT,058076,Percile,215.0
+IT,058077,Pisoniano,726.0
+IT,058078,Poli,2284.0
+IT,058079,Pomezia,61298.0
+IT,058080,Ponzano Romano,1111.0
+IT,058081,Riano,10453.0
+IT,058082,Rignano Flaminio,10031.0
+IT,058083,Riofreddo,721.0
+IT,058084,Rocca Canterano,174.0
+IT,058085,Rocca di Cave,353.0
+IT,058086,Rocca di Papa,17138.0
+IT,058087,Roccagiovine,250.0
+IT,058088,Rocca Priora,11858.0
+IT,058089,Rocca Santo Stefano,942.0
+IT,058090,Roiate,658.0
+IT,058091,Roma,2783809.0
+IT,058092,Roviano,1272.0
+IT,058093,Sacrofano,7422.0
+IT,058094,Sambuci,838.0
+IT,058095,San Gregorio da Sassola,1454.0
+IT,058096,San Polo dei Cavalieri,2791.0
+IT,058097,Santa Marinella,18130.0
+IT,058098,Sant'Angelo Romano,4814.0
+IT,058099,Sant'Oreste,3563.0
+IT,058100,San Vito Romano,3145.0
+IT,058101,Saracinesco,174.0
+IT,058102,Segni,9158.0
+IT,058103,Subiaco,8602.0
+IT,058104,Tivoli,54046.0
+IT,058105,Tolfa,4944.0
+IT,058106,Torrita Tiberina,1045.0
+IT,058107,Trevignano Romano,5656.0
+IT,058108,Vallepietra,249.0
+IT,058109,Vallinfreda,290.0
+IT,058110,Valmontone,15218.0
+IT,058111,Velletri,52943.0
+IT,058112,Vicovaro,3696.0
+IT,058113,Vivaro Romano,155.0
+IT,058114,Zagarolo,18060.0
+IT,058115,Lariano,13284.0
+IT,058116,Ladispoli,39631.0
+IT,058117,Ardea,48365.0
+IT,058118,Ciampino,38307.0
+IT,058119,San Cesareo,16033.0
+IT,058120,Fiumicino,76246.0
+IT,058122,Fonte Nuova,31696.0
+IT,059001,Aprilia,73296.0
+IT,059002,Bassiano,1456.0
+IT,059003,Campodimele,565.0
+IT,059004,Castelforte,4235.0
+IT,059005,Cisterna di Latina,35506.0
+IT,059006,Cori,10518.0
+IT,059007,Fondi,39114.0
+IT,059008,Formia,37219.0
+IT,059009,Gaeta,19851.0
+IT,059010,Itri,10327.0
+IT,059011,Latina,126612.0
+IT,059012,Lenola,4094.0
+IT,059013,Maenza,3015.0
+IT,059014,Minturno,19441.0
+IT,059015,Monte San Biagio,6150.0
+IT,059016,Norma,3722.0
+IT,059017,Pontinia,14992.0
+IT,059018,Ponza,3311.0
+IT,059019,Priverno,13708.0
+IT,059020,Prossedi,1170.0
+IT,059021,Roccagorga,4235.0
+IT,059022,Rocca Massima,1087.0
+IT,059023,Roccasecca dei Volsci,1082.0
+IT,059024,Sabaudia,19245.0
+IT,059025,San Felice Circeo,9725.0
+IT,059026,Santi Cosma e Damiano,6813.0
+IT,059027,Sermoneta,10005.0
+IT,059028,Sezze,23337.0
+IT,059029,Sonnino,7500.0
+IT,059030,Sperlonga,3117.0
+IT,059031,Spigno Saturnia,2897.0
+IT,059032,Terracina,43078.0
+IT,059033,Ventotene,716.0
+IT,060001,Acquafondata,267.0
+IT,060002,Acuto,1882.0
+IT,060003,Alatri,27495.0
+IT,060004,Alvito,2533.0
+IT,060005,Amaseno,4215.0
+IT,060006,Anagni,20988.0
+IT,060007,Aquino,4958.0
+IT,060008,Arce,5458.0
+IT,060009,Arnara,2252.0
+IT,060010,Arpino,6880.0
+IT,060011,Atina,4147.0
+IT,060012,Ausonia,2429.0
+IT,060013,Belmonte Castello,686.0
+IT,060014,Boville Ernica,8415.0
+IT,060015,Broccostella,2702.0
+IT,060016,Campoli Appennino,1623.0
+IT,060017,Casalattico,510.0
+IT,060018,Casalvieri,2473.0
+IT,060019,Cassino,36041.0
+IT,060020,Castelliri,3259.0
+IT,060021,Castelnuovo Parano,869.0
+IT,060022,Castrocielo,3862.0
+IT,060023,Castro dei Volsci,4539.0
+IT,060024,Ceccano,22310.0
+IT,060025,Ceprano,8354.0
+IT,060026,Cervaro,7834.0
+IT,060027,Colfelice,1826.0
+IT,060028,Collepardo,893.0
+IT,060029,Colle San Magno,642.0
+IT,060030,Coreno Ausonio,1551.0
+IT,060031,Esperia,3789.0
+IT,060032,Falvaterra,541.0
+IT,060033,Ferentino,19853.0
+IT,060034,Filettino,501.0
+IT,060035,Fiuggi,10173.0
+IT,060036,Fontana Liri,2783.0
+IT,060037,Fontechiari,1270.0
+IT,060038,Frosinone,44485.0
+IT,060039,Fumone,2021.0
+IT,060040,Gallinaro,1217.0
+IT,060041,Giuliano di Roma,2383.0
+IT,060042,Guarcino,1524.0
+IT,060043,Isola del Liri,11012.0
+IT,060044,Monte San Giovanni Campano,12307.0
+IT,060045,Morolo,3181.0
+IT,060046,Paliano,7967.0
+IT,060047,Pastena,1325.0
+IT,060048,Patrica,3095.0
+IT,060049,Pescosolido,1457.0
+IT,060050,Picinisco,1110.0
+IT,060051,Pico,2716.0
+IT,060052,Piedimonte San Germano,6260.0
+IT,060053,Piglio,4393.0
+IT,060054,Pignataro Interamna,2431.0
+IT,060055,Pofi,3966.0
+IT,060056,Pontecorvo,12496.0
+IT,060057,Posta Fibreno,1084.0
+IT,060058,Ripi,5023.0
+IT,060059,Rocca d'Arce,920.0
+IT,060060,Roccasecca,7084.0
+IT,060061,San Biagio Saracinisco,299.0
+IT,060062,San Donato Val di Comino,1898.0
+IT,060063,San Giorgio a Liri,3016.0
+IT,060064,San Giovanni Incarico,3177.0
+IT,060065,Sant'Ambrogio sul Garigliano,893.0
+IT,060066,Sant'Andrea del Garigliano,1317.0
+IT,060067,Sant'Apollinare,1841.0
+IT,060068,Sant'Elia Fiumerapido,5738.0
+IT,060069,Santopadre,1244.0
+IT,060070,San Vittore del Lazio,2456.0
+IT,060071,Serrone,3000.0
+IT,060072,Settefrati,698.0
+IT,060073,Sgurgola,2419.0
+IT,060074,Sora,25395.0
+IT,060075,Strangolagalli,2328.0
+IT,060076,Supino,4768.0
+IT,060077,Terelle,306.0
+IT,060078,Torre Cajetani,1314.0
+IT,060079,Torrice,4740.0
+IT,060080,Trevi nel Lazio,1782.0
+IT,060081,Trivigliano,1619.0
+IT,060082,Vallecorsa,2495.0
+IT,060083,Vallemaio,904.0
+IT,060084,Vallerotonda,1415.0
+IT,060085,Veroli,19626.0
+IT,060086,Vicalvi,735.0
+IT,060087,Vico nel Lazio,2110.0
+IT,060088,Villa Latina,1156.0
+IT,060089,Villa Santa Lucia,2547.0
+IT,060090,Villa Santo Stefano,1669.0
+IT,060091,Viticuso,302.0

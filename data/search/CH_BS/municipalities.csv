@@ -1,0 +1,4 @@
+lau_id,lau_name,population,area_km2,source
+CH2701,Basel,173232.0,23.86257424,"GISCO LAU 2021 (CNTR_CODE=CH) representative point within the official Basel-Stadt canton polygon, ch.swisstopo.swissboundaries3d-kanton-flaeche.fill"
+CH2703,Riehen,21449.0,10.94693135,"GISCO LAU 2021 (CNTR_CODE=CH) representative point within the official Basel-Stadt canton polygon, ch.swisstopo.swissboundaries3d-kanton-flaeche.fill"
+CH2702,Bettingen,1163.0,2.11727945,"GISCO LAU 2021 (CNTR_CODE=CH) representative point within the official Basel-Stadt canton polygon, ch.swisstopo.swissboundaries3d-kanton-flaeche.fill"

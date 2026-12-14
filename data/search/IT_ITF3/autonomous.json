@@ -1,0 +1,1141 @@
+{
+ "061008": {
+  "name": "Caianello",
+  "gestore": "COMUNE DI CAIANELLO",
+  "own": true,
+  "works": [
+   {
+    "den": "POZZO SANTA LUCIA",
+    "gestore": "COMUNE DI CAIANELLO",
+    "vol": 280000
+   },
+   {
+    "den": "POZZO GAUDISCIANO",
+    "gestore": "COMUNE DI CAIANELLO",
+    "vol": 160000
+   },
+   {
+    "den": "POZZO AORIVOLA",
+    "gestore": "COMUNE DI CAIANELLO",
+    "vol": 80000
+   }
+  ]
+ },
+ "061015": {
+  "name": "Capua",
+  "gestore": null,
+  "own": false,
+  "works": [
+   {
+    "den": "POZZO SAN MARCO",
+    "gestore": "COMUNE DI CASTEL DI SASSO",
+    "vol": 504576
+   },
+   {
+    "den": "POZZO PREA",
+    "gestore": "COMUNE DI CASTEL DI SASSO",
+    "vol": null
+   },
+   {
+    "den": "SORGENTE ARBUSTO",
+    "gestore": "COMUNE DI CASTEL DI SASSO",
+    "vol": null
+   },
+   {
+    "den": "S. ANDREA",
+    "gestore": "COMUNE DI SANTA MARIA CAPUA VETERE",
+    "vol": 599184
+   },
+   {
+    "den": "SCUOLA MEDIA \"PERLA\"",
+    "gestore": "COMUNE DI SANTA MARIA CAPUA VETERE",
+    "vol": null
+   },
+   {
+    "den": "POZZO TRIBUNALE",
+    "gestore": "COMUNE DI SANTA MARIA CAPUA VETERE",
+    "vol": 630720
+   },
+   {
+    "den": "POZZO SCUOLA ELEMENTARE S. ERASMO",
+    "gestore": "COMUNE DI SANTA MARIA CAPUA VETERE",
+    "vol": 504576
+   },
+   {
+    "den": "POZZO I.P.S.I.A.",
+    "gestore": "COMUNE DI SANTA MARIA CAPUA VETERE",
+    "vol": 788400
+   },
+   {
+    "den": "POZZO VILLA COMUNALE",
+    "gestore": "COMUNE DI SANTA MARIA CAPUA VETERE",
+    "vol": null
+   },
+   {
+    "den": "POZZO IACP",
+    "gestore": "COMUNE DI SANTA MARIA CAPUA VETERE",
+    "vol": 504576
+   },
+   {
+    "den": "POZZO C1 NORD",
+    "gestore": "COMUNE DI SANTA MARIA CAPUA VETERE",
+    "vol": 567648
+   }
+  ]
+ },
+ "061039": {
+  "name": "Galluccio",
+  "gestore": null,
+  "own": false,
+  "works": [
+   {
+    "den": "POZZO LOC. PATIERNO",
+    "gestore": "COMUNE DI MIGNANO MONTELUNGO",
+    "vol": null
+   },
+   {
+    "den": "POZZO LOC. PATIERNO",
+    "gestore": "COMUNE DI MIGNANO MONTELUNGO",
+    "vol": 283824
+   },
+   {
+    "den": "POZZO CANTINA SOCIALE",
+    "gestore": "Italgas Acqua S.p.A.",
+    "vol": 307838
+   },
+   {
+    "den": "POZZO SORBELLO",
+    "gestore": "Italgas Acqua S.p.A.",
+    "vol": 111000
+   },
+   {
+    "den": "SORGENTE FOLCHI BASSA",
+    "gestore": "Italgas Acqua S.p.A.",
+    "vol": 15768
+   },
+   {
+    "den": "SORGENTE FOLCHI ALTA",
+    "gestore": "Italgas Acqua S.p.A.",
+    "vol": 15768
+   }
+  ]
+ },
+ "061044": {
+  "name": "Letino",
+  "gestore": "COMUNE DI LETINO",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE PIDOCCHI",
+    "gestore": "COMUNE DI LETINO",
+    "vol": 80000
+   }
+  ]
+ },
+ "061063": {
+  "name": "Prata Sannita",
+  "gestore": "COMUNE DI PRATA SANNITA",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE CENTRALE",
+    "gestore": "COMUNE DI PRATA SANNITA",
+    "vol": 180000
+   },
+   {
+    "den": "SORGENTE LONDRI",
+    "gestore": "COMUNE DI PRATA SANNITA",
+    "vol": 10000
+   },
+   {
+    "den": "SORGENTE S. LUCIA",
+    "gestore": "COMUNE DI PRATA SANNITA",
+    "vol": 10000
+   },
+   {
+    "den": "SORGENTE GROTTE",
+    "gestore": "COMUNE DI PRATA SANNITA",
+    "vol": 60000
+   }
+  ]
+ },
+ "061065": {
+  "name": "Presenzano",
+  "gestore": "COMUNE DI PRESENZANO",
+  "own": true,
+  "works": [
+   {
+    "den": "POZZO COMUNALE 1",
+    "gestore": "COMUNE DI PRESENZANO",
+    "vol": 157680
+   },
+   {
+    "den": "POZZO COMUNALE 2",
+    "gestore": "COMUNE DI PRESENZANO",
+    "vol": 105120
+   }
+  ]
+ },
+ "061069": {
+  "name": "Rocca d'Evandro",
+  "gestore": null,
+  "own": false,
+  "works": [
+   {
+    "den": "IMPIANTO ZAPPATINE",
+    "gestore": "CONSORZIO IDRICO TERRA DI LAVORO",
+    "vol": 2259348
+   }
+  ]
+ },
+ "061072": {
+  "name": "Rocchetta e Croce",
+  "gestore": "COMUNE DI ROCCHETTA E CROCE",
+  "own": true,
+  "works": [
+   {
+    "den": "POZZO DI VALDASSANO",
+    "gestore": "COMUNE DI ROCCHETTA E CROCE",
+    "vol": 47000
+   }
+  ]
+ },
+ "061096": {
+  "name": "Valle Agricola",
+  "gestore": "COMUNE DI VALLE AGRICOLA",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE QUARANELLE",
+    "gestore": "COMUNE DI VALLE AGRICOLA",
+    "vol": 126144
+   }
+  ]
+ },
+ "062026": {
+  "name": "Cusano Mutri",
+  "gestore": "COMUNE DI CUSANO MUTRI",
+  "own": true,
+  "works": [
+   {
+    "den": "Sorgente Sant'Onofrio",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 25229
+   },
+   {
+    "den": "Sorgente Vertolo",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 97761
+   },
+   {
+    "den": "Sorgente Pozzo Iasasso",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 31536
+   },
+   {
+    "den": "CUSANO MUTRI",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": null
+   },
+   {
+    "den": "Sorgente Muriaturo",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": null
+   },
+   {
+    "den": "Captazione Sorgenze",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 252288
+   },
+   {
+    "den": "Sorgente Orto Saccone 1",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 104068
+   },
+   {
+    "den": "Sorgente Fontanelle",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 14191
+   },
+   {
+    "den": "Captazione Fontana Paola",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 63072
+   },
+   {
+    "den": "Sorgente Fontana Scarupata",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 6307
+   },
+   {
+    "den": "Sorgente Orto Saccone 2",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 94608
+   },
+   {
+    "den": "Sorgente Fontana Tasso",
+    "gestore": "COMUNE DI CUSANO MUTRI",
+    "vol": 47304
+   }
+  ]
+ },
+ "062040": {
+  "name": "Moiano",
+  "gestore": "COMUNE DI MOIANO",
+  "own": true,
+  "works": [
+   {
+    "den": "Pozzo loc. Parlata",
+    "gestore": "COMUNE DI MOIANO",
+    "vol": 1000050
+   },
+   {
+    "den": "Pozzo loc. Parlata",
+    "gestore": "COMUNE DI MOIANO",
+    "vol": 1000050
+   },
+   {
+    "den": "Pozzo Regione Campania",
+    "gestore": "COMUNE DI MOIANO",
+    "vol": 18000
+   },
+   {
+    "den": "SORGENTE LORDICARA",
+    "gestore": "COMUNE DI MOIANO",
+    "vol": 14191
+   }
+  ]
+ },
+ "062044": {
+  "name": "Morcone",
+  "gestore": null,
+  "own": false,
+  "works": [
+   {
+    "den": "Collalto",
+    "gestore": "GESESA s.p.a.",
+    "vol": 157680
+   },
+   {
+    "den": "Acqua Spasa",
+    "gestore": "GESESA s.p.a.",
+    "vol": 315360
+   },
+   {
+    "den": "Acqua Spasa 2",
+    "gestore": "GESESA s.p.a.",
+    "vol": 315360
+   },
+   {
+    "den": "Cocci Monti",
+    "gestore": "GESESA s.p.a.",
+    "vol": null
+   },
+   {
+    "den": "Leonardo",
+    "gestore": "GESESA s.p.a.",
+    "vol": null
+   },
+   {
+    "den": "Fontana Piede",
+    "gestore": "GESESA s.p.a.",
+    "vol": 157680
+   },
+   {
+    "den": "Tre Fontane",
+    "gestore": "GESESA s.p.a.",
+    "vol": null
+   }
+  ]
+ },
+ "062051": {
+  "name": "Pietraroja",
+  "gestore": "COMUNE DI PIETRAROJA",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE COTTE",
+    "gestore": "COMUNE DI PIETRAROJA",
+    "vol": 110376
+   },
+   {
+    "den": "SORGENTE METOLE",
+    "gestore": "COMUNE DI PIETRAROJA",
+    "vol": 31536
+   },
+   {
+    "den": "SORGENTE SANTA TRINITA'",
+    "gestore": "COMUNE DI PIETRAROJA",
+    "vol": 47304
+   }
+  ]
+ },
+ "062063": {
+  "name": "San Lupo",
+  "gestore": "COMUNE DI SAN LUPO",
+  "own": true,
+  "works": [
+   {
+    "den": "Pozzo Posillipo",
+    "gestore": "COMUNE DI SAN LUPO",
+    "vol": 20000
+   },
+   {
+    "den": "Fontana Abbeveratoio",
+    "gestore": "COMUNE DI SAN LUPO",
+    "vol": 2500
+   },
+   {
+    "den": "Fontana Macolino",
+    "gestore": "COMUNE DI SAN LUPO",
+    "vol": 1500
+   },
+   {
+    "den": "Sorgente Cesare",
+    "gestore": "COMUNE DI SAN LUPO",
+    "vol": 9000
+   },
+   {
+    "den": "Sorgente Ripa",
+    "gestore": "COMUNE DI SAN LUPO",
+    "vol": 32000
+   },
+   {
+    "den": "Sorgente Sepone",
+    "gestore": "COMUNE DI SAN LUPO",
+    "vol": 2000
+   },
+   {
+    "den": "Fontana Capodacqua",
+    "gestore": "COMUNE DI SAN LUPO",
+    "vol": 16000
+   }
+  ]
+ },
+ "062072": {
+  "name": "Sassinoro",
+  "gestore": "COMUNE DI SASSINORO",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE FONTANA LUNA",
+    "gestore": "COMUNE DI SASSINORO",
+    "vol": 28382
+   },
+   {
+    "den": "SORGENTE CIPOLLA",
+    "gestore": "COMUNE DI SASSINORO",
+    "vol": 22075
+   },
+   {
+    "den": "SORG. S0003",
+    "gestore": "COMUNE DI SASSINORO",
+    "vol": null
+   }
+  ]
+ },
+ "063003": {
+  "name": "Agerola",
+  "gestore": null,
+  "own": false,
+  "works": [
+   {
+    "den": "Consorzio",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 181440
+   },
+   {
+    "den": "Nuova Galleria",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 157680
+   },
+   {
+    "den": "Miglino/La Calcara",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 12960
+   },
+   {
+    "den": "Fiobana",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 233280
+   },
+   {
+    "den": "Macerenella",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 31104
+   },
+   {
+    "den": "Nuova Galleria",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 157680
+   },
+   {
+    "den": "S.Giuliano I",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 31536
+   },
+   {
+    "den": "S.Giuliano II",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 31536
+   },
+   {
+    "den": "Grotta Latrona",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 63072
+   },
+   {
+    "den": "Acquolella",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 31536
+   },
+   {
+    "den": "Matassa",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 47304
+   },
+   {
+    "den": "Naclerio",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 31104
+   },
+   {
+    "den": "Gentile",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 15768
+   },
+   {
+    "den": "Fiobana(non in rete)",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 94608
+   },
+   {
+    "den": "Macerenella",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 78840
+   },
+   {
+    "den": "Lavatoio",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 488808
+   }
+  ]
+ },
+ "064007": {
+  "name": "Avella",
+  "gestore": "COMUNE DI AVELLA",
+  "own": true,
+  "works": [
+   {
+    "den": "POZZO FUSARO",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 25000
+   },
+   {
+    "den": "POZZO CONSORTILE FUSARO",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 8500
+   },
+   {
+    "den": "SORGENTE SAMBUCO",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 35000
+   },
+   {
+    "den": "SORGENTE BOTTINO 13",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 59000
+   },
+   {
+    "den": "SORGENTE BOTTINO 12",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 26000
+   },
+   {
+    "den": "SORGENTE BOTTINO 11",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 21000
+   },
+   {
+    "den": "SORGENTE PESCHIERA",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 7000
+   },
+   {
+    "den": "SORGENTE S.EGIDIO",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 17000
+   },
+   {
+    "den": "SORGENTE GALLERIA FONTANELLE",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 18000
+   },
+   {
+    "den": "SORGENTE BOTTINO 5",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 10000
+   },
+   {
+    "den": "SORGENTE FUSARO VECCHIO",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 310000
+   },
+   {
+    "den": "SORGENTE 2° GUADO",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 20000
+   },
+   {
+    "den": "SORGENTE PECCHIA",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 22000
+   },
+   {
+    "den": "SORGENTE VICINANZA GALLERIA",
+    "gestore": "COMUNE DI AVELLA",
+    "vol": 18000
+   }
+  ]
+ },
+ "064009": {
+  "name": "Bagnoli Irpino",
+  "gestore": "COMUNE DI BAGNOLI IRPINO",
+  "own": true,
+  "works": [
+   {
+    "den": "sorgente Acqualeggia",
+    "gestore": "COMUNE DI BAGNOLI IRPINO",
+    "vol": 37843
+   },
+   {
+    "den": "sorgente Fontanarosa",
+    "gestore": "COMUNE DI BAGNOLI IRPINO",
+    "vol": 37843
+   },
+   {
+    "den": "sorgente Muliniello I",
+    "gestore": "COMUNE DI BAGNOLI IRPINO",
+    "vol": 63072
+   },
+   {
+    "den": "sorgente Muliniello II",
+    "gestore": "COMUNE DI BAGNOLI IRPINO",
+    "vol": 63072
+   },
+   {
+    "den": "sorgente Tornola I",
+    "gestore": "COMUNE DI BAGNOLI IRPINO",
+    "vol": 94608
+   },
+   {
+    "den": "sorgente Tornola II",
+    "gestore": "COMUNE DI BAGNOLI IRPINO",
+    "vol": 94608
+   }
+  ]
+ },
+ "064010": {
+  "name": "Baiano",
+  "gestore": "COMUNE DI BAIANO",
+  "own": true,
+  "works": [
+   {
+    "den": "POZZO DI VIA GRAMSCI",
+    "gestore": "COMUNE DI BAIANO",
+    "vol": 315000
+   }
+  ]
+ },
+ "064019": {
+  "name": "Carife",
+  "gestore": "COMUNE DI CARIFE",
+  "own": true,
+  "works": [
+   {
+    "den": "POZZO NR 1",
+    "gestore": "COMUNE DI CARIFE",
+    "vol": 11753
+   },
+   {
+    "den": "POZZO NR 2",
+    "gestore": "COMUNE DI CARIFE",
+    "vol": 33540
+   },
+   {
+    "den": "POZZO NR 3",
+    "gestore": "COMUNE DI CARIFE",
+    "vol": 9235
+   },
+   {
+    "den": "1501G0018S0001",
+    "gestore": "COMUNE DI CARIFE",
+    "vol": 29400
+   }
+  ]
+ },
+ "064020": {
+  "name": "Casalbore",
+  "gestore": "COMUNE DI CASALBORE",
+  "own": true,
+  "works": [
+   {
+    "den": "Pozzo Scarpuzza",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": 3240
+   },
+   {
+    "den": "Pozzo S. Elia",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": 94608
+   },
+   {
+    "den": "Sorgente Schiavonesca",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": 135600
+   },
+   {
+    "den": "Sorgente loc. Carcarola",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": 4300
+   },
+   {
+    "den": "Sorgente S. Elia",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": 135600
+   },
+   {
+    "den": "Sorgente Pagliarone",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": 3000
+   },
+   {
+    "den": "Sorgente S. Giacomo",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": null
+   },
+   {
+    "den": "Sorgente S. Maria",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": 7350
+   },
+   {
+    "den": "Sorgente loc. Cupazzo",
+    "gestore": "COMUNE DI CASALBORE",
+    "vol": null
+   }
+  ]
+ },
+ "064099": {
+  "name": "Serino",
+  "gestore": "COMUNE DI SERINO",
+  "own": true,
+  "works": [
+   {
+    "den": "POZZO FONTANA DELL’OLMO",
+    "gestore": "COMUNE DI SERINO",
+    "vol": 193743
+   },
+   {
+    "den": "POZZO LOCALITA’ PONTE",
+    "gestore": "COMUNE DI SERINO",
+    "vol": 11339
+   },
+   {
+    "den": "SORGENTE ACQUA DELLA TORNOLA",
+    "gestore": "COMUNE DI SERINO",
+    "vol": 599184
+   },
+   {
+    "den": "SORGENTE ACQUA DELLA ACQUAROLA",
+    "gestore": "COMUNE DI SERINO",
+    "vol": null
+   },
+   {
+    "den": "SORGENTE ACQUA DELLA SPINA",
+    "gestore": "COMUNE DI SERINO",
+    "vol": null
+   },
+   {
+    "den": "SORGENTE CERASUOLO",
+    "gestore": "COMUNE DI SERINO",
+    "vol": null
+   }
+  ]
+ },
+ "064101": {
+  "name": "Solofra",
+  "gestore": "SOLOFRA SERVIZI s.p.a.",
+  "own": true,
+  "works": [
+   {
+    "den": "Pozzo ASI",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": 504576
+   },
+   {
+    "den": "Pozzo Scorza",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": 441504
+   },
+   {
+    "den": "Pozzo Pastena",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": 409968
+   },
+   {
+    "den": "Pozzo Selvapiana Eustacchio",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": 441504
+   },
+   {
+    "den": "Pozzo Consolazione",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": null
+   },
+   {
+    "den": "Pozzo San Francesco",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": 504576
+   },
+   {
+    "den": "Bocche Soprane",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": 819936
+   },
+   {
+    "den": "Lappazeta",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": 220752
+   },
+   {
+    "den": "Bocche Sottane",
+    "gestore": "SOLOFRA SERVIZI s.p.a.",
+    "vol": 283824
+   }
+  ]
+ },
+ "064103": {
+  "name": "Sperone",
+  "gestore": "COMUNE DI SPERONE",
+  "own": true,
+  "works": [
+   {
+    "den": "Pozzo artesiano Via dei Funari",
+    "gestore": "COMUNE DI SPERONE",
+    "vol": 210000
+   }
+  ]
+ },
+ "065001": {
+  "name": "Acerno",
+  "gestore": "COMUNE DI ACERNO",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE LOCALITA' BARDIGLIA",
+    "gestore": "COMUNE DI ACERNO",
+    "vol": 25229
+   },
+   {
+    "den": "SORGENTE LOCALITA' BARDIGLIA",
+    "gestore": "COMUNE DI ACERNO",
+    "vol": 25229
+   },
+   {
+    "den": "SORGENTE LOCALITA' BARDIGLIA",
+    "gestore": "COMUNE DI ACERNO",
+    "vol": 25229
+   },
+   {
+    "den": "SORGENTE LOCALITA' BARDIGLIA",
+    "gestore": "COMUNE DI ACERNO",
+    "vol": 25229
+   },
+   {
+    "den": "SORGENTE LOCALITA' IUMAIA",
+    "gestore": "COMUNE DI ACERNO",
+    "vol": 25229
+   },
+   {
+    "den": "SORGENTE LOCALITA' ACINO (GIANNATTASIO)",
+    "gestore": "COMUNE DI ACERNO",
+    "vol": 126144
+   }
+  ]
+ },
+ "065018": {
+  "name": "Buonabitacolo",
+  "gestore": "COMUNE DI BUONABITACOLO",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE DI ACQUANOVA",
+    "gestore": "COMUNE DI BUONABITACOLO",
+    "vol": 473040
+   }
+  ]
+ },
+ "065020": {
+  "name": "Calvanico",
+  "gestore": "Comune di Calvanico",
+  "own": true,
+  "works": [
+   {
+    "den": "comune di Calvanico",
+    "gestore": "Comune di Calvanico",
+    "vol": 78840
+   },
+   {
+    "den": "comune di Calvanico",
+    "gestore": "Comune di Calvanico",
+    "vol": 141912
+   }
+  ]
+ },
+ "065026": {
+  "name": "Casalbuono",
+  "gestore": "COMUNE DI CASALBUONO",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE TASSO",
+    "gestore": "COMUNE DI CASALBUONO",
+    "vol": null
+   },
+   {
+    "den": "SORGENTE ACQUABIANCA",
+    "gestore": "COMUNE DI CASALBUONO",
+    "vol": null
+   },
+   {
+    "den": "SORG. DI MANGARRONE",
+    "gestore": "COMUNE DI CASALBUONO",
+    "vol": null
+   }
+  ]
+ },
+ "065036": {
+  "name": "Castiglione del Genovesi",
+  "gestore": null,
+  "own": false,
+  "works": [
+   {
+    "den": "Masto Campo",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 30590
+   },
+   {
+    "den": "Fontanone",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 101546
+   },
+   {
+    "den": "Fuorni",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 58026
+   },
+   {
+    "den": "Maretto",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 6696
+   }
+  ]
+ },
+ "065040": {
+  "name": "Ceraso",
+  "gestore": null,
+  "own": false,
+  "works": [
+   {
+    "den": "SORGENTE CERASO",
+    "gestore": "COMUNE DI SCALA",
+    "vol": null
+   },
+   {
+    "den": "Ceraso",
+    "gestore": "AUSINO AZIENDA SERVIZI IDRICI INTEGRATI",
+    "vol": 473040
+   },
+   {
+    "den": "PORRARA 1",
+    "gestore": "CONSAC gestioni idriche spa",
+    "vol": 189216
+   },
+   {
+    "den": "ACQUA FREDDA NUOVA 2",
+    "gestore": "CONSAC gestioni idriche spa",
+    "vol": null
+   },
+   {
+    "den": "PORRARA 2",
+    "gestore": "CONSAC gestioni idriche spa",
+    "vol": 78840
+   },
+   {
+    "den": "ACQUAFREDDA STORICA",
+    "gestore": "CONSAC gestioni idriche spa",
+    "vol": 47304
+   },
+   {
+    "den": "ACQUA FREDDA NUOVA 1 (COMUNALE S.",
+    "gestore": "CONSAC gestioni idriche spa",
+    "vol": 23652
+   }
+  ]
+ },
+ "065075": {
+  "name": "Monte San Giacomo",
+  "gestore": "COMUNE DI MONTE SAN GIACOMO",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTI ZINGARI",
+    "gestore": "COMUNE DI MONTE SAN GIACOMO",
+    "vol": 50450
+   },
+   {
+    "den": "SORGENTI ZINGARI",
+    "gestore": "COMUNE DI MONTE SAN GIACOMO",
+    "vol": 15768
+   },
+   {
+    "den": "SORGENTI ZINGARI",
+    "gestore": "COMUNE DI MONTE SAN GIACOMO",
+    "vol": 47300
+   },
+   {
+    "den": "SORGENTE ZIA FRANCESCA",
+    "gestore": "COMUNE DI MONTE SAN GIACOMO",
+    "vol": 62000
+   }
+  ]
+ },
+ "065080": {
+  "name": "Novi Velia",
+  "gestore": "COMUNE DI NOVI VELIA",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE ELCE",
+    "gestore": "COMUNE DI NOVI VELIA",
+    "vol": 473040
+   },
+   {
+    "den": "SORGENTE CORVO",
+    "gestore": "COMUNE DI NOVI VELIA",
+    "vol": 126144
+   }
+  ]
+ },
+ "065094": {
+  "name": "Petina",
+  "gestore": "COMUNE DI PETINA",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE CAPO D'ACQUA",
+    "gestore": "COMUNE DI PETINA",
+    "vol": 220752
+   },
+   {
+    "den": "SORGENTE CAPO D'ACQUA",
+    "gestore": "COMUNE DI PETINA",
+    "vol": 220752
+   }
+  ]
+ },
+ "065109": {
+  "name": "Rofrano",
+  "gestore": "COMUNE DI ROFRANO",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE RESTA",
+    "gestore": "COMUNE DI ROFRANO",
+    "vol": 30000
+   },
+   {
+    "den": "SORGENTE PIETRECUPE",
+    "gestore": "COMUNE DI ROFRANO",
+    "vol": 80000
+   },
+   {
+    "den": "SORGENTE LATUSIELLA",
+    "gestore": "COMUNE DI ROFRANO",
+    "vol": 60000
+   },
+   {
+    "den": "SORGENTE ACQUA FREDDA-STRAZZAROTA",
+    "gestore": "COMUNE DI ROFRANO",
+    "vol": 20000
+   }
+  ]
+ },
+ "065113": {
+  "name": "Sacco",
+  "gestore": "COMUNE DI SACCO",
+  "own": true,
+  "works": [
+   {
+    "den": "SORGENTE FORMA",
+    "gestore": "COMUNE DI SACCO",
+    "vol": null
+   }
+  ]
+ },
+ "065138": {
+  "name": "Scala",
+  "gestore": "COMUNE DI SCALA",
+  "own": true,
+  "works": [
+   {
+    "den": "SCALA",
+    "gestore": "COMUNE DI SCALA",
+    "vol": null
+   },
+   {
+    "den": "SORGENTE CERASO",
+    "gestore": "COMUNE DI SCALA",
+    "vol": null
+   }
+  ]
+ },
+ "065152": {
+  "name": "Trentinara",
+  "gestore": null,
+  "own": false,
+  "works": [
+   {
+    "den": "SORGENTE OSPEDALE",
+    "gestore": "COMUNE DI CAPACCIO",
+    "vol": 144750
+   },
+   {
+    "den": "SORGENTE CAPODACQUA",
+    "gestore": "COMUNE DI CAPACCIO",
+    "vol": 88616
+   },
+   {
+    "den": "CAMPO POZZI TRENTINARA",
+    "gestore": "ASIS Salernitana Reti ed Impianti SpA",
+    "vol": 157680
+   },
+   {
+    "den": "SORGENTE FONTANA SECCA",
+    "gestore": "ASIS Salernitana Reti ed Impianti SpA",
+    "vol": 20736
+   },
+   {
+    "den": "SORGENTE CAPI SOPRANI",
+    "gestore": "ASIS Salernitana Reti ed Impianti SpA",
+    "vol": 31104
+   },
+   {
+    "den": "SORGENTE OSPEDALE",
+    "gestore": "ASIS Salernitana Reti ed Impianti SpA",
+    "vol": 31104
+   }
+  ]
+ }
+}

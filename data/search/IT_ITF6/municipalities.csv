@@ -1,0 +1,405 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,080063,Reggio di Calabria,173456.0
+IT,079023,Catanzaro,86590.0
+IT,078157,Corigliano-Rossano,74850.0
+IT,079160,Lamezia Terme,67713.0
+IT,078045,Cosenza,65197.0
+IT,101010,Crotone,60112.0
+IT,078102,Rende,35692.0
+IT,102047,Vibo Valentia,31097.0
+IT,078033,Castrovillari,21507.0
+IT,078081,Montalto Uffugo,20274.0
+IT,078003,Acri,19733.0
+IT,080038,Gioia Tauro,19443.0
+IT,080057,Palmi,18069.0
+IT,101013,Isola di Capo Rizzuto,17663.0
+IT,080088,Siderno,17315.0
+IT,078029,Cassano all'Ionio,16670.0
+IT,078119,San Giovanni in Fiore,16428.0
+IT,078091,Paola,15245.0
+IT,080093,Taurianova,14993.0
+IT,101008,Cirò Marina,14277.0
+IT,080069,Rosarno,14170.0
+IT,078010,Amantea,13858.0
+IT,080096,Villa San Giovanni,13052.0
+IT,080043,Locri,12110.0
+IT,078138,Scalea,11232.0
+IT,080050,Melito di Porto Salvo,10656.0
+IT,080028,Cittanova,9970.0
+IT,078017,Bisignano,9857.0
+IT,101012,Cutro,9827.0
+IT,080061,Polistena,9791.0
+IT,078047,Crosia,9774.0
+IT,078156,Casali del Manco,9725.0
+IT,078040,Cetraro,9674.0
+IT,080007,Bagnara Calabra,9609.0
+IT,078031,Castrolibero,9424.0
+IT,078079,Mendicino,9315.0
+IT,078015,Belvedere Marittimo,9136.0
+IT,102027,Pizzo,9045.0
+IT,078070,Luzzi,8928.0
+IT,101017,Petilia Policastro,8815.0
+IT,080012,Bovalino,8781.0
+IT,079137,Soverato,8760.0
+IT,078150,Trebisacce,8723.0
+IT,078058,Fuscaldo,8050.0
+IT,078025,Cariati,7762.0
+IT,080065,Rizziconi,7721.0
+IT,079127,Sellia Marina,7581.0
+IT,079011,Borgia,7263.0
+IT,078123,San Marco Argentano,7131.0
+IT,080025,Caulonia,6946.0
+IT,078104,Roggiano Gravina,6908.0
+IT,080039,Gioiosa Ionica,6851.0
+IT,078142,Spezzano Albanese,6758.0
+IT,079039,Curinga,6609.0
+IT,078101,Praia a Mare,6495.0
+IT,102021,Mileto,6471.0
+IT,102037,Serra San Bruno,6456.0
+IT,080027,Cinquefrondi,6410.0
+IT,101025,Strongoli,6331.0
+IT,080045,Marina di Gioiosa Ionica,6304.0
+IT,080067,Roccella Ionica,6255.0
+IT,101015,Mesoraca,6063.0
+IT,102044,Tropea,6051.0
+IT,102025,Nicotera,5996.0
+IT,078149,Tortora,5944.0
+IT,078122,San Lucido,5870.0
+IT,080053,Montebello Jonico,5804.0
+IT,080054,Motta San Giovanni,5758.0
+IT,079059,Girifalco,5695.0
+IT,078105,Rogliano,5534.0
+IT,101019,Rocca di Neto,5474.0
+IT,079042,Davoli,5444.0
+IT,078154,Villapiana,5433.0
+IT,101009,Cotronei,5391.0
+IT,079081,Montepaone,5377.0
+IT,079029,Chiaravalle Centrale,5195.0
+IT,079060,Gizzeria,5089.0
+IT,078048,Diamante,5081.0
+IT,079012,Botricello,5067.0
+IT,080055,Oppido Mamertina,5017.0
+IT,102011,Filadelfia,5007.0
+IT,102030,Ricadi,4979.0
+IT,078132,Santa Maria del Cedro,4925.0
+IT,080005,Ardore,4842.0
+IT,080029,Condofuri,4787.0
+IT,080042,Laureana di Borrello,4746.0
+IT,080049,Melicucco,4737.0
+IT,080085,Scilla,4714.0
+IT,079087,Nocera Terinese,4711.0
+IT,078146,Terranova da Sibari,4694.0
+IT,079036,Cropani,4686.0
+IT,080097,San Ferdinando,4662.0
+IT,079133,Simeri Crichi,4639.0
+IT,079069,Maida,4489.0
+IT,102031,Rombiolo,4442.0
+IT,078148,Torano Castello,4436.0
+IT,079130,Sersale,4416.0
+IT,102017,Ionadi,4409.0
+IT,080018,Campo Calabro,4392.0
+IT,078143,Spezzano della Sila,4335.0
+IT,078049,Dipignano,4252.0
+IT,078106,Rose,4249.0
+IT,079061,Guardavalle,4224.0
+IT,102003,Briatico,4169.0
+IT,078009,Altomonte,4151.0
+IT,078083,Morano Calabro,4141.0
+IT,080013,Bova Marina,4110.0
+IT,080009,Bianco,4069.0
+IT,102032,San Calogero,3992.0
+IT,079114,San Pietro a Maida,3881.0
+IT,078066,Lattarico,3853.0
+IT,080081,Sant'Eufemia d'Aspromonte,3846.0
+IT,079047,Falerna,3781.0
+IT,080060,Platì,3751.0
+IT,079147,Tiriolo,3682.0
+IT,078051,Fagnano Castello,3574.0
+IT,079142,Squillace,3550.0
+IT,080052,Monasterace,3547.0
+IT,078136,Saracena,3522.0
+IT,080074,San Luca,3506.0
+IT,078127,San Pietro in Guarano,3484.0
+IT,080014,Brancaleone,3365.0
+IT,079123,Satriano,3358.0
+IT,078076,Marano Marchesato,3345.0
+IT,102019,Limbadi,3331.0
+IT,101014,Melissa,3311.0
+IT,078114,San Demetrio Corone,3240.0
+IT,078103,Rocca Imperiale,3236.0
+IT,080031,Delianuova,3197.0
+IT,078026,Carolei,3178.0
+IT,079131,Settingiano,3168.0
+IT,101018,Roccabernarda,3155.0
+IT,078121,San Lorenzo del Vallo,3147.0
+IT,102006,Cessaniti,3086.0
+IT,078110,Rovito,3080.0
+IT,078077,Marano Principato,3078.0
+IT,079058,Gimigliano,3078.0
+IT,080071,San Giorgio Morgeto,3006.0
+IT,079043,Decollatura,2993.0
+IT,078037,Cerisano,2961.0
+IT,079129,Serrastretta,2959.0
+IT,080040,Grotteria,2958.0
+IT,079138,Soveria Mannelli,2931.0
+IT,101024,Scandale,2924.0
+IT,101011,Crucoli,2894.0
+IT,102036,Sant'Onofrio,2877.0
+IT,079008,Badolato,2865.0
+IT,078055,Fiumefreddo Bruzio,2842.0
+IT,080001,Africo,2821.0
+IT,078056,Francavilla Marittima,2821.0
+IT,078068,Longobucco,2800.0
+IT,078030,Castiglione Cosentino,2792.0
+IT,078011,Amendolara,2772.0
+IT,078153,Verbicaro,2750.0
+IT,078084,Mormanno,2736.0
+IT,078034,Celico,2694.0
+IT,078019,Bonifati,2671.0
+IT,078074,Mandatoriccio,2638.0
+IT,078155,Zumpano,2632.0
+IT,080044,Mammola,2600.0
+IT,102034,San Gregorio d'Ippona,2589.0
+IT,079096,Pianopoli,2583.0
+IT,078012,Aprigliano,2557.0
+IT,079146,Taverna,2555.0
+IT,101007,Cirò,2545.0
+IT,078116,San Fili,2528.0
+IT,080086,Seminara,2506.0
+IT,080008,Benestare,2503.0
+IT,079095,Petronà,2501.0
+IT,080036,Gerace,2455.0
+IT,080092,Stilo,2443.0
+IT,101004,Casabona,2443.0
+IT,080073,San Lorenzo,2365.0
+IT,079143,Stalettì,2359.0
+IT,102043,Stefanaconi,2357.0
+IT,078062,Lago,2352.0
+IT,080051,Molochio,2343.0
+IT,078067,Longobardi,2330.0
+IT,078133,Santa Sofia d'Epiro,2328.0
+IT,078069,Lungro,2294.0
+IT,102040,Soriano Calabro,2290.0
+IT,078036,Cerchiara di Calabria,2267.0
+IT,078060,Grisolia,2249.0
+IT,079072,Marcellinara,2187.0
+IT,080023,Careri,2158.0
+IT,078020,Buonvicino,2124.0
+IT,080056,Palizzi,2116.0
+IT,102033,San Costantino Calabro,2112.0
+IT,078093,Parenti,2090.0
+IT,101001,Belvedere di Spinello,2081.0
+IT,080003,Anoia,2078.0
+IT,078135,San Vincenzo La Costa,2059.0
+IT,079117,Santa Caterina dello Ionio,2048.0
+IT,080095,Varapodio,2048.0
+IT,102020,Maierato,2043.0
+IT,102009,Drapia,2042.0
+IT,102010,Fabrizia,2027.0
+IT,078128,San Sosti,2026.0
+IT,079048,Feroleto Antico,2020.0
+IT,101020,San Mauro Marchesato,2011.0
+IT,079099,Platania,1970.0
+IT,102016,Gerocarne,1962.0
+IT,101022,Santa Severina,1953.0
+IT,079034,Cortale,1949.0
+IT,102001,Acquaro,1945.0
+IT,079092,Pentone,1945.0
+IT,078087,Oriolo,1937.0
+IT,078054,Firmo,1935.0
+IT,078057,Frascineto,1934.0
+IT,080089,Sinopoli,1924.0
+IT,078145,Tarsia,1923.0
+IT,102008,Dinami,1918.0
+IT,079056,Gasperina,1915.0
+IT,079018,Cardinale,1910.0
+IT,102050,Zungri,1902.0
+IT,078075,Mangone,1896.0
+IT,078125,San Nicola Arcella,1891.0
+IT,078107,Roseto Capo Spulico,1870.0
+IT,080064,Riace,1869.0
+IT,102014,Francavilla Angitola,1846.0
+IT,078013,Belmonte Calabro,1827.0
+IT,079118,Sant'Andrea Apostolo dello Ionio,1790.0
+IT,102012,Filandari,1780.0
+IT,102049,Zambrone,1762.0
+IT,102018,Joppolo,1761.0
+IT,078063,Laino Borgo,1760.0
+IT,078131,Sant'Agata di Esaro,1757.0
+IT,078002,Acquappesa,1753.0
+IT,079017,Caraffa di Catanzaro,1745.0
+IT,078061,Guardia Piemontese,1718.0
+IT,079080,Montauro,1712.0
+IT,079003,Amaroni,1708.0
+IT,078134,Santo Stefano di Rogliano,1703.0
+IT,078073,Malvito,1701.0
+IT,101027,Verzino,1692.0
+IT,080037,Giffone,1676.0
+IT,078082,Montegiordano,1669.0
+IT,079122,San Vito sullo Ionio,1662.0
+IT,102015,Francica,1620.0
+IT,080077,San Roberto,1598.0
+IT,078059,Grimaldi,1591.0
+IT,101002,Caccuri,1583.0
+IT,102023,Monterosso Calabro,1575.0
+IT,078023,Campana,1575.0
+IT,080032,Feroleto della Chiesa,1573.0
+IT,079115,San Pietro Apostolo,1569.0
+IT,079151,Vallefiorita,1559.0
+IT,078004,Aiello Calabro,1549.0
+IT,080035,Galatro,1545.0
+IT,078080,Mongrassano,1518.0
+IT,079063,Isca sullo Ionio,1508.0
+IT,079139,Soveria Simeri,1491.0
+IT,079157,Zagarise,1484.0
+IT,079110,San Mango d'Aquino,1467.0
+IT,079020,Carlopoli,1429.0
+IT,079116,San Sostene,1428.0
+IT,102042,Spilinga,1426.0
+IT,078112,San Benedetto Ullano,1418.0
+IT,080046,Maropati,1412.0
+IT,080022,Cardeto,1402.0
+IT,078097,Piane Crati,1395.0
+IT,080082,Sant'Ilario dello Ionio,1368.0
+IT,102013,Filogaso,1348.0
+IT,078118,San Giorgio Albanese,1342.0
+IT,079033,Conflenti,1332.0
+IT,078052,Falconara Albanese,1325.0
+IT,078094,Paterno Calabro,1323.0
+IT,078021,Calopezzati,1316.0
+IT,078039,Cerzeto,1288.0
+IT,102002,Arena,1279.0
+IT,102026,Parghelia,1262.0
+IT,078117,Sangineto,1260.0
+IT,080091,Stignano,1253.0
+IT,102035,San Nicola da Crissa,1245.0
+IT,079009,Belcastro,1240.0
+IT,080010,Bivongi,1228.0
+IT,078016,Bianchi,1223.0
+IT,078042,Cleto,1222.0
+IT,078006,Albidona,1222.0
+IT,078115,San Donato di Ninea,1219.0
+IT,080004,Antonimina,1210.0
+IT,078071,Maierà,1196.0
+IT,078098,Pietrafitta,1182.0
+IT,078088,Orsomarso,1180.0
+IT,078129,Santa Caterina Albanese,1175.0
+IT,102024,Nardodipace,1173.0
+IT,080083,Santo Stefano in Aspromonte,1172.0
+IT,078022,Caloveto,1167.0
+IT,078043,Colosimi,1159.0
+IT,078018,Bocchigliero,1151.0
+IT,079068,Magisano,1144.0
+IT,078139,Scigliano,1139.0
+IT,102039,Sorianello,1136.0
+IT,079089,Palermiti,1129.0
+IT,078053,Figline Vegliaturo,1125.0
+IT,078085,Mottafollone,1124.0
+IT,080062,Portigliola,1115.0
+IT,078130,Santa Domenica Talao,1112.0
+IT,102007,Dasà,1108.0
+IT,079027,Cerva,1098.0
+IT,080059,Placanica,1090.0
+IT,080015,Bruzzano Zeffirio,1085.0
+IT,101023,Savelli,1082.0
+IT,078152,Vaccarizzo Albanese,1064.0
+IT,080075,San Pietro di Caridà,1063.0
+IT,101006,Cerenzia,1053.0
+IT,101016,Pallagorio,1040.0
+IT,079094,Petrizzi,1029.0
+IT,078099,Pietrapaola,1024.0
+IT,078109,Rota Greca,1015.0
+IT,078001,Acquaformosa,1012.0
+IT,078089,Paludi,1007.0
+IT,078046,Cropalati,1007.0
+IT,102028,Pizzoni,994.0
+IT,079074,Martirano Lombardo,991.0
+IT,080068,Roghudi,966.0
+IT,102005,Capistrano,965.0
+IT,102046,Vazzano,962.0
+IT,078124,San Martino di Finita,959.0
+IT,079148,Torre di Ruggiero,955.0
+IT,078111,San Basile,950.0
+IT,080006,Bagaladi,949.0
+IT,078078,Marzi,949.0
+IT,102038,Simbario,924.0
+IT,078050,Domanico,918.0
+IT,102029,Polia,900.0
+IT,079030,Cicala,899.0
+IT,078014,Belsito,892.0
+IT,078065,Lappano,891.0
+IT,101005,Castelsilano,890.0
+IT,080084,Scido,860.0
+IT,078041,Civita,859.0
+IT,080034,Fiumara,857.0
+IT,078137,Scala Coeli,856.0
+IT,079002,Albi,848.0
+IT,079073,Martirano,839.0
+IT,080048,Melicuccà,836.0
+IT,080030,Cosoleto,814.0
+IT,080078,Santa Cristina d'Aspromonte,799.0
+IT,079083,Motta Santa Lucia,795.0
+IT,102041,Spadola,795.0
+IT,080016,Calanna,794.0
+IT,078038,Cervicati,790.0
+IT,080087,Serrata,790.0
+IT,079134,Sorbo San Basile,784.0
+IT,078064,Laino Castello,771.0
+IT,079004,Amato,769.0
+IT,080033,Ferruzzano,762.0
+IT,101026,Umbriatico,760.0
+IT,078096,Pedivigliano,759.0
+IT,080017,Camini,751.0
+IT,078005,Aieta,750.0
+IT,078072,Malito,741.0
+IT,102045,Vallelonga,734.0
+IT,080070,Samo,731.0
+IT,101021,San Nicola dell'Alto,725.0
+IT,079077,Miglierina,721.0
+IT,080024,Casignana,712.0
+IT,079108,San Floro,709.0
+IT,102048,Zaccanopoli,697.0
+IT,080020,Canolo,697.0
+IT,078100,Plataci,676.0
+IT,079005,Andali,673.0
+IT,102004,Brognaturo,672.0
+IT,078008,Altilia,667.0
+IT,102022,Mongiana,666.0
+IT,078024,Canna,659.0
+IT,078092,Papasidero,650.0
+IT,078147,Terravecchia,636.0
+IT,080079,Sant'Agata del Bianco,579.0
+IT,078113,San Cosmo Albanese,571.0
+IT,079065,Jacurso,565.0
+IT,079052,Fossato Serralta,562.0
+IT,078120,San Lorenzo Bellizzi,556.0
+IT,080026,Ciminà,536.0
+IT,101003,Carfizzi,522.0
+IT,080047,Martone,513.0
+IT,079024,Cenadi,509.0
+IT,080076,San Procopio,504.0
+IT,080058,Pazzano,496.0
+IT,078140,Serra d'Aiello,496.0
+IT,079126,Sellia,493.0
+IT,079088,Olivadi,491.0
+IT,078035,Cellara,486.0
+IT,078126,San Pietro in Amantea,484.0
+IT,080002,Agnana Calabra,482.0
+IT,079007,Argusto,470.0
+IT,080094,Terranova Sappo Minulio,466.0
+IT,080021,Caraffa del Bianco,465.0
+IT,079055,Gagliato,430.0
+IT,080019,Candidoni,415.0
+IT,080072,San Giovanni di Gerace,404.0
+IT,080011,Bova,397.0
+IT,079071,Marcedusa,396.0
+IT,080066,Roccaforte del Greco,384.0
+IT,080041,Laganadi,379.0
+IT,078007,Alessandria del Carretto,375.0
+IT,079025,Centrache,355.0
+IT,078086,Nocara,338.0
+IT,080080,Sant'Alessio in Aspromonte,318.0
+IT,078090,Panettieri,313.0
+IT,078032,Castroregio,242.0
+IT,078027,Carpanzano,212.0
+IT,080090,Staiti,195.0

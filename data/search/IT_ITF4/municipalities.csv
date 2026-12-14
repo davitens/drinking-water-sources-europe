@@ -1,0 +1,258 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,071001,Accadia,2275.0
+IT,071002,Alberona,862.0
+IT,071003,Anzano di Puglia,1146.0
+IT,071004,Apricena,12700.0
+IT,071005,Ascoli Satriano,5999.0
+IT,071006,Biccari,2645.0
+IT,071007,Bovino,3055.0
+IT,071008,Cagnano Varano,6793.0
+IT,071009,Candela,2537.0
+IT,071010,Carapelle,6679.0
+IT,071011,Carlantino,835.0
+IT,071012,Carpino,3898.0
+IT,071013,Casalnuovo Monterotaro,1395.0
+IT,071014,Casalvecchio di Puglia,1719.0
+IT,071015,Castelluccio dei Sauri,2034.0
+IT,071016,Castelluccio Valmaggiore,1238.0
+IT,071017,Castelnuovo della Daunia,1320.0
+IT,071018,Celenza Valfortore,1443.0
+IT,071019,Celle di San Vito,151.0
+IT,071020,Cerignola,55036.0
+IT,071021,Chieuti,1566.0
+IT,071022,Deliceto,3594.0
+IT,071023,Faeto,614.0
+IT,071024,Foggia,148301.0
+IT,071025,Ischitella,4319.0
+IT,071026,Isole Tremiti,442.0
+IT,071027,Lesina,6239.0
+IT,071028,Lucera,31858.0
+IT,071029,Manfredonia,55029.0
+IT,071031,Mattinata,6072.0
+IT,071032,Monteleone di Puglia,972.0
+IT,071033,Monte Sant'Angelo,11657.0
+IT,071034,Motta Montecorvino,666.0
+IT,071035,Orsara di Puglia,2544.0
+IT,071036,Orta Nova,16933.0
+IT,071037,Panni,695.0
+IT,071038,Peschici,4308.0
+IT,071039,Pietramontecorvino,2567.0
+IT,071040,Poggio Imperiale,2584.0
+IT,071041,Rignano Garganico,1881.0
+IT,071042,Rocchetta Sant'Antonio,1734.0
+IT,071043,Rodi Garganico,3466.0
+IT,071044,Roseto Valfortore,1000.0
+IT,071046,San Giovanni Rotondo,26641.0
+IT,071047,San Marco in Lamis,12845.0
+IT,071048,San Marco la Catola,902.0
+IT,071049,San Nicandro Garganico,14444.0
+IT,071050,San Paolo di Civitate,5648.0
+IT,071051,San Severo,48856.0
+IT,071052,Sant'Agata di Puglia,1849.0
+IT,071053,Serracapriola,3794.0
+IT,071054,Stornara,5742.0
+IT,071055,Stornarella,5191.0
+IT,071056,Torremaggiore,16643.0
+IT,071058,Troia,6817.0
+IT,071059,Vico del Gargano,7401.0
+IT,071060,Vieste,13634.0
+IT,071061,Volturara Appula,386.0
+IT,071062,Volturino,1599.0
+IT,071063,Ordona,2922.0
+IT,071064,Zapponeta,3304.0
+IT,072001,Acquaviva delle Fonti,20093.0
+IT,072002,Adelfia,16490.0
+IT,072003,Alberobello,10482.0
+IT,072004,Altamura,69818.0
+IT,072006,Bari,313003.0
+IT,072008,Binetto,2150.0
+IT,072010,Bitetto,11831.0
+IT,072011,Bitonto,52275.0
+IT,072012,Bitritto,11277.0
+IT,072014,Capurso,15226.0
+IT,072015,Casamassima,19325.0
+IT,072016,Cassano delle Murge,14628.0
+IT,072017,Castellana Grotte,19174.0
+IT,072018,Cellamare,5747.0
+IT,072019,Conversano,25813.0
+IT,072020,Corato,47360.0
+IT,072021,Gioia del Colle,26873.0
+IT,072022,Giovinazzo,19368.0
+IT,072023,Gravina in Puglia,42668.0
+IT,072024,Grumo Appula,12254.0
+IT,072025,Locorotondo,14074.0
+IT,072027,Modugno,37214.0
+IT,072028,Mola di Bari,24570.0
+IT,072029,Molfetta,57682.0
+IT,072030,Monopoli,47866.0
+IT,072031,Noci,18501.0
+IT,072032,Noicattaro,25980.0
+IT,072033,Palo del Colle,20673.0
+IT,072034,Poggiorsini,1328.0
+IT,072035,Polignano a Mare,17491.0
+IT,072036,Putignano,25909.0
+IT,072037,Rutigliano,18421.0
+IT,072038,Ruvo di Puglia,24777.0
+IT,072039,Sammichele di Bari,6171.0
+IT,072040,Sannicandro di Bari,9659.0
+IT,072041,Santeramo in Colle,25737.0
+IT,072043,Terlizzi,26181.0
+IT,072044,Toritto,8176.0
+IT,072046,Triggiano,26226.0
+IT,072047,Turi,12939.0
+IT,072048,Valenzano,17388.0
+IT,073001,Avetrana,6357.0
+IT,073002,Carosino,6719.0
+IT,073003,Castellaneta,16284.0
+IT,073004,Crispiano,13193.0
+IT,073005,Faggiano,3440.0
+IT,073006,Fragagnano,5070.0
+IT,073007,Ginosa,21682.0
+IT,073008,Grottaglie,30956.0
+IT,073009,Laterza,14921.0
+IT,073010,Leporano,8172.0
+IT,073011,Lizzano,9698.0
+IT,073012,Manduria,30049.0
+IT,073013,Martina Franca,47413.0
+IT,073014,Maruggio,5253.0
+IT,073015,Massafra,31932.0
+IT,073016,Monteiasi,5429.0
+IT,073017,Montemesola,3639.0
+IT,073018,Monteparano,2315.0
+IT,073019,Mottola,15503.0
+IT,073020,Palagianello,7562.0
+IT,073021,Palagiano,15861.0
+IT,073022,Pulsano,11337.0
+IT,073023,Roccaforzata,1799.0
+IT,073024,San Giorgio Ionico,14317.0
+IT,073025,San Marzano di San Giuseppe,8949.0
+IT,073026,Sava,15357.0
+IT,073027,Taranto,189366.0
+IT,073028,Torricella,4196.0
+IT,073029,Statte,13279.0
+IT,074001,Brindisi,83848.0
+IT,074002,Carovigno,16903.0
+IT,074003,Ceglie Messapica,19038.0
+IT,074004,Cellino San Marco,6242.0
+IT,074005,Cisternino,11244.0
+IT,074006,Erchie,8349.0
+IT,074007,Fasano,39026.0
+IT,074008,Francavilla Fontana,35290.0
+IT,074009,Latiano,13821.0
+IT,074010,Mesagne,25714.0
+IT,074011,Oria,14711.0
+IT,074012,Ostuni,30371.0
+IT,074013,San Donaci,6249.0
+IT,074014,San Michele Salentino,6175.0
+IT,074015,San Pancrazio Salentino,9493.0
+IT,074016,San Pietro Vernotico,13198.0
+IT,074017,San Vito dei Normanni,18331.0
+IT,074018,Torchiarolo,5227.0
+IT,074019,Torre Santa Susanna,10218.0
+IT,074020,Villa Castelli,9006.0
+IT,075002,Alessano,6170.0
+IT,075003,Alezio,5651.0
+IT,075004,Alliste,6513.0
+IT,075005,Andrano,4617.0
+IT,075006,Aradeo,9026.0
+IT,075007,Arnesano,4003.0
+IT,075008,Bagnolo del Salento,1781.0
+IT,075009,Botrugno,2661.0
+IT,075010,Calimera,6810.0
+IT,075011,Campi Salentina,9890.0
+IT,075012,Cannole,1646.0
+IT,075013,Caprarica di Lecce,2344.0
+IT,075014,Carmiano,11641.0
+IT,075015,Carpignano Salentino,3677.0
+IT,075016,Casarano,19577.0
+IT,075017,Castri di Lecce,2780.0
+IT,075018,Castrignano de' Greci,3746.0
+IT,075019,Castrignano del Capo,5184.0
+IT,075020,Cavallino,12649.0
+IT,075021,Collepasso,5732.0
+IT,075022,Copertino,23278.0
+IT,075023,Corigliano d'Otranto,5700.0
+IT,075024,Corsano,5232.0
+IT,075025,Cursi,3940.0
+IT,075026,Cutrofiano,8806.0
+IT,075027,Diso,2913.0
+IT,075028,Gagliano del Capo,5010.0
+IT,075029,Galatina,25985.0
+IT,075030,Galatone,15062.0
+IT,075031,Gallipoli,20092.0
+IT,075032,Giuggianello,1150.0
+IT,075033,Giurdignano,1934.0
+IT,075034,Guagnano,5558.0
+IT,075035,Lecce,93673.0
+IT,075036,Lequile,8567.0
+IT,075037,Leverano,13794.0
+IT,075038,Lizzanello,11692.0
+IT,075039,Maglie,13746.0
+IT,075040,Martano,8657.0
+IT,075041,Martignano,1596.0
+IT,075042,Matino,11167.0
+IT,075043,Melendugno,9927.0
+IT,075044,Melissano,6792.0
+IT,075045,Melpignano,2153.0
+IT,075046,Miggiano,3365.0
+IT,075047,Minervino di Lecce,3534.0
+IT,075048,Monteroni di Lecce,13612.0
+IT,075049,Montesano Salentino,2609.0
+IT,075050,Morciano di Leuca,3105.0
+IT,075051,Muro Leccese,4810.0
+IT,075052,Nardò,30732.0
+IT,075053,Neviano,5033.0
+IT,075054,Nociglia,2169.0
+IT,075055,Novoli,7766.0
+IT,075056,Ortelle,2248.0
+IT,075057,Otranto,5769.0
+IT,075058,Palmariggi,1418.0
+IT,075059,Parabita,8761.0
+IT,075060,Patù,1633.0
+IT,075061,Poggiardo,5891.0
+IT,075063,Racale,10739.0
+IT,075064,Ruffano,9444.0
+IT,075065,Salice Salentino,7926.0
+IT,075066,Salve,4559.0
+IT,075067,Sanarica,1465.0
+IT,075068,San Cesario di Lecce,7889.0
+IT,075069,San Donato di Lecce,5484.0
+IT,075070,Sannicola,5703.0
+IT,075071,San Pietro in Lama,3432.0
+IT,075072,Santa Cesarea Terme,2845.0
+IT,075073,Scorrano,6757.0
+IT,075074,Seclì,1828.0
+IT,075075,Sogliano Cavour,3946.0
+IT,075076,Soleto,5269.0
+IT,075077,Specchia,4580.0
+IT,075078,Spongano,3501.0
+IT,075079,Squinzano,13541.0
+IT,075080,Sternatia,2182.0
+IT,075081,Supersano,4215.0
+IT,075082,Surano,1557.0
+IT,075083,Surbo,14517.0
+IT,075084,Taurisano,11449.0
+IT,075085,Taviano,11624.0
+IT,075086,Tiggiano,2786.0
+IT,075087,Trepuzzi,14035.0
+IT,075088,Tricase,17152.0
+IT,075089,Tuglie,5135.0
+IT,075090,Ugento,12175.0
+IT,075091,Uggiano la Chiesa,4387.0
+IT,075092,Veglie,13623.0
+IT,075093,Vernole,6842.0
+IT,075094,Zollino,1892.0
+IT,075095,San Cassiano,1968.0
+IT,075096,Castro,2340.0
+IT,075097,Porto Cesareo,6240.0
+IT,075098,Presicce-Acquarica,9503.0
+IT,110001,Andria,97942.0
+IT,110002,Barletta,92927.0
+IT,110003,Bisceglie,54394.0
+IT,110004,Canosa di Puglia,28570.0
+IT,110005,Margherita di Savoia,11303.0
+IT,110006,Minervino Murge,8409.0
+IT,110007,San Ferdinando di Puglia,13802.0
+IT,110008,Spinazzola,6146.0
+IT,110009,Trani,55175.0
+IT,110010,Trinitapoli,14017.0

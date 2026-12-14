@@ -1,0 +1,391 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,081001,Alcamo,44857.0
+IT,081002,Buseto Palizzolo,2763.0
+IT,081003,Calatafimi-Segesta,6288.0
+IT,081004,Campobello di Mazara,11470.0
+IT,081005,Castellammare del Golfo,14644.0
+IT,081006,Castelvetrano,30280.0
+IT,081007,Custonaci,5357.0
+IT,081008,Erice,26373.0
+IT,081009,Favignana,4303.0
+IT,081010,Gibellina,3876.0
+IT,081011,Marsala,80369.0
+IT,081012,Mazara del Vallo,50046.0
+IT,081013,Paceco,10928.0
+IT,081014,Pantelleria,7391.0
+IT,081015,Partanna,10001.0
+IT,081016,Poggioreale,1397.0
+IT,081017,Salaparuta,1601.0
+IT,081018,Salemi,10060.0
+IT,081019,Santa Ninfa,4875.0
+IT,081020,San Vito Lo Capo,4807.0
+IT,081021,Trapani,65249.0
+IT,081022,Valderice,11553.0
+IT,081023,Vita,1838.0
+IT,081024,Petrosino,8037.0
+IT,082001,Alia,3403.0
+IT,082002,Alimena,1871.0
+IT,082003,Aliminusa,1105.0
+IT,082004,Altavilla Milicia,8452.0
+IT,082005,Altofonte,9835.0
+IT,082006,Bagheria,53149.0
+IT,082007,Balestrate,6316.0
+IT,082008,Baucina,1875.0
+IT,082009,Belmonte Mezzagno,11053.0
+IT,082010,Bisacquino,4227.0
+IT,082011,Bolognetta,4085.0
+IT,082012,Bompietro,1266.0
+IT,082013,Borgetto,7098.0
+IT,082014,Caccamo,7936.0
+IT,082015,Caltavuturo,3690.0
+IT,082016,Campofelice di Fitalia,466.0
+IT,082017,Campofelice di Roccella,7551.0
+IT,082018,Campofiorito,1186.0
+IT,082019,Camporeale,3040.0
+IT,082020,Capaci,11571.0
+IT,082021,Carini,38797.0
+IT,082022,Castelbuono,8359.0
+IT,082023,Casteldaccia,11543.0
+IT,082024,Castellana Sicula,3132.0
+IT,082025,Castronovo di Sicilia,2913.0
+IT,082026,Cefalà Diana,979.0
+IT,082027,Cefalù,13994.0
+IT,082028,Cerda,4971.0
+IT,082029,Chiusa Sclafani,2639.0
+IT,082030,Ciminna,3524.0
+IT,082031,Cinisi,11894.0
+IT,082032,Collesano,3821.0
+IT,082033,Contessa Entellina,1555.0
+IT,082034,Corleone,10694.0
+IT,082035,Ficarazzi,12763.0
+IT,082036,Gangi,6358.0
+IT,082037,Geraci Siculo,1782.0
+IT,082038,Giardinello,2271.0
+IT,082039,Giuliana,1746.0
+IT,082040,Godrano,1100.0
+IT,082041,Gratteri,887.0
+IT,082042,Isnello,1368.0
+IT,082043,Isola delle Femmine,7078.0
+IT,082044,Lascari,3671.0
+IT,082045,Lercara Friddi,6407.0
+IT,082046,Marineo,6283.0
+IT,082047,Mezzojuso,2754.0
+IT,082048,Misilmeri,28587.0
+IT,082049,Monreale,37375.0
+IT,082050,Montelepre,5879.0
+IT,082051,Montemaggiore Belsito,3050.0
+IT,082052,Palazzo Adriano,1881.0
+IT,082053,Palermo,640720.0
+IT,082054,Partinico,30729.0
+IT,082055,Petralia Soprana,3076.0
+IT,082056,Petralia Sottana,2520.0
+IT,082057,Piana degli Albanesi,5758.0
+IT,082058,Polizzi Generosa,3045.0
+IT,082059,Pollina,2857.0
+IT,082060,Prizzi,4392.0
+IT,082061,Roccamena,1389.0
+IT,082062,Roccapalumba,2232.0
+IT,082063,San Cipirello,5091.0
+IT,082064,San Giuseppe Jato,8247.0
+IT,082065,San Mauro Castelverde,1435.0
+IT,082066,Santa Cristina Gela,970.0
+IT,082067,Santa Flavia,10952.0
+IT,082068,Sciara,2590.0
+IT,082069,Sclafani Bagni,389.0
+IT,082070,Termini Imerese,25382.0
+IT,082071,Terrasini,12528.0
+IT,082072,Torretta,4157.0
+IT,082073,Trabia,10248.0
+IT,082074,Trappeto,3015.0
+IT,082075,Ustica,1291.0
+IT,082076,Valledolmo,3323.0
+IT,082077,Ventimiglia di Sicilia,1851.0
+IT,082078,Vicari,2525.0
+IT,082079,Villabate,19643.0
+IT,082080,Villafrati,3164.0
+IT,082081,Scillato,631.0
+IT,082082,Blufi,911.0
+IT,083001,Alcara li Fusi,1792.0
+IT,083002,Alì,694.0
+IT,083003,Alì Terme,2386.0
+IT,083004,Antillo,836.0
+IT,083005,Barcellona Pozzo di Gotto,40263.0
+IT,083006,Basicò,554.0
+IT,083007,Brolo,5777.0
+IT,083008,Capizzi,2846.0
+IT,083009,Capo d'Orlando,13157.0
+IT,083010,Capri Leone,4354.0
+IT,083011,Caronia,3104.0
+IT,083012,Casalvecchio Siculo,747.0
+IT,083013,Castel di Lucio,1186.0
+IT,083014,Castell'Umberto,2923.0
+IT,083015,Castelmola,1089.0
+IT,083016,Castroreale,2240.0
+IT,083017,Cesarò,2167.0
+IT,083018,Condrò,447.0
+IT,083019,Falcone,2717.0
+IT,083020,Ficarra,1338.0
+IT,083021,Fiumedinisi,1316.0
+IT,083022,Floresta,441.0
+IT,083023,Fondachelli-Fantina,983.0
+IT,083024,Forza d'Agrò,868.0
+IT,083025,Francavilla di Sicilia,3619.0
+IT,083026,Frazzanò,594.0
+IT,083027,Furci Siculo,3185.0
+IT,083028,Furnari,3863.0
+IT,083029,Gaggi,3116.0
+IT,083030,Galati Mamertino,2373.0
+IT,083031,Gallodoro,344.0
+IT,083032,Giardini-Naxos,9147.0
+IT,083033,Gioiosa Marea,6844.0
+IT,083034,Graniti,1446.0
+IT,083035,Gualtieri Sicaminò,1624.0
+IT,083036,Itala,1508.0
+IT,083037,Leni,684.0
+IT,083038,Letojanni,2722.0
+IT,083039,Librizzi,1609.0
+IT,083040,Limina,727.0
+IT,083041,Lipari,12334.0
+IT,083042,Longi,1359.0
+IT,083043,Malfa,976.0
+IT,083044,Malvagna,650.0
+IT,083045,Mandanici,558.0
+IT,083046,Mazzarrà Sant'Andrea,1411.0
+IT,083047,Merì,2346.0
+IT,083048,Messina,225546.0
+IT,083049,Milazzo,29884.0
+IT,083050,Militello Rosmarino,1221.0
+IT,083051,Mirto,911.0
+IT,083052,Mistretta,4509.0
+IT,083053,Moio Alcantara,675.0
+IT,083054,Monforte San Giorgio,2581.0
+IT,083055,Mongiuffi Melia,543.0
+IT,083056,Montagnareale,1450.0
+IT,083057,Montalbano Elicona,2054.0
+IT,083058,Motta Camastra,794.0
+IT,083059,Motta d'Affermo,664.0
+IT,083060,Naso,3556.0
+IT,083061,Nizza di Sicilia,3539.0
+IT,083062,Novara di Sicilia,1206.0
+IT,083063,Oliveri,2062.0
+IT,083064,Pace del Mela,6152.0
+IT,083065,Pagliara,1114.0
+IT,083066,Patti,12842.0
+IT,083067,Pettineo,1260.0
+IT,083068,Piraino,3832.0
+IT,083069,Raccuja,895.0
+IT,083070,Reitano,719.0
+IT,083071,Roccafiorita,181.0
+IT,083072,Roccalumera,3932.0
+IT,083073,Roccavaldina,1008.0
+IT,083074,Roccella Valdemone,580.0
+IT,083075,Rodì Milici,1968.0
+IT,083076,Rometta,6429.0
+IT,083077,San Filippo del Mela,6770.0
+IT,083078,San Fratello,3379.0
+IT,083079,San Marco d'Alunzio,1818.0
+IT,083080,San Pier Niceto,2638.0
+IT,083081,San Piero Patti,2657.0
+IT,083082,San Salvatore di Fitalia,1180.0
+IT,083083,Santa Domenica Vittoria,869.0
+IT,083084,Sant'Agata di Militello,12190.0
+IT,083085,Sant'Alessio Siculo,1487.0
+IT,083086,Santa Lucia del Mela,4505.0
+IT,083087,Santa Marina Salina,843.0
+IT,083088,Sant'Angelo di Brolo,2883.0
+IT,083089,Santa Teresa di Riva,9414.0
+IT,083090,San Teodoro,1278.0
+IT,083091,Santo Stefano di Camastra,4489.0
+IT,083092,Saponara,3726.0
+IT,083093,Savoca,1693.0
+IT,083094,Scaletta Zanclea,1916.0
+IT,083095,Sinagra,2552.0
+IT,083096,Spadafora,4793.0
+IT,083097,Taormina,10514.0
+IT,083098,Torregrotta,7215.0
+IT,083099,Tortorici,5952.0
+IT,083100,Tripi,766.0
+IT,083101,Tusa,2703.0
+IT,083102,Ucria,937.0
+IT,083103,Valdina,1298.0
+IT,083104,Venetico,3940.0
+IT,083105,Villafranca Tirrena,8236.0
+IT,083106,Terme Vigliatore,7223.0
+IT,083107,Acquedolci,5493.0
+IT,083108,Torrenova,4495.0
+IT,084001,Agrigento,56045.0
+IT,084002,Alessandria della Rocca,2628.0
+IT,084003,Aragona,9013.0
+IT,084004,Bivona,3349.0
+IT,084005,Burgio,2572.0
+IT,084006,Calamonaci,1224.0
+IT,084007,Caltabellotta,3341.0
+IT,084008,Camastra,1960.0
+IT,084009,Cammarata,5981.0
+IT,084010,Campobello di Licata,9313.0
+IT,084011,Canicattì,34990.0
+IT,084012,Casteltermini,7528.0
+IT,084013,Castrofilippo,2685.0
+IT,084014,Cattolica Eraclea,3397.0
+IT,084015,Cianciana,3253.0
+IT,084016,Comitini,884.0
+IT,084017,Favara,32446.0
+IT,084018,Grotte,5352.0
+IT,084019,Joppolo Giancaxio,1120.0
+IT,084020,Lampedusa e Linosa,6373.0
+IT,084021,Licata,35189.0
+IT,084022,Lucca Sicula,1740.0
+IT,084023,Menfi,12009.0
+IT,084024,Montallegro,2404.0
+IT,084025,Montevago,2778.0
+IT,084026,Naro,7155.0
+IT,084027,Palma di Montechiaro,21361.0
+IT,084028,Porto Empedocle,15818.0
+IT,084029,Racalmuto,7694.0
+IT,084030,Raffadali,12369.0
+IT,084031,Ravanusa,10862.0
+IT,084032,Realmonte,4384.0
+IT,084033,Ribera,17953.0
+IT,084034,Sambuca di Sicilia,5545.0
+IT,084035,San Biagio Platani,2977.0
+IT,084036,San Giovanni Gemini,7714.0
+IT,084037,Santa Elisabetta,2179.0
+IT,084038,Santa Margherita di Belice,6187.0
+IT,084039,Sant'Angelo Muxaro,1191.0
+IT,084040,Santo Stefano Quisquina,4237.0
+IT,084041,Sciacca,39078.0
+IT,084042,Siculiana,4210.0
+IT,084043,Villafranca Sicula,1359.0
+IT,085001,Acquaviva Platani,881.0
+IT,085002,Bompensiere,512.0
+IT,085003,Butera,4284.0
+IT,085004,Caltanissetta,59425.0
+IT,085005,Campofranco,2781.0
+IT,085006,Delia,3942.0
+IT,085007,Gela,71535.0
+IT,085008,Marianopoli,1675.0
+IT,085009,Mazzarino,11186.0
+IT,085010,Milena,2799.0
+IT,085011,Montedoro,1438.0
+IT,085012,Mussomeli,10111.0
+IT,085013,Niscemi,25603.0
+IT,085014,Resuttano,1823.0
+IT,085015,Riesi,10854.0
+IT,085016,San Cataldo,20812.0
+IT,085017,Santa Caterina Villarmosa,4904.0
+IT,085018,Serradifalco,5701.0
+IT,085019,Sommatino,6570.0
+IT,085020,Sutera,1240.0
+IT,085021,Vallelunga Pratameno,3238.0
+IT,085022,Villalba,1489.0
+IT,086001,Agira,7799.0
+IT,086002,Aidone,4487.0
+IT,086003,Assoro,4906.0
+IT,086004,Barrafranca,11947.0
+IT,086005,Calascibetta,4158.0
+IT,086006,Catenanuova,4578.0
+IT,086007,Centuripe,5183.0
+IT,086008,Cerami,1866.0
+IT,086009,Enna,26030.0
+IT,086010,Gagliano Castelferrato,3413.0
+IT,086011,Leonforte,12679.0
+IT,086012,Nicosia,13054.0
+IT,086013,Nissoria,2884.0
+IT,086014,Piazza Armerina,20842.0
+IT,086015,Pietraperzia,6472.0
+IT,086016,Regalbuto,6814.0
+IT,086017,Sperlinga,684.0
+IT,086018,Troina,8778.0
+IT,086019,Valguarnera Caropepe,7161.0
+IT,086020,Villarosa,4448.0
+IT,087001,Aci Bonaccorsi,3560.0
+IT,087002,Aci Castello,17618.0
+IT,087003,Aci Catena,27620.0
+IT,087004,Acireale,50744.0
+IT,087005,Aci Sant'Antonio,17882.0
+IT,087006,Adrano,33788.0
+IT,087007,Belpasso,27498.0
+IT,087008,Biancavilla,22938.0
+IT,087009,Bronte,18429.0
+IT,087010,Calatabiano,5147.0
+IT,087011,Caltagirone,35758.0
+IT,087012,Camporotondo Etneo,5105.0
+IT,087013,Castel di Iudica,4373.0
+IT,087014,Castiglione di Sicilia,3007.0
+IT,087015,Catania,294298.0
+IT,087016,Fiumefreddo di Sicilia,9119.0
+IT,087017,Giarre,26588.0
+IT,087018,Grammichele,12773.0
+IT,087019,Gravina di Catania,25116.0
+IT,087020,Licodia Eubea,2962.0
+IT,087021,Linguaglossa,5094.0
+IT,087022,Maletto,3660.0
+IT,087023,Mascali,13895.0
+IT,087024,Mascalucia,30919.0
+IT,087025,Militello in Val di Catania,6914.0
+IT,087026,Milo,1036.0
+IT,087027,Mineo,4623.0
+IT,087028,Mirabella Imbaccari,4286.0
+IT,087029,Misterbianco,49290.0
+IT,087030,Motta Sant'Anastasia,12187.0
+IT,087031,Nicolosi,7423.0
+IT,087032,Palagonia,16081.0
+IT,087033,Paternò,45756.0
+IT,087034,Pedara,14638.0
+IT,087035,Piedimonte Etneo,4015.0
+IT,087036,Raddusa,2911.0
+IT,087037,Ramacca,10398.0
+IT,087038,Randazzo,10452.0
+IT,087039,Riposto,14001.0
+IT,087040,San Cono,2526.0
+IT,087041,San Giovanni la Punta,22846.0
+IT,087042,San Gregorio di Catania,11362.0
+IT,087043,San Michele di Ganzaria,3062.0
+IT,087044,San Pietro Clarenza,8031.0
+IT,087045,Sant'Agata li Battiati,9283.0
+IT,087046,Sant'Alfio,1532.0
+IT,087047,Santa Maria di Licodia,7408.0
+IT,087048,Santa Venerina,8361.0
+IT,087049,Scordia,16234.0
+IT,087050,Trecastagni,11130.0
+IT,087051,Tremestieri Etneo,19762.0
+IT,087052,Valverde,7816.0
+IT,087053,Viagrande,8604.0
+IT,087054,Vizzini,5804.0
+IT,087055,Zafferana Etnea,9449.0
+IT,087056,Mazzarrone,3912.0
+IT,087057,Maniace,3655.0
+IT,087058,Ragalna,4086.0
+IT,088001,Acate,10945.0
+IT,088002,Chiaramonte Gulfi,7959.0
+IT,088003,Comiso,30202.0
+IT,088004,Giarratana,2827.0
+IT,088005,Ispica,16190.0
+IT,088006,Modica,53638.0
+IT,088007,Monterosso Almo,2815.0
+IT,088008,Pozzallo,19057.0
+IT,088009,Ragusa,71281.0
+IT,088010,Santa Croce Camerina,10789.0
+IT,088011,Scicli,26976.0
+IT,088012,Vittoria,62271.0
+IT,089001,Augusta,34490.0
+IT,089002,Avola,30492.0
+IT,089003,Buccheri,1831.0
+IT,089004,Buscemi,975.0
+IT,089005,Canicattini Bagni,6643.0
+IT,089006,Carlentini,16864.0
+IT,089007,Cassaro,726.0
+IT,089008,Ferla,2371.0
+IT,089009,Floridia,21138.0
+IT,089010,Francofonte,11847.0
+IT,089011,Lentini,21919.0
+IT,089012,Melilli,13345.0
+IT,089013,Noto,23742.0
+IT,089014,Pachino,21722.0
+IT,089015,Palazzolo Acreide,8323.0
+IT,089016,Rosolini,20667.0
+IT,089017,Siracusa,118093.0
+IT,089018,Solarino,7617.0
+IT,089019,Sortino,8324.0
+IT,089020,Portopalo di Capo Passero,3814.0
+IT,089021,Priolo Gargallo,11508.0

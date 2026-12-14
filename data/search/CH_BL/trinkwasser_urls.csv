@@ -1,0 +1,515 @@
+lau_id,name,old_url,new_url,status
+CH0002,Affoltern am Albis,https://trinkwasser.ch/de/versorger/743/gruppenwasserversorgung-amt/164,https://trinkwasser.ch/de/versorger/743/gruppenwasserversorgung-amt/164/bezirk-affoltern-a-a,ok
+CH0004,Hausen am Albis,https://trinkwasser.ch/de/versorger/616/politische-gemeinde-hausen-aa/3656,https://trinkwasser.ch/de/versorger/616/politische-gemeinde-hausen-aa/3656/hausen-am-albis,ok
+CH0005,Hedingen,https://trinkwasser.ch/de/versorger/1154/wasserversorgungs-genossenschaft-hedingen/3280,https://trinkwasser.ch/de/versorger/1154/wasserversorgungs-genossenschaft-hedingen/3280/hedingen,ok
+CH0006,Kappel am Albis,https://trinkwasser.ch/de/versorger/1261/wasserversorgungsgenossenschaft-kappel-am-albis/3452,https://trinkwasser.ch/de/versorger/1261/wasserversorgungsgenossenschaft-kappel-am-albis/3452/kappel-dorf,ok
+CH0007,Knonau,https://trinkwasser.ch/de/versorger/843/knonau/3350,https://trinkwasser.ch/de/versorger/843/knonau/3350/gemeinde-knonau,ok
+CH0008,Maschwanden,https://trinkwasser.ch/de/versorger/1373/wasserversorgung-gemeinde-maschwanden/1038,https://trinkwasser.ch/de/versorger/1373/wasserversorgung-gemeinde-maschwanden/1038/gemeinde-maschwanden,ok
+CH0009,Mettmenstetten,https://trinkwasser.ch/de/versorger/1419/wasserversorgungs-genossenschaft-rossau/1333,https://trinkwasser.ch/de/versorger/1419/wasserversorgungs-genossenschaft-rossau/1333/weiler-rossau-untere-zone,ok
+CH0011,Ottenbach,https://trinkwasser.ch/de/versorger/822/wasserversorgung-ottenbach/2383,https://trinkwasser.ch/de/versorger/822/wasserversorgung-ottenbach/2383/ottenbach,ok
+CH0013,Stallikon,https://trinkwasser.ch/de/versorger/765/wasserversorgung-stallikon/3093,https://trinkwasser.ch/de/versorger/765/wasserversorgung-stallikon/3093/gamlikon-tagerst,ok
+CH0014,Wettswil am Albis,https://trinkwasser.ch/de/versorger/744/wasserversorgung-wettswil-aa/1133,https://trinkwasser.ch/de/versorger/744/wasserversorgung-wettswil-aa/1133/wettswil-aa,ok
+CH0021,Adlikon,https://trinkwasser.ch/de/versorger/1068/wasserversorgung-andelfingen/3377,,not found
+CH0022,Benken (ZH),https://trinkwasser.ch/de/versorger/1601/gwk-gruppenwasserversorgung-kohlfirst/3596,https://trinkwasser.ch/de/versorger/1601/gwk-gruppenwasserversorgung-kohlfirst/3596/benken-zh-oerlingen-marthalen-trullikon,ok
+CH0024,Buch am Irchel,https://trinkwasser.ch/de/versorger/1462/wasserversorgung-buch-am-irchel/3731,https://trinkwasser.ch/de/versorger/1462/wasserversorgung-buch-am-irchel/3731/zone-steighalde,ok
+CH0026,Dorf,https://trinkwasser.ch/de/versorger/1506/wasserversorgung-8458-dorf/3613,https://trinkwasser.ch/de/versorger/1506/wasserversorgung-8458-dorf/3613/goldenberg,ok
+CH0027,Feuerthalen,https://trinkwasser.ch/de/versorger/705/feuerthalen/2010,https://trinkwasser.ch/de/versorger/705/feuerthalen/2010/feuerthalen,ok
+CH0028,Flaach,https://trinkwasser.ch/de/versorger/1044/wasserversorgung-flaach/3871,https://trinkwasser.ch/de/versorger/1044/wasserversorgung-flaach/3871/gemeinde-flaach,ok
+CH0032,Humlikon,https://trinkwasser.ch/de/versorger/1068/wasserversorgung-andelfingen/3373,https://trinkwasser.ch/de/versorger/1068/wasserversorgung-andelfingen/3373/ortsteil-humlikon,ok
+CH0033,Kleinandelfingen,https://trinkwasser.ch/de/versorger/1085/wv-kleinandelfingen/3603,https://trinkwasser.ch/de/versorger/1085/wv-kleinandelfingen/3603/gemeinde-kleinandelfingen,ok
+CH0034,Laufen-Uhwiesen,https://trinkwasser.ch/de/versorger/1601/gwk-gruppenwasserversorgung-kohlfirst/3595,https://trinkwasser.ch/de/versorger/1601/gwk-gruppenwasserversorgung-kohlfirst/3595/dachsen-laufen-uhwiesen,ok
+CH0038,Rheinau,https://trinkwasser.ch/de/versorger/1003/wasserversorgung-8462-rheinau/3875,https://trinkwasser.ch/de/versorger/1003/wasserversorgung-8462-rheinau/3875/gemeindegebiet-8462-rheinau,ok
+CH0053,Bülach,https://trinkwasser.ch/de/versorger/712/wasserversorgung-stadt-bulach/2998,https://trinkwasser.ch/de/versorger/712/wasserversorgung-stadt-bulach/2998/stadt-bulach,ok
+CH0055,Eglisau,https://trinkwasser.ch/de/versorger/879/wasserversorgung-eglisau/3674,https://trinkwasser.ch/de/versorger/879/wasserversorgung-eglisau/3674/eglisau-ohne-wiler-u-tossriederen,ok
+CH0056,Embrach,https://trinkwasser.ch/de/versorger/644/wasserversorgungsgenossenschaft/3275,https://trinkwasser.ch/de/versorger/644/wasserversorgungsgenossenschaft/3275/embrach-zonen-dorf-oberalmet-platten,ok
+CH0058,Glattfelden,https://trinkwasser.ch/de/versorger/1120/wasserversorgung-glattfelden/2240,https://trinkwasser.ch/de/versorger/1120/wasserversorgung-glattfelden/2240/gemeinde-glattfelden,ok
+CH0065,Oberembrach,https://trinkwasser.ch/de/versorger/757/wasserversorgung-oberembrach/3441,https://trinkwasser.ch/de/versorger/757/wasserversorgung-oberembrach/3441/gemeinde-oberembrach,ok
+CH0068,Rorbas,https://trinkwasser.ch/de/versorger/764/freienstein-teufen/3379,https://trinkwasser.ch/de/versorger/764/freienstein-teufen/3379/freienstein-teufen,ok
+CH0069,Wallisellen,https://trinkwasser.ch/de/versorger/955/die-werke-versorgung-wallisellen-ag/3083,https://trinkwasser.ch/de/versorger/955/die-werke-versorgung-wallisellen-ag/3083/wallisellen,ok
+CH0071,Wil (ZH),https://trinkwasser.ch/de/versorger/1026/wasserversorgung-wil-zh/3900,https://trinkwasser.ch/de/versorger/1026/wasserversorgung-wil-zh/3900/wil-zh-huslihof-buchenloo,ok
+CH0091,Niederweningen,https://trinkwasser.ch/de/versorger/886/niederweningen/3403,https://trinkwasser.ch/de/versorger/886/niederweningen/3403/niederweningen,ok
+CH0093,Oberweningen,https://trinkwasser.ch/de/versorger/1374/oberweningen/3387,https://trinkwasser.ch/de/versorger/1374/oberweningen/3387/oberweningen,ok
+CH0096,Regensdorf,https://trinkwasser.ch/de/versorger/985/gemeinde-regensdorf/2411,https://trinkwasser.ch/de/versorger/985/gemeinde-regensdorf/2411/regensdorf-adlikon,ok
+CH0099,Schöfflisdorf,https://trinkwasser.ch/de/versorger/707/schofflisdorf/3385,https://trinkwasser.ch/de/versorger/707/schofflisdorf/3385/schofflisdorf,ok
+CH0100,Stadel,https://trinkwasser.ch/de/versorger/1091/wasserversorung-8174-stadel/3364,https://trinkwasser.ch/de/versorger/1091/wasserversorung-8174-stadel/3364/gemeinde-stadel,ok
+CH0102,Weiach,https://trinkwasser.ch/de/versorger/1133/gemeinde-weiach/3411,https://trinkwasser.ch/de/versorger/1133/gemeinde-weiach/3411/weiach,ok
+CH0112,Bubikon,https://trinkwasser.ch/de/versorger/1063/bubikon/3734,https://trinkwasser.ch/de/versorger/1063/bubikon/3734/wolfhausen-dorf-gebiet-und-umgebung,ok
+CH0113,Dürnten,https://trinkwasser.ch/de/versorger/978/wasserversorgung-durnten/3069,https://trinkwasser.ch/de/versorger/978/wasserversorgung-durnten/3069/zone-1-durnten-tann,ok
+CH0115,Gossau (ZH),https://trinkwasser.ch/de/versorger/1249/wasserversorgungs-genossenschaft-grut-und-gossau/3925,https://trinkwasser.ch/de/versorger/1249/wasserversorgungs-genossenschaft-grut-und-gossau/3925/gossau-zh,ok
+CH0116,Grüningen,https://trinkwasser.ch/de/versorger/1365/wasserversorgungsgenossenschaft-gruningen/2121,https://trinkwasser.ch/de/versorger/1365/wasserversorgungsgenossenschaft-gruningen/2121/dorf,ok
+CH0117,Hinwil,https://trinkwasser.ch/de/versorger/937/wvg-girenbad/3973,https://trinkwasser.ch/de/versorger/937/wvg-girenbad/3973/girenbad-bei-hinwil,ok
+CH0118,Rüti (ZH),https://trinkwasser.ch/de/versorger/627/gemeindewerke-ruti-zh/3107,https://trinkwasser.ch/de/versorger/627/gemeindewerke-ruti-zh/3107/8630-ruti-zh,ok
+CH0131,Adliswil,https://trinkwasser.ch/de/versorger/1046/wasserversorgung-adliswil/3640,https://trinkwasser.ch/de/versorger/1046/wasserversorgung-adliswil/3640/untere-druckzone,ok
+CH0135,Kilchberg (ZH),https://trinkwasser.ch/de/versorger/1284/wasserversorgung-kilchberg/3170,https://trinkwasser.ch/de/versorger/1284/wasserversorgung-kilchberg/3170/obere-zone,ok
+CH0137,Oberrieden,https://trinkwasser.ch/de/versorger/1504/wasserversorgung-oberrieden/2277,https://trinkwasser.ch/de/versorger/1504/wasserversorgung-oberrieden/2277/gemeinde-oberrieden,ok
+CH0138,Richterswil,https://trinkwasser.ch/de/versorger/815/richterswil/2432,https://trinkwasser.ch/de/versorger/815/richterswil/2432/8805-richterswil,ok
+CH0152,Herrliberg,https://trinkwasser.ch/de/versorger/1512/wasserversorgung-herrliberg/3557,https://trinkwasser.ch/de/versorger/1512/wasserversorgung-herrliberg/3557/herrliberg-untere-versorgungszone-zone-1-sellholz-schutzenmur,ok
+CH0154,Küsnacht (ZH),https://trinkwasser.ch/de/versorger/848/werke-am-zurichsee-ag/2658,https://trinkwasser.ch/de/versorger/848/werke-am-zurichsee-ag/2658/wasserversorgung-kusnacht-seezone,ok
+CH0156,Meilen,https://trinkwasser.ch/de/versorger/1361/infrastruktur-zurichsee-ag/973,https://trinkwasser.ch/de/versorger/1361/infrastruktur-zurichsee-ag/973/meilen-untere-versorgungszone-zone-1-see,ok
+CH0158,Stäfa,https://trinkwasser.ch/de/versorger/619/gemeindewerke-stafa/288,https://trinkwasser.ch/de/versorger/619/gemeindewerke-stafa/288/stafa-untere-versorgungszone-zone-1,ok
+CH0159,Uetikon am See,https://trinkwasser.ch/de/versorger/1521/infrastruktur-zurichsee-ag-uetikon/3352,https://trinkwasser.ch/de/versorger/1521/infrastruktur-zurichsee-ag-uetikon/3352/uetikon-untere-versorgungszone-zone-1-oergelacker,ok
+CH0172,Fehraltorf,https://trinkwasser.ch/de/versorger/1054/wasserversorgung-fehraltorf/3317,https://trinkwasser.ch/de/versorger/1054/wasserversorgung-fehraltorf/3317/gemeine-fehraltorf,ok
+CH0173,Hittnau,https://trinkwasser.ch/de/versorger/1403/wasserversorgung-hittnau/3774,https://trinkwasser.ch/de/versorger/1403/wasserversorgung-hittnau/3774/wasserversorgung-hittnau,ok
+CH0177,Pfäffikon,https://trinkwasser.ch/de/versorger/851/gemeindewerke-pfaffikon-zh/839,https://trinkwasser.ch/de/versorger/851/gemeindewerke-pfaffikon-zh/839/gemeindegebiet-pfaffikon-zh,ok
+CH0178,Russikon,https://trinkwasser.ch/de/versorger/851/gemeindewerke-pfaffikon-zh/3537,https://trinkwasser.ch/de/versorger/851/gemeindewerke-pfaffikon-zh/3537/gemeindegebiet-russikon,ok
+CH0180,Weisslingen,https://trinkwasser.ch/de/versorger/641/wasserversorgung-weisslingen/3316,https://trinkwasser.ch/de/versorger/641/wasserversorgung-weisslingen/3316/gemeinde-weisslingen,ok
+CH0181,Wila,https://trinkwasser.ch/de/versorger/858/wv-wila/3402,https://trinkwasser.ch/de/versorger/858/wv-wila/3402/wila-dorf,ok
+CH0182,Wildberg,https://trinkwasser.ch/de/versorger/1204/wasserversorgung-wildberg/2220,https://trinkwasser.ch/de/versorger/1204/wasserversorgung-wildberg/2220/gemeindegebiet-wildberg,ok
+CH0192,Egg,https://trinkwasser.ch/de/versorger/1277/wasserversorgung-egg/3710,https://trinkwasser.ch/de/versorger/1277/wasserversorgung-egg/3710/gemeinde-egg-egg,ok
+CH0195,Maur,https://trinkwasser.ch/de/versorger/675/wasserwerk-maur/3591,https://trinkwasser.ch/de/versorger/675/wasserwerk-maur/3591/ganze-gemeinde-maur,ok
+CH0196,Mönchaltorf,https://trinkwasser.ch/de/versorger/1342/wasserversorgung-monchaltorf/3336,https://trinkwasser.ch/de/versorger/1342/wasserversorgung-monchaltorf/3336/lindhof-wueri,ok
+CH0198,Uster,https://trinkwasser.ch/de/versorger/756/energie-uster-ag/3358,https://trinkwasser.ch/de/versorger/756/energie-uster-ag/3358/stadt-und-region-uster,ok
+CH0219,Elsau,https://trinkwasser.ch/de/versorger/952/wasserversorgung-elsau/3213,https://trinkwasser.ch/de/versorger/952/wasserversorgung-elsau/3213/politische-gemeinde-elsau,ok
+CH0221,Hettlingen,https://trinkwasser.ch/de/versorger/857/wv-hettlingen/3303,https://trinkwasser.ch/de/versorger/857/wv-hettlingen/3303/gemeinde-hettlingen,ok
+CH0224,Pfungen,https://trinkwasser.ch/de/versorger/1540/wasserversorgung-pfungen/3862,https://trinkwasser.ch/de/versorger/1540/wasserversorgung-pfungen/3862/hochdruckzone,ok
+CH0226,Schlatt (ZH),https://trinkwasser.ch/de/versorger/954/8418-schlatt-zh/1979,https://trinkwasser.ch/de/versorger/954/8418-schlatt-zh/1979/politische-gemeinde-schlatt,ok
+CH0228,Turbenthal,https://trinkwasser.ch/de/versorger/1331/wasserversorgung-turbenthal/3395,https://trinkwasser.ch/de/versorger/1331/wasserversorgung-turbenthal/3395/turbenthal,ok
+CH0230,Winterthur,https://trinkwasser.ch/de/versorger/792/stadtwerk-winterthur/3438,https://trinkwasser.ch/de/versorger/792/stadtwerk-winterthur/3438/winterthur-tossgrundwasser,ok
+CH0231,Zell (ZH),https://trinkwasser.ch/de/versorger/823/wasserversorgung-zell/1104,https://trinkwasser.ch/de/versorger/823/wasserversorgung-zell/1104/zell-zh,ok
+CH0242,Birmensdorf (ZH),https://trinkwasser.ch/de/versorger/975/wasserversorgung-birmensdorf-zh/2968,https://trinkwasser.ch/de/versorger/975/wasserversorgung-birmensdorf-zh/2968/zone-dorf,ok
+CH0243,Dietikon,https://trinkwasser.ch/de/versorger/1062/dietikon/1836,https://trinkwasser.ch/de/versorger/1062/dietikon/1836/stadt-dietikon,ok
+CH0244,Geroldswil,https://trinkwasser.ch/de/versorger/1307/wasserversorgung-geroldswil/3322,https://trinkwasser.ch/de/versorger/1307/wasserversorgung-geroldswil/3322/geroldswil-hochzone,ok
+CH0245,Oberengstringen,https://trinkwasser.ch/de/versorger/1538/wasserversorgung-oberengstringen/2979,https://trinkwasser.ch/de/versorger/1538/wasserversorgung-oberengstringen/2979/wasserversorgung-oberengstringen,ok
+CH0246,Oetwil an der Limmat,https://trinkwasser.ch/de/versorger/1308/wasserversorgung-oetwil-an-der-limmat/3335,https://trinkwasser.ch/de/versorger/1308/wasserversorgung-oetwil-an-der-limmat/3335/hochzone-oetwil-an-der-limmat,ok
+CH0247,Schlieren,https://trinkwasser.ch/de/versorger/1510/stadt-schlieren/3393,https://trinkwasser.ch/de/versorger/1510/stadt-schlieren/3393/wasserversorgung-schlieren,ok
+CH0248,Uitikon,https://trinkwasser.ch/de/versorger/960/wasserversorgung-uitikon/3435,https://trinkwasser.ch/de/versorger/960/wasserversorgung-uitikon/3435/zone-buel,ok
+CH0249,Unterengstringen,https://trinkwasser.ch/de/versorger/1311/gruppenwasserversorgung-gow/3268,https://trinkwasser.ch/de/versorger/1311/gruppenwasserversorgung-gow/3268/grundwasserfassung-schanzen,ok
+CH0251,Weiningen (ZH),https://trinkwasser.ch/de/versorger/612/wasserversorgung-weiningen/3282,https://trinkwasser.ch/de/versorger/612/wasserversorgung-weiningen/3282/niederzone-weiningen-inkl-fahrweid,ok
+CH0261,Zürich,https://trinkwasser.ch/de/versorger/834/stadt-zurich-wasserversorgung/268,https://trinkwasser.ch/de/versorger/834/stadt-zurich-wasserversorgung/268/stadt-zurich,ok
+CH0292,Stammheim,https://trinkwasser.ch/de/versorger/1136/wasserversorgung-stammheim/1335,https://trinkwasser.ch/de/versorger/1136/wasserversorgung-stammheim/1335/gemeinde-stammheim,ok
+CH0293,Wädenswil,https://trinkwasser.ch/de/versorger/1173/werke-wadenswil/3337,https://trinkwasser.ch/de/versorger/1173/werke-wadenswil/3337/wadenswil-hutten-schonenberg,ok
+CH0294,Elgg,https://trinkwasser.ch/de/versorger/866/politische-gemeinde-elgg/3218,https://trinkwasser.ch/de/versorger/866/politische-gemeinde-elgg/3218/elgg-dorf-sennhof-oberhof-heuruti,ok
+CH0295,Horgen,https://trinkwasser.ch/de/versorger/741/werke-horgen/2205,https://trinkwasser.ch/de/versorger/741/werke-horgen/2205/horgen-zonen-1-2,ok
+CH0297,Bauma,https://trinkwasser.ch/de/versorger/889/wasserversorgung-bauma/3080,https://trinkwasser.ch/de/versorger/889/wasserversorgung-bauma/2986/gemeinde-bauma,ok
+CH0301,Aarberg,https://trinkwasser.ch/de/versorger/706/evolon-ag/2876,https://trinkwasser.ch/de/versorger/706/evolon-ag/2876/aarberg,ok
+CH0306,Lyss,https://trinkwasser.ch/de/versorger/706/evolon-ag/2381,https://trinkwasser.ch/de/versorger/706/evolon-ag/2381/lyss,ok
+CH0311,Schüpfen,https://trinkwasser.ch/de/versorger/1500/wasserversorgung-schupfen/3798,https://trinkwasser.ch/de/versorger/1500/wasserversorgung-schupfen/3798/wasserversorgung-schupfen,ok
+CH0312,Seedorf (BE),https://trinkwasser.ch/de/versorger/794/wasserversorgung-3267-seedorf/319,https://trinkwasser.ch/de/versorger/794/wasserversorgung-3267-seedorf/319/gemeinde-seedorf,ok
+CH0321,Aarwangen,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3333,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3333/wul-untere-druckzone,ok
+CH0329,Langenthal,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3331,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3331/wul-mittlere-druckzone-aarwangen-langenthal,ok
+CH0331,Lotzwil,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3330,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3330/wul-obere-druckzone,ok
+CH0337,Roggwil (BE),https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3332,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3332/wul-mittlere-druckzone-roggwil-wynau,ok
+CH0340,Rütschelen,https://trinkwasser.ch/de/versorger/1364/wasserversorgung-rutschelen/1030,https://trinkwasser.ch/de/versorger/1364/wasserversorgung-rutschelen/1030/gemeinde-rutschelen,ok
+CH0371,Biel/Bienne,https://trinkwasser.ch/de/versorger/735/energie-service-biel-esb/3240,https://trinkwasser.ch/de/versorger/735/energie-service-biel-esb/3240/biel,ok
+CH0372,Evilard,https://trinkwasser.ch/de/versorger/969/commune-devilard-einwohnergemeinde-evilard/2397,https://trinkwasser.ch/de/versorger/969/commune-devilard-einwohnergemeinde-evilard/1731/evilard-leubringen,ok
+CH0381,Arch,https://trinkwasser.ch/de/versorger/1567/einwohnergemeinde-arch/3778,https://trinkwasser.ch/de/versorger/1567/einwohnergemeinde-arch/3778/arch,ok
+CH0383,Büren an der Aare,https://trinkwasser.ch/de/versorger/1350/energieversorgung-buren-ag/1093,https://trinkwasser.ch/de/versorger/1350/energieversorgung-buren-ag/1093/buren-an-der-aare,ok
+CH0387,Lengnau (BE),https://trinkwasser.ch/de/versorger/825/wasserversorgung-lengnau-be/3496,https://trinkwasser.ch/de/versorger/825/wasserversorgung-lengnau-be/3496/gemeindegebiet-lengnau-be,ok
+CH0391,Oberwil bei Büren,https://trinkwasser.ch/de/versorger/1126/zweckverband-wasserversorgung-mittlerer-bucheggberg/3418,https://trinkwasser.ch/de/versorger/1126/zweckverband-wasserversorgung-mittlerer-bucheggberg/3418/wv-luterswil-gachliwil-aetigkofen-muhledorf-hessigkofen-tscheppach,ok
+CH0404,Burgdorf,https://trinkwasser.ch/de/versorger/850/localnet-ag/3157,https://trinkwasser.ch/de/versorger/850/localnet-ag/3157/stadt-burgdorf,ok
+CH0412,Kirchberg (BE),https://trinkwasser.ch/de/versorger/788/emmental-trinkwasser/3255,https://trinkwasser.ch/de/versorger/788/emmental-trinkwasser/3255/emmental-trinkwasser,ok
+CH0438,Orvin,https://trinkwasser.ch/de/versorger/1141/commune-municipale-dorvin/3444,https://trinkwasser.ch/de/versorger/1141/commune-municipale-dorvin/3444/orvin,ok
+CH0561,Adelboden,https://trinkwasser.ch/de/versorger/1045/adelwasser-ag-adelboden/784,https://trinkwasser.ch/de/versorger/1045/adelwasser-ag-adelboden/784/adelboden,ok
+CH0565,Kandersteg,https://trinkwasser.ch/de/versorger/1440/licht-und-wasserwerk-ag-kandersteg/3745,https://trinkwasser.ch/de/versorger/1440/licht-und-wasserwerk-ag-kandersteg/3745/wasserversorgung-kandersteg,ok
+CH0567,Reichenbach im Kandertal,https://trinkwasser.ch/de/versorger/1359/wasserversorgung-reichenach/983,https://trinkwasser.ch/de/versorger/1359/wasserversorgung-reichenach/983/reichenbach,ok
+CH0571,Beatenberg,https://trinkwasser.ch/de/versorger/761/wasserversorgung-beatenberg/1176,https://trinkwasser.ch/de/versorger/761/wasserversorgung-beatenberg/1176/einwohnergemeinde-beatenberg,ok
+CH0573,Brienz (BE),https://trinkwasser.ch/de/versorger/989/wasserversorgung-brienz/3810,https://trinkwasser.ch/de/versorger/989/wasserversorgung-brienz/3810/wasserversorgung-brienz-obere-druckzone-ohne-axalp,ok
+CH0576,Grindelwald,https://trinkwasser.ch/de/versorger/966/grindelwald/3232,https://trinkwasser.ch/de/versorger/966/grindelwald/3232/klecki,ok
+CH0581,Interlaken,https://trinkwasser.ch/de/versorger/1191/industrielle-betriebe-interlaken-ag/3825,https://trinkwasser.ch/de/versorger/1191/industrielle-betriebe-interlaken-ag/3825/ibi-ag,ok
+CH0584,Lauterbrunnen,https://trinkwasser.ch/de/versorger/1352/wasserversorgungsgenossenschaft-murren/2431,https://trinkwasser.ch/de/versorger/1352/wasserversorgungsgenossenschaft-murren/1974/murren,ok
+CH0589,Oberried am Brienzersee,https://trinkwasser.ch/de/versorger/1624/gemischte-gemeinde-oberried/3819,https://trinkwasser.ch/de/versorger/1624/gemischte-gemeinde-oberried/3819/oberried,ok
+CH0603,Biglen,https://trinkwasser.ch/de/versorger/1036/einwohnergemeinde-biglen/3752,https://trinkwasser.ch/de/versorger/1036/einwohnergemeinde-biglen/3752/biglen,ok
+CH0619,Oberdiessbach,https://trinkwasser.ch/de/versorger/687/wasserversorgung-oberdiessbach/3254,https://trinkwasser.ch/de/versorger/687/wasserversorgung-oberdiessbach/3254/oberdiessbach,ok
+CH0667,Laupen,https://trinkwasser.ch/de/versorger/1122/wasserversorgung-laupen-be/3757,https://trinkwasser.ch/de/versorger/1122/wasserversorgung-laupen-be/3757/laupen-und-anschlussgemeinden,ok
+CH0670,Neuenegg,https://trinkwasser.ch/de/versorger/639/wasserversorgung-neuenegg/3709,https://trinkwasser.ch/de/versorger/639/wasserversorgung-neuenegg/3709/neuenegg,ok
+CH0716,Petit-Val,https://trinkwasser.ch/de/versorger/1527/commune-conthey/3311,https://trinkwasser.ch/de/versorger/1527/commune-conthey/3311/ndeg-7,ok
+CH0743,Nidau,https://trinkwasser.ch/de/versorger/735/energie-service-biel-esb/3252,https://trinkwasser.ch/de/versorger/735/energie-service-biel-esb/3252/nidau,ok
+CH0755,Worben,https://trinkwasser.ch/de/versorger/804/seelandische-wasserversorgung-swg/3327,https://trinkwasser.ch/de/versorger/804/seelandische-wasserversorgung-swg/3327/seeland-swg-worben,ok
+CH0762,Diemtigen,https://trinkwasser.ch/de/versorger/1024/genossenschaft-wasserversorgung-vorderes-diemtigtal-wvd/3127,https://trinkwasser.ch/de/versorger/1024/genossenschaft-wasserversorgung-vorderes-diemtigtal-wvd/3127/diemtigen-bargli,ok
+CH0768,Spiez,https://trinkwasser.ch/de/versorger/968/wvg-aeschi-spiez/3278,https://trinkwasser.ch/de/versorger/968/wvg-aeschi-spiez/2688/aeschi-spiez,ok
+CH0783,Hasliberg,https://trinkwasser.ch/de/versorger/649/wasserversorgung-hasliberg/2830,https://trinkwasser.ch/de/versorger/649/wasserversorgung-hasliberg/2830/hasliberg-goldern,ok
+CH0785,Meiringen,https://trinkwasser.ch/de/versorger/783/alpen-energie-wv-meiringen/3108,https://trinkwasser.ch/de/versorger/783/alpen-energie-wv-meiringen/3108/wv-meiringen-talboden-gemeinde-meiringen,ok
+CH0791,Boltigen,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/455,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/455/oberbauert,ok
+CH0841,Gsteig,https://trinkwasser.ch/de/versorger/650/wasserversorgung-gemeinde-gsteig/2793,https://trinkwasser.ch/de/versorger/650/wasserversorgung-gemeinde-gsteig/2793/gsteig,ok
+CH0861,Belp,https://trinkwasser.ch/de/versorger/704/energie-belp-ag/3517,https://trinkwasser.ch/de/versorger/704/energie-belp-ag/3517/verteilnetz-belp,ok
+CH0872,Kirchdorf (BE),https://trinkwasser.ch/de/versorger/1351/wasserversorgung-kirchdorf/1011,https://trinkwasser.ch/de/versorger/1351/wasserversorgung-kirchdorf/1011/verteilnetz-kirchdorf,ok
+CH0877,Niedermuhlern,https://trinkwasser.ch/de/versorger/1070/wasserversorgung-toffen/395,https://trinkwasser.ch/de/versorger/1070/wasserversorgung-toffen/395/quellen-breitlohn,ok
+CH0879,Riggisberg,https://trinkwasser.ch/de/versorger/1049/riggisberg/2741,https://trinkwasser.ch/de/versorger/1049/riggisberg/2741/riggisberg-im-herzen-des-gantrischgebietes,ok
+CH0884,Toffen,https://trinkwasser.ch/de/versorger/1070/wasserversorgung-toffen/396,https://trinkwasser.ch/de/versorger/1070/wasserversorgung-toffen/396/quellen-sygart,ok
+CH0921,Amsoldingen,https://trinkwasser.ch/de/versorger/1363/einwohnergemeinde-amsoldingen/2539,https://trinkwasser.ch/de/versorger/1363/einwohnergemeinde-amsoldingen/2539/gemeinde-amsoldingen,ok
+CH0923,Buchholterberg,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3140,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3140/wv-zulgtal-reservoir-farnere-flue-gemeinde-buchholterberg-wachseldorn,ok
+CH0924,Eriz,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3166,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3166/wv-zulgtal-reservoir-schwand-chapferen-eriz,ok
+CH0929,Hilterfingen,https://trinkwasser.ch/de/versorger/1028/wasserversorgung-gemeinde-hilterfingen/3312,https://trinkwasser.ch/de/versorger/1028/wasserversorgung-gemeinde-hilterfingen/3312/hilterfingen-hunibach,ok
+CH0934,Oberhofen am Thunersee,https://trinkwasser.ch/de/versorger/1623/wasserversorgung-oberhofen/3818,https://trinkwasser.ch/de/versorger/1623/wasserversorgung-oberhofen/3818/oberhofen,ok
+CH0935,Oberlangenegg,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3165,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3165/wv-zulgtal-reservoir-durren-gemeinde-oberlangenegg-suderen,ok
+CH0938,Sigriswil,https://trinkwasser.ch/de/versorger/731/wasserversorgung-gemeinde-sigriswil/3908,https://trinkwasser.ch/de/versorger/731/wasserversorgung-gemeinde-sigriswil/3908/wasserversorgung-gemeinde-sigriswil,ok
+CH0958,Trachselwald,https://trinkwasser.ch/de/versorger/982/heimisbach/74,https://trinkwasser.ch/de/versorger/982/heimisbach/74/talschaft-heimisbach,ok
+CH0979,Herzogenbuchsee,https://trinkwasser.ch/de/versorger/1498/ewk-herzogenbuchsee/3079,https://trinkwasser.ch/de/versorger/1498/ewk-herzogenbuchsee/3079/wasserversorgung-herzogenbuchsee,ok
+CH0981,Niederbipp,https://trinkwasser.ch/de/versorger/1112/wasserverbund-bipperamt-wabi-ag/3599,https://trinkwasser.ch/de/versorger/1112/wasserverbund-bipperamt-wabi-ag/3599/niederbipp-oberbipp,ok
+CH0993,Wangenried,https://trinkwasser.ch/de/versorger/1022/ortsteil-wangenried/3637,https://trinkwasser.ch/de/versorger/1022/ortsteil-wangenried/3637/wangenried,ok
+CH0995,Wiedlisbach,https://trinkwasser.ch/de/versorger/807/einwohnergemeinde-wiedlisbach/3257,https://trinkwasser.ch/de/versorger/807/einwohnergemeinde-wiedlisbach/3992/wiedlisbach,ok
+CH1009,Werthenstein,https://trinkwasser.ch/de/versorger/645/wv-schachen/484,https://trinkwasser.ch/de/versorger/645/wv-schachen/484/schachen-lu,ok
+CH1010,Escholzmatt-Marbach,https://trinkwasser.ch/de/versorger/1149/wasserversorgung-dorf-escholzmatt/3653,https://trinkwasser.ch/de/versorger/1149/wasserversorgung-dorf-escholzmatt/3653/dorf-escholzmatt,ok
+CH1022,Altwis,https://trinkwasser.ch/de/versorger/1570/brunnengenossenschaft-buchwald-altwis/3202,https://trinkwasser.ch/de/versorger/1570/brunnengenossenschaft-buchwald-altwis/3202/altwis-gemeinde-hitzkirch,ok
+CH1023,Ballwil,https://trinkwasser.ch/de/versorger/1505/wasserversorgung-ballwil-genossenschaft/3578,https://trinkwasser.ch/de/versorger/1505/wasserversorgung-ballwil-genossenschaft/3578/6275-ballwil-und-6275-ottenhusen-sowie-5645-fenkrieden,ok
+CH1024,Emmen,https://trinkwasser.ch/de/versorger/623/einwohnergemeinde-emmen/3553,https://trinkwasser.ch/de/versorger/623/einwohnergemeinde-emmen/3605/emmen-emmenbrucke,ok
+CH1031,Hochdorf,https://trinkwasser.ch/de/versorger/635/wwz-ag/3228,https://trinkwasser.ch/de/versorger/635/wwz-ag/3228/hochdorf,ok
+CH1032,Hohenrain,https://trinkwasser.ch/de/versorger/1525/wasserversorgunggenossenschaft-kleinwangen/3198,https://trinkwasser.ch/de/versorger/1525/wasserversorgunggenossenschaft-kleinwangen/3198/6277-kleinwangen,ok
+CH1039,Römerswil,https://trinkwasser.ch/de/versorger/635/wwz-ag/3260,https://trinkwasser.ch/de/versorger/635/wwz-ag/3260/romerswil,ok
+CH1054,Ebikon,https://trinkwasser.ch/de/versorger/1083/gemeinde-ebikon/624,https://trinkwasser.ch/de/versorger/1083/gemeinde-ebikon/624/adligenswil-buchrain-dierikon-ebikon,ok
+CH1058,Horw,https://trinkwasser.ch/de/versorger/1223/gemeinde-horw/3077,https://trinkwasser.ch/de/versorger/1223/gemeinde-horw/3077/horw,ok
+CH1061,Luzern,https://trinkwasser.ch/de/versorger/637/wv-littau-berg/588,https://trinkwasser.ch/de/versorger/637/wv-littau-berg/588/littau-berg-der-gemeindegebiete-luzern-malters-und-emmen,ok
+CH1062,Malters,https://trinkwasser.ch/de/versorger/939/wasserversorgung-gemeinde-malters/2694,https://trinkwasser.ch/de/versorger/939/wasserversorgung-gemeinde-malters/2694/malters-untere-druckzone,ok
+CH1063,Meggen,https://trinkwasser.ch/de/versorger/1622/wasserversorgung-meggen/3805,https://trinkwasser.ch/de/versorger/1622/wasserversorgung-meggen/3805/wasserversorgung-meggen,ok
+CH1065,Root,https://trinkwasser.ch/de/versorger/1455/wasserversorgung-unteres-rontal/3341,https://trinkwasser.ch/de/versorger/1455/wasserversorgung-unteres-rontal/3341/wasserversorgung-unteres-rontal,ok
+CH1068,Vitznau,https://trinkwasser.ch/de/versorger/891/wasserversorgung-vitznau/3162,https://trinkwasser.ch/de/versorger/891/wasserversorgung-vitznau/3162/gemeinde-vitznau,ok
+CH1069,Weggis,https://trinkwasser.ch/de/versorger/1213/wasserversorgung-weggis/3164,https://trinkwasser.ch/de/versorger/1213/wasserversorgung-weggis/3164/gemeinde-weggis,ok
+CH1082,Büron,https://trinkwasser.ch/de/versorger/1337/wasserversorgung-buron/3034,https://trinkwasser.ch/de/versorger/1337/wasserversorgung-buron/3034/messwerte-versorgungsgebiet-buron,ok
+CH1085,Geuensee,https://trinkwasser.ch/de/versorger/935/wasserversorgungsgenossenschaft-geuensee/3223,https://trinkwasser.ch/de/versorger/935/wasserversorgungsgenossenschaft-geuensee/3223/niederzone-wvg,ok
+CH1089,Knutwil,https://trinkwasser.ch/de/versorger/1102/wasserversorgung-gemeinde-knutwil/3902,https://trinkwasser.ch/de/versorger/1102/wasserversorgung-gemeinde-knutwil/3120/gemeinde-knutwil-und-kaltbach-gemeinde-mauensee,ok
+CH1091,Mauensee,https://trinkwasser.ch/de/versorger/1317/jost-troxler/3233,https://trinkwasser.ch/de/versorger/1317/jost-troxler/3233/bognau,ok
+CH1093,Neuenkirch,https://trinkwasser.ch/de/versorger/640/wasserversorgungsgenossenschaft-neuenkirch/3668,https://trinkwasser.ch/de/versorger/640/wasserversorgungsgenossenschaft-neuenkirch/3668/niederzone-neuenkirch-unterer-dorfteil-und-sempach-station,ok
+CH1097,Rickenbach (LU),https://trinkwasser.ch/de/versorger/1079/wasserversorgungs-genossenschaft-rickenbach/3867,https://trinkwasser.ch/de/versorger/1079/wasserversorgungs-genossenschaft-rickenbach/3867/dorf,ok
+CH1098,Ruswil,https://trinkwasser.ch/de/versorger/669/korporation-dorf-ruswil/3525,https://trinkwasser.ch/de/versorger/669/korporation-dorf-ruswil/3525/ruswil,ok
+CH1100,Schlierbach,https://trinkwasser.ch/de/versorger/1012/wvg-schlierbach/3013,https://trinkwasser.ch/de/versorger/1012/wvg-schlierbach/3013/schlierbach-etzelwil,ok
+CH1104,Triengen,https://trinkwasser.ch/de/versorger/810/korporation-wasserversorgung-triengen/3035,https://trinkwasser.ch/de/versorger/810/korporation-wasserversorgung-triengen/3035/triengen-dorfteil-wilihof,ok
+CH1107,Wolhusen,https://trinkwasser.ch/de/versorger/1526/wasserversorgung-werthenstein/3488,https://trinkwasser.ch/de/versorger/1526/wasserversorgung-werthenstein/3488/wolhusen-dorf-wolhusen-markt-werthenstein-horuti-hochweid-ruswil,ok
+CH1127,Egolzwil,https://trinkwasser.ch/de/versorger/1517/wasserversorgung-egolzwil/3580,https://trinkwasser.ch/de/versorger/1517/wasserversorgung-egolzwil/3580/wasserversorgung-egolzwil,ok
+CH1136,Menznau,https://trinkwasser.ch/de/versorger/1142/wasserversorgung-menznau/2747,https://trinkwasser.ch/de/versorger/1142/wasserversorgung-menznau/2747/menznau,ok
+CH1139,Pfaffnau,https://trinkwasser.ch/de/versorger/1532/wasserversorgung-pfaffnau/3701,https://trinkwasser.ch/de/versorger/1532/wasserversorgung-pfaffnau/3701/pfaffnau,ok
+CH1146,Wauwil,https://trinkwasser.ch/de/versorger/1477/wasserversorgung-wauwil/3028,https://trinkwasser.ch/de/versorger/1477/wasserversorgung-wauwil/3028/hochzone-wauwil,ok
+CH1204,Bauen,https://trinkwasser.ch/de/versorger/798/wasserversorgung-seedorf/3491,https://trinkwasser.ch/de/versorger/798/wasserversorgung-seedorf/3491/gemeinde-seedorf-ortsteil-6466-bauen,ok
+CH1206,Erstfeld,https://trinkwasser.ch/de/versorger/683/gemeindewerke-erstfeld/3621,https://trinkwasser.ch/de/versorger/683/gemeindewerke-erstfeld/3621/erstfeld,ok
+CH1207,Flüelen,https://trinkwasser.ch/de/versorger/1124/wasserversorgung-gemeinde-fluelen/3313,https://trinkwasser.ch/de/versorger/1124/wasserversorgung-gemeinde-fluelen/3313/gemeinde-fluelen,ok
+CH1208,Göschenen,https://trinkwasser.ch/de/versorger/1135/wasserversorgung-goschenen/3706,https://trinkwasser.ch/de/versorger/1135/wasserversorgung-goschenen/3706/wasserversorgung-goschenen,ok
+CH1213,Schattdorf,https://trinkwasser.ch/de/versorger/642/wasserversorgung-schattdorf/3652,https://trinkwasser.ch/de/versorger/642/wasserversorgung-schattdorf/3652/schattdorf-exkl-haldi,ok
+CH1214,Seedorf (UR),https://trinkwasser.ch/de/versorger/798/wasserversorgung-seedorf/3493,https://trinkwasser.ch/de/versorger/798/wasserversorgung-seedorf/3493/gemeinde-seedorf-ortsteil-6462-seedorf-ur,ok
+CH1323,Wollerau,https://trinkwasser.ch/de/versorger/698/korporation-wollerau/3623,https://trinkwasser.ch/de/versorger/698/korporation-wollerau/3623/gemeinden-feusisberg-wollerau-und-die-ortsteile-wilen-sowie-bach-der-gemeinde-freienbach,ok
+CH1331,Küssnacht (SZ),https://trinkwasser.ch/de/versorger/1094/wasserversorgung-kussnacht-am-rigi/3381,https://trinkwasser.ch/de/versorger/1094/wasserversorgung-kussnacht-am-rigi/3381/bezirk-kussnacht-am-rigi,ok
+CH1341,Altendorf,https://trinkwasser.ch/de/versorger/929/wasserversorgung-altendorf/3775,https://trinkwasser.ch/de/versorger/929/wasserversorgung-altendorf/3775/gemeinde-altendorf-innerhalb-bauzonen,ok
+CH1343,Innerthal,https://trinkwasser.ch/de/versorger/673/wasserversorgung-innerthal/3877,https://trinkwasser.ch/de/versorger/673/wasserversorgung-innerthal/3877/innerthal,ok
+CH1344,Lachen,https://trinkwasser.ch/de/versorger/1139/ew-lachen-ag/3383,https://trinkwasser.ch/de/versorger/1139/ew-lachen-ag/3383/lachen-sz,ok
+CH1348,Vorderthal,https://trinkwasser.ch/de/versorger/1159/vorderthal/3620,https://trinkwasser.ch/de/versorger/1159/vorderthal/3620/vorderthal,ok
+CH1362,Arth,https://trinkwasser.ch/de/versorger/841/gemeindewerke-arth/3454,https://trinkwasser.ch/de/versorger/841/gemeindewerke-arth/3454/goldau-oberarth-arth,ok
+CH1370,Rothenthurm,https://trinkwasser.ch/de/versorger/1067/wasserversorgung-rothenthurm-und-biberegg/3769,https://trinkwasser.ch/de/versorger/1067/wasserversorgung-rothenthurm-und-biberegg/3769/rothenthurm-dorf-1-altmatt-und-biberegg,ok
+CH1371,Sattel,https://trinkwasser.ch/de/versorger/900/wasserversorgung-sattel/3813,https://trinkwasser.ch/de/versorger/900/wasserversorgung-sattel/3813/wv-sattel,ok
+CH1372,Schwyz,https://trinkwasser.ch/de/versorger/646/wasserversorgungsgenossenschaft-loo-obdorf/2644,https://trinkwasser.ch/de/versorger/646/wasserversorgungsgenossenschaft-loo-obdorf/2644/loo-obdorf,ok
+CH1402,Engelberg,https://trinkwasser.ch/de/versorger/1138/wasserversorgung-ag-engelberg/3719,https://trinkwasser.ch/de/versorger/1138/wasserversorgung-ag-engelberg/3719/engelberg,ok
+CH1405,Lungern,https://trinkwasser.ch/de/versorger/686/wasserversorgung-lungern-obsee/2673,https://trinkwasser.ch/de/versorger/686/wasserversorgung-lungern-obsee/2673/schweiz,ok
+CH1406,Sachseln,https://trinkwasser.ch/de/versorger/1118/wasserversorgung-sachseln/2927,https://trinkwasser.ch/de/versorger/1118/wasserversorgung-sachseln/2927/sachseln,ok
+CH1501,Beckenried,https://trinkwasser.ch/de/versorger/1178/gemeindewerk-beckenried/3158,https://trinkwasser.ch/de/versorger/1178/gemeindewerk-beckenried/3158/wasserversorgung-beckenried,ok
+CH1503,Dallenwil,https://trinkwasser.ch/de/versorger/1188/dallenwilwiesenberg/3041,https://trinkwasser.ch/de/versorger/1188/dallenwilwiesenberg/3041/wiesenberg,ok
+CH1505,Ennetbürgen,https://trinkwasser.ch/de/versorger/868/wasserversorgung-ennetburgen/3683,https://trinkwasser.ch/de/versorger/868/wasserversorgung-ennetburgen/3683/ennetburgen,ok
+CH1508,Oberdorf (NW),https://trinkwasser.ch/de/versorger/980/wasserversorgung-stans/3413,https://trinkwasser.ch/de/versorger/980/wasserversorgung-stans/3413/stans-hochzone-buren,ok
+CH1509,Stans,https://trinkwasser.ch/de/versorger/980/wasserversorgung-stans/3414,https://trinkwasser.ch/de/versorger/980/wasserversorgung-stans/3414/stans-oberdorf-buren,ok
+CH1630,Glarus Nord,https://trinkwasser.ch/de/versorger/976/wasserversorgung-glarus-nord/2917,https://trinkwasser.ch/de/versorger/976/wasserversorgung-glarus-nord/2917/niederurnen,ok
+CH1632,Glarus,https://trinkwasser.ch/de/versorger/681/technische-betriebe-glarus/3442,https://trinkwasser.ch/de/versorger/681/technische-betriebe-glarus/3442/gemeinde-glarus,ok
+CH1701,Baar,https://trinkwasser.ch/de/versorger/711/korporation-baar-dorf/3025,https://trinkwasser.ch/de/versorger/711/korporation-baar-dorf/3025/baar,ok
+CH1702,Cham,https://trinkwasser.ch/de/versorger/635/wwz-ag/3230,https://trinkwasser.ch/de/versorger/635/wwz-ag/3230/cham-hagendorn-und-hunenberg,ok
+CH1704,Menzingen,https://trinkwasser.ch/de/versorger/856/wassergenossenschaft-finstersee/2629,https://trinkwasser.ch/de/versorger/856/wassergenossenschaft-finstersee/2570/dorf-finstersee,ok
+CH1705,Neuheim,https://trinkwasser.ch/de/versorger/635/wwz-ag/3229,https://trinkwasser.ch/de/versorger/635/wwz-ag/3229/walterswil-sihlbrugg,ok
+CH1706,Oberägeri,https://trinkwasser.ch/de/versorger/1605/einwohnergemeinde-oberageri/3735,https://trinkwasser.ch/de/versorger/1605/einwohnergemeinde-oberageri/3735/zonen-moos-alosen-boschi,ok
+CH1708,Steinhausen,https://trinkwasser.ch/de/versorger/1219/wasser-und-elektrizitatswerk-steinhausen-ag/3039,https://trinkwasser.ch/de/versorger/1219/wasser-und-elektrizitatswerk-steinhausen-ag/3039/gemeinde-steinhausen,ok
+CH1709,Unterägeri,https://trinkwasser.ch/de/versorger/725/korporation-unterageri/3329,https://trinkwasser.ch/de/versorger/725/korporation-unterageri/3329/unterageri-zone-dorf-neuageri,ok
+CH1710,Walchwil,https://trinkwasser.ch/de/versorger/820/wasserversorgung-walchwil/3633,https://trinkwasser.ch/de/versorger/820/wasserversorgung-walchwil/3633/walchwil,ok
+CH1711,Zug,https://trinkwasser.ch/de/versorger/635/wwz-ag/3227,https://trinkwasser.ch/de/versorger/635/wwz-ag/3227/zug,ok
+CH2054,Estavayer,https://trinkwasser.ch/de/versorger/981/commune-destavayer/2982,https://trinkwasser.ch/de/versorger/981/commune-destavayer/2982/ville-destavayer-le-lac-et-villages-raccordes-au-grac,ok
+CH2063,Billens-Hennens,https://trinkwasser.ch/de/versorger/1362/eausud-sa/3049,https://trinkwasser.ch/de/versorger/1362/eausud-sa/3049/billens-hennens-rsg,ok
+CH2102,Ursy,https://trinkwasser.ch/de/versorger/1224/commune-dursy/185,https://trinkwasser.ch/de/versorger/1224/commune-dursy/185/ursy-vauderens-vuarmarens,ok
+CH2114,Villorsonnens,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3572,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3572/villorsonnens,ok
+CH2122,Pont-en-Ogoz,https://trinkwasser.ch/de/versorger/1328/eausud-sa/3065,https://trinkwasser.ch/de/versorger/1328/eausud-sa/3065/pont-en-ogoz-zone-dalimentation-reservoir-des-monts,ok
+CH2125,Bulle,https://trinkwasser.ch/de/versorger/869/eausud-sa/3046,https://trinkwasser.ch/de/versorger/869/eausud-sa/3046/bulle-tour-de-treme-zone-dalimenation-de-vaucens-voir-plan-photo,ok
+CH2134,Grandvillard,https://trinkwasser.ch/de/versorger/1483/commune-de-grandvillard/3066,https://trinkwasser.ch/de/versorger/1483/commune-de-grandvillard/3066/grandvillard,ok
+CH2138,Jaun,https://trinkwasser.ch/de/versorger/762/gemeinde-jaun/3484,https://trinkwasser.ch/de/versorger/762/gemeinde-jaun/3484/gemeinde-jaun,ok
+CH2145,Le Pâquier (FR),https://trinkwasser.ch/de/versorger/1466/eausud-sa/3056,https://trinkwasser.ch/de/versorger/1466/eausud-sa/3056/le-paquier-reseau-inferieur,ok
+CH2153,Sorens,https://trinkwasser.ch/de/versorger/1328/eausud-sa/3061,https://trinkwasser.ch/de/versorger/1328/eausud-sa/3061/sorens,ok
+CH2196,Fribourg,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3598,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3598/fribourg,ok
+CH2233,Hauterive (FR),https://trinkwasser.ch/de/versorger/1042/sinef-sa/3573,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3573/hauterive,ok
+CH2237,Prez,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3833,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3833/noreaz-commune-de-prez,ok
+CH2254,Courtepin,https://trinkwasser.ch/de/versorger/1042/sinef-sa/2631,https://trinkwasser.ch/de/versorger/1042/sinef-sa/2631/villarepos-commune-de-courtepin,ok
+CH2272,Misery-Courtion,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3612,https://trinkwasser.ch/de/versorger/1042/sinef-sa/3612/misery-courtion,ok
+CH2291,Alterswil,https://trinkwasser.ch/de/versorger/1629/tafers/3961,https://trinkwasser.ch/de/versorger/1629/tafers/3961/100-01-tafers-reservoir-ruteli,ok
+CH2401,Egerkingen,https://trinkwasser.ch/de/versorger/892/tba-energie-ag/3038,https://trinkwasser.ch/de/versorger/892/tba-energie-ag/3038/aarburg,ok
+CH2422,Balsthal,https://trinkwasser.ch/de/versorger/781/wasserversorgung-balsthal/3324,https://trinkwasser.ch/de/versorger/781/wasserversorgung-balsthal/3994/balsthal,ok
+CH2423,Gänsbrunnen,https://trinkwasser.ch/de/versorger/672/welschenrohr-gansbrunnen/3807,https://trinkwasser.ch/de/versorger/672/welschenrohr-gansbrunnen/3807/gansbrunnen,ok
+CH2429,Welschenrohr,https://trinkwasser.ch/de/versorger/672/welschenrohr-gansbrunnen/3806,https://trinkwasser.ch/de/versorger/672/welschenrohr-gansbrunnen/3806/welschenrohr,ok
+CH2445,Biezwil,https://trinkwasser.ch/de/versorger/1341/wasserversorgung-biezwil/2298,https://trinkwasser.ch/de/versorger/1341/wasserversorgung-biezwil/2298/biezwil,ok
+CH2461,Schnottwil,https://trinkwasser.ch/de/versorger/1585/wasserversorgung-schnottwil/3704,https://trinkwasser.ch/de/versorger/1585/wasserversorgung-schnottwil/3704/wasserversorgung-schnottwil,ok
+CH2464,Lüsslingen-Nennigkofen,https://trinkwasser.ch/de/versorger/1451/wasserversorgung-4574-lusslingen-nennigkofen/3010,https://trinkwasser.ch/de/versorger/1451/wasserversorgung-4574-lusslingen-nennigkofen/3010/lusslingen-nennigkofen,ok
+CH2465,Buchegg,https://trinkwasser.ch/de/versorger/1126/zweckverband-wasserversorgung-mittlerer-bucheggberg/2479,https://trinkwasser.ch/de/versorger/1126/zweckverband-wasserversorgung-mittlerer-bucheggberg/2479/wv-hessigkofen-tscheppach,ok
+CH2476,Hofstetten-Flüh,https://trinkwasser.ch/de/versorger/1187/whl-ag/3421,https://trinkwasser.ch/de/versorger/1187/whl-ag/3421/solothurnisches-leimental,ok
+CH2480,Seewen,https://trinkwasser.ch/de/versorger/1409/wasserversorgung-seewen-so/3516,https://trinkwasser.ch/de/versorger/1409/wasserversorgung-seewen-so/3516/wasserversorgung-seewen-so,ok
+CH2481,Witterswil,https://trinkwasser.ch/de/versorger/1513/wasserversorgung-witterswil/3016,https://trinkwasser.ch/de/versorger/1513/wasserversorgung-witterswil/3016/gemeinde-witterswil-und-battwil-ost,ok
+CH2493,Lostorf,https://trinkwasser.ch/de/versorger/1043/einwohnergemeinde-lostorf/2861,https://trinkwasser.ch/de/versorger/1043/einwohnergemeinde-lostorf/2861/lostorf,ok
+CH2517,Derendingen,https://trinkwasser.ch/de/versorger/682/wasserversorgung-wasseramt-ag/3707,https://trinkwasser.ch/de/versorger/682/wasserversorgung-wasseramt-ag/3707/wasserversorgung-wasseramt-ag,ok
+CH2519,Gerlafingen,https://trinkwasser.ch/de/versorger/1078/wasserversorgung-gerlafingen/3910,https://trinkwasser.ch/de/versorger/1078/wasserversorgung-gerlafingen/3910/gerlafingen,ok
+CH2527,Luterbach,https://trinkwasser.ch/de/versorger/787/einwohnergemeinde-luterbach/3499,https://trinkwasser.ch/de/versorger/787/einwohnergemeinde-luterbach/3499/luterbach,ok
+CH2534,Zuchwil,https://trinkwasser.ch/de/versorger/663/wv-zuchwil/1298,,not found
+CH2542,Bellach,https://trinkwasser.ch/de/versorger/1554/gemeinde-bellach/3754,https://trinkwasser.ch/de/versorger/1554/gemeinde-bellach/3754/bellach-untere-zone,ok
+CH2546,Grenchen,https://trinkwasser.ch/de/versorger/1433/swg/3348,https://trinkwasser.ch/de/versorger/1433/swg/3348/wasserversorgung-grenchen-wvg,ok
+CH2547,Günsberg,https://trinkwasser.ch/de/versorger/793/einwohnergemeinde-gunsberg-wasserversorgung/3090,https://trinkwasser.ch/de/versorger/793/einwohnergemeinde-gunsberg-wasserversorgung/3090/einwohnergemeinde-gunsberg,ok
+CH2553,Oberdorf (SO),https://trinkwasser.ch/de/versorger/1619/oberdorf/3760,https://trinkwasser.ch/de/versorger/1619/oberdorf/3760/gemeinde-oberdorf,ok
+CH2572,Däniken,https://trinkwasser.ch/de/versorger/1467/wasserversorgung-daniken/2006,https://trinkwasser.ch/de/versorger/1467/wasserversorgung-daniken/2006/gemeinde-daniken,ok
+CH2573,Dulliken,https://trinkwasser.ch/de/versorger/816/4657-dulliken/3888,https://trinkwasser.ch/de/versorger/816/4657-dulliken/3888/dulliken-dorf-dulliken-weiler-engelberg,ok
+CH2581,Olten,https://trinkwasser.ch/de/versorger/709/stadtische-betriebe-olten/3187,https://trinkwasser.ch/de/versorger/709/stadtische-betriebe-olten/3187/olten-trimbach,ok
+CH2586,Wangen bei Olten,https://trinkwasser.ch/de/versorger/789/wasserversorgung-wangen-bei-olten/3725,https://trinkwasser.ch/de/versorger/789/wasserversorgung-wangen-bei-olten/3725/gemeinden-wangen-bei-olten-und-rickenbach-so,ok
+CH2601,Solothurn,https://trinkwasser.ch/de/versorger/853/regio-energie-solothurn/3968,https://trinkwasser.ch/de/versorger/853/regio-energie-solothurn/3968/stadt-solothurn,ok
+CH2613,Breitenbach,https://trinkwasser.ch/de/versorger/1295/wasserversorgung-breitenbach/3651,https://trinkwasser.ch/de/versorger/1295/wasserversorgung-breitenbach/3651/wasserversorgung-breitenbach-niederzone,ok
+CH2616,Fehren,https://trinkwasser.ch/de/versorger/1473/gemeinde-fehren/3246,https://trinkwasser.ch/de/versorger/1473/gemeinde-fehren/3246/fehren,ok
+CH2763,Arlesheim,https://trinkwasser.ch/de/versorger/1286/wasserversorgung-arlesheim/3448,https://trinkwasser.ch/de/versorger/1286/wasserversorgung-arlesheim/3448/4144-arlesheim,ok
+CH2766,Birsfelden,https://trinkwasser.ch/de/versorger/703/birsfelden/3310,https://trinkwasser.ch/de/versorger/703/birsfelden/3310/gemeinde-birsfelden,ok
+CH2770,Muttenz,https://trinkwasser.ch/de/versorger/1271/wasserversorgung-muttenz/3556,https://trinkwasser.ch/de/versorger/1271/wasserversorgung-muttenz/3556/wv-muttenz,ok
+CH2773,Reinach (BL),https://trinkwasser.ch/de/versorger/1021/wasserwerk-reinach-und-umgebung/3911,https://trinkwasser.ch/de/versorger/1021/wasserwerk-reinach-und-umgebung/2756/birstal-und-leimental,ok
+CH2774,Schönenbuch,https://trinkwasser.ch/de/versorger/1346/gemeinde-schonenbuch/3501,https://trinkwasser.ch/de/versorger/1346/gemeinde-schonenbuch/3501/gemeinde-schonenbuch,ok
+CH2787,Laufen,https://trinkwasser.ch/de/versorger/1257/wasserversorgung-der-stadt-laufen/3425,https://trinkwasser.ch/de/versorger/1257/wasserversorgung-der-stadt-laufen/3425/stadt-laufen,ok
+CH2791,Röschenz,https://trinkwasser.ch/de/versorger/1258/wasserversorgung-der-gemeinde-roschenz/3057,https://trinkwasser.ch/de/versorger/1258/wasserversorgung-der-gemeinde-roschenz/3057/trinkwasserversorgung-roschenz,ok
+CH2793,Zwingen,https://trinkwasser.ch/de/versorger/1194/wasserverbund-birstal-wvb/3410,https://trinkwasser.ch/de/versorger/1194/wasserverbund-birstal-wvb/3410/wvb-bestehend-aus-den-wasserversorgungsgemeinden-zwingen-blauen-laufen-nenzlingen,ok
+CH2828,Lausen,https://trinkwasser.ch/de/versorger/1324/gemeinde-lausen/3952,https://trinkwasser.ch/de/versorger/1324/gemeinde-lausen/3952/gemeinde-lausen,ok
+CH2829,Liestal,https://trinkwasser.ch/de/versorger/1117/stadt-liestal/3696,https://trinkwasser.ch/de/versorger/1117/stadt-liestal/3696/liestal,ok
+CH2830,Lupsingen,https://trinkwasser.ch/de/versorger/852/wasserversorgung-lupsingen/3365,https://trinkwasser.ch/de/versorger/852/wasserversorgung-lupsingen/3365/lupsingen,ok
+CH2842,Böckten,https://trinkwasser.ch/de/versorger/859/wasserversorgung-sissach-wvs/3390,https://trinkwasser.ch/de/versorger/859/wasserversorgung-sissach-wvs/3390/gemeinde-sissach,ok
+CH2844,Buus,https://trinkwasser.ch/de/versorger/1400/wasserversorgung-buus/3626,https://trinkwasser.ch/de/versorger/1400/wasserversorgung-buus/3626/buus,ok
+CH2846,Gelterkinden,https://trinkwasser.ch/de/versorger/1116/einwohnergemeinde-gelterkinden/3119,https://trinkwasser.ch/de/versorger/1116/einwohnergemeinde-gelterkinden/3119/gelterkinden,ok
+CH2852,Läufelfingen,https://trinkwasser.ch/de/versorger/1145/gemeinde-laufelfingen/2156,https://trinkwasser.ch/de/versorger/1145/gemeinde-laufelfingen/2156/gemeindegebiet-laufelfingen,ok
+CH2856,Ormalingen,https://trinkwasser.ch/de/versorger/1335/brunnenmeisterei-gelterkinden-ormalingen-rothenfluh/3121,https://trinkwasser.ch/de/versorger/1335/brunnenmeisterei-gelterkinden-ormalingen-rothenfluh/3121/wasserversorgung-ormalingen,ok
+CH2858,Rothenfluh,https://trinkwasser.ch/de/versorger/1410/wasserversorgung-rothenfluh/3123,https://trinkwasser.ch/de/versorger/1410/wasserversorgung-rothenfluh/3123/rothenfluh,ok
+CH2882,Bennwil,https://trinkwasser.ch/de/versorger/1584/wasserversorgung-bennwil/3326,https://trinkwasser.ch/de/versorger/1584/wasserversorgung-bennwil/3326/bennwil,ok
+CH2884,Diegten,https://trinkwasser.ch/de/versorger/1553/wasserversorgung-diegten/2972,https://trinkwasser.ch/de/versorger/1553/wasserversorgung-diegten/2972/gemeindegebiet-diegten,ok
+CH2890,Liedertswil,https://trinkwasser.ch/de/versorger/1397/gemeinde-liedertswil/1212,https://trinkwasser.ch/de/versorger/1397/gemeinde-liedertswil/1212/gemeinde-liedertswil,ok
+CH2892,Oberdorf (BL),https://trinkwasser.ch/de/versorger/1368/tschudin-haustechnik-ag/1035,https://trinkwasser.ch/de/versorger/1368/tschudin-haustechnik-ag/1035/wasserversorgung-oberdorf,ok
+CH2903,Löhningen,https://trinkwasser.ch/de/versorger/1160/wasserversorgung-lohningen/3684,https://trinkwasser.ch/de/versorger/1160/wasserversorgung-lohningen/3684/lohningen,ok
+CH2914,Büttenhardt,https://trinkwasser.ch/de/versorger/910/rwv-reiat-wasserversorgung-lohn-stetten-buttenhardt/2795,https://trinkwasser.ch/de/versorger/910/rwv-reiat-wasserversorgung-lohn-stetten-buttenhardt/2795/rwv-reiat-wasserversorgung-lohn-stetten-buttenhardt,ok
+CH2920,Thayngen,https://trinkwasser.ch/de/versorger/1222/einwohnergemeinde-thayngen/3538,https://trinkwasser.ch/de/versorger/1222/einwohnergemeinde-thayngen/3538/thayngen-reiat,ok
+CH2952,Schleitheim,https://trinkwasser.ch/de/versorger/1338/schleitheim/3625,https://trinkwasser.ch/de/versorger/1338/schleitheim/3625/schleitheim,ok
+CH2964,Stein am Rhein,https://trinkwasser.ch/de/versorger/1071/wasserversorgung-stein-am-rhein/3222,https://trinkwasser.ch/de/versorger/1071/wasserversorgung-stein-am-rhein/3222/8260-stein-am-rhein,ok
+CH3001,Herisau,https://trinkwasser.ch/de/versorger/688/wasserversorgung-herisau/3490,https://trinkwasser.ch/de/versorger/688/wasserversorgung-herisau/2559/herisau,ok
+CH3022,Gais,https://trinkwasser.ch/de/versorger/1501/gais-ar/3036,https://trinkwasser.ch/de/versorger/1501/gais-ar/3036/gemeinde-gais,ok
+CH3023,Speicher,https://trinkwasser.ch/de/versorger/919/wasserversorgung-speicher/3722,https://trinkwasser.ch/de/versorger/919/wasserversorgung-speicher/3722/speicher-und-speicherschwendi,ok
+CH3024,Teufen (AR),https://trinkwasser.ch/de/versorger/1039/wasserversorgung-teufen/3492,https://trinkwasser.ch/de/versorger/1039/wasserversorgung-teufen/3492/teufenniederteufenlustmuhle,ok
+CH3032,Heiden,https://trinkwasser.ch/de/versorger/1595/wasserversorgung-heiden/3509,https://trinkwasser.ch/de/versorger/1595/wasserversorgung-heiden/3509/heiden,ok
+CH3037,Walzenhausen,https://trinkwasser.ch/de/versorger/1618/wasserversorgung-walzenhausen/3814,https://trinkwasser.ch/de/versorger/1618/wasserversorgung-walzenhausen/3814/wasserversorgung-walzenhausen,ok
+CH3101,Appenzell,https://trinkwasser.ch/de/versorger/767/energie-und-wasserversorgung-appenzell/3217,https://trinkwasser.ch/de/versorger/767/energie-und-wasserversorgung-appenzell/3217/wv-appenzell,ok
+CH3111,Oberegg,https://trinkwasser.ch/de/versorger/1292/wasserversorgung-oberegg/2578,https://trinkwasser.ch/de/versorger/1292/wasserversorgung-oberegg/2578/oberegg-st-anton,ok
+CH3203,St. Gallen,https://trinkwasser.ch/de/versorger/668/stgaller-stadtwerke/3272,https://trinkwasser.ch/de/versorger/668/stgaller-stadtwerke/3272/stadt-stgallen,ok
+CH3211,Berg (SG),https://trinkwasser.ch/de/versorger/1371/wasserkorporation-freidorf-watt/1960,https://trinkwasser.ch/de/versorger/1371/wasserkorporation-freidorf-watt/1960/quellwasser-mammertshofen,ok
+CH3212,Eggersriet,https://trinkwasser.ch/de/versorger/1388/elektra-und-wasser-korporation-grub-sg/3654,https://trinkwasser.ch/de/versorger/1388/elektra-und-wasser-korporation-grub-sg/3654/9036-grub,ok
+CH3213,Goldach,https://trinkwasser.ch/de/versorger/740/technische-betriebe-goldach/3415,https://trinkwasser.ch/de/versorger/740/technische-betriebe-goldach/3415/unterzone-goldach,ok
+CH3215,Rorschach,https://trinkwasser.ch/de/versorger/1405/technische-betriebe-rorschach/1264,https://trinkwasser.ch/de/versorger/1405/technische-betriebe-rorschach/1264/stadt-rorschach,ok
+CH3216,Rorschacherberg,https://trinkwasser.ch/de/versorger/918/wasserversorgung-rorschacherberg/3649,https://trinkwasser.ch/de/versorger/918/wasserversorgung-rorschacherberg/3649/rorschacherberg-sud-und-nordwest,ok
+CH3218,Tübach,https://trinkwasser.ch/de/versorger/678/wasserversorgung-tubach/3832,https://trinkwasser.ch/de/versorger/678/wasserversorgung-tubach/3832/tubach,ok
+CH3219,Untereggen,https://trinkwasser.ch/de/versorger/1436/gemeinde-untereggen/3386,https://trinkwasser.ch/de/versorger/1436/gemeinde-untereggen/3386/das-ganze-versorgungsnetz,ok
+CH3231,Au (SG),https://trinkwasser.ch/de/versorger/1479/wasserversorgung-politische-gemeinde-au/2075,https://trinkwasser.ch/de/versorger/1479/wasserversorgung-politische-gemeinde-au/2075/politische-gemeinde-au,ok
+CH3235,Rheineck,https://trinkwasser.ch/de/versorger/1087/werke-rheineck/3183,https://trinkwasser.ch/de/versorger/1087/werke-rheineck/3183/stadt-rheineck,ok
+CH3237,Thal,https://trinkwasser.ch/de/versorger/721/technische-betriebe-thal/696,https://trinkwasser.ch/de/versorger/721/technische-betriebe-thal/696/thal,ok
+CH3251,Altstätten,https://trinkwasser.ch/de/versorger/901/wasserwerk-altstatten/3680,https://trinkwasser.ch/de/versorger/901/wasserwerk-altstatten/3680/altstatten,ok
+CH3254,Oberriet (SG),https://trinkwasser.ch/de/versorger/1485/wasserversorgung-oberriet/2087,https://trinkwasser.ch/de/versorger/1485/wasserversorgung-oberriet/2087/politische-gemeinde-oberriet,ok
+CH3256,Rüthi (SG),https://trinkwasser.ch/de/versorger/881/ruthi/3267,https://trinkwasser.ch/de/versorger/881/ruthi/3267/ruthi,ok
+CH3271,Buchs (SG),https://trinkwasser.ch/de/versorger/899/ewb-elektrizitats-und-wasserwerk-der-stadt-buchs/3482,https://trinkwasser.ch/de/versorger/899/ewb-elektrizitats-und-wasserwerk-der-stadt-buchs/3482/buchs-sg,ok
+CH3272,Gams,https://trinkwasser.ch/de/versorger/694/wasserversorgung-gams/3562,https://trinkwasser.ch/de/versorger/694/wasserversorgung-gams/3562/gemeinde-gams,ok
+CH3274,Sennwald,https://trinkwasser.ch/de/versorger/636/wasserversorgung-sennwald/729,https://trinkwasser.ch/de/versorger/636/wasserversorgung-sennwald/729/politische-gemeinde-sennwald,ok
+CH3276,Wartau,https://trinkwasser.ch/de/versorger/1387/elektro-und-wasserkorporation-wartau/3172,https://trinkwasser.ch/de/versorger/1387/elektro-und-wasserkorporation-wartau/3172/dorfzone-azmoos,ok
+CH3291,Bad Ragaz,https://trinkwasser.ch/de/versorger/1598/wasserversorgung-bad-ragaz/3699,https://trinkwasser.ch/de/versorger/1598/wasserversorgung-bad-ragaz/3699/bad-ragaz,ok
+CH3292,Flums,https://trinkwasser.ch/de/versorger/763/wasserwerk-vaduz/3600,https://trinkwasser.ch/de/versorger/763/wasserwerk-vaduz/3600/vaduz,ok
+CH3293,Mels,https://trinkwasser.ch/de/versorger/801/wasserversorgung-triesenberg/3584,https://trinkwasser.ch/de/versorger/801/wasserversorgung-triesenberg/3584/malbun,ok
+CH3295,Quarten,https://trinkwasser.ch/de/versorger/1167/wasserversorgung-der-ortsgemeinde-quarten/1857,https://trinkwasser.ch/de/versorger/1167/wasserversorgung-der-ortsgemeinde-quarten/1857/quarten-und-unterterzen,ok
+CH3297,Vilters-Wangs,https://trinkwasser.ch/de/versorger/1263/wasserversorgung-vilters-wangs/3929,https://trinkwasser.ch/de/versorger/1263/wasserversorgung-vilters-wangs/3929/wangs-hangzone-1,ok
+CH3311,Amden,https://trinkwasser.ch/de/versorger/1441/politische-gemeinde-amden/3122,https://trinkwasser.ch/de/versorger/1441/politische-gemeinde-amden/3122/amden-dorf,ok
+CH3312,Benken (SG),https://trinkwasser.ch/de/versorger/987/wasserkorporation-benken-sg/3277,https://trinkwasser.ch/de/versorger/987/wasserkorporation-benken-sg/3277/benken-sg,ok
+CH3313,Kaltbrunn,https://trinkwasser.ch/de/versorger/878/wasserkorporation-kaltbrunn/2310,https://trinkwasser.ch/de/versorger/878/wasserkorporation-kaltbrunn/2310/kaltbrunn,ok
+CH3315,Schänis,https://trinkwasser.ch/de/versorger/679/wasserkorporation-schanis/3954,https://trinkwasser.ch/de/versorger/679/wasserkorporation-schanis/3954/schanis-dorf-schanis-rufi-maseltrangen,ok
+CH3316,Weesen,https://trinkwasser.ch/de/versorger/808/wasserversorgung-weesen/3955,https://trinkwasser.ch/de/versorger/808/wasserversorgung-weesen/3955/weesen,ok
+CH3339,Uznach,https://trinkwasser.ch/de/versorger/795/wasserversorgung-uznach/3299,https://trinkwasser.ch/de/versorger/795/wasserversorgung-uznach/3299/uznach-ernetschwilerstrasse-bis-hegnerstrasse-obere-druckzone,ok
+CH3340,Rapperswil-Jona,https://trinkwasser.ch/de/versorger/666/genossenschaft-wasserversorgung-rapperswil-jona/3883,https://trinkwasser.ch/de/versorger/666/genossenschaft-wasserversorgung-rapperswil-jona/3883/rapperswil-jona-druckzone-bollingen,ok
+CH3341,Gommiswald,https://trinkwasser.ch/de/versorger/974/wasserversorgung-gommiswald/3426,https://trinkwasser.ch/de/versorger/974/wasserversorgung-gommiswald/3426/gommiswald-ernetschwil-rieden-sg,ok
+CH3342,Eschenbach (SG),https://trinkwasser.ch/de/versorger/666/genossenschaft-wasserversorgung-rapperswil-jona/3882,https://trinkwasser.ch/de/versorger/666/genossenschaft-wasserversorgung-rapperswil-jona/3882/rapperswil-jona-druckzone-weid,ok
+CH3352,Ebnat-Kappel,https://trinkwasser.ch/de/versorger/875/dorfkorporation-ebnat-kappel/3424,https://trinkwasser.ch/de/versorger/875/dorfkorporation-ebnat-kappel/3424/dorfzone-ebnat-kappel-husliberg-oberes-bergli-stangen-und-nestenberg,ok
+CH3372,Hemberg,https://trinkwasser.ch/de/versorger/1205/wasserkorporation-hemberg/3273,https://trinkwasser.ch/de/versorger/1205/wasserkorporation-hemberg/3273/hemberg-dorf,ok
+CH3374,Lichtensteig,https://trinkwasser.ch/de/versorger/748/wasserversorgung-lichtensteig/3967,https://trinkwasser.ch/de/versorger/748/wasserversorgung-lichtensteig/3967/gemeinde-lichtensteig,ok
+CH3379,Wattwil,https://trinkwasser.ch/de/versorger/963/thurwerke-ag/3966,https://trinkwasser.ch/de/versorger/963/thurwerke-ag/2731/wattwil-krinau-und-teile-von-ricken,ok
+CH3392,Kirchberg (SG),https://trinkwasser.ch/de/versorger/1289/wasserversorgung-der-politischen-gemeinde-kirchberg/3211,https://trinkwasser.ch/de/versorger/1289/wasserversorgung-der-politischen-gemeinde-kirchberg/3211/wasserversorgung-der-politischen-gemeinde-kirchberg,ok
+CH3393,Lütisburg,https://trinkwasser.ch/de/versorger/1519/wasserkorporation-gonzenbach/3212,https://trinkwasser.ch/de/versorger/1519/wasserkorporation-gonzenbach/3212/lutisburg-station,ok
+CH3395,Bütschwil-Ganterschwil,https://trinkwasser.ch/de/versorger/838/rwt-regionalwerk-toggenburg-ag/3209,https://trinkwasser.ch/de/versorger/838/rwt-regionalwerk-toggenburg-ag/3209/butschwil-und-dietfurt,ok
+CH3401,Degersheim,https://trinkwasser.ch/de/versorger/1389/wasserversorgung-degersheim/2243,https://trinkwasser.ch/de/versorger/1389/wasserversorgung-degersheim/2243/degersheim,ok
+CH3402,Flawil,https://trinkwasser.ch/de/versorger/719/technische-betriebe-flawil/3205,https://trinkwasser.ch/de/versorger/719/technische-betriebe-flawil/3205/flawil,ok
+CH3407,Oberuzwil,https://trinkwasser.ch/de/versorger/1376/wasserkorporation-oberuzwil/3325,https://trinkwasser.ch/de/versorger/1376/wasserkorporation-oberuzwil/3325/oberuzwil,ok
+CH3408,Uzwil,https://trinkwasser.ch/de/versorger/613/technische-betriebe-uzwil/3378,https://trinkwasser.ch/de/versorger/613/technische-betriebe-uzwil/3378/uzwil-niederuzwil-algetshausen-wilen-watt,ok
+CH3424,Oberbüren,https://trinkwasser.ch/de/versorger/770/wasserversorgung-oberburen-wvo/3526,https://trinkwasser.ch/de/versorger/770/wasserversorgung-oberburen-wvo/3526/wasserversorgung-oberburen,ok
+CH3442,Gaiserwald,https://trinkwasser.ch/de/versorger/1032/wasserkorporation-abtwil-stjosefen/3636,https://trinkwasser.ch/de/versorger/1032/wasserkorporation-abtwil-stjosefen/2711/gemeinde-gaiserwald-ortsteil-abtwil-st-josefen,ok
+CH3443,Gossau (SG),https://trinkwasser.ch/de/versorger/1059/stadtwerke-gossau/3507,https://trinkwasser.ch/de/versorger/1059/stadtwerke-gossau/3507/stadtgebiet-gossau,ok
+CH3543,Surses,https://trinkwasser.ch/de/versorger/729/tb-st-margrethen/3429,https://trinkwasser.ch/de/versorger/729/tb-st-margrethen/3429/stmargrethen,ok
+CH3572,Falera,https://trinkwasser.ch/de/versorger/1548/wasserversorgung-falera/2961,https://trinkwasser.ch/de/versorger/1548/wasserversorgung-falera/2961/dorf,ok
+CH3575,Laax,https://trinkwasser.ch/de/versorger/1108/wasserversorgung-laax/2713,https://trinkwasser.ch/de/versorger/1108/wasserversorgung-laax/2713/laax-dorf,ok
+CH3582,Schluein,https://trinkwasser.ch/de/versorger/1104/schluein/2903,,not found
+CH3603,Vals,https://trinkwasser.ch/de/versorger/1312/zweckverband-wasserversorgung-region-kreuzlingen/3450,https://trinkwasser.ch/de/versorger/1312/zweckverband-wasserversorgung-region-kreuzlingen/3450/zweckverband-wasserversorgung-region-kreuzlingen,ok
+CH3619,Ilanz/Glion,https://trinkwasser.ch/de/versorger/1064/ilanzglion/3234,https://trinkwasser.ch/de/versorger/1064/ilanzglion/3234/castrisch,ok
+CH3701,Andeer,https://trinkwasser.ch/de/versorger/1566/gemeinde-andeer/3872,,not found
+CH3732,Flims,https://trinkwasser.ch/de/versorger/751/gemeindeverwaltung-flims/3831,https://trinkwasser.ch/de/versorger/751/gemeindeverwaltung-flims/3831/flims-dorf-flims-waldhaus-fidaz,ok
+CH3746,Zernez,https://trinkwasser.ch/de/versorger/1474/cumun-da-zernez/3933,https://trinkwasser.ch/de/versorger/1474/cumun-da-zernez/3933/brail,ok
+CH3782,Celerina/Schlarigna,https://trinkwasser.ch/de/versorger/1330/wasserversorgung-celerina/3671,https://trinkwasser.ch/de/versorger/1330/wasserversorgung-celerina/3671/gemeinde-celerina,ok
+CH3784,Pontresina,https://trinkwasser.ch/de/versorger/634/wasserversorgung-pontresina/3017,https://trinkwasser.ch/de/versorger/634/wasserversorgung-pontresina/3017/gemeindegebiet-pontresina-teil-samedan,ok
+CH3789,Sils im Engadin/Segl,https://trinkwasser.ch/de/versorger/927/wv-sils-im-engadin/3905,,not found
+CH3822,Mesocco,https://trinkwasser.ch/de/versorger/1529/azienda-acqua-potablie-comune-di-mesocco/3630,https://trinkwasser.ch/de/versorger/1529/azienda-acqua-potablie-comune-di-mesocco/3630/comune-di-mesocco,ok
+CH3851,Davos,https://trinkwasser.ch/de/versorger/1047/gemeinde-davos-wasserversorgung/3851,https://trinkwasser.ch/de/versorger/1047/gemeinde-davos-wasserversorgung/3851/laret,ok
+CH3901,Chur,https://trinkwasser.ch/de/versorger/747/ibc-energie-wasser-chur/3782,https://trinkwasser.ch/de/versorger/747/ibc-energie-wasser-chur/3782/zone-stadt,ok
+CH3911,Churwalden,https://trinkwasser.ch/de/versorger/747/ibc-energie-wasser-chur/3786,https://trinkwasser.ch/de/versorger/747/ibc-energie-wasser-chur/3786/zone-meiersboden-sand,ok
+CH3932,Tschiertschen-Praden,https://trinkwasser.ch/de/versorger/747/ibc-energie-wasser-chur/3790,https://trinkwasser.ch/de/versorger/747/ibc-energie-wasser-chur/3790/zone-praden,ok
+CH3945,Trimmis,https://trinkwasser.ch/de/versorger/701/trimmiser-industrielle-betriebe/2541,https://trinkwasser.ch/de/versorger/701/trimmiser-industrielle-betriebe/2541/trimmis-says,ok
+CH3955,Landquart,https://trinkwasser.ch/de/versorger/1252/industrielle-betriebe-landquart-ibl/211,https://trinkwasser.ch/de/versorger/1252/industrielle-betriebe-landquart-ibl/211/landquart,ok
+CH3982,Disentis/Mustér,https://trinkwasser.ch/de/versorger/984/corporaziun-daua-spina-da-vin/3192,https://trinkwasser.ch/de/versorger/984/corporaziun-daua-spina-da-vin/3192/disentis-und-umgebung,ok
+CH3988,Obersaxen Mundaun,https://trinkwasser.ch/de/versorger/811/gemeinde-obersaxen-mundaun/1674,https://trinkwasser.ch/de/versorger/811/gemeinde-obersaxen-mundaun/1674/miraniga-misanenga-affeier-platenga-egga-valata-meierhof-giraniga-pradamaz-zarzana-pilavarda-tusen-st-josef,ok
+CH4001,Aarau,https://trinkwasser.ch/de/versorger/713/eniwa-wasser-ag/3309,https://trinkwasser.ch/de/versorger/713/eniwa-wasser-ag/3309/aarau-kuttigen-eppenberg-woschnau-erlinsbach-ag,ok
+CH4002,Biberstein,https://trinkwasser.ch/de/versorger/1233/biberstein/3627,https://trinkwasser.ch/de/versorger/1233/biberstein/3627/biberstein,ok
+CH4003,Buchs (AG),https://trinkwasser.ch/de/versorger/624/wasserversorgung-buchs-ag/2269,https://trinkwasser.ch/de/versorger/624/wasserversorgung-buchs-ag/2269/gemeinde-buchs-ag,ok
+CH4006,Gränichen,https://trinkwasser.ch/de/versorger/1240/tb-granichen-wasser-ag/3899,https://trinkwasser.ch/de/versorger/1240/tb-granichen-wasser-ag/3899/granichen,ok
+CH4009,Muhen,https://trinkwasser.ch/de/versorger/806/wasserversorgung-muhen/3388,https://trinkwasser.ch/de/versorger/806/wasserversorgung-muhen/2568/muhen,ok
+CH4010,Oberentfelden,https://trinkwasser.ch/de/versorger/657/oberentfelden/3188,https://trinkwasser.ch/de/versorger/657/oberentfelden/3188/wasserversorgung-oberentfelden,ok
+CH4012,Suhr,https://trinkwasser.ch/de/versorger/689/tbs-wasser-ag/3681,https://trinkwasser.ch/de/versorger/689/tbs-wasser-ag/3681/gemeinde-suhr,ok
+CH4013,Unterentfelden,https://trinkwasser.ch/de/versorger/1503/unterentfelden/3615,https://trinkwasser.ch/de/versorger/1503/unterentfelden/2466/wasserversorgung-unterentfelden,ok
+CH4021,Baden,https://trinkwasser.ch/de/versorger/1520/wasserversorgung-baden/3956,https://trinkwasser.ch/de/versorger/1520/wasserversorgung-baden/3956/wasserversorgung-baden,ok
+CH4022,Bellikon,https://trinkwasser.ch/de/versorger/661/wv-bellikon/3592,https://trinkwasser.ch/de/versorger/661/wv-bellikon/3592/gemeinde-bellikon,ok
+CH4027,Fislisbach,https://trinkwasser.ch/de/versorger/1221/fislisbach/3374,https://trinkwasser.ch/de/versorger/1221/fislisbach/1471/gemeinde-fislisbach,ok
+CH4030,Killwangen,https://trinkwasser.ch/de/versorger/1520/wasserversorgung-baden/2638,https://trinkwasser.ch/de/versorger/1520/wasserversorgung-baden/2638/wasserversorgung-killwangen,ok
+CH4034,Neuenhof,https://trinkwasser.ch/de/versorger/1520/wasserversorgung-baden/3957,https://trinkwasser.ch/de/versorger/1520/wasserversorgung-baden/3957/wasserversorgung-neuenhof-ewn,ok
+CH4037,Oberrohrdorf,https://trinkwasser.ch/de/versorger/1185/wvo-5452-oberrohrdorf/3081,https://trinkwasser.ch/de/versorger/1185/wvo-5452-oberrohrdorf/3081/wasserversorgung-oberrohrdorf-staretschwil,ok
+CH4038,Obersiggenthal,https://trinkwasser.ch/de/versorger/876/wasserversorgung-obersiggenthal/3838,https://trinkwasser.ch/de/versorger/876/wasserversorgung-obersiggenthal/3838/obersiggenthal,ok
+CH4040,Spreitenbach,https://trinkwasser.ch/de/versorger/1520/wasserversorgung-baden/2596,https://trinkwasser.ch/de/versorger/1520/wasserversorgung-baden/2596/wasserversorgung-spreitenbach,ok
+CH4041,Stetten (AG),https://trinkwasser.ch/de/versorger/1273/wasserversorgung-stetten/3082,https://trinkwasser.ch/de/versorger/1273/wasserversorgung-stetten/3082/wasserversorgung-stetten,ok
+CH4044,Untersiggenthal,https://trinkwasser.ch/de/versorger/936/wasserversorgung-untersiggenthal/1835,https://trinkwasser.ch/de/versorger/936/wasserversorgung-untersiggenthal/1835/aargau,ok
+CH4045,Wettingen,https://trinkwasser.ch/de/versorger/842/energie-wettingen-ag/3110,https://trinkwasser.ch/de/versorger/842/energie-wettingen-ag/3110/hauptzone,ok
+CH4046,Wohlenschwil,https://trinkwasser.ch/de/versorger/1348/wohlenschwil/3632,https://trinkwasser.ch/de/versorger/1348/wohlenschwil/2320/wohlenschwil,ok
+CH4047,Würenlingen,https://trinkwasser.ch/de/versorger/1253/technische-werke-wurenlingen-tww/3301,https://trinkwasser.ch/de/versorger/1253/technische-werke-wurenlingen-tww/3301/technische-werke-wurenlingen-tww,ok
+CH4048,Würenlos,https://trinkwasser.ch/de/versorger/872/technische-betriebe-wurenlos/2608,https://trinkwasser.ch/de/versorger/872/technische-betriebe-wurenlos/2608/wurenlos,ok
+CH4049,Ehrendingen,https://trinkwasser.ch/de/versorger/1426/wasserversorgung-ehrendingen/3638,https://trinkwasser.ch/de/versorger/1426/wasserversorgung-ehrendingen/3638/gemeinde-ehrendignen,ok
+CH4063,Bremgarten (AG),https://trinkwasser.ch/de/versorger/943/stadt-bremgarten/3677,https://trinkwasser.ch/de/versorger/943/stadt-bremgarten/3677/stadt-bremgarten-und-ortsteil-hermetschwil,ok
+CH4072,Niederwil (AG),https://trinkwasser.ch/de/versorger/1239/wasserversorgung-niederwil-und-fischbach-goslikon/3678,https://trinkwasser.ch/de/versorger/1239/wasserversorgung-niederwil-und-fischbach-goslikon/3678/niederwil-fischbach-goslikon,ok
+CH4074,Oberwil-Lieli,https://trinkwasser.ch/de/versorger/1458/gemeinde-oberwil-lieli/3738,https://trinkwasser.ch/de/versorger/1458/gemeinde-oberwil-lieli/3346/oberwil-lieli,ok
+CH4077,Tägerig,https://trinkwasser.ch/de/versorger/717/wasserversorgung-5522-tagerig/3868,https://trinkwasser.ch/de/versorger/717/wasserversorgung-5522-tagerig/3868/tagerig,ok
+CH4079,Unterlunkhofen,https://trinkwasser.ch/de/versorger/1326/wasserversorgung-unterlunkhofen/3106,https://trinkwasser.ch/de/versorger/1326/wasserversorgung-unterlunkhofen/3106/wasserversorgung-unterlunkhofen,ok
+CH4080,Villmergen,https://trinkwasser.ch/de/versorger/894/gemeindewerke-villmergen/3673,https://trinkwasser.ch/de/versorger/894/gemeindewerke-villmergen/3673/villmergen-hilfikon,ok
+CH4082,Wohlen (AG),https://trinkwasser.ch/de/versorger/1494/ibw/3951,https://trinkwasser.ch/de/versorger/1494/ibw/3951/wohlen-inkl-dorfteil-anglikon,ok
+CH4091,Auenstein,https://trinkwasser.ch/de/versorger/830/wasserversorgung-auenstein/3916,https://trinkwasser.ch/de/versorger/830/wasserversorgung-auenstein/3916/gemeinde-auenstein,ok
+CH4092,Birr,https://trinkwasser.ch/de/versorger/854/ika-werkhof-birrfeld/3045,https://trinkwasser.ch/de/versorger/854/ika-werkhof-birrfeld/3045/birr-und-birrhard,ok
+CH4094,Bözen,https://trinkwasser.ch/de/versorger/1268/gemeinde-boztal/3624,https://trinkwasser.ch/de/versorger/1268/gemeinde-boztal/3624/bozen-effingen-elfingen-hornussen,ok
+CH4105,Mandach,https://trinkwasser.ch/de/versorger/1508/gemeinde-mandach/3746,https://trinkwasser.ch/de/versorger/1508/gemeinde-mandach/3746/mandach,ok
+CH4110,Remigen,https://trinkwasser.ch/de/versorger/1542/wasserversorgung-remigen/3487,https://trinkwasser.ch/de/versorger/1542/wasserversorgung-remigen/3487/wasserversorgung-remigen,ok
+CH4123,Windisch,https://trinkwasser.ch/de/versorger/1279/windisch/3834,https://trinkwasser.ch/de/versorger/1279/windisch/3834/wasserwerk-windisch,ok
+CH4125,Schinznach,https://trinkwasser.ch/de/versorger/1010/wasserwerk-schinznach/2324,https://trinkwasser.ch/de/versorger/1010/wasserwerk-schinznach/2324/ortsteil-oberflachs,ok
+CH4135,Gontenschwil,https://trinkwasser.ch/de/versorger/1172/wasserversorgung-gontenschwil/3498,https://trinkwasser.ch/de/versorger/1172/wasserversorgung-gontenschwil/3498/gontenschwil,ok
+CH4136,Holziken,https://trinkwasser.ch/de/versorger/840/wvholziken/3812,https://trinkwasser.ch/de/versorger/840/wvholziken/3812/holziken,ok
+CH4140,Oberkulm,https://trinkwasser.ch/de/versorger/1282/wasserversorgung-zetzwil/2786,https://trinkwasser.ch/de/versorger/1282/wasserversorgung-zetzwil/2786/grundwasserpumpwerk-neumatt,ok
+CH4144,Schöftland,https://trinkwasser.ch/de/versorger/1266/wv-schoftland/3215,https://trinkwasser.ch/de/versorger/1266/wv-schoftland/3215/schoftland,ok
+CH4147,Zetzwil,https://trinkwasser.ch/de/versorger/1282/wasserversorgung-zetzwil/2787,https://trinkwasser.ch/de/versorger/1282/wasserversorgung-zetzwil/2787/reservoir-wuest,ok
+CH4163,Frick,https://trinkwasser.ch/de/versorger/1452/brunnenmeisterdienste-regio-frick/3685,https://trinkwasser.ch/de/versorger/1452/brunnenmeisterdienste-regio-frick/3685/frick-ag,ok
+CH4165,Gipf-Oberfrick,https://trinkwasser.ch/de/versorger/1452/brunnenmeisterdienste-regio-frick/3686,https://trinkwasser.ch/de/versorger/1452/brunnenmeisterdienste-regio-frick/3686/gipf-oberfrick-ag,ok
+CH4169,Kaisten,https://trinkwasser.ch/de/versorger/1461/wasserversorgung-gemeinde-kaisten/3876,https://trinkwasser.ch/de/versorger/1461/wasserversorgung-gemeinde-kaisten/3876/kaisten,ok
+CH4170,Laufenburg,https://trinkwasser.ch/de/versorger/1497/wasserversorgung-laufenburg/3643,https://trinkwasser.ch/de/versorger/1497/wasserversorgung-laufenburg/3643/laufenburg-niederzone,ok
+CH4172,Münchwilen (AG),https://trinkwasser.ch/de/versorger/1353/wasserversorgung-munchwilen/2062,https://trinkwasser.ch/de/versorger/1353/wasserversorgung-munchwilen/2062/reservoir-munchwilen,ok
+CH4181,Wittnau,https://trinkwasser.ch/de/versorger/1452/brunnenmeisterdienste-regio-frick/3687,https://trinkwasser.ch/de/versorger/1452/brunnenmeisterdienste-regio-frick/3687/wittnau-ag,ok
+CH4182,Wölflinswil,https://trinkwasser.ch/de/versorger/1206/wasserverband-oberhof-wolflinswil/2058,https://trinkwasser.ch/de/versorger/1206/wasserverband-oberhof-wolflinswil/2058/oberhof-und-wolflinswil,ok
+CH4184,Mettauertal,https://trinkwasser.ch/de/versorger/1151/wasserversorgung-mettauertal/601,https://trinkwasser.ch/de/versorger/1151/wasserversorgung-mettauertal/601/etzgen-mettau,ok
+CH4191,Ammerswil,https://trinkwasser.ch/de/versorger/714/swl-wasser-ag/3439,https://trinkwasser.ch/de/versorger/714/swl-wasser-ag/3439/ammerswil,ok
+CH4196,Fahrwangen,https://trinkwasser.ch/de/versorger/1182/wasserversorgung-fahrwangen/3664,https://trinkwasser.ch/de/versorger/1182/wasserversorgung-fahrwangen/3664/wasserversorgung-fahrwangen,ok
+CH4201,Lenzburg,https://trinkwasser.ch/de/versorger/714/swl-wasser-ag/3437,https://trinkwasser.ch/de/versorger/714/swl-wasser-ag/3437/lenzburg,ok
+CH4202,Meisterschwanden,https://trinkwasser.ch/de/versorger/908/wasserversorgung-meisterschwanden/1792,https://trinkwasser.ch/de/versorger/908/wasserversorgung-meisterschwanden/1792/wv-meisterschwanden,ok
+CH4203,Möriken-Wildegg,https://trinkwasser.ch/de/versorger/1031/rtb-regionale-technische-betriebe/3758,https://trinkwasser.ch/de/versorger/1031/rtb-regionale-technische-betriebe/3758/moriken-wildegg,ok
+CH4204,Niederlenz,https://trinkwasser.ch/de/versorger/1031/rtb-regionale-technische-betriebe/3759,https://trinkwasser.ch/de/versorger/1031/rtb-regionale-technische-betriebe/3759/niederlenz,ok
+CH4206,Rupperswil,https://trinkwasser.ch/de/versorger/1171/technische-betriebe-rupperswil/3518,https://trinkwasser.ch/de/versorger/1171/technische-betriebe-rupperswil/3518/rupperswil,ok
+CH4210,Staufen,https://trinkwasser.ch/de/versorger/1121/wasserversorgung-staufen/3682,https://trinkwasser.ch/de/versorger/1121/wasserversorgung-staufen/3682/staufen,ok
+CH4227,Bettwil,https://trinkwasser.ch/de/versorger/1591/wv-bettwil/3965,https://trinkwasser.ch/de/versorger/1591/wv-bettwil/3965/gemeindeversorgung,ok
+CH4230,Buttwil,https://trinkwasser.ch/de/versorger/1316/gemeinde-buttwil/657,https://trinkwasser.ch/de/versorger/1316/gemeinde-buttwil/657/gemeinde-buttwil,ok
+CH4234,Merenschwand,https://trinkwasser.ch/de/versorger/1492/wasserversorgung-merenschwand/3891,https://trinkwasser.ch/de/versorger/1492/wasserversorgung-merenschwand/3891/merenschwand,ok
+CH4236,Muri (AG),https://trinkwasser.ch/de/versorger/1285/wasserversorgungs-genossenschaft-muri/3555,https://trinkwasser.ch/de/versorger/1285/wasserversorgungs-genossenschaft-muri/3555/5630,ok
+CH4237,Oberrüti,https://trinkwasser.ch/de/versorger/1361/infrastruktur-zurichsee-ag/976,https://trinkwasser.ch/de/versorger/1361/infrastruktur-zurichsee-ag/976/meilen-mittlere-versorgungszone-zone-2-buelen-hohenegg,ok
+CH4238,Rottenschwil,https://trinkwasser.ch/de/versorger/1323/wasserversorgung-rottenschwil/3253,https://trinkwasser.ch/de/versorger/1323/wasserversorgung-rottenschwil/3995/rottenschwil,ok
+CH4251,Hellikon,https://trinkwasser.ch/de/versorger/1244/wv-hellikon/3469,https://trinkwasser.ch/de/versorger/1244/wv-hellikon/3469/wasserversorgung-hellikon,ok
+CH4253,Magden,https://trinkwasser.ch/de/versorger/1208/wasserversorgung-gemeinde-magden/3751,https://trinkwasser.ch/de/versorger/1208/wasserversorgung-gemeinde-magden/3751/magden,ok
+CH4254,Möhlin,https://trinkwasser.ch/de/versorger/1241/wasserversorgung-mohlin/3455,https://trinkwasser.ch/de/versorger/1241/wasserversorgung-mohlin/3455/mohlin,ok
+CH4255,Mumpf,https://trinkwasser.ch/de/versorger/1245/wasserwerk-mumpf-wallbach/3472,https://trinkwasser.ch/de/versorger/1245/wasserwerk-mumpf-wallbach/3472/wasserversorgung-mumpf,ok
+CH4257,Olsberg,https://trinkwasser.ch/de/versorger/1609/gemeinde-olsberg/3770,https://trinkwasser.ch/de/versorger/1609/gemeinde-olsberg/3770/wv-olsberg,ok
+CH4258,Rheinfelden,https://trinkwasser.ch/de/versorger/979/wasserversorgung-rheinfelden/3837,https://trinkwasser.ch/de/versorger/979/wasserversorgung-rheinfelden/3837/gesamtes-stadtnetz-industrie-ost-nachbargemeinden,ok
+CH4260,Stein (AG),https://trinkwasser.ch/de/versorger/1353/wasserversorgung-munchwilen/2061,https://trinkwasser.ch/de/versorger/1353/wasserversorgung-munchwilen/2061/grundwasserpumpwerk,ok
+CH4261,Wallbach,https://trinkwasser.ch/de/versorger/1245/wasserwerk-mumpf-wallbach/3474,https://trinkwasser.ch/de/versorger/1245/wasserwerk-mumpf-wallbach/3474/wasserversorgung-wallbach,ok
+CH4262,Wegenstetten,https://trinkwasser.ch/de/versorger/617/wegenstetten/3880,https://trinkwasser.ch/de/versorger/617/wegenstetten/3880/wegenstetten,ok
+CH4263,Zeiningen,https://trinkwasser.ch/de/versorger/1242/wv-zeiningen/3458,https://trinkwasser.ch/de/versorger/1242/wv-zeiningen/3458/wasserversorgung-zeiningen,ok
+CH4264,Zuzgen,https://trinkwasser.ch/de/versorger/1243/wv-zuzgen/3466,https://trinkwasser.ch/de/versorger/1243/wv-zuzgen/3466/wasserversorgung-zuzgen,ok
+CH4273,Bottenwil,https://trinkwasser.ch/de/versorger/1615/wasserversorgung-bottenwil/3698,https://trinkwasser.ch/de/versorger/1615/wasserversorgung-bottenwil/3698/gemeinde-bottenwil,ok
+CH4275,Kirchleerau,https://trinkwasser.ch/de/versorger/1453/technische-betriebe-oberes-suhrental/3985,https://trinkwasser.ch/de/versorger/1453/technische-betriebe-oberes-suhrental/3985/kirchleerau,ok
+CH4276,Kölliken,https://trinkwasser.ch/de/versorger/1248/wasserversorgung-kolliken/3616,https://trinkwasser.ch/de/versorger/1248/wasserversorgung-kolliken/3616/kolliken,ok
+CH4277,Moosleerau,https://trinkwasser.ch/de/versorger/1453/technische-betriebe-oberes-suhrental/3986,https://trinkwasser.ch/de/versorger/1453/technische-betriebe-oberes-suhrental/3986/moosleerau,ok
+CH4281,Reitnau,https://trinkwasser.ch/de/versorger/1430/wasserversorgung-reitnau/3139,https://trinkwasser.ch/de/versorger/1430/wasserversorgung-reitnau/3139/reitnau,ok
+CH4282,Rothrist,https://trinkwasser.ch/de/versorger/1247/ew-rothrist-ag/3765,https://trinkwasser.ch/de/versorger/1247/ew-rothrist-ag/3765/rothrist-obere-zone-ragelerhof,ok
+CH4283,Safenwil,https://trinkwasser.ch/de/versorger/1004/wasserversorgung/3522,https://trinkwasser.ch/de/versorger/1004/wasserversorgung/3522/safenwil,ok
+CH4284,Staffelbach,https://trinkwasser.ch/de/versorger/1453/technische-betriebe-oberes-suhrental/3987,https://trinkwasser.ch/de/versorger/1453/technische-betriebe-oberes-suhrental/3987/staffelbach,ok
+CH4285,Strengelbach,https://trinkwasser.ch/de/versorger/1236/wasserversorgung-strengelbach/162,https://trinkwasser.ch/de/versorger/1236/wasserversorgung-strengelbach/162/gemeinde-strengelbach,ok
+CH4286,Uerkheim,https://trinkwasser.ch/de/versorger/1425/wasserversorgung-uerkheim/3811,https://trinkwasser.ch/de/versorger/1425/wasserversorgung-uerkheim/3811/uerkheim,ok
+CH4288,Wiliberg,https://trinkwasser.ch/de/versorger/1634/wasserversorgung-wiliberg/3906,https://trinkwasser.ch/de/versorger/1634/wasserversorgung-wiliberg/3906/wasserversorgung-wiliberg,ok
+CH4289,Zofingen,https://trinkwasser.ch/de/versorger/824/stwz-wasser-ag/3688,https://trinkwasser.ch/de/versorger/824/stwz-wasser-ag/3688/hochzone-muhlethal,ok
+CH4301,Baldingen,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3575,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3575/5333-baldingen,ok
+CH4302,Böbikon,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3574,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3574/5334-bobikon,ok
+CH4303,Böttstein,https://trinkwasser.ch/de/versorger/1427/wasserversorgung-gemeinde-bottstein/3481,https://trinkwasser.ch/de/versorger/1427/wasserversorgung-gemeinde-bottstein/3481/bottstein,ok
+CH4307,Full-Reuenthal,https://trinkwasser.ch/de/versorger/1395/full-reuenthal/3742,https://trinkwasser.ch/de/versorger/1395/full-reuenthal/3742/full-reuenthal,ok
+CH4308,Kaiserstuhl,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3576,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3576/5466-kaiserstuhl,ok
+CH4311,Leibstadt,https://trinkwasser.ch/de/versorger/1394/leibstadt/3743,https://trinkwasser.ch/de/versorger/1394/leibstadt/3743/leibstadt,ok
+CH4312,Lengnau (AG),https://trinkwasser.ch/de/versorger/1029/wasserversorgungsgenossenschaft-lengnau-ag/3657,https://trinkwasser.ch/de/versorger/1029/wasserversorgungsgenossenschaft-lengnau-ag/3657/5426-lengnau-dorf-mit-den-weilern-himmelrich-und-vogelsang,ok
+CH4313,Leuggern,https://trinkwasser.ch/de/versorger/1057/gemeinde-leuggern/3978,https://trinkwasser.ch/de/versorger/1057/gemeinde-leuggern/3978/gemeinde-leuggern,ok
+CH4315,Rekingen (AG),https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3564,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3564/5332-rekingen,ok
+CH4316,Rietheim,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3563,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3563/5323-rietheim,ok
+CH4317,Rümikon,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3570,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3570/5464-rumikon,ok
+CH4318,Schneisingen,https://trinkwasser.ch/de/versorger/1372/wasserversorgung-schneisingen/3407,https://trinkwasser.ch/de/versorger/1372/wasserversorgung-schneisingen/3407/5425-schneisingen,ok
+CH4319,Siglistorf,https://trinkwasser.ch/de/versorger/1238/gemeinde-obergoms/3293,https://trinkwasser.ch/de/versorger/1238/gemeinde-obergoms/3293/obergoms-hungerberg-und-gerendorf,ok
+CH4322,Wislikofen,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3571,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3571/5463-wislikofen-mellstorf,ok
+CH4323,Bad Zurzach,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3567,https://trinkwasser.ch/de/versorger/730/gemeinde-zurzach/3567/5330-bad-zurzach,ok
+CH4401,Arbon,https://trinkwasser.ch/de/versorger/1134/arbon-energie-ag/3863,https://trinkwasser.ch/de/versorger/1134/arbon-energie-ag/3863/arbon,ok
+CH4426,Kesswil,https://trinkwasser.ch/de/versorger/1195/politische-gemeinde-kesswil/1533,https://trinkwasser.ch/de/versorger/1195/politische-gemeinde-kesswil/1533/kesswil,ok
+CH4431,Roggwil (TG),https://trinkwasser.ch/de/versorger/1371/wasserkorporation-freidorf-watt/1959,https://trinkwasser.ch/de/versorger/1371/wasserkorporation-freidorf-watt/1959/freidorf-watt,ok
+CH4436,Romanshorn,https://trinkwasser.ch/de/versorger/656/genossenschaft-ew-romanshorn/178,https://trinkwasser.ch/de/versorger/656/genossenschaft-ew-romanshorn/178/stadt-romanshorn-und-angrenzende-gebiete,ok
+CH4461,Amriswil,https://trinkwasser.ch/de/versorger/1101/regio-energie-amriswil-rea/3235,https://trinkwasser.ch/de/versorger/1101/regio-energie-amriswil-rea/3235/amriswil-hefenhofen,ok
+CH4471,Bischofszell,https://trinkwasser.ch/de/versorger/1072/technische-gemeindebetriebe-bischofszell/3270,https://trinkwasser.ch/de/versorger/1072/technische-gemeindebetriebe-bischofszell/3270/bischofszell,ok
+CH4501,Kradolf-Schönenberg,https://trinkwasser.ch/de/versorger/1475/wasserversorgung-kradolf-schonenberg/3667,https://trinkwasser.ch/de/versorger/1475/wasserversorgung-kradolf-schonenberg/3667/kradolf-schonenberg,ok
+CH4536,Basadingen-Schlattingen,https://trinkwasser.ch/de/versorger/867/wv-basadingen-schlattingen/543,https://trinkwasser.ch/de/versorger/867/wv-basadingen-schlattingen/543/basadingen-schlattingen,ok
+CH4545,Diessenhofen,https://trinkwasser.ch/de/versorger/1001/8253-diessenhofen/3839,https://trinkwasser.ch/de/versorger/1001/8253-diessenhofen/3839/diessenhofen,ok
+CH4551,Aadorf,https://trinkwasser.ch/de/versorger/871/ew-aadorf/3431,https://trinkwasser.ch/de/versorger/871/ew-aadorf/3431/aadorf-und-weiern,ok
+CH4566,Frauenfeld,https://trinkwasser.ch/de/versorger/1460/thurplus/3203,https://trinkwasser.ch/de/versorger/1460/thurplus/3203/frauenfeld,ok
+CH4683,Lengwil,https://trinkwasser.ch/de/versorger/905/wasserversorgung-lengwil/181,https://trinkwasser.ch/de/versorger/905/wasserversorgung-lengwil/181/gebiet-der-politischen-gemeinde-lengwil,ok
+CH4721,Bichelsee-Balterswil,https://trinkwasser.ch/de/versorger/677/werk-bichelsee-balterswil/527,https://trinkwasser.ch/de/versorger/677/werk-bichelsee-balterswil/527/gemeindegebiet-bichelsee-balterswil,ok
+CH4724,Eschlikon,https://trinkwasser.ch/de/versorger/826/technische-werke-eschlikon/3367,https://trinkwasser.ch/de/versorger/826/technische-werke-eschlikon/3367/eschlikon-wallenwil-hurnen-holzmannshaus-rosenberg-sirnach,ok
+CH4726,Fischingen,https://trinkwasser.ch/de/versorger/1380/genossenschaft-energie-fischingen/1107,https://trinkwasser.ch/de/versorger/1380/genossenschaft-energie-fischingen/1107/gemeinde-fischingen,ok
+CH4746,Münchwilen (TG),https://trinkwasser.ch/de/versorger/887/genossenschaft-ew-munchwilen/2066,https://trinkwasser.ch/de/versorger/887/genossenschaft-ew-munchwilen/2066/9542-munchwilen-tg,ok
+CH4761,Sirnach,https://trinkwasser.ch/de/versorger/994/ew-sirnach-ag-8370-sirnach/3197,https://trinkwasser.ch/de/versorger/994/ew-sirnach-ag-8370-sirnach/3197/sirnach-littenheid-busswil-wiezikon-horben,ok
+CH4781,Wängi,https://trinkwasser.ch/de/versorger/654/technische-betriebe-wangi/760,https://trinkwasser.ch/de/versorger/654/technische-betriebe-wangi/760/politische-gemeinde-wangi,ok
+CH4806,Eschenz,https://trinkwasser.ch/de/versorger/1162/wasserversorgung-eschenz/3655,https://trinkwasser.ch/de/versorger/1162/wasserversorgung-eschenz/3655/politische-gemeinde-eschenz,ok
+CH4821,Hüttwilen,https://trinkwasser.ch/de/versorger/1198/wasserversorgung-der-politische-gemeinde-huttwilen/1097,https://trinkwasser.ch/de/versorger/1198/wasserversorgung-der-politische-gemeinde-huttwilen/1097/ortsteil-huttwilen,ok
+CH4946,Weinfelden,https://trinkwasser.ch/de/versorger/776/technische-betriebe-weinfelden-ag/2829,https://trinkwasser.ch/de/versorger/776/technische-betriebe-weinfelden-ag/2829/gemeinde-weinfelden,ok
+CH5002,Bellinzona,https://trinkwasser.ch/de/versorger/998/azienda-multiservizi-bellinzona/3477,https://trinkwasser.ch/de/versorger/998/azienda-multiservizi-bellinzona/3477/quartiere-di-bellinzona-collina-di-carasso-galbisio,ok
+CH5097,Brissago,https://trinkwasser.ch/de/versorger/1175/servizio-di-approvvigionamento-acqua-potabile/3799,https://trinkwasser.ch/de/versorger/1175/servizio-di-approvvigionamento-acqua-potabile/3799/brissago-costa-di-porta,ok
+CH5192,Lugano,https://trinkwasser.ch/de/versorger/949/aziende-industriali-di-lugano-ail-sa/2820,https://trinkwasser.ch/de/versorger/949/aziende-industriali-di-lugano-ail-sa/2820/lugano-pazzallo,ok
+CH5236,Collina d'Oro,https://trinkwasser.ch/de/versorger/1593/comune-di-collina-doro/3500,https://trinkwasser.ch/de/versorger/1593/comune-di-collina-doro/3500/collina-doro-e-grancia,ok
+CH5238,Monteceneri,https://trinkwasser.ch/de/versorger/1175/servizio-di-approvvigionamento-acqua-potabile/3801,https://trinkwasser.ch/de/versorger/1175/servizio-di-approvvigionamento-acqua-potabile/3801/brissago-costa-di-piodina,ok
+CH5260,Novazzano,https://trinkwasser.ch/de/versorger/1005/azienda-acqua-potabile-novazzano/417,https://trinkwasser.ch/de/versorger/1005/azienda-acqua-potabile-novazzano/417/comune-di-novazzano,ok
+CH5407,Leysin,https://trinkwasser.ch/de/versorger/1214/commune-de-leysin/3264,https://trinkwasser.ch/de/versorger/1214/commune-de-leysin/3264/commune-de-leysin-source-de-coussy-loudze,ok
+CH5415,Yvorne,https://trinkwasser.ch/de/versorger/1207/service-de-leau-dyvorne/2045,https://trinkwasser.ch/de/versorger/1207/service-de-leau-dyvorne/2045/commune-dyvorne-reseau-village,ok
+CH5607,Puidoux,https://trinkwasser.ch/de/versorger/1125/service-des-eaux-commune-de-puidoux/2260,https://trinkwasser.ch/de/versorger/1125/service-des-eaux-commune-de-puidoux/2260/commune-de-puidoux-secteur-puidoux,ok
+CH5613,Bourg-en-Lavaux,https://trinkwasser.ch/de/versorger/958/commune-de-bourg-en-lavaux/2557,https://trinkwasser.ch/de/versorger/958/commune-de-bourg-en-lavaux/2557/riex,ok
+CH5709,Chéserex,https://trinkwasser.ch/de/versorger/971/services-industriels-de-nyon/2781,https://trinkwasser.ch/de/versorger/971/services-industriels-de-nyon/2781/siecge,ok
+CH5715,Duillier,https://trinkwasser.ch/de/versorger/996/ville-de-gland/3200,https://trinkwasser.ch/de/versorger/996/ville-de-gland/3200/ville-de-gland,ok
+CH5724,Nyon,https://trinkwasser.ch/de/versorger/971/services-industriels-de-nyon/2780,https://trinkwasser.ch/de/versorger/971/services-industriels-de-nyon/2780/region-nyon,ok
+CH6002,Brig-Glis,https://trinkwasser.ch/de/versorger/983/wasserversorgung-brig-glis/3691,https://trinkwasser.ch/de/versorger/983/wasserversorgung-brig-glis/3691/brig-glis-gamsen,ok
+CH6007,Naters,https://trinkwasser.ch/de/versorger/1577/wasserversorgung-naters/3141,https://trinkwasser.ch/de/versorger/1577/wasserversorgung-naters/3141/wasserversorgung-naters-ag,ok
+CH6022,Chamoson,https://trinkwasser.ch/de/versorger/1398/comune-de-chamoson/3512,https://trinkwasser.ch/de/versorger/1398/comune-de-chamoson/3512/reseau-607-chamoson,ok
+CH6023,Conthey,https://trinkwasser.ch/de/versorger/1527/commune-conthey/3287,https://trinkwasser.ch/de/versorger/1527/commune-conthey/3287/ndeg1,ok
+CH6025,Vétroz,https://trinkwasser.ch/de/versorger/1482/municipalite-de-vetroz/3858,https://trinkwasser.ch/de/versorger/1482/municipalite-de-vetroz/3858/reservoir-de-peteille-desservant-vetroz-et-magnot,ok
+CH6052,Bellwald,https://trinkwasser.ch/de/versorger/746/gemeinde-bellwald/3263,https://trinkwasser.ch/de/versorger/746/gemeinde-bellwald/3263/gemeinde-bellwald,ok
+CH6076,Obergoms,https://trinkwasser.ch/de/versorger/1017/wasserversorgung-altdorf/3483,https://trinkwasser.ch/de/versorger/1017/wasserversorgung-altdorf/3483/gemeinde-altdorf,ok
+CH6133,Fully,https://trinkwasser.ch/de/versorger/797/commune-de-fully/3841,https://trinkwasser.ch/de/versorger/797/commune-de-fully/3841/commune-de-fully,ok
+CH6205,Bettmeralp,https://trinkwasser.ch/de/versorger/1480/gemeinde-bettmeralp/3271,https://trinkwasser.ch/de/versorger/1480/gemeinde-bettmeralp/3271/bettmeralp,ok
+CH6238,Grône,https://trinkwasser.ch/de/versorger/1448/grone/3508,https://trinkwasser.ch/de/versorger/1448/grone/3508/reseau-399-01-grone,ok
+CH6240,Lens,https://trinkwasser.ch/de/versorger/1432/commune-de-crans-montana-louis-berclaz/3539,https://trinkwasser.ch/de/versorger/1432/commune-de-crans-montana-louis-berclaz/3539/390-crans-briesses-chermignon-ollon,ok
+CH6241,Miège,https://trinkwasser.ch/de/versorger/1274/commune-de-noble-contree/3530,https://trinkwasser.ch/de/versorger/1274/commune-de-noble-contree/3530/miege,ok
+CH6249,Venthône,https://trinkwasser.ch/de/versorger/1274/commune-de-noble-contree/3532,https://trinkwasser.ch/de/versorger/1274/commune-de-noble-contree/3532/venthone,ok
+CH6250,Veyras,https://trinkwasser.ch/de/versorger/1274/commune-de-noble-contree/3527,https://trinkwasser.ch/de/versorger/1274/commune-de-noble-contree/3527/veyras,ok
+CH6252,Anniviers,https://trinkwasser.ch/de/versorger/1502/commune-danniviers/3712,https://trinkwasser.ch/de/versorger/1502/commune-danniviers/3712/secteur-grimentz,ok
+CH6253,Crans-Montana,https://trinkwasser.ch/de/versorger/1432/commune-de-crans-montana-louis-berclaz/3540,https://trinkwasser.ch/de/versorger/1432/commune-de-crans-montana-louis-berclaz/3540/414-mollens,ok
+CH6261,Arbaz,https://trinkwasser.ch/de/versorger/1168/service-des-eaux-darbaz/1480,https://trinkwasser.ch/de/versorger/1168/service-des-eaux-darbaz/1480/arbaz,ok
+CH6266,Sion,https://trinkwasser.ch/de/versorger/782/oiken-sa/2639,https://trinkwasser.ch/de/versorger/782/oiken-sa/2639/sion-plaine,ok
+CH6292,St. Niklaus,https://trinkwasser.ch/de/versorger/1157/gemeinde-st-niklaus/1709,https://trinkwasser.ch/de/versorger/1157/gemeinde-st-niklaus/1709/wichel-netznr-202,ok
+CH6297,Visp,https://trinkwasser.ch/de/versorger/934/wasserversorgung-visp-eyholz/2241,https://trinkwasser.ch/de/versorger/934/wasserversorgung-visp-eyholz/2241/visp-und-eyholz,ok
+CH6421,La Chaux-de-Fonds,https://trinkwasser.ch/de/versorger/755/viteos-sa/2552,https://trinkwasser.ch/de/versorger/755/viteos-sa/2552/la-chaux-de-fonds,ok
+CH6432,La Brévine,https://trinkwasser.ch/de/versorger/755/viteos-sa/2891,https://trinkwasser.ch/de/versorger/755/viteos-sa/2891/sevab,ok
+CH6436,Le Locle,https://trinkwasser.ch/de/versorger/755/viteos-sa/2889,https://trinkwasser.ch/de/versorger/755/viteos-sa/2889/le-locle,ok
+CH6458,Neuchâtel,https://trinkwasser.ch/de/versorger/755/viteos-sa/2882,https://trinkwasser.ch/de/versorger/755/viteos-sa/2882/neuchatel,ok
+CH6487,Val-de-Ruz,https://trinkwasser.ch/de/versorger/755/viteos-sa/2890,https://trinkwasser.ch/de/versorger/755/viteos-sa/2890/val-de-ruz,ok
+CH6703,Bourrignon,https://trinkwasser.ch/de/versorger/1367/wasserversorgung-liesberg/3495,https://trinkwasser.ch/de/versorger/1367/wasserversorgung-liesberg/3495/dorf-riederwald-liesberg-station,ok
+CH6729,Haute-Sorne,https://trinkwasser.ch/de/versorger/931/zweckverband-wasserversorgung-untergau/1247,https://trinkwasser.ch/de/versorger/931/zweckverband-wasserversorgung-untergau/1247/zweckverband-wasserversorgung-untergau,ok
+CH6730,Val Terbi,https://trinkwasser.ch/de/versorger/1432/commune-de-crans-montana-louis-berclaz/3546,https://trinkwasser.ch/de/versorger/1432/commune-de-crans-montana-louis-berclaz/3546/433-barzettes,ok
+CH9089,Brienzersee,https://trinkwasser.ch/de/versorger/989/wasserversorgung-brienz/3809,https://trinkwasser.ch/de/versorger/989/wasserversorgung-brienz/3809/wasserversorgung-brienz-untere-druckzone-ohne-axalp,ok
+CH9155,Lac de Neuchâtel (NE),https://trinkwasser.ch/de/versorger/844/wagrom-wasserverbund-grosses-moos/537,https://trinkwasser.ch/de/versorger/844/wagrom-wasserverbund-grosses-moos/537/druckzone-jolimont,ok

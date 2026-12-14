@@ -1,0 +1,235 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021
+IT,008001,Airole,355.0
+IT,008002,Apricale,595.0
+IT,008003,Aquila d'Arroscia,151.0
+IT,008004,Armo,116.0
+IT,008005,Aurigo,336.0
+IT,008006,Badalucco,1068.0
+IT,008007,Bajardo,348.0
+IT,008008,Bordighera,10075.0
+IT,008009,Borghetto d'Arroscia,402.0
+IT,008010,Borgomaro,808.0
+IT,008011,Camporosso,5491.0
+IT,008012,Caravonica,251.0
+IT,008014,Castellaro,1243.0
+IT,008015,Castel Vittorio,259.0
+IT,008016,Ceriana,1118.0
+IT,008017,Cervo,1134.0
+IT,008018,Cesio,272.0
+IT,008019,Chiusanico,579.0
+IT,008020,Chiusavecchia,511.0
+IT,008021,Cipressa,1181.0
+IT,008022,Civezza,615.0
+IT,008023,Cosio d'Arroscia,181.0
+IT,008024,Costarainera,760.0
+IT,008025,Diano Arentino,674.0
+IT,008026,Diano Castello,2264.0
+IT,008027,Diano Marina,5675.0
+IT,008028,Diano San Pietro,1086.0
+IT,008029,Dolceacqua,2067.0
+IT,008030,Dolcedo,1293.0
+IT,008031,Imperia,41976.0
+IT,008032,Isolabona,667.0
+IT,008033,Lucinasco,270.0
+IT,008034,Mendatica,169.0
+IT,008035,Molini di Triora,584.0
+IT,008037,Montegrosso Pian Latte,123.0
+IT,008038,Olivetta San Michele,196.0
+IT,008039,Ospedaletti,3180.0
+IT,008040,Perinaldo,812.0
+IT,008041,Pietrabruna,437.0
+IT,008042,Pieve di Teco,1317.0
+IT,008043,Pigna,760.0
+IT,008044,Pompeiana,837.0
+IT,008045,Pontedassio,2326.0
+IT,008046,Pornassio,653.0
+IT,008047,Prelà,472.0
+IT,008048,Ranzo,540.0
+IT,008049,Rezzo,311.0
+IT,008050,Riva Ligure,2796.0
+IT,008051,Rocchetta Nervina,290.0
+IT,008052,San Bartolomeo al Mare,3041.0
+IT,008053,San Biagio della Cima,1258.0
+IT,008054,San Lorenzo al Mare,1254.0
+IT,008055,Sanremo,52327.0
+IT,008056,Santo Stefano al Mare,2038.0
+IT,008057,Seborga,279.0
+IT,008058,Soldano,986.0
+IT,008059,Taggia,13908.0
+IT,008060,Terzorio,238.0
+IT,008061,Triora,353.0
+IT,008062,Vallebona,1284.0
+IT,008063,Vallecrosia,6791.0
+IT,008064,Vasia,380.0
+IT,008065,Ventimiglia,23647.0
+IT,008066,Vessalico,248.0
+IT,008067,Villa Faraldi,436.0
+IT,008068,Montalto Carpasio,493.0
+IT,009001,Alassio,10322.0
+IT,009002,Albenga,23304.0
+IT,009003,Albissola Marina,5251.0
+IT,009004,Albisola Superiore,9622.0
+IT,009005,Altare,1968.0
+IT,009006,Andora,7289.0
+IT,009007,Arnasco,582.0
+IT,009008,Balestrino,534.0
+IT,009009,Bardineto,748.0
+IT,009010,Bergeggi,1077.0
+IT,009011,Boissano,2500.0
+IT,009012,Borghetto Santo Spirito,4536.0
+IT,009013,Borgio Verezzi,2066.0
+IT,009014,Bormida,355.0
+IT,009015,Cairo Montenotte,12664.0
+IT,009016,Calice Ligure,1705.0
+IT,009017,Calizzano,1430.0
+IT,009018,Carcare,5367.0
+IT,009019,Casanova Lerrone,705.0
+IT,009020,Castelbianco,320.0
+IT,009021,Castelvecchio di Rocca Barbena,132.0
+IT,009022,Celle Ligure,5025.0
+IT,009023,Cengio,3290.0
+IT,009024,Ceriale,5392.0
+IT,009025,Cisano sul Neva,2084.0
+IT,009026,Cosseria,1048.0
+IT,009027,Dego,1906.0
+IT,009028,Erli,217.0
+IT,009029,Finale Ligure,11252.0
+IT,009030,Garlenda,1288.0
+IT,009031,Giustenice,988.0
+IT,009032,Giusvalla,408.0
+IT,009033,Laigueglia,1716.0
+IT,009034,Loano,10717.0
+IT,009035,Magliolo,937.0
+IT,009036,Mallare,1070.0
+IT,009037,Massimino,104.0
+IT,009038,Millesimo,3224.0
+IT,009039,Mioglia,498.0
+IT,009040,Murialdo,767.0
+IT,009041,Nasino,170.0
+IT,009042,Noli,2459.0
+IT,009043,Onzo,215.0
+IT,009044,Orco Feglino,919.0
+IT,009045,Ortovero,1586.0
+IT,009046,Osiglia,435.0
+IT,009047,Pallare,923.0
+IT,009048,Piana Crixia,782.0
+IT,009049,Pietra Ligure,8332.0
+IT,009050,Plodio,626.0
+IT,009051,Pontinvrea,833.0
+IT,009052,Quiliano,6980.0
+IT,009053,Rialto,556.0
+IT,009054,Roccavignale,765.0
+IT,009055,Sassello,1771.0
+IT,009056,Savona,58566.0
+IT,009057,Spotorno,3551.0
+IT,009058,Stella,2957.0
+IT,009059,Stellanello,820.0
+IT,009060,Testico,173.0
+IT,009061,Toirano,2660.0
+IT,009062,Tovo San Giacomo,2542.0
+IT,009063,Urbe,671.0
+IT,009064,Vado Ligure,8104.0
+IT,009065,Varazze,12738.0
+IT,009066,Vendone,365.0
+IT,009067,Vezzi Portio,795.0
+IT,009068,Villanova d'Albenga,2773.0
+IT,009069,Zuccarello,291.0
+IT,010001,Arenzano,11177.0
+IT,010002,Avegno,2549.0
+IT,010003,Bargagli,2559.0
+IT,010004,Bogliasco,4382.0
+IT,010005,Borzonasca,1894.0
+IT,010006,Busalla,5257.0
+IT,010007,Camogli,5099.0
+IT,010008,Campo Ligure,2800.0
+IT,010009,Campomorone,6534.0
+IT,010010,Carasco,3706.0
+IT,010011,Casarza Ligure,6714.0
+IT,010012,Casella,3109.0
+IT,010013,Castiglione Chiavarese,1585.0
+IT,010014,Ceranesi,3699.0
+IT,010015,Chiavari,27314.0
+IT,010016,Cicagna,2242.0
+IT,010017,Cogoleto,8825.0
+IT,010018,Cogorno,5694.0
+IT,010019,Coreglia Ligure,267.0
+IT,010020,Crocefieschi,521.0
+IT,010021,Davagna,1809.0
+IT,010022,Fascia,70.0
+IT,010023,Favale di Malvaro,434.0
+IT,010024,Fontanigorda,258.0
+IT,010025,Genova,558930.0
+IT,010026,Gorreto,90.0
+IT,010027,Isola del Cantone,1410.0
+IT,010028,Lavagna,12337.0
+IT,010029,Leivi,2414.0
+IT,010030,Lorsica,417.0
+IT,010031,Lumarzo,1468.0
+IT,010032,Masone,3523.0
+IT,010033,Mele,2638.0
+IT,010034,Mezzanego,1475.0
+IT,010035,Mignanego,3537.0
+IT,010036,Moconesi,2478.0
+IT,010037,Moneglia,2609.0
+IT,010038,Montebruno,210.0
+IT,010039,Montoggio,2017.0
+IT,010040,Ne,2168.0
+IT,010041,Neirone,814.0
+IT,010042,Orero,510.0
+IT,010043,Pieve Ligure,2472.0
+IT,010044,Portofino,366.0
+IT,010045,Propata,129.0
+IT,010046,Rapallo,28913.0
+IT,010047,Recco,9543.0
+IT,010048,Rezzoaglio,913.0
+IT,010049,Ronco Scrivia,4202.0
+IT,010050,Rondanina,55.0
+IT,010051,Rossiglione,2602.0
+IT,010052,Rovegno,497.0
+IT,010053,San Colombano Certenoli,2605.0
+IT,010054,Santa Margherita Ligure,8763.0
+IT,010055,Sant'Olcese,5658.0
+IT,010056,Santo Stefano d'Aveto,1023.0
+IT,010057,Savignone,3064.0
+IT,010058,Serra Riccò,7685.0
+IT,010059,Sestri Levante,17970.0
+IT,010060,Sori,4017.0
+IT,010061,Tiglieto,494.0
+IT,010062,Torriglia,2225.0
+IT,010063,Tribogna,576.0
+IT,010064,Uscio,2147.0
+IT,010065,Valbrevenna,757.0
+IT,010066,Vobbia,375.0
+IT,010067,Zoagli,2322.0
+IT,011001,Ameglia,4291.0
+IT,011002,Arcola,10172.0
+IT,011003,Beverino,2274.0
+IT,011004,Bolano,7337.0
+IT,011005,Bonassola,817.0
+IT,011006,Borghetto di Vara,888.0
+IT,011007,Brugnato,1290.0
+IT,011008,Calice al Cornoviglio,1063.0
+IT,011009,Carro,519.0
+IT,011010,Carrodano,472.0
+IT,011011,Castelnuovo Magra,8329.0
+IT,011012,Deiva Marina,1344.0
+IT,011013,Follo,6262.0
+IT,011014,Framura,632.0
+IT,011015,La Spezia,91877.0
+IT,011016,Lerici,9686.0
+IT,011017,Levanto,5282.0
+IT,011018,Maissana,596.0
+IT,011019,Monterosso al Mare,1381.0
+IT,011020,Luni,8295.0
+IT,011021,Pignone,539.0
+IT,011022,Portovenere,3352.0
+IT,011023,Riccò del Golfo di Spezia,3592.0
+IT,011024,Riomaggiore,1403.0
+IT,011025,Rocchetta di Vara,672.0
+IT,011026,Santo Stefano di Magra,9857.0
+IT,011027,Sarzana,21739.0
+IT,011028,Sesta Godano,1300.0
+IT,011029,Varese Ligure,1854.0
+IT,011030,Vernazza,764.0
+IT,011031,Vezzano Ligure,7170.0
+IT,011032,Zignago,489.0

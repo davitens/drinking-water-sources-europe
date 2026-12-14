@@ -1,0 +1,828 @@
+ato,tipo,categoria,codice_risorsa,risorsa,volume_m3,comune_utenza,dettaglio_utenza
+AG,P,Groundwater,19AG00 G0031 P0001,Pozzo N.1,,S. Giovanni Gemini,centro urbano
+AG,P,Groundwater,19AG00 G0031 P0002,Pozzo N.2,315360,S. Giovanni Gemini,centro urbano
+AG,P,Groundwater,19AG00 G0031 P0003,Pozzo N.3,315360,S. Giovanni Gemini,centro urbano
+AG,P,Groundwater,19AG00 G5003 P0002,Pozzo Baracca,5046,S. Giovanni Gemini,centro urbano
+AG,P,Groundwater,19AG00 G5003 P0003,Pozzo Grande,473040,S. Giovanni Gemini,centro urbano
+AG,P,Groundwater,19AG00 G5003 P0004,Cammarata,9776,S. Giovanni Gemini,centro urbano
+AG,P,Groundwater,19AG00 G5003 P0006,Cammarata,31536,S. Giovanni Gemini,centro urbano
+AG,S,Groundwater,19AG00 G0023 S0001,Agrigento,4730,Agrigento,Fraz. Cannatello
+AG,S,Groundwater,19AG00 G0023 S0001,Agrigento,4730,Agrigento,Fraz. Montaperto
+AG,S,Groundwater,19AG00 G0023 S0001,Agrigento,4730,Agrigento,Fraz. Giardina Gallotti
+AG,S,Groundwater,19AG00 G0023 S0001,Agrigento,4730,Agrigento,Fraz. Zingarello
+AG,S,Groundwater,19AG00 G0023 S0001,Agrigento,4730,Agrigento,C/da Cannatello (S.
+AG,S,Groundwater,19AG00 G0024 S0001,Liste di Deri,756800,Cianciana                Cianciana,Loc. Savarini
+AG,S,Groundwater,19AG00 G0034 S0001,Sorgente Chirumbo Cammarata,157680,Casteltermini            Casteltermini,case sparse
+AG,S,Groundwater,19AG00 G0045 S0003,Sorgente Favarotta,,Palma di Montechiaro,centro
+AG,S,Groundwater,19AG00 G0049 S0001,Sorgente Casserino,110376,Palma di Montechiaro,centro
+CL,P,Groundwater,19CL00 G0013 P0001,Pozzo Dini,110376,Niscemi,centro
+CL,P,Groundwater,19CL00 G0013 P0002,Pozzo Mascione 1,378432,Niscemi,centro
+CT,P,Groundwater,19CT00 G0005 P0001,Pozzo Guzzi,2000,Acireale,centro urbano
+CT,P,Groundwater,19CT00 G0005 P0001,Pozzo Guzzi,2000,Acireale,località Pennisi
+CT,P,Groundwater,19CT00 G0005 P0001,Pozzo Guzzi,2000,Acireale,località Piano
+CT,P,Groundwater,19CT00 G0005 P0002,Pozzo Raneri,3090528,Acireale,località
+CT,P,Groundwater,19CT00 G0005 P0002,Pozzo Raneri,3090528,Acireale,località
+CT,P,Groundwater,19CT00 G0005 P0002,Pozzo Raneri,3090528,Acireale,località
+CT,P,Groundwater,19CT00 G0005 P0004,Pozzo Masaracchio,2000,Acireale,centro urbano
+CT,P,Groundwater,19CT00 G0005 P0004,Pozzo Masaracchio,2000,Acireale,località
+CT,P,Groundwater,19CT00 G0008 P0001,Pozzi Picardo (1 e 2),1482192,Biancavilla,centro
+CT,P,Groundwater,19CT00 G0009 P0001,Pozzi Musa,1482192,Calatabiano,centro
+CT,P,Groundwater,19CT00 G0010 P0001,Pozzi Carraro,819936,Caltagirone,centro
+CT,P,Groundwater,19CT00 G0011 P0001,Pozzi Ramione,1702944,Caltagirone,centro
+CT,P,Groundwater,19CT00 G0011 P0002,Pozzi Costa Baira,1419120,Caltagirone,fraz. S.
+CT,P,Groundwater,19CT00 G0011 P0002,Pozzi Costa Baira,1419120,Caltagirone,fraz.
+CT,P,Groundwater,19CT00 G0011 P0003,Pozzo Bosco di Mezzo,567648,Caltagirone,fraz. S.
+CT,P,Groundwater,19CT00 G0011 P0003,Pozzo Bosco di Mezzo,567648,Caltagirone,fraz. Piano
+CT,P,Groundwater,19CT00 G0011 P0003,Pozzo Bosco di Mezzo,567648,Caltagirone,fraz. S.
+CT,P,Groundwater,19CT00 G0011 P0003,Pozzo Bosco di Mezzo,567648,Caltagirone,fraz.
+CT,P,Groundwater,19CT00 G0011 P0004,Pozzo Polla Carrozza,630720,Caltagirone,fraz. S.
+CT,P,Groundwater,19CT00 G0011 P0004,Pozzo Polla Carrozza,630720,Caltagirone,fraz. Piano
+CT,P,Groundwater,19CT00 G0011 P0004,Pozzo Polla Carrozza,630720,Caltagirone,centro Sono fatte salve le utilizzazioni in atto discendenti da diritti
+CT,P,Groundwater,19CT00 G0011 P0007,Pozzo S. Margherita,157680,Castel di Judica,centro
+CT,P,Groundwater,19CT00 G0011 P0007,Pozzo S. Margherita,157680,Castel di Judica,fraz.
+CT,P,Groundwater,19CT00 G0013 P0001,Pozzo Scutari,408113,Castel di Judica,fraz. disponibilità idrica.
+CT,P,Groundwater,19CT00 G0013 P0001,Pozzo Scutari,408113,Castel di Judica,fraz.
+CT,P,Groundwater,19CT00 G0014 P0003,Pozzo Millecocchita,1103760,Giarre,centro urbano
+CT,P,Groundwater,19CT00 G0014 P0003,Pozzo Millecocchita,1103760,Giarre,case sparse
+CT,P,Groundwater,19CT00 G0018 P0001,Pozzo Novello,126000,Grammichele,centro
+CT,P,Groundwater,19CT00 G0018 P0002,Pozzo Lagosecco,126000,Grammichele,centro
+CT,P,Groundwater,19CT00 G0018 P0003,Pozzo Monumenta,94608,Grammichele,centro
+CT,P,Groundwater,19CT00 G0018 P0004,Pozzo Fontanelle,113530,Grammichele,centro
+CT,P,Groundwater,19CT00 G0018 P0005,Pozzi Villa Comunale,346896,Licodia Eubea,centro
+CT,P,Groundwater,19CT00 G0018 P0005,Pozzi Villa Comunale,346896,Caltagirone,centro
+CT,P,Groundwater,19CT00 G0020 P0001,Pozzi Maguli 2,583416,Mazzarrone,centro
+CT,P,Groundwater,19CT00 G0020 P0001,Pozzi Maguli 2,583416,Licodia Eubea,centro
+CT,P,Groundwater,19CT00 G0020 P0001,Pozzi Maguli 2,583416,Caltagirone,centro
+CT,P,Groundwater,19CT00 G0020 P0003,Pozzo Maguli 1,126144,Mazzarrone,centro
+CT,P,Groundwater,19CT00 G0020 P0003,Pozzo Maguli 1,126144,Licodia Eubea,centro
+CT,P,Groundwater,19CT00 G0020 P0005,Licodia Eubea,252288,Linguaglossa,centro
+CT,P,Groundwater,19CT00 G0024 P0001,Pozzo Carlino,946080,Mazzarrone,centro
+CT,P,Groundwater,19CT00 G0026 P0001,Pozzi Mascione 2,63072,Mazzarrone,centro Attualmente il pozzo non è utilizzato perché le acque
+CT,P,Groundwater,19CT00 G0040 P0007,Pozzo Mesi,315360,Randazzo,centro urbano
+CT,P,Groundwater,19CT00 G0041 P0001,Pozzi S. Caterina,662256,Randazzo,fraz.
+CT,P,Groundwater,19CT00 G0041 P0001,Pozzi S. Caterina,662256,Randazzo,centro urbano
+CT,P,Groundwater,19CT00 G0041 P0002,Pozzo Statella,788400,Randazzo,fraz.
+CT,P,Groundwater,19CT00 G0041 P0003,Pozzo ESA,315360,Riposto,centro urbano
+CT,P,Groundwater,19CT00 G0041 P0003,Pozzo ESA,315360,Riposto,località Torre
+CT,P,Groundwater,19CT00 G0042 P0001,Pozzo Cosentino,2600,Riposto,fraz. Carruba
+CT,P,Groundwater,19CT00 G0042 P0001,Pozzo Cosentino,2600,Riposto,località
+CT,P,Groundwater,19CT00 G0049 P0004,Pozzo Montagna,110376,Santa Venerina,centro
+CT,P,Groundwater,19CT00 G0051 P0001,Pozzo Monacella,252288,Santa Venerina,fraz.
+CT,P,Groundwater,19CT00 G2001 P0006,Pozzo Soc. Acque Nord,1850,Messina,centro urbano Il volume indicato è utilizzato in piccola parte dal comune di
+CT,P,Groundwater,19CT00 G2002 P0001,Pozzo Torrerossa,15373800,Messina,centro urbano 355 11.195.280
+CT,P,Groundwater,19CT00 G3001 P0006,Pozzo Callari,883008,Licodia Eubea,centro
+CT,P,Groundwater,19CT00 G3001 P0006,Pozzo Callari,883008,Mazzarrone,centro
+CT,P,Groundwater,19CT00 G3001 P0006,Pozzo Callari,883008,Caltagirone,centro
+CT,P,Groundwater,19CT00 G3001 P0010,Pozzo Ciaramito,946080,Licodia Eubea,centro
+CT,P,Groundwater,19CT00 G3001 P0010,Pozzo Ciaramito,946080,Mazzarrone,centro
+CT,P,Groundwater,19CT00 G3001 P0010,Pozzo Ciaramito,946080,Caltagirone,centro
+CT,P,Groundwater,19CT00 G3001 P0012,Pozzo Chiapparelli,725328,Licodia Eubea,centro
+CT,P,Groundwater,19CT00 G3001 P0012,Pozzo Chiapparelli,725328,Mazzarrone,centro
+CT,P,Groundwater,19CT00 G3001 P0012,Pozzo Chiapparelli,725328,Misterbianco,case
+CT,P,Groundwater,19CT00 G6002 P0001,Pozzo Motta,2000,Zafferana Etnea,centro
+CT,P,Groundwater,19CT00 G6005 P0001,Pozzo Cavotta,2000,Zafferana Etnea,località
+CT,P,Groundwater,19CT00 G6005 P0001,Pozzo Cavotta,2000,Zafferana Etnea,località
+CT,P,Groundwater,19CT00 G6005 P0001,Pozzo Cavotta,2000,Zafferana Etnea,località
+CT,P,Groundwater,19CT00 G6005 P0002,Pozzo Primoti,2000,Santa Venerina,fraz.
+CT,P,Groundwater,19CT00 G6007 P0001,Pozzo S. Giuseppe,,Acireale,Fraz. Mangano 26 819.936
+CT,P,Groundwater,19CT00 G6007 P0001,Pozzo S. Giuseppe,,Belpasso,centro urbano
+CT,P,Groundwater,19CT00 G6007 P0001,Pozzo S. Giuseppe,,Mascalucia,centro
+CT,P,Groundwater,19CT00 G6008 P0001,Pozzo Piano Conte,4415040,Tremestieri Etneo,centro
+CT,P,Groundwater,19CT00 G6008 P0001,Pozzo Piano Conte,4415040,Belpasso,centro urbano
+CT,P,Groundwater,19CT00 G6008 P0001,Pozzo Piano Conte,4415040,Mascalucia,centro
+CT,P,Groundwater,19CT00 G6008 P0002,Pozzo San Leonardo,2000,Tremestieri Etneo,centro
+CT,P,Groundwater,19CT00 G6008 P0002,Pozzo San Leonardo,2000,Giarre,centro urbano
+CT,P,Groundwater,19CT00 G6012 P0002,Pozzo Scialavena,2200,Misterbianco,centro
+CT,P,Groundwater,19CT00 G6012 P0003,Pozzo Quartararo,4541184,Misterbianco,centro
+CT,P,Groundwater,19CT00 G6013 P0001,Pozzo Scuderi,2000,Acireale,località
+CT,P,Groundwater,19CT00 G6014 P0001,Pozzi S. Alfio,1892160,Acireale,località S.
+CT,P,Groundwater,19CT00 G6017 P0001,Pozzo Munzone,2250,Tremestieri Etneo,centro
+CT,P,Groundwater,19CT00 G6017 P0001,Pozzo Munzone,2250,Catania,centro urbano
+CT,P,Groundwater,19CT00 G6017 P0001,Pozzo Munzone,2250,Mascalucia,centro
+CT,P,Groundwater,19CT00 G7001 P0007,dall'acuqedotto Sidra che fornisce all'acquedotto Casalotto 360,,Aci Castello,centro
+CT,P,Groundwater,19CT00 G7001 P0016,Galleria Consolazione,995808,Tremestieri Etneo,centro
+CT,P,Groundwater,19CT00 G7001 P0010,Pozzi Fisichelli,7884000,Tremestieri Etneo,centro
+CT,P,Groundwater,19CT00 G7001 P0014,Pozzo Crocifisso,2901312,Tremestieri Etneo,centro disponibilità idrica.
+CT,P,Groundwater,19CT00 G7001 P0014,Pozzo Crocifisso,2901312,Aci Sant'Antonio,centro
+CT,P,Groundwater,19CT00 G7001 P0015,Pozzo AISA,2000,Acireale,centro urbano
+CT,P,Groundwater,19CT00 G7001 P0018,Pozzo Savoca,2000,Aci Bonaccorsi,centro
+CT,P,Groundwater,19CT00 G7001 P0018,Pozzo Savoca,2000,Mascalucia,centro
+CT,P,Groundwater,19CT00 G7001 P0018,Pozzo Savoca,2000,Pedara,centro urbano
+CT,P,Groundwater,19CT00 G7002 P0002,Pozzo Macrì,2000,Viagrande,centro urbano
+CT,P,Groundwater,19CT00 G7002 P0003,Pozzi Piano Elisi,1482192,Trecastagni,centro
+CT,P,Groundwater,19CT00 G7002 P0005,Pozzo Difesa,2000,Aci Bonaccorsi,centro
+CT,P,Groundwater,19CT00 G7002 P0005,Pozzo Difesa,2000,Pedara,centro urbano
+CT,P,Groundwater,19CT00 G7002 P0006,Pozzo Saicop,2000,Tremestieri Etneo,centro
+CT,P,Groundwater,19CT00 G7004 P0001,Aci Catena,2000,Aci Castello,centro Sono fatte salve le utilizzazioni in atto discendenti da diritti
+CT,P,Groundwater,19CT00 G7004 P0002,Acicatena,2150,Acicatena,centro urbano
+CT,S,Groundwater,19CT00 G0005 S0001,Sorgente Miuccio (galleria),2838240,Biancavilla,centro
+CT,S,Groundwater,19CT00 G0008 S0001,Sorgente Cartalemme,94608,Biancavilla,centro
+CT,S,Groundwater,19CT00 G0017 S0003,Mascali,252288,Grammichele,centro
+CT,S,Groundwater,19CT00 G0029 S0001,Sorgente Fontanazza,31536,Piedimonte Etneo,fraz.
+CT,S,Groundwater,19CT00 G0037 S0001,Sorgente Vena (galleria),6307,Piedimonte Etneo,centro
+CT,S,Groundwater,19CT00 G0041 S0001,Sorgente S. Giacomo,15768,Randazzo,centro urbano
+CT,S,Groundwater,19CT00 G0041 S0002,Sorgente del Montone,15768,Randazzo,fraz.
+CT,S,Groundwater,19CT00 G0041 S0002,Sorgente del Montone,15768,Randazzo,centro urbano
+CT,S,Groundwater,19CT00 G0041 S0003,Sorgente Pietre Bianche,630720,Randazzo,fraz.
+CT,S,Groundwater,19CT00 G0049 S0004,Sorgente Zammataro 2 (galleria),25229,Zafferana Etnea,centro
+CT,S,Groundwater,19CT00 G6003 S0001,Sant'Alfio - Milo,5424192,Catania,centro urbano
+CT,S,Groundwater,19CT00 G6011 S0001,Belpasso,3468960,Adrano,centro urbano
+CT,S,Groundwater,19CT00 G7002 S0001,Sorgente Maniace,1892160,Maniace,centro urbano
+CT,S,Groundwater,19CT00 G7002 S0001,Sorgente Maniace,1892160,Adrano,centro urbano
+CT,S,Groundwater,19CT00 G7002 S0001,Sorgente Maniace,1892160,Belpasso,centro urbano
+CT,S,Groundwater,19CT00 G7002 S0001,Sorgente Maniace,1892160,Biancavilla,centro
+CT,S,Groundwater,19CT00 G7002 S0001,Sorgente Maniace,1892160,Bronte,centro urbano
+EN,P,Groundwater,19EN00 G0014 P0004,Pozzo Macello,270264,Piazza Armerina,Villa D : Acquedotto di Piazza
+EN,S,Groundwater,19EN00 G0014 S0003,Sorgente Sambuco,,Archiello,Piano Mazza - D : Acquedotto di
+ME,P,Groundwater,19ME00 G0006 P0010,D: Acquedotto di Barcellona Pozzo di Gotto,,Brolo,centro urbano
+ME,P,Groundwater,19ME00 G0006 P0010,D: Acquedotto di Barcellona Pozzo di Gotto,,Brolo,Iannello Pozzo utilizzato
+ME,P,Groundwater,19ME00 G0008 P0001,Pozzo Scina',289800,Brolo,Lacco Alto saltuariamente
+ME,P,Groundwater,19ME00 G0008 P0001,Pozzo Scina',289800,Brolo,c/da Sellica
+ME,P,Groundwater,19ME00 G0008 P0005,Pozzo Sellica,,Capo d'Orlando,centro urbano
+ME,P,Groundwater,19ME00 G0010 P0001,Pozzo Masseria 1,630720,Capo d'Orlando,Fraz. Piscittina
+ME,P,Groundwater,19ME00 G0010 P0001,Pozzo Masseria 1,630720,Capo d'Orlando,centro urbano
+ME,P,Groundwater,19ME00 G0010 P0002,Pozzo Masseria 2,630720,Capo d'Orlando,Fraz. Piscittina
+ME,P,Groundwater,19ME00 G0010 P0002,Pozzo Masseria 2,630720,Capo d'Orlando,centro urbano
+ME,P,Groundwater,19ME00 G0010 P0003,Pozzo Masseria 3,630720,Capo d'Orlando,Fraz. Piscittina
+ME,P,Groundwater,19ME00 G0014 P0003,Pozzo Cuba,7884,Castell'Umberto,centro urbano
+ME,P,Groundwater,19ME00 G0015 P0001,Pozzo Solicchiata,419429,Castell'umberto,Loc. Vecchio centro
+ME,P,Groundwater,19ME00 G0026 P0001,Pozzo Castiglione,946080,Furci Siculo,centro urbano
+ME,P,Groundwater,19ME00 G0028 P0001,Pozzo Principe 1,315360,Furci Siculo,Fraz. Grotte
+ME,P,Groundwater,19ME00 G0028 P0001,Pozzo Principe 1,315360,Furci Siculo,centro urbano
+ME,P,Groundwater,19ME00 G0028 P0002,Pozzo Principe 2,315360,Furci Siculo,Fraz. Grotte
+ME,P,Groundwater,19ME00 G0028 P0003,Pozzo Artale,236520,Furnari,centro urbano
+ME,P,Groundwater,19ME00 G0034 P0001,Pozzo Zappardino 1,94608,Gioiosa Marea,centro urbano
+ME,P,Groundwater,19ME00 G0034 P0001,Pozzo Zappardino 1,94608,Piraino,Fraz. Zappardino
+ME,P,Groundwater,19ME00 G0034 P0001,Pozzo Zappardino 1,94608,Gioiosa Marea,Loc. S. Lucia
+ME,P,Groundwater,19ME00 G0034 P0002,Pozzo San Francesco 1,157680,Gioiosa Marea,Fraz. S. Filippo
+ME,P,Groundwater,19ME00 G0034 P0002,Pozzo San Francesco 1,157680,Gioiosa Marea,Fraz. S. Stefano
+ME,P,Groundwater,19ME00 G0034 P0002,Pozzo San Francesco 1,157680,Gioiosa Marea,Fraz. S. Giorgio
+ME,P,Groundwater,19ME00 G0034 P0002,Pozzo San Francesco 1,157680,Gioiosa Marea,centro urbano
+ME,P,Groundwater,19ME00 G0034 P0002,Pozzo San Francesco 1,157680,Piraino,Fraz. Zappardino
+ME,P,Groundwater,19ME00 G0034 P0002,Pozzo San Francesco 1,157680,Gioiosa Marea,Loc. S. Lucia del comune di Piraino è
+ME,P,Groundwater,19ME00 G0034 P0014,Pozzo Buffe,47304,Gualtieri Sicaminò,centro urbano
+ME,P,Groundwater,19ME00 G0036 P0001,Pozzo Granciara,126144,Gualtieri Sicaminò,Fraz. Soccorso
+ME,P,Groundwater,19ME00 G0040 P0001,Pozzo Torrente Agrò,378432,Mandanici,centro urbano
+ME,P,Groundwater,19ME00 G0046 P0001,Pozzo S.Salvatore,126144,Mandanici,Loc. Badia
+ME,P,Groundwater,19ME00 G0049 P0009,Pozzo Bonaccorso,94608,Messina,Fraz. Faro Superiore
+ME,P,Groundwater,19ME00 G0049 P0010,Pozzo Pace,63072,Messina,Fraz. Curcuraci
+ME,P,Groundwater,19ME00 G0049 P0018,Pozzo Ex Gil,220752,Pozzo Annunziata,Beata Annunziata - Beata
+ME,P,Groundwater,19ME00 G0052 P0001,Pozzo Tiberio,157680,Mirto,Fraz. Contura
+ME,P,Groundwater,19ME00 G0054 P0001,Pozzo Passo Mojo,50458,Monforte San Giorgio,centro urbano
+ME,P,Groundwater,19ME00 G0055 P0001,Pozzo Maiorani,756864,Monforte San Giorgio,Fraz. Pellegrino
+ME,P,Groundwater,19ME00 G0057 P0004,Pozzo Fiumara 3,78840,Motta Camastra,centro urbano
+ME,P,Groundwater,19ME00 G0059 P0001,Pozzo Cappelluzzo,190000,Motta Camastra,Loc. San Cataldo
+ME,P,Groundwater,19ME00 G0059 P0002,Pozzo Larderia,378432,Naso,centro urbano
+ME,P,Groundwater,19ME00 G0061 P0001,Pozzo Capito,315360,Naso,Fraz. Ponte Naso
+ME,P,Groundwater,19ME00 G0065 P0001,Pozzo Tagliatore 1,315360,Pace del Mela,Fraz. Giammoro
+ME,P,Groundwater,19ME00 G0065 P0001,Pozzo Tagliatore 1,315360,Pace Del Mela,centro urbano
+ME,P,Groundwater,19ME00 G0065 P0002,Pozzo Laino,346896,Pace del Mela,Fraz. Giammoro
+ME,P,Groundwater,19ME00 G0065 P0002,Pozzo Laino,346896,Pace Del Mela,centro urbano
+ME,P,Groundwater,19ME00 G0065 P0003,Pozzo Tagliatore 2,189216,Pace del Mela,Fraz. Giammoro
+ME,P,Groundwater,19ME00 G0066 P0002,Pozzo Rinaldo,63072,Patti,centro urbano
+ME,P,Groundwater,19ME00 G0066 P0002,Pozzo Rinaldo,63072,Patti,Fraz. Tindari
+ME,P,Groundwater,19ME00 G0067 P0001,Pozzo Ronzino,473040,Patti,Fraz. Case Nuove Malluzzo
+ME,P,Groundwater,19ME00 G0067 P0001,Pozzo Ronzino,473040,Patti,Fraz. Scala
+ME,P,Groundwater,19ME00 G0069 P0002,Pozzo Bauso 2,315360,Piraino,centro urbano
+ME,P,Groundwater,19ME00 G0069 P0002,Pozzo Bauso 2,315360,Piraino,C.da Madonna del Lume
+ME,P,Groundwater,19ME00 G0069 P0003,Pozzo Giardino,409968,Piraino,Fraz. San Costantino
+ME,P,Groundwater,19ME00 G0069 P0003,Pozzo Giardino,409968,Piraino,Fraz. C.da Lacco
+ME,P,Groundwater,19ME00 G0069 P0003,Pozzo Giardino,409968,Piraino,Fraz. Sant'Arcangelo
+ME,P,Groundwater,19ME00 G0069 P0004,Pozzo S. Ignazio,157680,Piraino,Fraz. Sant'Ignazio
+ME,P,Groundwater,19ME00 G0069 P0007,Pozzo Airone 2,157680,Piraino,centro urbano
+ME,P,Groundwater,19ME00 G0069 P0007,Pozzo Airone 2,157680,Piraino,C.da Madonna del Lume
+ME,P,Groundwater,19ME00 G0069 P0007,Pozzo Airone 2,157680,Piraino,Fraz. Salina'
+ME,P,Groundwater,19ME00 G0069 P0008,Pozzo S. Cataldo,630720,Piraino,Fraz. San Costantino
+ME,P,Groundwater,19ME00 G0069 P0008,Pozzo S. Cataldo,630720,Piraino,Fraz. C.da Lacco
+ME,P,Groundwater,19ME00 G0069 P0008,Pozzo S. Cataldo,630720,Piraino,Fraz. Gliaca
+ME,P,Groundwater,19ME00 G0071 P0003,Pozzo C.Da Gardo,7884,Reitano,centro urbano
+ME,P,Groundwater,19ME00 G0071 P0004,Pozzo Scineo 1,1577,Reitano,Fraz. Villa Margi
+ME,P,Groundwater,19ME00 G0071 P0004,Pozzo Scineo 1,1577,Reitano,centro urbano
+ME,P,Groundwater,19ME00 G0071 P0005,Pozzo Scineo 2,1577,Reitano,Fraz. Villa Margi
+ME,P,Groundwater,19ME00 G0071 P0005,Pozzo Scineo 2,1577,Reitano,centro urbano
+ME,P,Groundwater,19ME00 G0071 P0006,Pozzo C.Da Mule',4730,Reitano,Fraz. Villa Margi
+ME,P,Groundwater,19ME00 G0074 P0001,Pozzo Oreto 1,252288,Valdina,centro urbano
+ME,P,Groundwater,19ME00 G0074 P0001,Pozzo Oreto 1,252288,Valdina,Fraz. Fondachello
+ME,P,Groundwater,19ME00 G0074 P0001,Pozzo Oreto 1,252288,Valdina,Fraz. Tracoccia
+ME,P,Groundwater,19ME00 G0074 P0002,Pozzo SS. Salvatore,63072,Roccavaldina,centro urbano
+ME,P,Groundwater,19ME00 G0074 P0002,Pozzo SS. Salvatore,63072,Roccavaldina,Fraz. Cardà
+ME,P,Groundwater,19ME00 G0074 P0002,Pozzo SS. Salvatore,63072,Venetico,centro urbano
+ME,P,Groundwater,19ME00 G0074 P0003,Pozzo Oreto 2,378432,Valdina,centro urbano
+ME,P,Groundwater,19ME00 G0074 P0003,Pozzo Oreto 2,378432,Valdina,Fraz. Fondachello
+ME,P,Groundwater,19ME00 G0074 P0003,Pozzo Oreto 2,378432,Valdina,Fraz. Tracoccia
+ME,P,Groundwater,19ME00 G0078 P0001,n.d.,129260,San Filippo del Mela,Fraz. Cattafi
+ME,P,Groundwater,19ME00 G0078 P0001,n.d.,129260,San Filippo del Mela,Fraz. Olivarella
+ME,P,Groundwater,19ME00 G0078 P0001,n.d.,129260,San Filippo del Mela,centro urbano
+ME,P,Groundwater,19ME00 G0078 P0001,n.d.,129260,San Filippo del Mela,Fraz. Archi
+ME,P,Groundwater,19ME00 G0078 P0002,n.d.,187438,San Filippo del Mela,Fraz. Cattafi
+ME,P,Groundwater,19ME00 G0078 P0002,n.d.,187438,San Filippo del Mela,Fraz. Olivarella
+ME,P,Groundwater,19ME00 G0078 P0002,n.d.,187438,San Filippo del Mela,centro urbano
+ME,P,Groundwater,19ME00 G0078 P0002,n.d.,187438,San Filippo del Mela,Fraz. Archi
+ME,P,Groundwater,19ME00 G0078 P0003,Pozzo Bafa' 1,378432,San Filippo del Mela,Fraz. Olivarella
+ME,P,Groundwater,19ME00 G0078 P0003,Pozzo Bafa' 1,378432,San Filippo del Mela,Fraz. Cattafi
+ME,P,Groundwater,19ME00 G0080 P0002,Pozzo Favara,47304,San Pier Niceto,centro urbano
+ME,P,Groundwater,19ME00 G0081 P0001,Gruppo Pozzi Baronello,189216,San Pier Niceto,Fraz. S. Pier Marina
+ME,P,Groundwater,19ME00 G0085 P0001,Pozzo San Giuseppe,141912,Sant'Agata di Militello,Loc. Gaglio- Telegrafo
+ME,P,Groundwater,19ME00 G0085 P0001,Pozzo San Giuseppe,141912,Sant'Agata di Militello,centro urbano
+ME,P,Groundwater,19ME00 G0085 P0002,Pozzo Pidocchio,78840,Sant'Agata di Militello,Loc. Gaglio- Telegrafo
+ME,P,Groundwater,19ME00 G0085 P0002,Pozzo Pidocchio,78840,Sant'Agata di Militello,centro urbano
+ME,P,Groundwater,19ME00 G0085 P0003,Pozzo Papa,78840,Sant'Agata di Militello,Loc. Gaglio- Telegrafo
+ME,P,Groundwater,19ME00 G0085 P0003,Pozzo Papa,78840,Sant'Agata di Militello,centro urbano
+ME,P,Groundwater,19ME00 G0085 P0004,Pozzo Rizzo,126144,Sant'Agata di Militello,Loc. Gaglio- Telegrafo
+ME,P,Groundwater,19ME00 G0087 P0003,Pozzo Rossellina 2,252288,Sant'Angelo di Brolo,Loc. San Gregorio
+ME,P,Groundwater,19ME00 G0087 P0003,Pozzo Rossellina 2,252288,Sant'Angelo di Brolo,Loc. Santa Domenica
+ME,P,Groundwater,19ME00 G0089 P0001,Pozzo Piano Croce,315360,Sant'Angelo di Brolo,Fraz. Cavallo Pistorio
+ME,P,Groundwater,19ME00 G0089 P0001,Pozzo Piano Croce,315360,Sant'Angelo di Brolo,Fraz. Cancello
+ME,P,Groundwater,19ME00 G0092 P0001,Pozzo Campo Sportivo,378432,Saponara,centro urbano
+ME,P,Groundwater,19ME00 G0093 P0001,Pozzo Molinazzo 1,47304,Saponara,Fraz. Scarcelli-Maiorani
+ME,P,Groundwater,19ME00 G0093 P0001,Pozzo Molinazzo 1,47304,Saponara,centro urbano
+ME,P,Groundwater,19ME00 G0093 P0002,Pozzo Molinazzo 2,106434,Saponara,Fraz. Scarcelli-Maiorani
+ME,P,Groundwater,19ME00 G0093 P0002,Pozzo Molinazzo 2,106434,Saponara,Loc. S. Pietro
+ME,P,Groundwater,19ME00 G0093 P0003,Pozzo Papazzo,94608,Saponara,Fraz. Scarcelli-Maiorani
+ME,P,Groundwater,19ME00 G0095 P0001,Pozzo Don Savo,141912,Scaletta Zanclea,Fraz. Scaletta superiore
+ME,P,Groundwater,19ME00 G0095 P0001,Pozzo Don Savo,141912,Scaletta Zanclea,Fraz. Guidomandri superiore
+ME,P,Groundwater,19ME00 G0095 P0001,Pozzo Don Savo,141912,Scaletta Zanclea,Fraz. Guidomandri marina (o
+ME,P,Groundwater,19ME00 G0095 P0002,Pozzo Fontana Vecchia,94608,Scaletta Zanclea,Fraz. Scaletta superiore
+ME,P,Groundwater,19ME00 G0095 P0002,Pozzo Fontana Vecchia,94608,Sinagra,Loc.San Pietro
+ME,P,Groundwater,19ME00 G0095 P0002,Pozzo Fontana Vecchia,94608,Sinagra,Loc. Baronia
+ME,P,Groundwater,19ME00 G0096 P0001,Pozzo Salleo,126144,Sinagra,centro urbano
+ME,P,Groundwater,19ME00 G0096 P0001,Pozzo Salleo,126144,Sinagra,Loc. Piano Monaci
+ME,P,Groundwater,19ME00 G0101 P0001,Pozzo Favara,378432,Tripi,centro urbano
+ME,P,Groundwater,19ME00 G0103 P0002,Pozzo Paratore,157680,Tripi,Fraz. Campogrande
+ME,P,Groundwater,19ME00 G0108 P0002,Pozzo Scarcelli,126144,Rometta,fraz. Rometta Marea
+ME,P,Groundwater,19ME00 G0108 P0002,Pozzo Scarcelli,126144,Rometta,Loc. S. Andrea
+ME,P,Groundwater,19ME00 G0108 P0002,Pozzo Scarcelli,126144,Spadafora,centro urbano
+ME,P,Groundwater,19ME00 G1001 P0002,Pozzo Sant' Andrea 2,275940,Spadafora,Loc. Grangiara
+ME,P,Groundwater,19ME00 G1001 P0002,Pozzo Sant' Andrea 2,275940,Rometta,fraz. Rometta Marea
+ME,P,Groundwater,19ME00 G1001 P0002,Pozzo Sant' Andrea 2,275940,Rometta,Loc. S. Andrea
+ME,P,Groundwater,19ME00 G1001 P0002,Pozzo Sant' Andrea 2,275940,Spadafora,centro urbano
+ME,P,Groundwater,19ME00 G1001 P0003,Pozzo Battaglia,275940,Spadafora,Loc. Grangiara
+ME,P,Groundwater,19ME00 G1001 P0003,Pozzo Battaglia,275940,Rometta,fraz. Rometta Marea
+ME,P,Groundwater,19ME00 G1001 P0003,Pozzo Battaglia,275940,Rometta,Loc. S. Andrea
+ME,P,Groundwater,19ME00 G1001 P0003,Pozzo Battaglia,275940,Spadafora,centro urbano
+ME,P,Groundwater,19ME00 G1001 P0005,Pozzo Vena,,Spadafora,Loc. Grangiara
+ME,P,Groundwater,19ME00 G1001 P0005,Pozzo Vena,,Spadafora,centro urbano
+ME,P,Groundwater,19ME00 G1001 P0005,Pozzo Vena,,Spadafora,Fraz. S. Martino
+ME,P,Groundwater,19ME00 G1001 P0005,Pozzo Vena,,Spadafora,Loc. Grangiara
+ME,S,Groundwater,19ME00 G0002 S0001,Sorgente S. Antonio,378432,Alcara Li Fusi,case sparse
+ME,S,Groundwater,19ME00 G0002 S0002,Sorgente Carcamulitti,15768,Alcara Li Fusi,"case sparse (Stesini,"
+ME,S,Groundwater,19ME00 G0002 S0004,Sorgente Eramo,12614,Alcara Li Fusi,case sparse
+ME,S,Groundwater,19ME00 G0002 S0005,Sorgente Ivolo,25229,Alcara Li Fusi,case sparse (S.
+ME,S,Groundwater,19ME00 G0002 S0006,Sorgente Pracino,25229,Alcara Li Fusi,case sparse
+ME,S,Groundwater,19ME00 G0002 S0007,Sorgente San Fantino 1,9461,Alcara Li Fusi,case sparse
+ME,S,Groundwater,19ME00 G0002 S0008,Sorgente San Fantino 2,12614,Alcara Li Fusi,"case sparse (Vina,"
+ME,S,Groundwater,19ME00 G0002 S0009,Sorgente Vina,31536,Alcara Li Fusi,case sparse
+ME,S,Groundwater,19ME00 G0002 S0010,Sorgente Urgo Secco,15768,Alcara Li Fusi,case sparse
+ME,S,Groundwater,19ME00 G0008 S0002,Opera di Presa Mincica,420375,Brolo,centro urbano
+ME,S,Groundwater,19ME00 G0008 S0002,Opera di Presa Mincica,420375,Brolo,Loc. Iannello L'acqua emunta non
+ME,S,Groundwater,19ME00 G0008 S0003,Gruppo Sorgenti Sellica,,Brolo,Fraz. Lacco è potabile
+ME,S,Groundwater,19ME00 G0008 S0003,Gruppo Sorgenti Sellica,,Brolo,C.da Sellica
+ME,S,Groundwater,19ME00 G0008 S0003,Gruppo Sorgenti Sellica,,Sorgente Cancelliere,Cerase Cancelliere -
+ME,S,Groundwater,19ME00 G0009 S0001,Capizzi,47304,Sorgente Menta,Menta -
+ME,S,Groundwater,19ME00 G0009 S0003,Capizzi,63072,Capo d'Orlando,centro urbano
+ME,S,Groundwater,19ME00 G0010 S0001,Sorgente Favara,466560,Capo d'Orlando,Fraz. Piscittina
+ME,S,Groundwater,19ME00 G0011 S0002,Sorgente Raviola 2,47304,Sorgente Fontana Capri,S.
+ME,S,Groundwater,19ME00 G0011 S0007,Sorgente Pagaria,22075,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0001,Sorgente Bella Fontana,18922,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0002,Sorgente Fontana Mucciata,44150,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0003,Sorgente Clemente,18922,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0003,Sorgente Clemente,18922,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0004,Sorgente Mazzippi,50458,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0004,Sorgente Mazzippi,50458,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0005,Sorgente Mileti,63072,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0005,Sorgente Mileti,63072,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0006,Sorgente Favarotta,25229,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0006,Sorgente Favarotta,25229,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0007,Sorgente Giunchi,37843,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0007,Sorgente Giunchi,37843,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0008,Sorgente Gianferraro,56765,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0008,Sorgente Gianferraro,56765,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0009,Sorgente Samperi,94608,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0009,Sorgente Samperi,94608,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0011,Sorgente Piraino,22075,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0011,Sorgente Piraino,22075,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0012,Sorgente Canne Masche,69379,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0012,Sorgente Canne Masche,69379,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0013,Sorgente Forgi,37843,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0013,Sorgente Forgi,37843,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0014,Sorgente Zangherini,37843,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0014,Sorgente Zangherini,37843,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0015,Sorgente Palmazzo,40997,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0015,Sorgente Palmazzo,40997,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0016,Sorgente Tummineri,37843,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0012 S0016,Sorgente Tummineri,37843,Caronia,centro urbano
+ME,S,Groundwater,19ME00 G0012 S0017,Sorgente Fichera,15768,Caronia,Fraz. Marina di Caronia
+ME,S,Groundwater,19ME00 G0014 S0004,Sorgente Pantanazzi,31536,Castell'umberto,Fraz. Sfaranda
+ME,S,Groundwater,19ME00 G0015 S0001,Sorgente Sirna,6307,Castell'umberto,Fraz. Sfaranda
+ME,S,Groundwater,19ME00 G0015 S0002,Sorgente Favara,9461,Castell'umberto,Fraz. Sfaranda
+ME,S,Groundwater,19ME00 G0015 S0004,Sorgente Frana,31536,Castell'Umberto,Fraz. Sfaranda
+ME,S,Groundwater,19ME00 G0015 S0004,Sorgente Frana,31536,Castell'Umberto,Fraz.
+ME,S,Groundwater,19ME00 G0015 S0005,Sorgente Agrifoglio,14191,Castell'Umberto,Fraz. Sfaranda
+ME,S,Groundwater,19ME00 G0015 S0005,Sorgente Agrifoglio,14191,Castell'umberto,Fraz. Sfaranda
+ME,S,Groundwater,19ME00 G0016 S0003,Sorgente Veneretta,6307,Castroreale,centro urbano
+ME,S,Groundwater,19ME00 G0017 S0002,Gruppo Sorgenti Pomia,291708,Castroreale,Loc. Catalimita
+ME,S,Groundwater,19ME00 G0017 S0002,Gruppo Sorgenti Pomia,291708,Castroreale,Loc. Santa Croce
+ME,S,Groundwater,19ME00 G0017 S0002,Gruppo Sorgenti Pomia,291708,Castroreale,Loc. Caruso
+ME,S,Groundwater,19ME00 G0017 S0002,Gruppo Sorgenti Pomia,291708,Castroreale,centro urbano
+ME,S,Groundwater,19ME00 G0017 S0003,Sorgente Vallone Botte,6307,Castroreale,Fraz. Malasà
+ME,S,Groundwater,19ME00 G0017 S0003,Sorgente Vallone Botte,6307,Castroreale,centro urbano
+ME,S,Groundwater,19ME00 G0017 S0004,Sorgente Grotta Eremita,6307,Castroreale,Loc. Malasà
+ME,S,Groundwater,19ME00 G0017 S0004,Sorgente Grotta Eremita,6307,Cesaro',centro urbano
+ME,S,Groundwater,19ME00 G0018 S0001,Sorgente Fonte Mucciata,15768,San Teodoro,centro urbano
+ME,S,Groundwater,19ME00 G0018 S0001,Sorgente Fonte Mucciata,15768,Cesaro',centro urbano
+ME,S,Groundwater,19ME00 G0018 S0002,Sorgente Valle Torti 1,31536,San Teodoro,centro urbano
+ME,S,Groundwater,19ME00 G0018 S0002,Sorgente Valle Torti 1,31536,Cesaro',centro urbano
+ME,S,Groundwater,19ME00 G0018 S0003,Sorgente Valle Torti 2,9461,San Teodoro,centro urbano
+ME,S,Groundwater,19ME00 G0018 S0003,Sorgente Valle Torti 2,9461,Cesaro',centro urbano
+ME,S,Groundwater,19ME00 G0018 S0004,Sorgente Lineri 1,11038,San Teodoro,centro urbano
+ME,S,Groundwater,19ME00 G0018 S0004,Sorgente Lineri 1,11038,Cesaro',centro urbano
+ME,S,Groundwater,19ME00 G0018 S0005,Sorgente Albanazzo,18922,San Teodoro,centro urbano
+ME,S,Groundwater,19ME00 G0018 S0005,Sorgente Albanazzo,18922,Cesaro',centro urbano
+ME,S,Groundwater,19ME00 G0018 S0006,Sorgente Angarone 1,12614,San Teodoro,centro urbano
+ME,S,Groundwater,19ME00 G0018 S0006,Sorgente Angarone 1,12614,Cesaro',centro urbano
+ME,S,Groundwater,19ME00 G0018 S0007,Sorgente Angarone 2,45727,San Teodoro,centro urbano
+ME,S,Groundwater,19ME00 G0018 S0007,Sorgente Angarone 2,45727,Cesaro',centro urbano
+ME,S,Groundwater,19ME00 G0018 S0009,Sorgente Lineri 3,,San Teodoro,centro urbano
+ME,S,Groundwater,19ME00 G0024 S0001,Sorgente Rocche,53611,Fondachelli Fantina,Fraz. Fantina
+ME,S,Groundwater,19ME00 G0024 S0002,Sorgente Castagnara 1,47304,Fondachelli Fantina,Fraz. Fantina
+ME,S,Groundwater,19ME00 G0034 S0001,Gioiosa Marea,249134,Gioiosa Marea,Fraz. S. Stefano
+ME,S,Groundwater,19ME00 G0034 S0001,Gioiosa Marea,249134,Gioiosa Marea,Fraz. S. Giorgio
+ME,S,Groundwater,19ME00 G0036 S0001,Sorgente Mondello,53611,Gualtieri Sicaminò,Fraz. Soccorso
+ME,S,Groundwater,19ME00 G0036 S0001,Sorgente Mondello,53611,Gualtieri Sicaminò,centro urbano
+ME,S,Groundwater,19ME00 G0036 S0002,Sorgente Pomara,157680,Gualtieri Sicaminò,Fraz. Soccorso
+ME,S,Groundwater,19ME00 G0036 S0004,Sorgente 4 Partanni 2,22075,Itala,centro urbano
+ME,S,Groundwater,19ME00 G0037 S0001,Sorgente Vecchio,94608,Itala,Fraz. Croce
+ME,S,Groundwater,19ME00 G0037 S0001,Sorgente Vecchio,94608,Itala,centro urbano
+ME,S,Groundwater,19ME00 G0037 S0002,Sorgente,63072,Itala,Fraz. Croce
+ME,S,Groundwater,19ME00 G0037 S0002,Sorgente,63072,Itala,centro urbano
+ME,S,Groundwater,19ME00 G0037 S0003,Sorgente Petraro,31536,Itala,Loc. Casaleddo
+ME,S,Groundwater,19ME00 G0037 S0003,Sorgente Petraro,31536,Itala,centro urbano
+ME,S,Groundwater,19ME00 G0037 S0004,Sorgente Cancello,15768,Itala,Loc. Casaleddo
+ME,S,Groundwater,19ME00 G0046 S0001,Sorgente Jaddizzi,23652,Mandanici,centro urbano
+ME,S,Groundwater,19ME00 G0046 S0002,Sorgente Dafani 1,78840,Mandanici,Loc. Badia
+ME,S,Groundwater,19ME00 G0046 S0002,Sorgente Dafani 1,78840,Mandanici,centro urbano
+ME,S,Groundwater,19ME00 G0046 S0003,Sorgente Dafani 2,63072,Mandanici,Loc. Badia
+ME,S,Groundwater,19ME00 G0050 S0001,Sorgente Floripotemo,1261440,Milazzo,centro urbano
+ME,S,Groundwater,19ME00 G0050 S0002,Sorgente Mele,946080,Merì,centro urbano
+ME,S,Groundwater,19ME00 G0050 S0002,Sorgente Mele,946080,Militello Rosmarino,centro urbano
+ME,S,Groundwater,19ME00 G0051 S0001,Sorgente Canale,31536,Militello Rosmarino,centro urbano
+ME,S,Groundwater,19ME00 G0051 S0002,Sorgente Nespolera,81994,Militello Rosmarino,centro urbano
+ME,S,Groundwater,19ME00 G0055 S0001,Sorgente Sambuco,157680,Monforte San Giorgio,centro
+ME,S,Groundwater,19ME00 G0055 S0002,Sorgente Serro Ficarra,157680,Mongiuffi Melia,centro urbano di
+ME,S,Groundwater,19ME00 G0056 S0001,Sorgente Chiodaro,157680,Mongiuffi Melia,Fraz. di Mongiuffi
+ME,S,Groundwater,19ME00 G0056 S0001,Sorgente Chiodaro,157680,Roccafiorita,centro urbano
+ME,S,Groundwater,19ME00 G0056 S0001,Sorgente Chiodaro,157680,Mongiuffi Melia,centro urbano di
+ME,S,Groundwater,19ME00 G0056 S0002,Sorgente Carpani,126144,Mongiuffi Melia,Fraz. di Mongiuffi
+ME,S,Groundwater,19ME00 G0056 S0002,Sorgente Carpani,126144,Roccafiorita,centro urbano
+ME,S,Groundwater,19ME00 G0056 S0002,Sorgente Carpani,126144,Mongiuffi Melia,centro urbano di
+ME,S,Groundwater,19ME00 G0056 S0004,Sorgente Pantana,31536,Mongiuffi Melia,Fraz. di Mongiuffi
+ME,S,Groundwater,19ME00 G0056 S0004,Sorgente Pantana,31536,Roccafiorita,centro urbano
+ME,S,Groundwater,19ME00 G0056 S0004,Sorgente Pantana,31536,Mongiuffi Melia,centro urbano di
+ME,S,Groundwater,19ME00 G0056 S0005,Sorgente Zimmi,110376,Mongiuffi Melia,Fraz. di Mongiuffi
+ME,S,Groundwater,19ME00 G0056 S0005,Sorgente Zimmi,110376,Roccafiorita,centro urbano
+ME,S,Groundwater,19ME00 G0056 S0005,Sorgente Zimmi,110376,Mongiuffi Melia,centro urbano di
+ME,S,Groundwater,19ME00 G0056 S0006,Sorgente Costaficara,31536,Mongiuffi Melia,Fraz. di Mongiuffi
+ME,S,Groundwater,19ME00 G0057 S0002,Sorgente Ferrara,6307,Montagnareale,centro urbano
+ME,S,Groundwater,19ME00 G0057 S0003,Sorgente Sbrandano,2523,Montagnareale,Loc. Chianitto
+ME,S,Groundwater,19ME00 G0058 S0001,Sorgente Pappalardo,31536,Montalbano Elicona,centro urbano
+ME,S,Groundwater,19ME00 G0058 S0002,Sorgente Fontanebianche,189216,Montalbano Elicona,centro urbano
+ME,S,Groundwater,19ME00 G0058 S0004,Sorgente Civerga,129298,Montalbano Elicona,centro urbano
+ME,S,Groundwater,19ME00 G0058 S0007,Sorgente Cannavella,47304,Montalbano Elicona,centro urbano
+ME,S,Groundwater,19ME00 G0058 S0009,Sorgente Muscarello,78840,Montalbano Elicona,centro urbano
+ME,S,Groundwater,19ME00 G0058 S0010,Sorgente Livo',94608,Montalbano Elicona,centro urbano
+ME,S,Groundwater,19ME00 G0058 S0012,Sorgente Bisconte,31536,Montalbano Elicona,Fraz. Braidi
+ME,S,Groundwater,19ME00 G0059 S0001,Gruppo sorgenti Bellino,25229,Motta Camastra,centro urbano
+ME,S,Groundwater,19ME00 G0059 S0002,Sorgente S. Todaro,1577,Motta Camastra,Loc. San Cataldo
+ME,S,Groundwater,19ME00 G0059 S0002,Sorgente S. Todaro,1577,Motta Camastra,centro urbano
+ME,S,Groundwater,19ME00 G0059 S0003,Sorgente Piraino,44150,Motta Camastra,Loc. San Cataldo
+ME,S,Groundwater,19ME00 G0059 S0006,Sorgente Fontana Madonna,22075,Motta Camastra,Loc. San Cataldo
+ME,S,Groundwater,19ME00 G0060 S0002,Sorgente Basco,9461,Naso,centro urbano
+ME,S,Groundwater,19ME00 G0060 S0002,Sorgente Basco,9461,Naso,Fraz. Sant'Antonio
+ME,S,Groundwater,19ME00 G0061 S0001,Sorgente Feo,315360,Naso,Fraz. Malo'
+ME,S,Groundwater,19ME00 G0061 S0001,Sorgente Feo,315360,Naso,Fraz. Cresta
+ME,S,Groundwater,19ME00 G0063 S0004,Sorgente Ladone,94608,Novara di Sicilia,Fraz.
+ME,S,Groundwater,19ME00 G0063 S0005,Sorgente Mocco,3000,Novara di Sicilia,Fraz.
+ME,S,Groundwater,19ME00 G0066 S0003,Sorgente Cittadella,63072,Patti,Fraz. Gallo
+ME,S,Groundwater,19ME00 G0067 S0001,Sorgente Ferrara,91454,Patti,Fraz. Mongiove
+ME,S,Groundwater,19ME00 G0067 S0003,Gruppo Sorgenti Musodomo Patti,,Patti,Fraz. Mongiove
+ME,S,Groundwater,19ME00 G0068 S0001,Sorgente Molinelli,173448,Raccuja,Loc. Campomilia
+ME,S,Groundwater,19ME00 G0070 S0001,Sorgente Giangalia,31536,Raccuja,centro urbano
+ME,S,Groundwater,19ME00 G0070 S0018,Raccuja,,Reitano,centro urbano
+ME,S,Groundwater,19ME00 G0071 S0001,Sorgente C.da Giordano,11038,Reitano,Fraz. Villa Margi
+ME,S,Groundwater,19ME00 G0071 S0001,Sorgente C.da Giordano,11038,Reitano,centro urbano
+ME,S,Groundwater,19ME00 G0071 S0002,Sorgente c.da Gardo,,Reitano,fraz. Villa Margi
+ME,S,Groundwater,19ME00 G0071 S0002,Sorgente c.da Gardo,,Reitano,centro urbano
+ME,S,Groundwater,19ME00 G0071 S0003,Sorgente Giura,12614,Reitano,Fraz. Villa Margi
+ME,S,Groundwater,19ME00 G0071 S0003,Sorgente Giura,12614,Reitano,centro urbano
+ME,S,Groundwater,19ME00 G0071 S0004,Sorgente Salicone,7884,Reitano,Fraz. Villa Margi
+ME,S,Groundwater,19ME00 G0071 S0004,Sorgente Salicone,7884,Reitano,centro urbano
+ME,S,Groundwater,19ME00 G0071 S0005,Sorgente,4730,Reitano,Fraz. Villa Margi
+ME,S,Groundwater,19ME00 G0071 S0005,Sorgente,4730,Reitano,centro urbano
+ME,S,Groundwater,19ME00 G0071 S0007,Sorgente S.Marina,,Reitano,Fraz. Villa Margi
+ME,S,Groundwater,19ME00 G0071 S0007,Sorgente S.Marina,,Reitano,centro urbano
+ME,S,Groundwater,19ME00 G0071 S0008,Sorgente Grotte,4730,Reitano,Fraz. Villa Margi
+ME,S,Groundwater,19ME00 G0072 S0001,Sorgente Acquemole,7884,Roccalumera,centro urbano
+ME,S,Groundwater,19ME00 G0073 S0001,Sorgente Mirto,315360,Roccalumera,Fraz. Allume
+ME,S,Groundwater,19ME00 G0076 S0001,Sorgente Olivarella-Maniace Rodi' Milici,,Rometta,centro urbano
+ME,S,Groundwater,19ME00 G0076 S0001,Sorgente Olivarella-Maniace Rodi' Milici,,Rometta,Fraz. Santa Domenica
+ME,S,Groundwater,19ME00 G0078 S0001,Sorgente Bafa',72533,San Filippo del Mela,Fraz. Cattafi
+ME,S,Groundwater,19ME00 G0078 S0001,Sorgente Bafa',72533,San Filippo Del Mela,centro urbano
+ME,S,Groundwater,19ME00 G0078 S0002,Favarotta,189216,San Filippo del Mela,Fraz.
+ME,S,Groundwater,19ME00 G0080 S0011,Sorgente Cavaglieri 1,3154,San Pier Niceto,centro urbano
+ME,S,Groundwater,19ME00 G0082 S0006,Sorgente Manganelli,9461,San Piero Patti,centro urbano
+ME,S,Groundwater,19ME00 G0082 S0007,Sorgente Blaida,18922,San Piero Patti,loc. Balze
+ME,S,Groundwater,19ME00 G0084 S0004,Sorgente Favara Pizzo,141912,Sant'Agata di Militello,centro
+ME,S,Groundwater,19ME00 G0084 S0004,Sorgente Favara Pizzo,141912,Sant'Agata di Militello,Loc.
+ME,S,Groundwater,19ME00 G0085 S0001,Sorgente Niresi,327974,Sant'Agata di Militello,Loc.
+ME,S,Groundwater,19ME00 G0085 S0001,Sorgente Niresi,327974,Sant'Agata di Militello,centro
+ME,S,Groundwater,19ME00 G0091 S0004,San Teodoro,,Santo Stefano di Camastra,centro
+ME,S,Groundwater,19ME00 G0093 S0001,Sorgente S. Pietro,47304,Saponara,Fraz. Saponara Marittima-
+ME,S,Groundwater,19ME00 G0093 S0001,Sorgente S. Pietro,47304,Saponara,Fraz. Cavaliere
+ME,S,Groundwater,19ME00 G0093 S0001,Sorgente S. Pietro,47304,Saponara,Fraz. Scarcelli-Maiorani
+ME,S,Groundwater,19ME00 G0093 S0001,Sorgente S. Pietro,47304,Saponara,Fraz. Saponara Marittima-
+ME,S,Groundwater,19ME00 G0093 S0002,Sorgente Tiani,149796,Saponara,Fraz. Cavaliere
+ME,S,Groundwater,19ME00 G0093 S0002,Sorgente Tiani,149796,Scaletta Zanclea,centro urbano di
+ME,S,Groundwater,19ME00 G0095 S0001,Sorgente Lemmisi,6307,Scaletta Zanclea,Fraz. Scaletta
+ME,S,Groundwater,19ME00 G0095 S0001,Sorgente Lemmisi,6307,Scaletta Zanclea,Fraz. Guidomandri
+ME,S,Groundwater,19ME00 G0095 S0001,Sorgente Lemmisi,6307,Scaletta Zanclea,centro urbano di
+ME,S,Groundwater,19ME00 G0095 S0003,Sorgente Cuba,3154,Scaletta Zanclea,Fraz. Scaletta
+ME,S,Groundwater,19ME00 G0095 S0004,Sorgente Ficarazzi,,Sinagra,Loc. S. Pietro
+ME,S,Groundwater,19ME00 G0095 S0004,Sorgente Ficarazzi,,Sinagra,Loc. S. Eupleo
+ME,S,Groundwater,19ME00 G0096 S0001,Sorgente Geresia,32482,Sinagra,Loc. Faranò
+ME,S,Groundwater,19ME00 G0096 S0001,Sorgente Geresia,32482,Sinagra,Loc. Baronia
+ME,S,Groundwater,19ME00 G0096 S0001,Sorgente Geresia,32482,Sinagra,Loc.San Pietro
+ME,S,Groundwater,19ME00 G0096 S0001,Sorgente Geresia,32482,Sinagra,Loc. Baronia
+ME,S,Groundwater,19ME00 G0096 S0001,Sorgente Geresia,32482,Sinagra,centro urbano
+ME,S,Groundwater,19ME00 G0096 S0002,Sorgente Stampa,44781,Sinagra,Loc. Limari
+ME,S,Groundwater,19ME00 G0096 S0002,Sorgente Stampa,44781,Sinagra,Loc. Piano Monaci
+ME,S,Groundwater,19ME00 G0096 S0002,Sorgente Stampa,44781,Sinagra,Loc. S. Venera
+ME,S,Groundwater,19ME00 G0096 S0003,Sorgente Martini,15768,Sinagra,Loc. S. Pietro
+ME,S,Groundwater,19ME00 G0096 S0003,Sorgente Martini,15768,Sinagra,Loc. S. Eupleo
+ME,S,Groundwater,19ME00 G0096 S0005,Sorgente Gennaro,11038,Sinagra,Loc. Faranò
+ME,S,Groundwater,19ME00 G0096 S0005,Sorgente Gennaro,11038,Sinagra,Loc. Baronia
+ME,S,Groundwater,19ME00 G0098 S0002,Sorgente Torre,,Torrenova,centro urbano
+ME,S,Groundwater,19ME00 G0101 S0001,Sorgente Favara,2465800,Torrenova,Fraz. Piattaforma
+ME,S,Groundwater,19ME00 G0101 S0002,Sorgente Lanteri,39420,Tortorici,Fraz. Grazia e loc. San
+ME,S,Groundwater,19ME00 G0102 S0002,Sorgente Gianni,252288,Tortorici,Loc. Piano Canne-San
+ME,S,Groundwater,19ME00 G0102 S0006,Sorgente Purito,22075,Tortorici,Loc. Colla
+ME,S,Groundwater,19ME00 G0102 S0006,Sorgente Purito,22075,Tortorici,Fraz. Serro Alloro e loc.
+ME,S,Groundwater,19ME00 G0102 S0007,Sorgente Calcara,31536,Tortorici,Fraz. Bruca
+ME,S,Groundwater,19ME00 G0102 S0007,Sorgente Calcara,31536,Tortorici,Fraz. Potame e loc. Santa
+ME,S,Groundwater,19ME00 G0102 S0019,Sorgente S.Basilio,63072,Tripi,centro urbano
+ME,S,Groundwater,19ME00 G0103 S0001,Sorgente Bamina,15500,Tripi,Loc. S. Cono
+ME,S,Groundwater,19ME00 G0105 S0012,Sorgente Acqua Pesata,30275,Villafranca Tirrena,centro urbano
+ME,S,Groundwater,19ME00 G0108 S0001,Sorgente Tracannali,409968,Villafranca Tirrena,Fraz. Serro
+ME,S,Groundwater,19ME00 G0108 S0001,Sorgente Tracannali,409968,Villafranca Tirrena,Fraz.
+ME,S,Groundwater,19ME00 G0108 S0002,Sorgente Boraggine,110376,Villafranca Tirrena,Fraz. Serro
+ME,S,Groundwater,19ME00 G0108 S0005,Sorgente Calvaruso,39420,Rometta,fraz. Rometta Marea
+ME,S,Groundwater,19ME00 G0108 S0005,Sorgente Calvaruso,39420,Rometta,Loc. S. Andrea
+ME,S,Groundwater,19ME00 G0108 S0005,Sorgente Calvaruso,39420,Spadafora,centro urbano
+PA,P,Groundwater,19PA00 G0024 P0002,Pozzo Brogna,189216,Casteldaccia               Casteldaccia,case sparse
+PA,P,Groundwater,19PA00 G0026 P0002,Pozzo Piedigrotta,,Cefalà Diana,centro urbano
+PA,P,Groundwater,19PA00 G0027 P0001,Pozzo S. Lorenzo,,Cefalà Diana,centro urbano
+PA,P,Groundwater,19PA00 G0027 P0002,Pozzo Buffa,12930,Cefalù,centro urbano
+PA,P,Groundwater,19PA00 G0027 P0002,Pozzo Buffa,12930,Cefalù,Fraz. S. Ambrogio
+PA,P,Groundwater,19PA00 G0028 P0001,Pozzo S. Barbara,1103760,Cefalù,Loc. Mazzaforno
+PA,P,Groundwater,19PA00 G0028 P0001,Pozzo S. Barbara,1103760,Cefalù,C/da Settefrati
+PA,P,Groundwater,19PA00 G0032 P0002,Pozzo Case d'api,252288,Cefalù,centro urbano
+PA,P,Groundwater,19PA00 G0032 P0002,Pozzo Case d'api,252288,Cefalù,Fraz. S. Ambrogio
+PA,P,Groundwater,19PA00 G0033 P0002,Pozzo Mora 1,788400,Cefalù,Loc. Mazzaforno
+PA,P,Groundwater,19PA00 G0033 P0002,Pozzo Mora 1,788400,Cefalù,C/da Settefrati
+PA,P,Groundwater,19PA00 G0033 P0002,Pozzo Mora 1,788400,Cefalù,centro urbano
+PA,P,Groundwater,19PA00 G0033 P0002,Pozzo Mora 1,788400,Cefalù,Fraz. S. Ambrogio
+PA,P,Groundwater,19PA00 G0033 P0003,Pozzo Pigno 2,94608,Cefalù,Loc. Mazzaforno
+PA,P,Groundwater,19PA00 G0033 P0003,Pozzo Pigno 2,94608,Cefalù,C/da Settefrati
+PA,P,Groundwater,19PA00 G0033 P0003,Pozzo Pigno 2,94608,Cefalù,centro urbano
+PA,P,Groundwater,19PA00 G0033 P0003,Pozzo Pigno 2,94608,Cefalù,Fraz. S. Ambrogio
+PA,P,Groundwater,19PA00 G0050 P0008,Pozzo Renda 1,78840,Frazz. Pioppo e Giacalone   Monreale,Fraz. Pioppo
+PA,P,Groundwater,19PA00 G0050 P0008,Pozzo Renda 1,78840,Monreale,Fraz. Giacalone
+PA,P,Groundwater,19PA00 G0050 P0009,Pozzo Renda 2,,Monreale,Fraz. Pioppo
+PA,P,Groundwater,19PA00 G0050 P0010,Pozzo Valletaio,,Frazz. Pioppo e Giacalone   Monreale,Fraz. Pioppo 208
+PA,P,Groundwater,19PA00 G0057 P0002,Pozzo Mastro Michele,63072,Pollina,Frazione Finale di Pollina
+PA,P,Groundwater,19PA00 G0059 P0001,Pozzo Valtur,120513,Pollina,centro urbano
+PA,P,Groundwater,19PA00 G0059 P0001,Pozzo Valtur,120513,Prizzi,centro urbano
+PA,P,Groundwater,19PA00 G0060 P0001,Pozzo Margi 1,63100,Prizzi,Fraz. Filaga
+PA,P,Groundwater,19PA00 G0060 P0001,Pozzo Margi 1,63100,Prizzi,centro urbano
+PA,P,Groundwater,19PA00 G0060 P0002,Pozzo Margi 2,63100,Prizzi,Fraz. Filaga
+PA,P,Groundwater,19PA00 G0060 P0002,Pozzo Margi 2,63100,Prizzi,centro urbano
+PA,P,Groundwater,19PA00 G0060 P0003,Pozzo Gaggiolamara 1,63072,Prizzi,Fraz. Filaga
+PA,P,Groundwater,19PA00 G0060 P0003,Pozzo Gaggiolamara 1,63072,Prizzi,centro urbano
+PA,P,Groundwater,19PA00 G0060 P0004,Pozzo Gaggiolamara 2,63072,Prizzi,Fraz. Filaga
+PA,P,Groundwater,19PA00 G0060 P0004,Pozzo Gaggiolamara 2,63072,Prizzi,centro urbano
+PA,P,Groundwater,19PA00 G0060 P0005,Pozzo Filaga 4,63072,Prizzi,Fraz. Filaga
+PA,P,Groundwater,19PA00 G0060 P0005,Pozzo Filaga 4,63072,Prizzi,centro urbano
+PA,P,Groundwater,19PA00 G0062 P0001,Pozzo Pizzuta 2,25229,Roccapalumba                 Roccapalumba,Regalgioffoli
+PA,P,Groundwater,19PA00 G0062 P0002,Pozzo Pizzuta 1,25229,Roccapalumba                 Roccapalumba,Regalgioffoli
+PA,P,Groundwater,19PA00 G0062 P0002,Pozzo Pizzuta 1,25229,San Giuseppe Jato,centro urbano
+PA,P,Groundwater,19PA00 G0064 P0001,Pozzi Figurella 1 e 2,567648,San Cipirello,centro urbano
+PA,P,Groundwater,19PA00 G0073 P0006,Pozzo Guercia 2,315360,Trabia,centro urbano
+PA,P,Groundwater,19PA00 G0074 P0001,Pozzo Campo sportivo 1 Trabia,1261440,Trabia,case sparse
+PA,P,Groundwater,19PA00 G0074 P0002,Pozzo Cameccia,299592,Trabia,centro urbano
+PA,P,Groundwater,19PA00 G0074 P0003,Pozzo Fornace,,Trabia,case sparse
+PA,P,Groundwater,19PA00 G0074 P0004,Pozzo La Russa,473040,Trabia,centro urbano
+PA,P,Groundwater,19PA00 G2002 P0021,Pozzo 21,,Monreale,Fraz. Villa Ciambra
+PA,P,Groundwater,19PA00 G2002 P0021,Pozzo 21,,Monreale,Fraz. Ponte Parco
+PA,P,Groundwater,19PA00 G2002 P0021,Pozzo 21,,Monreale,loc. Cartiera Olio di Lino
+PA,P,Groundwater,19PA00 G2002 P0021,Pozzo 21,,Monreale,case sparse (Ceraulo e via Vallefico)
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Palermo,case sparse (Malpasso)
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Palermo,case sparse (Molara)
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Palermo,case sparse (Aquino)
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Altofonte,Fraz. Piano Maglio-Blandino
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Altofonte,case sparse (via Ponte Parco)
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Monreale,Fraz. Villa Ciambra
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Monreale,Fraz. Ponte Parco
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Monreale,loc. Cartiera Olio di Lino
+PA,P,Groundwater,19PA00 G2003 P0002,Pozzo ex Semilia,31536,Monreale,case sparse (Ceraulo e via Vallefico)
+PA,S,Groundwater,19PA00 G0014 S0001,Sorgente Porcospino,3154,Faro),Borgetto
+PA,S,Groundwater,19PA00 G0014 S0002,Sorgente Porcospino 2,31536,Crocefia           Faro),Borgetto
+PA,S,Groundwater,19PA00 G0014 S0003,Sorgente Don Faro,11668,Faro),Borgetto
+PA,S,Groundwater,19PA00 G0022 S0002,Sorgente Belvedere Alta,63072,Castelbuono,centro urbano
+PA,S,Groundwater,19PA00 G0022 S0002,Sorgente Belvedere Alta,63072,Castelbuono,case sparse
+PA,S,Groundwater,19PA00 G0023 S0001,Sorgente Canna,378432,Pollina,case sparse
+PA,S,Groundwater,19PA00 G0023 S0001,Sorgente Canna,378432,Castelbuono,centro urbano
+PA,S,Groundwater,19PA00 G0023 S0002,Sorgente Gonato,39420,Castelbuono,case sparse
+PA,S,Groundwater,19PA00 G0023 S0002,Sorgente Gonato,39420,Sorgente Ferro,Valle Castelbuono - centro urbano
+PA,S,Groundwater,19PA00 G0023 S0003,Petralia Sottana C.da Ferro,1240,Sorgente Monticelli,Castelbuono - centro urbano
+PA,S,Groundwater,19PA00 G0023 S0004,Castelbuono,30000,Castelbuono,centro urbano
+PA,S,Groundwater,19PA00 G0023 S0008,Castelbuono,,Castelbuono,centro urbano
+PA,S,Groundwater,19PA00 G0023 S0009,Sorgente Badia,39420,Castelbuono,case sparse
+PA,S,Groundwater,19PA00 G0023 S0009,Sorgente Badia,39420,Castelbuono,centro urbano
+PA,S,Groundwater,19PA00 G0023 S0010,Sorgente Farfarello,,Castelbuono,case sparse
+PA,S,Groundwater,19PA00 G0023 S0010,Sorgente Farfarello,,Castellana Sicula,centro urbano
+PA,S,Groundwater,19PA00 G0025 S0001,Sorgente Pedana,1010,Castellana Sicula,Loc. Catalani
+PA,S,Groundwater,19PA00 G0025 S0003,Sorgente Pomo 2,94608,Castronovo di Sicilia,centro urbano
+PA,S,Groundwater,19PA00 G0026 S0001,Sorgente Refalzafi,204984,Castronovo di Sicilia,centro urbano
+PA,S,Groundwater,19PA00 G0026 S0002,Sorgente S. Calogero,,Castronovo di Sicilia,centro urbano
+PA,S,Groundwater,19PA00 G0026 S0004,Sorgente Chiapparara,,Castronovo di Sicilia,centro urbano
+PA,S,Groundwater,19PA00 G0033 S0001,Sorgente Favara,536112,Cefalù,C.da Settefrati
+PA,S,Groundwater,19PA00 G0033 S0001,Sorgente Favara,536112,Cefalù,Fraz. Nocilla
+PA,S,Groundwater,19PA00 G0033 S0001,Sorgente Favara,536112,Cefalù,case sparse
+PA,S,Groundwater,19PA00 G0033 S0001,Sorgente Favara,536112,Cerda,centro urbano
+PA,S,Groundwater,19PA00 G0033 S0001,Sorgente Favara,536112,Cerda,Fraz. Campisi
+PA,S,Groundwater,19PA00 G0033 S0001,Sorgente Favara,536112,Contessa Entellina,centro urbano
+PA,S,Groundwater,19PA00 G0033 S0001,Sorgente Favara,536112,Contessa Entellina,Fraz. Borgo
+PA,S,Groundwater,19PA00 G0034 S0001,Sorgente Koko,94608,Contessa Entellina,case sparse
+PA,S,Groundwater,19PA00 G0034 S0001,Sorgente Koko,94608,Contessa Entellina,centro urbano
+PA,S,Groundwater,19PA00 G0034 S0001,Sorgente Koko,94608,Contessa Entellina,Fraz. Borgo
+PA,S,Groundwater,19PA00 G0034 S0003,Sorgente Bufalo,110376,Contessa Entellina,case sparse
+PA,S,Groundwater,19PA00 G0034 S0003,Sorgente Bufalo,110376,Contessa Entellina,centro urbano
+PA,S,Groundwater,19PA00 G0034 S0003,Sorgente Bufalo,110376,Contessa Entellina,Fraz. Borgo
+PA,S,Groundwater,19PA00 G0034 S0004,Sorgente Gorgo 2,94608,Contessa Entellina,case sparse
+PA,S,Groundwater,19PA00 G0034 S0004,Sorgente Gorgo 2,94608,Contessa Entellina,centro urbano
+PA,S,Groundwater,19PA00 G0034 S0004,Sorgente Gorgo 2,94608,Contessa Entellina,Fraz. Borgo
+PA,S,Groundwater,19PA00 G0034 S0005,Sorgente Gorgo 1,63072,Contessa Entellina,case sparse
+PA,S,Groundwater,19PA00 G0034 S0005,Sorgente Gorgo 1,63072,Contessa Entellina,centro urbano
+PA,S,Groundwater,19PA00 G0034 S0005,Sorgente Gorgo 1,63072,Contessa Entellina,Fraz. Borgo
+PA,S,Groundwater,19PA00 G0034 S0006,Sorgente Gorgo 3,15768,Contessa Entellina,case sparse
+PA,S,Groundwater,19PA00 G0034 S0006,Sorgente Gorgo 3,15768,Contessa Entellina,centro urbano
+PA,S,Groundwater,19PA00 G0034 S0006,Sorgente Gorgo 3,15768,Contessa Entellina,Fraz. Borgo
+PA,S,Groundwater,19PA00 G0034 S0007,Sorgente Mole I,630720,Contessa Entellina,case sparse
+PA,S,Groundwater,19PA00 G0034 S0007,Sorgente Mole I,630720,Contessa Entellina,centro urbano
+PA,S,Groundwater,19PA00 G0034 S0007,Sorgente Mole I,630720,Contessa Entellina,Fraz. Borgo
+PA,S,Groundwater,19PA00 G0035 S0001,Sorgente Raia,220752,Corleone,case sparse
+PA,S,Groundwater,19PA00 G0035 S0002,Corleone,473040,Corleone,centro urbano
+PA,S,Groundwater,19PA00 G0035 S0003,Sorgente Piano Scala I,473040,Corleone,case sparse
+PA,S,Groundwater,19PA00 G0035 S0003,Sorgente Piano Scala I,473040,Corleone,centro urbano
+PA,S,Groundwater,19PA00 G0035 S0004,Sorgente Quaglino,315360,Corleone,case sparse
+PA,S,Groundwater,19PA00 G0035 S0004,Sorgente Quaglino,315360,Corleone,centro urbano
+PA,S,Groundwater,19PA00 G0035 S0005,Sorgente Piano Scala II,378432,Corleone,case sparse
+PA,S,Groundwater,19PA00 G0035 S0005,Sorgente Piano Scala II,378432,Corleone,centro urbano
+PA,S,Groundwater,19PA00 G0035 S0006,Sorgente Drago,,Corleone,case sparse
+PA,S,Groundwater,19PA00 G0035 S0006,Sorgente Drago,,Corleone,centro urbano
+PA,S,Groundwater,19PA00 G0035 S0007,Sorgente Pietà,,Corleone,case sparse
+PA,S,Groundwater,19PA00 G0035 S0007,Sorgente Pietà,,Corleone,centro urbano
+PA,S,Groundwater,19PA00 G0035 S0008,Sorgente Raia Piccola,,Corleone,case sparse
+PA,S,Groundwater,19PA00 G0038 S0002,Geraci Siculo,1350,Grande,Canalicchio - vedi tabella di dettaglio PA/A7 -
+PA,S,Groundwater,19PA00 G0038 S0003,Geraci Siculo,1395,Castelbuono,centro urbano
+PA,S,Groundwater,19PA00 G0038 S0004,Sorgente Calabro',78840,Castelbuono,case sparse
+PA,S,Groundwater,19PA00 G0038 S0004,Sorgente Calabro',78840,San Mauro Castelverde,centro urbano
+PA,S,Groundwater,19PA00 G0041 S0005,Sorgente Grotta,,Gratteri,centro urbano
+PA,S,Groundwater,19PA00 G0042 S0001,Sorgente San Giorgio,31536,Gratteri,centro urbano
+PA,S,Groundwater,19PA00 G0042 S0002,Sorgente Capo D'acqua,6307,Gratteri,centro urbano
+PA,S,Groundwater,19PA00 G0042 S0003,Isnello,1270,Gratteri,centro urbano
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,Loc. Giragello
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,Loc. Madonnuzza
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,Loc. Pellizzara
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,Loc. Saccù
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,Loc. Salinella
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,centro urbano
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,Fraz. Cipampini
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,Fraz. Fasano-SS.
+PA,S,Groundwater,19PA00 G0055 S0001,D: Acquedotto di Petralia Soprana,1408,Petralia Soprana,Fraz. Raffo
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Loc. Borgo Verdi
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Loc. Giragello
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Loc. Madonnuzza
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Loc. Pellizzara
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Loc. Saccù
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Loc. Salinella
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,centro urbano
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Fraz. Cipampini
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Fraz. Fasano-SS.
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Fraz. Raffo
+PA,S,Groundwater,19PA00 G0055 S0003,Sorgente Taccarella,1248,Petralia Soprana,Fraz. S. Giovanni
+PA,S,Groundwater,19PA00 G0055 S0005,Sorgente Savochella 2,1150,Petralia Soprana,Loc. Borgo Verdi
+PA,S,Groundwater,19PA00 G0055 S0005,Sorgente Savochella 2,1150,Petralia Soprana,Loc. Giragello
+PA,S,Groundwater,19PA00 G0055 S0005,Sorgente Savochella 2,1150,Petralia Soprana,Loc. Madonnuzza
+PA,S,Groundwater,19PA00 G0055 S0005,Sorgente Savochella 2,1150,Petralia Soprana,Loc. Pellizzara
+PA,S,Groundwater,19PA00 G0055 S0005,Sorgente Savochella 2,1150,Petralia Soprana,Loc. Saccù
+PA,S,Groundwater,19PA00 G0055 S0005,Sorgente Savochella 2,1150,Petralia Soprana,Loc. Salinella
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Soprana,Saccù
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Soprana,San Giovanni
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Soprana,Borgo Verdi
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Soprana,Giragello e Cipampini
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Soprana,Miranti
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Sottana,centro urbano
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Sottana,C.da Castellaro
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Soprana,centro urbano
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Soprana,Acquamara
+PA,S,Groundwater,19PA00 G0056 S0001,Sorgente Cateratti,1150,Petralia Soprana,Madonnuzza
+PA,S,Groundwater,19PA00 G0056 S0002,Sorgente S. Miceli,1120,Petralia Soprana,Saccù
+PA,S,Groundwater,19PA00 G0056 S0002,Sorgente S. Miceli,1120,Petralia Soprana,San Giovanni
+PA,S,Groundwater,19PA00 G0056 S0002,Sorgente S. Miceli,1120,Petralia Soprana,Borgo Verdi
+PA,S,Groundwater,19PA00 G0056 S0002,Sorgente S. Miceli,1120,Petralia Soprana,Giragello e Cipampini
+PA,S,Groundwater,19PA00 G0056 S0002,Sorgente S. Miceli,1120,Petralia Soprana,Miranti
+PA,S,Groundwater,19PA00 G0061 S0006,Sorgente Malvello,,Roccapalumba,centro urbano
+PA,S,Groundwater,19PA00 G0064 S0003,Sorgente Arnone,31536,San Giuseppe Jato,centro urbano
+PA,S,Groundwater,19PA00 G0064 S0004,Sorgente Figurella,,San Mauro castelverde,centro urbano
+PA,S,Groundwater,19PA00 G0065 S0001,Sorgente Centomasi,126144,Castelbuono,centro urbano
+PA,S,Groundwater,19PA00 G0065 S0001,Sorgente Centomasi,126144,Castelbuono,case sparse
+PA,S,Groundwater,19PA00 G2001 S0001,Sorgente Scillato,19236960,Scillato,Presidiana acquedotti intercomunali
+PA,S,Groundwater,19PA00 G2001 S0004,Sorgente Gabriele,5676480,Agro,Palermitano acquedotti intercomunali
+PA,S,Groundwater,19PA00 G2001 S0004,Sorgente Gabriele,5676480,Monreale,Fraz. Villa Ciambra
+PA,S,Groundwater,19PA00 G2001 S0004,Sorgente Gabriele,5676480,Monreale,Fraz. Ponte Parco
+PA,S,Groundwater,19PA00 G2001 S0004,Sorgente Gabriele,5676480,Monreale,loc. Cartiera Olio di Lino
+PA,S,Groundwater,19PA00 G2001 S0004,Sorgente Gabriele,5676480,Monreale,case sparse (Ceraulo e via
+PA,S,Groundwater,19PA00 G2001 S0004,Sorgente Gabriele,5676480,Palermo,case sparse (Villagrazia)
+PA,F,Surface water,19PA00 G2001 F0001,Scillato (Derivazione Palermo,2000000,Scillato,Presidiana acquedotti
+RG,P,Groundwater,19RG00 G0023 P0001,Pozzo Manco,378432,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0002,Pozzo Piave,126144,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0003,Pozzo Giulio Cesare,,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0004,Pozzo Nazario Sauro,103753,Comiso,Fraz.
+RG,P,Groundwater,19RG00 G0023 P0005,Pozzo Pedalino,,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0006,Pozzo Corallo,315360,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0007,Pozzo Gianni',378432,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0008,Pozzo N. 4,134659,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0010,Comiso,,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0011,"Pozzi ""167""",709560,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0013,Pozzo Battaglia,378432,Comiso,centro
+RG,P,Groundwater,19RG00 G0023 P0014,Pozzo Ospedale,157680,Comiso,centro
+RG,P,Groundwater,19RG00 G0025 P0004,Palazzelle 1,145066,Ispica,Fraz. S.M. Del
+RG,P,Groundwater,19RG00 G0025 P0005,Pozzo Carruba 1,129600,Ispica,Fraz. S.M. Del
+RG,P,Groundwater,19RG00 G0026 P0001,Pozzo Abate,220752,Ragusa,Fraz
+RG,P,Groundwater,19RG00 G0026 P0002,Pozzo Catarri,126144,Modica,Fraz. Marina
+RG,P,Groundwater,19RG00 G0026 P0003,Pozzo Battaglia,851472,Modica,centro
+RG,P,Groundwater,19RG00 G0026 P0007,Modica,110376,Modica,centro
+RG,P,Groundwater,19RG00 G0026 P0010,Modica,94608,Modica,centro
+RG,P,Groundwater,19RG00 G0026 P0011,Pozzo Arena Maria,63072,Modica,Fraz.
+RG,P,Groundwater,19RG00 G0026 P0012,Pozzo Ditta Assenza,220752,C.da Torre Cannata,Modica - centro
+RG,P,Groundwater,19RG00 G0026 P0013,Pozzo Barbarossa,94608,Modica,centro
+RG,P,Groundwater,19RG00 G0026 P0015,Pozzo Eredi De Leva Modica,78840,Modica,centro
+RG,P,Groundwater,19RG00 G0026 P0016,Pozzo Carpentieri,63072,Modica,centro
+RG,P,Groundwater,19RG00 G0026 P0021,Modica,94608,Modica,centro
+RG,P,Groundwater,19RG00 G0027 P0001,Pozzo Sudano,189216,Pozzallo,centro
+RG,P,Groundwater,19RG00 G0028 P0001,Pozzo N. 1,354780,Pozzallo,centro
+RG,P,Groundwater,19RG00 G0028 P0002,Pozzo N. 2 Alfieri,457272,Pozzallo,centro
+RG,P,Groundwater,19RG00 G0028 P0003,Pozzo N. Pisana1,189216,Pozzallo,centro
+RG,P,Groundwater,19RG00 G0028 P0004,Pozzo N. 4 Pisana 2,236520,Pozzallo,centro
+RG,P,Groundwater,19RG00 G0028 P0005,Pozzo N. 5 Pisana 3,525705,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0001,Pozzo Macello,473040,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0002,"Pozzo ""I""",1734480,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0004,"Pozzo ""I2""",1261440,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0005,"Pozzo ""H""",630720,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0006,"Pozzo ""F""",1576800,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0007,"Pozzo ""A1""",1419120,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0008,Pozzo A,946080,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0009,Pozzo B,1261440,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0010,Pozzo B1,1261440,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0011,Pozzo E,1198368,Ragusa,centro
+RG,P,Groundwater,19RG00 G0029 P0012,Pozzo S. Leonardo,,Ragusa,Fraz. Marina
+RG,P,Groundwater,19RG00 G0029 P0013,Pozzo Castellana,630720,Ragusa,Fraz. Marina
+RG,P,Groundwater,19RG00 G0029 P0014,Pozzo Eredita',788400,Ragusa,Fraz. Marina
+RG,P,Groundwater,19RG00 G0029 P0015,Pozzo Licitra,378432,Ragusa,Fraz. Marina
+RG,P,Groundwater,19RG00 G0029 P0016,Pozzo Gravina,946080,Ragusa,Fraz. Marina
+RG,P,Groundwater,19RG00 G0029 P0018,Pozzo Aprile,118260,Ragusa,Fraz. Marina
+RG,P,Groundwater,19RG00 G0029 P0019,Pozzo San Martino,189216,Ragusa,centro
+RG,P,Groundwater,19RG00 G0031 P0001,Pozzo Petraro,588777,Scicli,centro urbano
+RG,P,Groundwater,19RG00 G0032 P0004,Comiso,413752,Vittoria,centro
+RG,P,Groundwater,19RG00 G0032 P0005,Pozzo Donnadolce,409968,Vittoria,centro
+RG,P,Groundwater,19RG00 G0032 P0005,Pozzo Donnadolce,409968,Vittoria,Fraz.
+RG,P,Groundwater,19RG00 G0032 P0006,Pozzo Salme',55188,Vittoria,rete
+RG,P,Groundwater,19RG00 G0032 P0006,Pozzo Salme',55188,Vittoria,centro
+RG,P,Groundwater,19RG00 G0032 P0007,Pozzo Marangio,193000,Vittoria,centro
+RG,P,Groundwater,19RG00 G0032 P0009,Pozzo Piombo,249765,Vittoria,rete
+RG,P,Groundwater,19RG00 G0032 P0009,Pozzo Piombo,249765,Vittoria,centro
+RG,P,Groundwater,19RG00 G0032 P0010,Pozzo Cottone,99969,Vittoria,centro
+RG,P,Groundwater,19RG00 G0032 P0011,Pozzo Cassibba,193000,Vittoria,Fraz.
+RG,P,Groundwater,19RG00 G0032 P0012,Pozzo Marchese,249765,Vittoria,Fraz.
+RG,P,Groundwater,19RG00 G0032 P0013,Pozzo Marchese,499215,Vittoria,rete
+RG,P,Groundwater,19RG00 G0032 P0013,Pozzo Marchese,499215,Vittoria,centro
+RG,P,Groundwater,19RG00 G0032 P0014,Pozzo Idrotecnica 1,599184,Vittoria,centro
+RG,P,Groundwater,19RG00 G0032 P0020,Ragusa,1360148,Vittoria,centro
+RG,S,Groundwater,19RG00 G0029 S0007,Sorgente Corchigliato,473040,Ragusa,Fraz. Marina
+SA,S,Groundwater,19SA00 G0006 S0001,Palermo,315360,Castronovo di C/da Rabato Fanaco,Madonie vedi tabella di
+SA,L,Surface water,19SA00 G0006 L0002,Palermo,2800000,Fanaco,Madonie
+SA,L,Surface water,19SA00 G0006 L0003,Verdura -,,Verdura,Palazzo località Fanaco - Madonie vedi tabella di prelievo variabile con
+SA,F,Surface water,19SA00 G0006 F0006,presa torrente Piedigrotta,,Fanaco,la portata prelevata da questa derivazione è
+SA,F,Surface water,19SA00 G0006 F0008,Palermo,,Fanaco,la portata prelevata da questa derivazione è
+SA,F,Surface water,19SA00 G0006 F0009,presa Refalzafi II,,Fanaco,la portata prelevata da questa derivazione è
+SR,P,Groundwater,19SR00 G0001 P0002,Pozzo Giardini Pubblici,2522880,Augusta,C/da Vignali e Cozzo Filonero
+SR,P,Groundwater,19SR00 G0001 P0003,Pozzo San Giorgio I,378432,Augusta,Monte Tauro
+SR,P,Groundwater,19SR00 G0001 P0003,Pozzo San Giorgio I,378432,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0004,Augusta,378432,Augusta,C/da Vignali e Cozzo Filonero
+SR,P,Groundwater,19SR00 G0001 P0004,Augusta,378432,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0005,Pozzo Esso (ex Pozzo 33),567648,Augusta,C/da Vignali e Cozzo Filonero
+SR,P,Groundwater,19SR00 G0001 P0005,Pozzo Esso (ex Pozzo 33),567648,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0006,PozzoVignali I,78840,Augusta,Monte Tauro
+SR,P,Groundwater,19SR00 G0001 P0006,PozzoVignali I,78840,Augusta,C/da Vignali e Cozzo Filonero
+SR,P,Groundwater,19SR00 G0001 P0007,Pozzo Vignali II (Bellistri),252288,Augusta,Monte Tauro
+SR,P,Groundwater,19SR00 G0001 P0007,Pozzo Vignali II (Bellistri),252288,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0008,Augusta,126144,Augusta,Monte Tauro
+SR,P,Groundwater,19SR00 G0001 P0008,Augusta,126144,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0009,Pozzo Ferrante,567648,Augusta,Monte Tauro
+SR,P,Groundwater,19SR00 G0001 P0009,Pozzo Ferrante,567648,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0010,Pozzo Falà (Giummo),252288,Augusta,Monte Tauro
+SR,P,Groundwater,19SR00 G0001 P0010,Pozzo Falà (Giummo),252288,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0011,Pozzo ex comunione Serena,567648,Augusta,Monte Tauro
+SR,P,Groundwater,19SR00 G0001 P0011,Pozzo ex comunione Serena,567648,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0013,Augusta,1261440,Augusta,Isola e Borgata
+SR,P,Groundwater,19SR00 G0001 P0013,Augusta,1261440,Augusta,Fraz. Brucoli
+SR,P,Groundwater,19SR00 G0001 P0014,Pozzo Brancaleone,,Augusta,C/da Vignali e Cozzo Filonero
+SR,P,Groundwater,19SR00 G0001 P0014,Pozzo Brancaleone,,Augusta,Monte Tauro
+SR,P,Groundwater,19SR00 G0006 P0007,Pozzo Pezza Grande,504576,Carlentini,centro urbano
+SR,P,Groundwater,19SR00 G0006 P0008,Pozzo Mangano I,126144,Carlentini,Pedagaggi
+SR,P,Groundwater,19SR00 G0006 P0009,Pozzo Cozzofico Pancali,,Carlentini,centro urbano
+SR,P,Groundwater,19SR00 G0006 P0010,Pozzo 167,315360,Carlentini,Pedagaggi
+SR,P,Groundwater,19SR00 G0006 P0010,Pozzo 167,315360,Carlentini,centro urbano
+SR,P,Groundwater,19SR00 G0006 P0011,Pozzo Casazza Basso,126144,Carlentini,Pedagaggi
+SR,P,Groundwater,19SR00 G0010 P0003,Pozzo n°3,883008,Lentini,centro urbano
+SR,P,Groundwater,19SR00 G0011 P0001,Pozzo Pisano,,Lentini,C./da Alaimo
+SR,P,Groundwater,19SR00 G0011 P0006,Pozzo Crocifisso,220752,Pozzo Alaimo,Portazza Lentini - centro urbano
+SR,P,Groundwater,19SR00 G0011 P0009,Pozzo Cangemi,946080,Lentini,centro urbano
+SR,P,Groundwater,19SR00 G0011 P0010,Pozzo Pancali - Sirena,,Lentini,C./da Alaimo
+SR,P,Groundwater,19SR00 G0011 P0010,Pozzo Pancali - Sirena,,Notaro Jacopo,via
+SR,P,Groundwater,19SR00 G0011 P0012,Campo Pozzi,946080,Lentini,centro urbano
+SR,P,Groundwater,19SR00 G0011 P0013,Pozzo Cozzonetto,,Lentini,C./da Alaimo
+SR,P,Groundwater,19SR00 G0011 P0013,Pozzo Cozzonetto,,Lentini,centro urbano
+SR,P,Groundwater,19SR00 G0011 P0014,Pozzo della Centrale,,Lentini,C./da Alaimo
+SR,P,Groundwater,19SR00 G0012 P0003,Pozzo Cannizzo,567648,Melilli,centro urbano
+SR,P,Groundwater,19SR00 G0012 P0003,Pozzo Cannizzo,567648,Melilli,Citta' Giardino
+SR,P,Groundwater,19SR00 G0012 P0004,Pozzo Mongina,315360,Melilli,C./da Mongina
+SR,P,Groundwater,19SR00 G0012 P0004,Pozzo Mongina,315360,Melilli,centro urbano
+SR,P,Groundwater,19SR00 G0012 P0004,Pozzo Mongina,315360,Melilli,Citta' Giardino
+SR,P,Groundwater,19SR00 G0012 P0005,Pozzo Fazzino,,Melilli,C./da Mongina
+SR,P,Groundwater,19SR00 G0012 P0008,Pozzo Pizzaratti 1,346896,San Corrado,C.da Noto - Fraz. San Corrado Fuori Le Mura
+SR,P,Groundwater,19SR00 G0013 P0002,Pozzo Testa dell'Acqua,189216,Noto,centro urbano
+SR,P,Groundwater,19SR00 G0013 P0002,Pozzo Testa dell'Acqua,189216,Calabernardo,fraz.
+SR,P,Groundwater,19SR00 G0013 P0003,Pozzo VV. FF.,630720,Faldino,via Confalonieri
+SR,P,Groundwater,19SR00 G0013 P0003,Pozzo VV. FF.,630720,Noto,fraz.Lido di Noto
+SR,P,Groundwater,19SR00 G0013 P0003,Pozzo VV. FF.,630720,Noto,centro urbano
+SR,P,Groundwater,19SR00 G0013 P0003,Pozzo VV. FF.,630720,Calabernardo,fraz.
+SR,P,Groundwater,19SR00 G0013 P0004,Pozzo Nasi,157680,Portavecchia,via Nasi
+SR,P,Groundwater,19SR00 G0013 P0004,Pozzo Nasi,157680,Noto,fraz. Lido di Noto
+SR,P,Groundwater,19SR00 G0014 P0001,Pozzo Trivellato C.da Casale Noto,725328,Pachino,Fraz. Morghella
+SR,P,Groundwater,19SR00 G0021 P0001,Pozzo Spinagallo,567648,Bianche,fraz. Spinagallo
+SR,P,Groundwater,19SR00 G0021 P0021,Siracusa,1671408,Campo Pozzi Reimann,Case
+SR,P,Groundwater,19SR00 G0021 P0004,Siracusa,441504,Campo Pozzi Reimann,Case
+SR,P,Groundwater,19SR00 G0021 P0022,Siracusa,441504,Campo Pozzi Reimann,Case
+SR,P,Groundwater,19SR00 G0021 P0023,Siracusa,441504,Campo Pozzi Reimann,Case
+SR,P,Groundwater,19SR00 G0021 P0024,Siracusa,441504,Campo Pozzi Reimann,Case
+SR,S,Groundwater,19SR00 G0005 S0003,Sorgente Giardinello,126144,Carlentini,centro urbano
+SR,S,Groundwater,19SR00 G0006 S0001,Sorgente San Giovanni,,Carlentini,Fraz. Pedagaggi
+SR,S,Groundwater,19SR00 G0006 S0001,Sorgente San Giovanni,,Carlentini,centro urbano
+SR,S,Groundwater,19SR00 G0006 S0002,Sorgente Ceusa,,Carlentini,Fraz. Pedagaggi
+SR,S,Groundwater,19SR00 G0007 S0002,Sorgente Buglio,,Cassaro,centro urbano
+SR,S,Groundwater,19SR00 G0012 S0001,Sorgente Pizzaratti,788400,Noto,centro urbano
+SR,S,Groundwater,19SR00 G0013 S0001,Sorgente Ciaramito,1198368,Noto,Fraz. Lido Di Noto
+SR,S,Groundwater,19SR00 G0013 S0004,Sorgente Caniglia,662256,Noto,Fraz. Lido Di Noto
+SR,S,Groundwater,19SR00 G0013 S0004,Sorgente Caniglia,662256,Noto,Fraz. Villa Vela
+SR,S,Groundwater,19SR00 G0013 S0005,Sorgente Gelso Steartino,473040,Pachino,centro urbano
+SR,S,Groundwater,19SR00 G0014 S0001,Sorgente Scalarangio,599184,Pachino,Fraz. Morghella
+SR,S,Groundwater,19SR00 G0014 S0001,Sorgente Scalarangio,599184,Pachino,centro urbano
+SR,S,Groundwater,19SR00 G0014 S0002,Sorgente Palombieri,189216,Pachino,Fraz. Morghella
+TP,P,Groundwater,19TP00 G0006 P0001,Pozzo La Cascia,315000,Clemente,Agate -
+TP,P,Groundwater,19TP00 G0011 P0001,Marsala,3784000,Marsala,Altre località
+TP,P,Groundwater,19TP00 G0011 P0001,Marsala,3784000,Marsala,centro urbano
+TP,P,Groundwater,19TP00 G0011 P0002,Pozzi Batt.S.Anna Marsala,1892000,Marsala,Altre località
+TP,P,Groundwater,19TP00 G0011 P0002,Pozzi Batt.S.Anna Marsala,1892000,Marsala,centro urbano
+TP,P,Groundwater,19TP00 G0011 P0003,Pozzo Semeraro,189200,Marsala,Altre località
+TP,P,Groundwater,19TP00 G0020 P0001,San Vito Lo Capo,246500,San Vito Lo Capo,Fraz. Macari
+TP,P,Groundwater,19TP00 G0020 P0001,San Vito Lo Capo,246500,San Vito Lo Capo,centro urbano
+TP,P,Groundwater,19TP00 G0020 P0002,Pozzo Biro,378000,San Vito Lo Capo,Fraz. Macari
+TP,P,Groundwater,19TP00 G0022 P0002,TR1A-TR6-TR8A-Trapani,860073,Trapani,centro urbano
+TP,P,Groundwater,19TP00 G0022 P0003,Pozzo Inici 1,630000,Erice,Fraz. Napola
+TP,P,Groundwater,19TP00 G0022 P0003,Pozzo Inici 1,630000,Trapani,centro urbano
+TP,P,Groundwater,19TP00 G0022 P0009,Pozzo Inici 3,630000,Buseto Palizzolo,Fraz. Bruca
+TP,P,Groundwater,19TP00 G0022 P0009,Pozzo Inici 3,630000,Erice,Fraz. Napola
+TP,S,Groundwater,19TP00 G0001 S0001,Loc. Cannizzaro,950000,Alcamo,centro urbano
+TP,S,Groundwater,19TP00 G0001 S0002,Pizzo Mirabella,1100000,Buseto Palizzolo,centro
+TP,S,Groundwater,19TP00 G0002 S0001,Sorgente Strafalcio,31000,Buseto Palizzolo,centro
+TP,S,Groundwater,19TP00 G0009 S0003,Sorgente Pelosa,16000,San Vito Lo Capo,centro
+TP,S,Groundwater,19TP00 G0020 S0001,Sorgente S.Giovanni,31500,San Vito Lo Capo,Fraz.
+TP,S,Groundwater,19TP00 G0020 S0002,Sorgente Macari,32000,San Vito Lo Capo,Fraz.
+TP,S,Groundwater,19TP00 G0023 S0004,Sorgente Fico,9000,Calatafimi,centro urbano privato) ma fornisce acqua anche al Comune e ad
+TP,S,Groundwater,19TP00 G6003 S0001,Calatafimi-Segesta,63000,Calatafimi,"Utenze esterne giudiziaria, nei limiti previsti dalla norma e della"
+TP,S,Groundwater,19TP00 G5001 S0001,Sorgente Baglio Ripa,31536,Trapani,Utenze sparse previsti dalla norma e della disponibilità idrica
+TP,S,Groundwater,19TP00 G5001 S0001,Sorgente Baglio Ripa,31536,Salemi,Utenze sparse
+TP,S,Groundwater,19TP00 G5001 S0002,Sorgente Ardignotta 1,31536,Marsala,Utenze sparse
+TP,S,Groundwater,19TP00 G5001 S0002,Sorgente Ardignotta 1,31536,Salemi,Utenze sparse
+TP,S,Groundwater,19TP00 G5001 S0003,Sorgente Ardignotta 2,31536,Marsala,Utenze sparse

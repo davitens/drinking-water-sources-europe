@@ -1,0 +1,553 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021,nuts3,county
+RO,95060,Municipiul Iaşi,389020.0,RO213,Iaşi
+RO,20297,Municipiul Bacău,195687.0,RO211,Bacău
+RO,161945,Municipiul Vaslui,133184.0,RO216,Vaslui
+RO,146263,Municipiul Suceava,124166.0,RO215,Suceava
+RO,35731,Municipiul Botoşani,117990.0,RO212,Botoşani
+RO,120726,Municipiul Piatra Neamţ,110819.0,RO214,Neamţ
+RO,161794,Municipiul Bârlad,68761.0,RO216,Vaslui
+RO,120860,Municipiul Roman,68136.0,RO214,Neamţ
+RO,20563,Municipiul Oneşti,49714.0,RO211,Bacău
+RO,95391,Municipiul Paşcani,45189.0,RO213,Iaşi
+RO,161829,Municipiul Huşi,35721.0,RO216,Vaslui
+RO,146628,Municipiul Rădăuţi,35355.0,RO215,Suceava
+RO,146539,Municipiul Fălticeni,30729.0,RO215,Suceava
+RO,36006,Municipiul Dorohoi,29889.0,RO212,Botoşani
+RO,20876,Municipiul Moineşti,23652.0,RO211,Bacău
+RO,97919,Miroslava,23470.0,RO213,Iaşi
+RO,20821,Oraş Comăneşti,23120.0,RO211,Bacău
+RO,20778,Oraş Buhuşi,22809.0,RO211,Bacău
+RO,121055,Oraş Târgu Neamţ,22337.0,RO214,Neamţ
+RO,146502,Municipiul Câmpulung Moldovenesc,20807.0,RO215,Suceava
+RO,146584,Oraş Gura Humorului,17792.0,RO215,Suceava
+RO,96254,Ciurea,17583.0,RO213,Iaşi
+RO,151095,Oraş Vicovu de Sus,16962.0,RO215,Suceava
+RO,146744,Municipiul Vatra Dornei,16301.0,RO215,Suceava
+RO,95159,Holboca,15746.0,RO213,Iaşi
+RO,95355,Oraş Hârlau,15442.0,RO213,Iaşi
+RO,22166,Oraş Dărmăneşti,14529.0,RO211,Bacău
+RO,95293,Tomeşti,14266.0,RO213,Iaşi
+RO,95471,Oraş Târgu Frumos,14129.0,RO213,Iaşi
+RO,35946,Oraş Darabani,13011.0,RO212,Botoşani
+RO,146432,Şcheia,12678.0,RO215,Suceava
+RO,20965,Oraş Târgu Ocna,12506.0,RO211,Bacău
+RO,124206,Săbăoani,11822.0,RO214,Neamţ
+RO,37280,Oraş Flămânzi,11737.0,RO212,Botoşani
+RO,100353,Valea Lupului,11551.0,RO213,Iaşi
+RO,149290,Marginea,11450.0,RO215,Suceava
+RO,148006,Oraş Dolhasca,11441.0,RO215,Suceava
+RO,98373,Oraş Podu Iloaiei,11180.0,RO213,Iaşi
+RO,22380,Dofteana,11158.0,RO211,Bacău
+RO,98916,Scânteia,11005.0,RO213,Iaşi
+RO,146370,Oraş Salcea,10977.0,RO215,Suceava
+RO,95872,Belceşti,10933.0,RO213,Iaşi
+RO,124117,Oraş Roznov,10324.0,RO214,Neamţ
+RO,149227,Oraş Liteni,10276.0,RO215,Suceava
+RO,20466,Mărgineni,10200.0,RO211,Bacău
+RO,96815,Deleni,10165.0,RO213,Iaşi
+RO,23715,Nicolae Bălcescu,10110.0,RO211,Bacău
+RO,161856,Oraş Negreşti,10097.0,RO216,Vaslui
+RO,148426,Dumbrăveni,10084.0,RO215,Suceava
+RO,147633,Oraş Cajvana,9981.0,RO215,Suceava
+RO,124634,Tămăşeni,9821.0,RO214,Neamţ
+RO,167179,Zorleni,9678.0,RO216,Vaslui
+RO,25068,Sascut,9661.0,RO211,Bacău
+RO,146655,Oraş Siret,9407.0,RO215,Suceava
+RO,121732,Borleşti,9293.0,RO214,Neamţ
+RO,23797,Oituz,9156.0,RO211,Bacău
+RO,146281,Ipoteşti,9153.0,RO215,Suceava
+RO,123521,Pipirig,8969.0,RO214,Neamţ
+RO,98685,Răducăneni,8806.0,RO213,Iaşi
+RO,120771,Dumbrava Roşie,8727.0,RO214,Neamţ
+RO,125016,Vânători-Neamţ,8522.0,RO214,Neamţ
+RO,100219,Voineşti,8517.0,RO213,Iaşi
+RO,98505,Popricani,8468.0,RO213,Iaşi
+RO,38063,Mihai Eminescu,8417.0,RO212,Botoşani
+RO,123479,Piatra Şoimului,8365.0,RO214,Neamţ
+RO,123914,Răuceşti,8359.0,RO214,Neamţ
+RO,24766,Răcăciuni,8356.0,RO211,Bacău
+RO,99673,Ţibana,8232.0,RO213,Iaşi
+RO,99780,Ţibăneşti,8181.0,RO213,Iaşi
+RO,120888,Cordun,8155.0,RO214,Neamţ
+RO,150588,Udeşti,8153.0,RO215,Suceava
+RO,164981,Oraş Murgeni,8129.0,RO216,Vaslui
+RO,120968,Oraş Bicaz,8127.0,RO214,Neamţ
+RO,147134,Bosanci,8023.0,RO215,Suceava
+RO,36060,Oraş Săveni,7965.0,RO212,Botoşani
+RO,97679,Leţcani,7929.0,RO213,Iaşi
+RO,24631,Poduri,7925.0,RO211,Bacău
+RO,146860,Arbore,7892.0,RO215,Suceava
+RO,95239,Rediu,7845.0,RO213,Iaşi
+RO,149316,Mălini,7817.0,RO215,Suceava
+RO,21196,Balcani,7727.0,RO211,Bacău
+RO,39872,Vorona,7637.0,RO212,Botoşani
+RO,146904,Baia,7589.0,RO215,Suceava
+RO,98998,Scobinţi,7583.0,RO213,Iaşi
+RO,21506,Blăgeşti,7565.0,RO211,Bacău
+RO,122347,Doljeşti,7529.0,RO214,Neamţ
+RO,97241,Grajduri,7511.0,RO213,Iaşi
+RO,96478,Cotnari,7486.0,RO213,Iaşi
+RO,20359,Letea Veche,7463.0,RO211,Bacău
+RO,95088,Bârnova,7453.0,RO213,Iaşi
+RO,151022,Vereşti,7390.0,RO215,Suceava
+RO,98435,Popeşti,7312.0,RO213,Iaşi
+RO,147786,Cornu Luncii,7268.0,RO215,Suceava
+RO,120922,Horia,7248.0,RO214,Neamţ
+RO,120824,Săvineşti,7187.0,RO214,Neamţ
+RO,22781,Gârleni,7049.0,RO211,Bacău
+RO,149968,Preuteşti,7028.0,RO215,Suceava
+RO,39694,Vârfu Câmpului,6908.0,RO212,Botoşani
+RO,21855,Cleja,6877.0,RO211,Bacău
+RO,21123,Asău,6834.0,RO211,Bacău
+RO,36131,Albeşti,6817.0,RO212,Botoşani
+RO,151077,Vicovu de Jos,6797.0,RO215,Suceava
+RO,122668,Gherăeşti,6659.0,RO214,Neamţ
+RO,97722,Lungani,6632.0,RO213,Iaşi
+RO,96423,Costuleni,6569.0,RO213,Iaşi
+RO,36756,Corni,6564.0,RO212,Botoşani
+RO,148612,Oraş Frasin,6551.0,RO215,Suceava
+RO,121652,Borca,6465.0,RO214,Neamţ
+RO,39417,Ungureni,6439.0,RO212,Botoşani
+RO,20313,Hemeiuş,6412.0,RO211,Bacău
+RO,22898,Helegiu,6380.0,RO211,Bacău
+RO,39168,Oraş Ştefăneşti,6330.0,RO212,Botoşani
+RO,98774,Ruginoasa,6296.0,RO213,Iaşi
+RO,149414,Moara,6262.0,RO215,Suceava
+RO,147358,Oraş Broşteni,6225.0,RO215,Suceava
+RO,150935,Vama,6175.0,RO215,Suceava
+RO,123424,Petricani,6126.0,RO214,Neamţ
+RO,24338,Pârjol,6122.0,RO211,Bacău
+RO,98202,Moşna,6108.0,RO213,Iaşi
+RO,151120,Volovăţ,6107.0,RO215,Suceava
+RO,99968,Valea Seacă,6103.0,RO213,Iaşi
+RO,151344,Zvoriştea,6097.0,RO215,Suceava
+RO,149753,Păltinoasa,6091.0,RO215,Suceava
+RO,37770,Hudeşti,6069.0,RO212,Botoşani
+RO,148667,Frătăuţii Noi,6032.0,RO215,Suceava
+RO,150356,Stulpicani,6025.0,RO215,Suceava
+RO,124938,Alexandru cel Bun,6002.0,RO214,Neamţ
+RO,125061,Zăneşti,5928.0,RO214,Neamţ
+RO,150294,Straja,5916.0,RO215,Suceava
+RO,35759,Curteşti,5915.0,RO212,Botoşani
+RO,148970,Grăniceşti,5901.0,RO215,Suceava
+RO,147937,Dărmăneşti,5890.0,RO215,Suceava
+RO,21007,Agăş,5877.0,RO211,Bacău
+RO,96370,Comarna,5874.0,RO213,Iaşi
+RO,95499,Ion Neculce,5847.0,RO213,Iaşi
+RO,148694,Frătăuţii Vechi,5825.0,RO215,Suceava
+RO,98603,Prisăcani,5825.0,RO213,Iaşi
+RO,37324,Frumuşica,5802.0,RO212,Botoşani
+RO,22941,Horgeşti,5736.0,RO211,Bacău
+RO,97606,Lespezi,5730.0,RO213,Iaşi
+RO,123102,Ion Creanga,5721.0,RO214,Neamţ
+RO,97009,Erbiceni,5692.0,RO213,Iaşi
+RO,149833,Pătrăuţi,5681.0,RO215,Suceava
+RO,97438,Hălăuceşti,5673.0,RO213,Iaşi
+RO,150258,Slatina,5632.0,RO215,Suceava
+RO,95792,Bălţaţi,5574.0,RO213,Iaşi
+RO,20411,Măgura,5572.0,RO211,Bacău
+RO,146325,Mitocu Dragomirnei,5555.0,RO215,Suceava
+RO,25228,Săuceşti,5537.0,RO211,Bacău
+RO,151558,Voitinel,5521.0,RO215,Suceava
+RO,146931,Oraş Milişăuţi,5505.0,RO215,Suceava
+RO,25825,Târgu Trotuş,5494.0,RO211,Bacău
+RO,123674,Podoleni,5490.0,RO214,Neamţ
+RO,36453,Oraş Bucecea,5462.0,RO212,Botoşani
+RO,21338,Bereşti-Tazlău,5457.0,RO211,Bacău
+RO,97875,Mironeasa,5455.0,RO213,Iaşi
+RO,162194,Banca,5449.0,RO216,Vaslui
+RO,166636,Văleni,5449.0,RO216,Vaslui
+RO,23289,Livezi,5446.0,RO211,Bacău
+RO,21971,Corbasca,5443.0,RO211,Bacău
+RO,151479,Horodnic de Sus,5440.0,RO215,Suceava
+RO,39328,Truşeşti,5416.0,RO212,Botoşani
+RO,98220,Motca,5395.0,RO213,Iaşi
+RO,123601,Pângăraţi,5385.0,RO214,Neamţ
+RO,99478,Tătăruşi,5384.0,RO213,Iaşi
+RO,150524,Todireşti,5376.0,RO215,Suceava
+RO,99165,Stolniceni-Prăjescu,5358.0,RO213,Iaşi
+RO,22460,Faraoani,5349.0,RO211,Bacău
+RO,23449,Mănăstirea Caşin,5335.0,RO211,Bacău
+RO,21757,Căiuţi,5320.0,RO211,Bacău
+RO,163832,Fălciu,5287.0,RO216,Vaslui
+RO,124028,Rediu,5259.0,RO214,Neamţ
+RO,21418,Berzunţi,5258.0,RO211,Bacău
+RO,99539,Todireşti,5243.0,RO213,Iaşi
+RO,124153,Sagna,5215.0,RO214,Neamţ
+RO,20670,Ştefan cel Mare,5214.0,RO211,Bacău
+RO,165979,Stănileşti,5176.0,RO216,Vaslui
+RO,149539,Moldoviţa,5167.0,RO215,Suceava
+RO,36809,Coţuşca,5166.0,RO212,Botoşani
+RO,98113,Mogoşeşti,5154.0,RO213,Iaşi
+RO,150114,Râşca,5136.0,RO215,Suceava
+RO,122908,Grumăzeşti,5131.0,RO214,Neamţ
+RO,23350,Luizi-Călugăra,5090.0,RO211,Bacău
+RO,21668,Buhoci,5077.0,RO211,Bacău
+RO,20910,Oraş Slănic Moldova,5061.0,RO211,Bacău
+RO,121796,Boteşti,5057.0,RO214,Neamţ
+RO,37173,Drăguşeni,5016.0,RO212,Botoşani
+RO,122702,Girov,5007.0,RO214,Neamţ
+RO,96940,Dumeşti,5002.0,RO213,Iaşi
+RO,35839,Răchiţi,4997.0,RO212,Botoşani
+RO,124723,Trifeşti,4987.0,RO214,Neamţ
+RO,20607,Gura Văii,4981.0,RO211,Bacău
+RO,39391,Tudora,4963.0,RO212,Botoşani
+RO,99370,Şipote,4951.0,RO213,Iaşi
+RO,99879,Ţigănaşi,4923.0,RO213,Iaşi
+RO,148293,Dorneşti,4908.0,RO215,Suceava
+RO,36907,Cristeşti,4899.0,RO212,Botoşani
+RO,163486,Dragomireşti,4869.0,RO216,Vaslui
+RO,122828,Gârcina,4868.0,RO214,Neamţ
+RO,36300,Băluşeni,4864.0,RO212,Botoşani
+RO,162381,Băceşti,4853.0,RO216,Vaslui
+RO,38731,Ripiceni,4850.0,RO212,Botoşani
+RO,39738,Vlădeni,4842.0,RO212,Botoşani
+RO,24524,Podu Turcului,4828.0,RO211,Bacău
+RO,123013,Icuşeşti,4803.0,RO214,Neamţ
+RO,162498,Berezeni,4800.0,RO216,Vaslui
+RO,151442,Iaslovăţ,4776.0,RO215,Suceava
+RO,123790,Poiana Teiului,4772.0,RO214,Neamţ
+RO,22718,Ghimeş-Făget,4742.0,RO211,Bacău
+RO,150891,Valea Moldovei,4728.0,RO215,Suceava
+RO,147072,Boroaia,4721.0,RO215,Suceava
+RO,96717,Dagâţa,4713.0,RO213,Iaşi
+RO,165470,Puieşti,4710.0,RO216,Vaslui
+RO,26289,Zemeş,4706.0,RO211,Bacău
+RO,24276,Pârgăreşti,4688.0,RO211,Bacău
+RO,148453,Fântânele,4683.0,RO215,Suceava
+RO,100086,Vânători,4647.0,RO213,Iaşi
+RO,150196,Satu Mare,4627.0,RO215,Suceava
+RO,163618,Drânceni,4615.0,RO216,Vaslui
+RO,25148,Sănduleni,4602.0,RO211,Bacău
+RO,24837,Răchitoasa,4566.0,RO211,Bacău
+RO,25521,Stănişeşti,4560.0,RO211,Bacău
+RO,22576,Filipeşti,4546.0,RO211,Bacău
+RO,121607,Bodeşti,4542.0,RO214,Neamţ
+RO,121297,Bicaz-Chei,4529.0,RO214,Neamţ
+RO,21454,Bârsăneşti,4487.0,RO211,Bacău
+RO,39836,Vorniceni,4485.0,RO212,Botoşani
+RO,148514,Forăşti,4459.0,RO215,Suceava
+RO,150766,Vadu Moldovei,4443.0,RO215,Suceava
+RO,100004,Victoria,4439.0,RO213,Iaşi
+RO,26083,Valea Seacă,4396.0,RO211,Bacău
+RO,150980,Vatra Moldoviţei,4389.0,RO215,Suceava
+RO,99058,Sineşti,4377.0,RO213,Iaşi
+RO,38982,Suharău,4374.0,RO212,Botoşani
+RO,99101,Sireţel,4357.0,RO213,Iaşi
+RO,147526,Cacica,4340.0,RO215,Suceava
+RO,146799,Adâncata,4329.0,RO215,Suceava
+RO,36569,Copălău,4309.0,RO212,Botoşani
+RO,122187,Crăcăoani,4303.0,RO214,Neamţ
+RO,164936,Muntenii de Jos,4284.0,RO216,Vaslui
+RO,95747,Aroneanu,4283.0,RO213,Iaşi
+RO,167302,Muntenii de Sus,4282.0,RO216,Vaslui
+RO,24187,Pânceşti,4281.0,RO211,Bacău
+RO,163002,Codăeşti,4280.0,RO216,Vaslui
+RO,96003,Ungheni,4271.0,RO213,Iaşi
+RO,163681,Duda-Epureni,4267.0,RO216,Vaslui
+RO,37547,Havârna,4254.0,RO212,Botoşani
+RO,26346,Gioseni,4243.0,RO211,Bacău
+RO,38492,Păltiniş,4228.0,RO212,Botoşani
+RO,96147,Cepleniţa,4214.0,RO213,Iaşi
+RO,164339,Iana,4200.0,RO216,Vaslui
+RO,100148,Vlădeni,4186.0,RO213,Iaşi
+RO,96110,Butea,4172.0,RO213,Iaşi
+RO,98051,Mirosloveşti,4172.0,RO213,Iaşi
+RO,121108,Agapia,4171.0,RO214,Neamţ
+RO,23387,Măgireşti,4170.0,RO211,Bacău
+RO,124885,Valea Ursului,4164.0,RO214,Neamţ
+RO,150445,Saru Dornei,4153.0,RO215,Suceava
+RO,99209,Strunga,4151.0,RO213,Iaşi
+RO,164393,Ivăneşti,4149.0,RO216,Vaslui
+RO,164687,Lipovăţ,4142.0,RO216,Vaslui
+RO,39122,Şendriceni,4137.0,RO212,Botoşani
+RO,124073,Români,4111.0,RO214,Neamţ
+RO,167071,Zăpodeni,4101.0,RO216,Vaslui
+RO,95943,Bivolari,4100.0,RO213,Iaşi
+RO,95667,Andrieşeni,4095.0,RO213,Iaşi
+RO,147054,Bogdăneşti,4094.0,RO215,Suceava
+RO,121242,Bălţăteşti,4072.0,RO214,Neamţ
+RO,122061,Cândeşti,4057.0,RO214,Neamţ
+RO,21720,Caşin,4029.0,RO211,Bacău
+RO,124661,Timişeşti,4029.0,RO214,Neamţ
+RO,37912,Lunca,4023.0,RO212,Botoşani
+RO,150070,Rădăşeni,4021.0,RO215,Suceava
+RO,147036,Bilca,4011.0,RO215,Suceava
+RO,151512,Hânţeşti,3996.0,RO215,Suceava
+RO,98827,Schitu Duca,3975.0,RO213,Iaşi
+RO,124849,Urecheni,3957.0,RO214,Neamţ
+RO,147241,Brodina,3955.0,RO215,Suceava
+RO,123371,Păstrăveni,3955.0,RO214,Neamţ
+RO,166869,Voineşti,3953.0,RO216,Vaslui
+RO,99600,Trifeşti,3930.0,RO213,Iaşi
+RO,96637,Cristeşti,3924.0,RO213,Iaşi
+RO,97063,Focuri,3917.0,RO213,Iaşi
+RO,97090,Golăieşti,3916.0,RO213,Iaşi
+RO,124803,Tibucani,3912.0,RO214,Neamţ
+RO,37217,Durneşti,3897.0,RO212,Botoşani
+RO,148765,Fundu Moldovei,3896.0,RO215,Suceava
+RO,150043,Putna,3894.0,RO215,Suceava
+RO,38811,Roma,3894.0,RO212,Botoşani
+RO,97811,Mirceşti,3858.0,RO213,Iaşi
+RO,121938,Brusturi,3837.0,RO214,Neamţ
+RO,165185,Pădureni,3836.0,RO216,Vaslui
+RO,165274,Perieni,3828.0,RO216,Vaslui
+RO,23948,Orbeni,3822.0,RO211,Bacău
+RO,96192,Ciorteşti,3817.0,RO213,Iaşi
+RO,166529,Tutova,3806.0,RO216,Vaslui
+RO,25932,Ungureni,3801.0,RO211,Bacău
+RO,149370,Mănăstirea Humorului,3796.0,RO215,Suceava
+RO,36202,Avrămeni,3795.0,RO212,Botoşani
+RO,36952,Cristineşti,3792.0,RO212,Botoşani
+RO,37823,Ibaneşti,3783.0,RO212,Botoşani
+RO,148097,Dolheşti,3749.0,RO215,Suceava
+RO,166770,Vinderei,3736.0,RO216,Vaslui
+RO,35884,Stăuceni,3708.0,RO212,Botoşani
+RO,123255,Oniceni,3706.0,RO214,Neamţ
+RO,121340,Bicazu Ardelean,3702.0,RO214,Neamţ
+RO,122953,Hangu,3677.0,RO214,Neamţ
+RO,24089,Parincea,3674.0,RO211,Bacău
+RO,163734,Dumeşti,3669.0,RO216,Vaslui
+RO,98168,Mogoşeşti-Siret,3666.0,RO213,Iaşi
+RO,167320,Puşcasi,3665.0,RO216,Vaslui
+RO,165719,Rebricea,3633.0,RO216,Vaslui
+RO,165899,Soleşti,3630.0,RO216,Vaslui
+RO,98649,Probota,3619.0,RO213,Iaşi
+RO,123175,Mărgineni,3618.0,RO214,Neamţ
+RO,100273,Balş,3616.0,RO213,Iaşi
+RO,22059,Coţofăneşti,3601.0,RO211,Bacău
+RO,98300,Oţeleni,3599.0,RO213,Iaşi
+RO,26029,Urecheşti,3587.0,RO211,Bacău
+RO,24711,Racova,3566.0,RO211,Bacău
+RO,151157,Vultureşti,3550.0,RO215,Suceava
+RO,164133,Griviţa,3546.0,RO216,Vaslui
+RO,39266,Todireni,3542.0,RO212,Botoşani
+RO,149049,Horodniceni,3535.0,RO215,Suceava
+RO,164749,Lunca Banului,3506.0,RO216,Vaslui
+RO,37672,Hilişeu-Horia,3478.0,RO212,Botoşani
+RO,121466,Bârgăuani,3476.0,RO214,Neamţ
+RO,122132,Costişa,3452.0,RO214,Neamţ
+RO,37734,Hlipiceni,3440.0,RO212,Botoşani
+RO,149655,Ostra,3438.0,RO215,Suceava
+RO,25488,Solonţ,3428.0,RO211,Bacău
+RO,98337,Plugari,3426.0,RO213,Iaşi
+RO,166057,Ştefan cel Mare,3422.0,RO216,Vaslui
+RO,38633,Rădăuţi-Prut,3421.0,RO212,Botoşani
+RO,148729,Frumosu,3420.0,RO215,Suceava
+RO,37459,Gorbăneşti,3398.0,RO212,Botoşani
+RO,150310,Stroieşti,3374.0,RO215,Suceava
+RO,21597,Brusturoasa,3363.0,RO211,Bacău
+RO,124493,Tarcău,3363.0,RO214,Neamţ
+RO,24034,Parava,3350.0,RO211,Bacău
+RO,36499,Călăraşi,3331.0,RO212,Botoşani
+RO,121153,Bahna,3327.0,RO214,Neamţ
+RO,150418,Suceviţa,3324.0,RO215,Suceava
+RO,36426,Broscăuţi,3321.0,RO212,Botoşani
+RO,38580,Prăjeni,3319.0,RO212,Botoşani
+RO,23975,Palanca,3314.0,RO211,Bacău
+RO,97321,Gropniţa,3281.0,RO213,Iaşi
+RO,37958,Manoleasa,3281.0,RO212,Botoşani
+RO,151460,Serbăuţi,3280.0,RO215,Suceava
+RO,165130,Oşeşti,3269.0,RO216,Vaslui
+RO,165611,Pungeşti,3250.0,RO216,Vaslui
+RO,100335,Rachiţeni,3245.0,RO213,Iaşi
+RO,26338,Buciumi,3239.0,RO211,Bacău
+RO,151576,Berchisesti,3234.0,RO215,Suceava
+RO,166413,Todireşti,3232.0,RO216,Vaslui
+RO,99290,Şcheia,3212.0,RO213,Iaşi
+RO,39975,Coşula,3208.0,RO212,Botoşani
+RO,164598,Laza,3204.0,RO216,Vaslui
+RO,24427,Plopana,3190.0,RO211,Bacău
+RO,23494,Motoşeni,3189.0,RO211,Bacău
+RO,37057,Dângeni,3187.0,RO212,Botoşani
+RO,146995,Bălcăuţi,3180.0,RO215,Suceava
+RO,96058,Brăeşti,3176.0,RO213,Iaşi
+RO,165416,Pogana,3159.0,RO216,Vaslui
+RO,25861,Traian,3158.0,RO211,Bacău
+RO,166235,Tăcuta,3153.0,RO216,Vaslui
+RO,25692,Tamaşi,3146.0,RO211,Bacău
+RO,23207,Lipova,3145.0,RO211,Bacău
+RO,22834,Glăvăneşti,3142.0,RO211,Bacău
+RO,148202,Dorna Candrenilor,3136.0,RO215,Suceava
+RO,162327,Băcani,3130.0,RO216,Vaslui
+RO,162693,Bogdăneşti,3127.0,RO216,Vaslui
+RO,99441,Tansa,3118.0,RO213,Iaşi
+RO,37397,George Enescu,3110.0,RO212,Botoşani
+RO,148872,Gălăneşti,3099.0,RO215,Suceava
+RO,98257,Movileni,3099.0,RO213,Iaşi
+RO,124233,Secuieni,3097.0,RO214,Neamţ
+RO,37011,Dersca,3084.0,RO212,Botoşani
+RO,122551,Farcaşa,3061.0,RO214,Neamţ
+RO,97517,Horleşti,3059.0,RO213,Iaşi
+RO,165817,Roşieşti,3042.0,RO216,Vaslui
+RO,151246,Zamostea,2989.0,RO215,Suceava
+RO,122249,Dămuc,2972.0,RO214,Neamţ
+RO,25291,Scorţeni,2964.0,RO211,Bacău
+RO,39051,Suliţa,2964.0,RO212,Botoşani
+RO,124411,Ştefan cel Mare,2958.0,RO214,Neamţ
+RO,147580,Calafindeşti,2951.0,RO215,Suceava
+RO,97189,Gorban,2947.0,RO213,Iaşi
+RO,147660,Ilişesti,2928.0,RO215,Suceava
+RO,149931,Pojorâta,2919.0,RO215,Suceava
+RO,148131,Dorna-Arini,2916.0,RO215,Suceava
+RO,150221,Siminicea,2915.0,RO215,Suceava
+RO,163789,Epureni,2914.0,RO216,Vaslui
+RO,166672,Vetrişoaia,2910.0,RO216,Vaslui
+RO,39792,Vlăsineşti,2903.0,RO212,Botoşani
+RO,148916,Grămeşti,2902.0,RO215,Suceava
+RO,162014,Albeşti,2855.0,RO216,Vaslui
+RO,148328,Drăgoieşti,2843.0,RO215,Suceava
+RO,121876,Bozieni,2840.0,RO214,Neamţ
+RO,95612,Alexandru I. Cuza,2838.0,RO213,Iaşi
+RO,96334,Coarnele Caprei,2827.0,RO213,Iaşi
+RO,165336,Poieneşti,2826.0,RO216,Vaslui
+RO,149780,Pârteştii de Jos,2781.0,RO215,Suceava
+RO,22665,Găiceana,2758.0,RO211,Bacău
+RO,147465,Buneşti,2749.0,RO215,Suceava
+RO,163137,Costeşti,2748.0,RO216,Vaslui
+RO,23644,Negri,2747.0,RO211,Bacău
+RO,96593,Cozmeşti,2737.0,RO213,Iaşi
+RO,21560,Bogdăneşti,2729.0,RO211,Bacău
+RO,96904,Dolheşti,2703.0,RO213,Iaşi
+RO,164892,Micleşti,2679.0,RO216,Vaslui
+RO,124616,Tazlău,2667.0,RO214,Neamţ
+RO,38893,Santa Mare,2665.0,RO212,Botoşani
+RO,39220,Ştiubieni,2665.0,RO212,Botoşani
+RO,151549,Hartop,2658.0,RO215,Suceava
+RO,39532,Unţeni,2654.0,RO212,Botoşani
+RO,22237,Dealu Morii,2639.0,RO211,Bacău
+RO,164543,Iveşti,2631.0,RO216,Vaslui
+RO,37850,Leorda,2628.0,RO212,Botoşani
+RO,146708,Oraş Solca,2628.0,RO215,Suceava
+RO,147161,Botoşana,2622.0,RO215,Suceava
+RO,164197,Hoceni,2611.0,RO216,Vaslui
+RO,38456,Nicşeni,2606.0,RO212,Botoşani
+RO,151488,Fântâna Mare,2605.0,RO215,Suceava
+RO,97465,Heleşteni,2596.0,RO213,Iaşi
+RO,38544,Pomârla,2593.0,RO212,Botoşani
+RO,150178,Sadova,2587.0,RO215,Suceava
+RO,163967,Ghergheşti,2584.0,RO216,Vaslui
+RO,125178,Boghicea,2583.0,RO214,Neamţ
+RO,38321,Mileanca,2581.0,RO212,Botoşani
+RO,38241,Mihălăşeni,2579.0,RO212,Botoşani
+RO,100326,Hărmăneşti,2571.0,RO213,Iaşi
+RO,38161,Mihăileni,2553.0,RO212,Botoşani
+RO,122463,Dulceşti,2538.0,RO214,Neamţ
+RO,124563,Taşca,2538.0,RO214,Neamţ
+RO,148382,Drăguşeni,2536.0,RO215,Suceava
+RO,165069,Olteneşti,2535.0,RO216,Vaslui
+RO,125098,Dochia,2525.0,RO214,Neamţ
+RO,151521,Burla,2503.0,RO215,Suceava
+RO,151503,Capu Câmpului,2502.0,RO215,Suceava
+RO,38679,Răuseni,2501.0,RO212,Botoşani
+RO,37100,Dobârceni,2474.0,RO212,Botoşani
+RO,164062,Gârceni,2463.0,RO216,Vaslui
+RO,125150,Gadinţi,2452.0,RO214,Neamţ
+RO,149101,Horodnic de Jos,2452.0,RO215,Suceava
+RO,151433,Comăneşti,2422.0,RO215,Suceava
+RO,25745,Tătărăşti,2403.0,RO211,Bacău
+RO,164277,Dimitrie Cantemir,2402.0,RO216,Vaslui
+RO,26353,Odobesti,2400.0,RO211,Bacău
+RO,25629,Strugari,2399.0,RO211,Bacău
+RO,122864,Grinţieş,2363.0,RO214,Neamţ
+RO,122025,Ceahlău,2358.0,RO214,Neamţ
+RO,21098,Ardeoani,2351.0,RO211,Bacău
+RO,162924,Buneşti-Avereşti,2349.0,RO216,Vaslui
+RO,24999,Roşiori,2340.0,RO211,Bacău
+RO,25362,Secuieni,2336.0,RO211,Bacău
+RO,21891,Coloneşti,2332.0,RO211,Bacău
+RO,26320,Sărata,2299.0,RO211,Bacău
+RO,149851,Poiana Stampei,2272.0,RO215,Suceava
+RO,167277,Cozmeşti,2261.0,RO216,Vaslui
+RO,151567,Ciprian Porumbescu,2254.0,RO215,Suceava
+RO,96888,Dobrovăţ,2252.0,RO213,Iaşi
+RO,99922,Ţuţora,2221.0,RO213,Iaşi
+RO,149682,Panaci,2219.0,RO215,Suceava
+RO,150702,Ulma,2214.0,RO215,Suceava
+RO,166137,Şuletea,2206.0,RO216,Vaslui
+RO,163324,Deleni,2200.0,RO216,Vaslui
+RO,26361,Prajesti,2192.0,RO211,Bacău
+RO,23047,Huruieşti,2187.0,RO211,Bacău
+RO,151585,Poieni-Solca,2183.0,RO215,Suceava
+RO,163379,Deleşti,2175.0,RO216,Vaslui
+RO,123969,Războieni,2132.0,RO214,Neamţ
+RO,21249,Bereşti-Bistriţa,2128.0,RO211,Bacău
+RO,149183,Izvoarele Sucevei,2128.0,RO215,Suceava
+RO,166985,Vultureşti,2125.0,RO216,Vaslui
+RO,122392,Dragomireşti,2117.0,RO214,Neamţ
+RO,124750,Tupilaţi,2105.0,RO214,Neamţ
+RO,167295,Fereşti,2104.0,RO216,Vaslui
+RO,100317,Fântânele,2101.0,RO213,Iaşi
+RO,22488,Filipeni,2099.0,RO211,Bacău
+RO,124331,Stăniţa,2087.0,RO214,Neamţ
+RO,164829,Măluşteni,2074.0,RO216,Vaslui
+RO,36373,Brăeşti,2073.0,RO212,Botoşani
+RO,122613,Făurei,2068.0,RO214,Neamţ
+RO,39967,Cândesti,2050.0,RO212,Botoşani
+RO,166315,Tătărăni,2044.0,RO216,Vaslui
+RO,123228,Moldoveni,2028.0,RO214,Neamţ
+RO,37618,Hăneşti,2026.0,RO212,Botoşani
+RO,39612,Văculeşti,2019.0,RO212,Botoşani
+RO,149138,Iacobeni,2001.0,RO215,Suceava
+RO,39942,Lozna,1994.0,RO212,Botoşani
+RO,163253,Dăneşti,1991.0,RO216,Vaslui
+RO,149502,Moldova-Suliţa,1981.0,RO215,Suceava
+RO,121386,Bira,1977.0,RO214,Neamţ
+RO,39983,Blândesti,1977.0,RO212,Botoşani
+RO,147884,Crucea,1964.0,RO215,Suceava
+RO,167240,Rafaila,1964.0,RO216,Vaslui
+RO,38848,Româneşti,1960.0,RO212,Botoşani
+RO,163057,Coroieşti,1949.0,RO216,Vaslui
+RO,162871,Boţeşti,1948.0,RO216,Vaslui
+RO,36676,Corlăteni,1944.0,RO212,Botoşani
+RO,100362,Ciohorani,1938.0,RO213,Iaşi
+RO,147713,Cârlibaba,1936.0,RO215,Suceava
+RO,26118,Vultureni,1902.0,RO211,Bacău
+RO,125114,Ghindăoani,1881.0,RO214,Neamţ
+RO,36532,Conceşti,1854.0,RO212,Botoşani
+RO,166182,Tanacu,1836.0,RO216,Vaslui
+RO,22111,Dămieneşti,1829.0,RO211,Bacău
+RO,122285,Dobreni,1822.0,RO214,Neamţ
+RO,167231,Fruntişeni,1804.0,RO216,Vaslui
+RO,163903,Găgeşti,1801.0,RO216,Vaslui
+RO,100282,Costeşti,1797.0,RO213,Iaşi
+RO,167035,Vutcani,1790.0,RO216,Vaslui
+RO,39658,Viişoara,1789.0,RO212,Botoşani
+RO,125169,Negreşti,1785.0,RO214,Neamţ
+RO,149584,Muşeniţa,1777.0,RO215,Suceava
+RO,38376,Mitoc,1769.0,RO212,Botoşani
+RO,125105,Ruginoasa,1768.0,RO214,Neamţ
+RO,98738,Româneşti,1728.0,RO213,Iaşi
+RO,167311,Pochidia,1710.0,RO216,Vaslui
+RO,167286,Dodeşti,1707.0,RO216,Vaslui
+RO,36649,Cordăreni,1696.0,RO212,Botoşani
+RO,163208,Creţeşti,1691.0,RO216,Vaslui
+RO,166707,Viişoara,1690.0,RO216,Vaslui
+RO,97394,Grozeşti,1670.0,RO213,Iaşi
+RO,167268,Ciocani,1668.0,RO216,Vaslui
+RO,167259,Pogoneşti,1656.0,RO216,Vaslui
+RO,97553,Ipatele,1646.0,RO213,Iaşi
+RO,97777,Mădârjac,1635.0,RO213,Iaşi
+RO,23127,Izvoru Berheciului,1599.0,RO211,Bacău
+RO,23868,Onceşti,1567.0,RO211,Bacău
+RO,100344,Roşcani,1561.0,RO213,Iaşi
+RO,123709,Poienari,1547.0,RO214,Neamţ
+RO,147205,Breaza,1527.0,RO215,Suceava
+RO,162791,Bogdăniţa,1524.0,RO216,Vaslui
+RO,162452,Bălteni,1524.0,RO216,Vaslui
+RO,125132,Drăgăneşti,1513.0,RO214,Neamţ
+RO,26379,Iteşti,1512.0,RO211,Bacău
+RO,125123,Văleni,1511.0,RO214,Neamţ
+RO,162595,Bogdana,1509.0,RO216,Vaslui
+RO,167222,Ibaneşti,1504.0,RO216,Vaslui
+RO,125141,Pânceşti,1484.0,RO214,Neamţ
+RO,151497,Cosna,1477.0,RO215,Suceava
+RO,151451,Ciocaneşti,1474.0,RO215,Suceava
+RO,151530,Bălăceana,1473.0,RO215,Suceava
+RO,100308,Draguşeni,1458.0,RO213,Iaşi
+RO,162069,Alexandru Vlahuţă,1456.0,RO216,Vaslui
+RO,162149,Arsura,1446.0,RO216,Vaslui
+RO,40035,Adăşeni,1378.0,RO212,Botoşani
+RO,39959,Dimacheni,1367.0,RO212,Botoşani
+RO,96664,Cucuteni,1343.0,RO213,Iaşi
+RO,162559,Blăgeşti,1235.0,RO216,Vaslui

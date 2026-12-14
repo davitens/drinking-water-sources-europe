@@ -1,0 +1,114 @@
+area,supplier,lau_id_point,municipality_point,plz,spring,ground,lake,bought_in,url,category
+Bönigen,,CH0572,Bönigen,3806,98.0,2.0,,,https://trinkwasser.ch/de/versorger/626/wasserversorgung-bonigen/3703/bonigen,Groundwater
+Neuenegg,,CH0670,Neuenegg,3176,,100.0,,,https://trinkwasser.ch/de/versorger/639/wasserversorgung-neuenegg/3709/neuenegg,Groundwater
+Hasliberg Goldern,,CH0783,Hasliberg,6085,100.0,,,,https://trinkwasser.ch/de/versorger/649/wasserversorgung-hasliberg/2830/hasliberg-goldern,Groundwater
+Hasliberg Reuti,,CH0783,Hasliberg,6085,100.0,,,,https://trinkwasser.ch/de/versorger/649/wasserversorgung-hasliberg/2834/hasliberg-reuti,Groundwater
+Hasliberg Wasserwendi,,CH0783,Hasliberg,6085,100.0,,,,https://trinkwasser.ch/de/versorger/649/wasserversorgung-hasliberg/2832/hasliberg-wasserwendi,Groundwater
+Gsteig,,CH0841,Gsteig,3785,100.0,,,,https://trinkwasser.ch/de/versorger/650/wasserversorgung-gemeinde-gsteig/2793/gsteig,Groundwater
+Feutersoey,,CH0841,Gsteig,3785,100.0,,,,https://trinkwasser.ch/de/versorger/650/wasserversorgung-gemeinde-gsteig/1947/feutersoey,Groundwater
+Oberdiessbach,,CH0619,Oberdiessbach,3672,100.0,,,,https://trinkwasser.ch/de/versorger/687/wasserversorgung-oberdiessbach/3254/oberdiessbach,Groundwater
+Verteilnetz Belp,,CH0861,Belp,3123,99.0,,,,https://trinkwasser.ch/de/versorger/704/energie-belp-ag/3517/verteilnetz-belp,Groundwater
+Verteilnetz Belpberg,,CH0861,Belp,3123,,,,,https://trinkwasser.ch/de/versorger/704/energie-belp-ag/3519/verteilnetz-belpberg,
+Lyss,,CH0306,Lyss,"3270, 3273, 3282",40.0,60.0,,,https://trinkwasser.ch/de/versorger/706/evolon-ag/2381/lyss,Groundwater
+WUL: Obere Druckzone,,CH0331,Lotzwil,"3368, 4900, 4922, 4932, 4934",22.0,78.0,,,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3330/wul-obere-druckzone,Groundwater
+WUL: Mittlere Druckzone Aarwangen-Langenthal,,CH0329,Langenthal,"3368, 4900, 4922, 4932, 4934",22.0,78.0,,,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3331/wul-mittlere-druckzone-aarwangen-langenthal,Groundwater
+WUL: Mittlere Druckzone Roggwil-Wynau,,CH0337,Roggwil (BE),"3368, 4900, 4922, 4932, 4934",22.0,78.0,,,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3332/wul-mittlere-druckzone-roggwil-wynau,Groundwater
+WUL: Untere Druckzone,,CH0321,Aarwangen,"3368, 4900, 4922, 4932, 4934",22.0,78.0,,,https://trinkwasser.ch/de/versorger/732/gemeindeverband-wasserversorgung-untere-langete-wul/3333/wul-untere-druckzone,Groundwater
+Biel,,CH0371,Biel/Bienne,2500,,,100.0,,https://trinkwasser.ch/de/versorger/735/energie-service-biel-esb/3240/biel,Surface water
+Nidau,,CH0743,Nidau,2500,,,100.0,,https://trinkwasser.ch/de/versorger/735/energie-service-biel-esb/3252/nidau,Surface water
+Wasserverbund Region Bern AG: Reservoir Mannenberg,,CH0362,Ittigen,"3004, 3005, 3006, 3011, 3012, 3013, 3014, 3015, 3037",,100.0,,,https://trinkwasser.ch/de/versorger/760/wasserverbund-region-bern-ag/1672/wasserverbund-region-bern-ag-reservoir-mannenberg,Groundwater
+Wasserverbund Region Bern AG: Reservoir Gurten,,CH0355,Köniz,"3004, 3005, 3006, 3011, 3012, 3013, 3014, 3015, 3037",,100.0,,,https://trinkwasser.ch/de/versorger/760/wasserverbund-region-bern-ag/1763/wasserverbund-region-bern-ag-reservoir-gurten,Groundwater
+Wasserverbund Region Bern AG: Reservoir und Hochzone Rüti,,CH0363,Ostermundigen,"3004, 3005, 3006, 3011, 3012, 3013, 3014, 3015, 3037",,100.0,,,https://trinkwasser.ch/de/versorger/760/wasserverbund-region-bern-ag/1772/wasserverbund-region-bern-ag-reservoir-und-hochzone-ruti,Groundwater
+Wasserverbund Region Bern AG: Reservoir Lochmatt,,CH0360,Wohlen bei Bern,"3004, 3005, 3006, 3011, 3012, 3013, 3014, 3015, 3037",20.0,80.0,,,https://trinkwasser.ch/de/versorger/760/wasserverbund-region-bern-ag/1776/wasserverbund-region-bern-ag-reservoir-lochmatt,Groundwater
+Wasserverbund Region Bern AG: Reservoir Könizberg,,CH0355,Köniz,"3004, 3005, 3006, 3011, 3012, 3013, 3014, 3015, 3037",,100.0,,,https://trinkwasser.ch/de/versorger/760/wasserverbund-region-bern-ag/1764/wasserverbund-region-bern-ag-reservoir-konizberg,Groundwater
+Wasserverbund Region Bern AG: Reservoir Wislen,,CH0627,Worb,"3004, 3005, 3006, 3011, 3012, 3013, 3014, 3015, 3037",,100.0,,,https://trinkwasser.ch/de/versorger/760/wasserverbund-region-bern-ag/1773/wasserverbund-region-bern-ag-reservoir-wislen,Groundwater
+Einwohnergemeinde Beatenberg,,CH0571,Beatenberg,3803,100.0,,,,https://trinkwasser.ch/de/versorger/761/wasserversorgung-beatenberg/1176/einwohnergemeinde-beatenberg,Groundwater
+WV Meiringen Talboden Gemeinde Meiringen,,CH0785,Meiringen,3857,100.0,,,,https://trinkwasser.ch/de/versorger/783/alpen-energie-wv-meiringen/3108/wv-meiringen-talboden-gemeinde-meiringen,Groundwater
+Wasserversorgung Brünig- Brünigen,,CH0785,Meiringen,3857,100.0,,,,https://trinkwasser.ch/de/versorger/783/alpen-energie-wv-meiringen/3109/wasserversorgung-brunig-brunigen,Groundwater
+Emmental Trinkwasser,,CH0412,Kirchberg (BE),"3303, 3309, 3312, 3315, 3324, 3421, 3422, 3426, 3427",95.0,5.0,,,https://trinkwasser.ch/de/versorger/788/emmental-trinkwasser/3255/emmental-trinkwasser,Groundwater
+Gemeinde Seedorf,,CH0312,Seedorf (BE),"3035, 3266, 3267, 3268",5.0,,,,https://trinkwasser.ch/de/versorger/794/wasserversorgung-3267-seedorf/319/gemeinde-seedorf,Mixed
+Seeland / SWG Worben,,CH0755,Worben,"2552, 2555, 2556, 2557, 2558, 2563, 2564, 2565, 2572, 2575, 3252, 3272, 3274, 3294",,100.0,,,https://trinkwasser.ch/de/versorger/804/seelandische-wasserversorgung-swg/3327/seeland-swg-worben,Groundwater
+Wiedlisbach,,CH0995,Wiedlisbach,4537,99.0,1.0,,,https://trinkwasser.ch/de/versorger/807/einwohnergemeinde-wiedlisbach/3992/wiedlisbach,Groundwater
+Gemeindegebiet Lengnau BE,,CH0387,Lengnau (BE),2543,100.0,,,,https://trinkwasser.ch/de/versorger/825/wasserversorgung-lengnau-be/3496/gemeindegebiet-lengnau-be,Groundwater
+"3612/13 Steffisburg, BE",,CH0939,Steffisburg,3612,20.0,80.0,,,https://trinkwasser.ch/de/versorger/839/netzulg-ag-wv-steffisburg/2196/3612-13-steffisburg-be,Groundwater
+Stadt Burgdorf,,CH0404,Burgdorf,3400,,100.0,,,https://trinkwasser.ch/de/versorger/850/localnet-ag/3157/stadt-burgdorf,Groundwater
+Gemeindegebiet Roggwil,,CH0337,Roggwil (BE),4914,,,,,https://trinkwasser.ch/de/versorger/903/gemeindebetriebe-roggwil-gbr/3942/gemeindegebiet-roggwil,
+Urtenen-Schönbühl,,CH0551,Urtenen-Schönbühl,3322,,,,,https://trinkwasser.ch/de/versorger/933/urtenen-schonbuhl/2818/urtenen-schonbuhl,
+Klecki,,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3232/klecki,Groundwater
+Bachhalten,,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3305/bachhalten,Groundwater
+Tuft,,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3307/tuft,Groundwater
+"Tuft, Bachhalten, Klecki (Mischwasser aus Reservoir Bodmi)",,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3308/tuft-bachhalten-klecki-mischwasser-aus-reservoir-bodmi,Groundwater
+Gmeinmaad-Gemeindequellen und Quelle WVGI,,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3318/gmeinmaad-gemeindequellen-und-quelle-wvgi,Groundwater
+Gmeinmaad / Tuft (Mischwasser),,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3319/gmeinmaad-tuft-mischwasser,Groundwater
+Stadelweidli,,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3320/stadelweidli,Groundwater
+Anggistalden,,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3328/anggistalden,Groundwater
+Brunnenstutz,,CH0576,Grindelwald,3818,100.0,,,,https://trinkwasser.ch/de/versorger/966/grindelwald/3353/brunnenstutz,Groundwater
+Aeschi-Spiez,,CH0768,Spiez,"3645, 3646, 3700, 3702, 3703, 3705",90.0,10.0,,,https://trinkwasser.ch/de/versorger/968/wvg-aeschi-spiez/2688/aeschi-spiez,Groundwater
+Evilard / Leubringen,Evilard-Leubringen,CH0372,Evilard,2532,60.0,,,,https://trinkwasser.ch/de/versorger/969/commune-devilard-einwohnergemeinde-evilard/1731/evilard-leubringen,Groundwater
+Talschaft Heimisbach,,CH0958,Trachselwald,3453,100.0,,,,https://trinkwasser.ch/de/versorger/982/heimisbach/74/talschaft-heimisbach,Groundwater
+Jaunpass,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/443/jaunpass,Groundwater
+Oberbäuert,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/455/oberbauert,Groundwater
+Weissenbach,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/451/weissenbach,Groundwater
+Eschi,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/456/eschi,Groundwater
+Eschiegg,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/454/eschiegg,Groundwater
+Reidenbach,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/449/reidenbach,Groundwater
+Schwarzenmatt,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/450/schwarzenmatt,Groundwater
+Boltigen,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/447/boltigen,Groundwater
+Adlemsried,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/444/adlemsried,Groundwater
+Wangenried,,CH0993,Wangenried,3374,,100.0,,,https://trinkwasser.ch/de/versorger/1022/ortsteil-wangenried/3637/wangenried,Groundwater
+Diemtigen Bärgli,,CH0762,Diemtigen,3754,100.0,,,,https://trinkwasser.ch/de/versorger/1024/genossenschaft-wasserversorgung-vorderes-diemtigtal-wvd/3127/diemtigen-bargli,Groundwater
+Diemtigen Dorf,,CH0762,Diemtigen,3754,100.0,,,,https://trinkwasser.ch/de/versorger/1024/genossenschaft-wasserversorgung-vorderes-diemtigtal-wvd/3128/diemtigen-dorf,Groundwater
+Oey,,CH0762,Diemtigen,3754,100.0,,,,https://trinkwasser.ch/de/versorger/1024/genossenschaft-wasserversorgung-vorderes-diemtigtal-wvd/3129/oey,Groundwater
+Bächlen,,CH0762,Diemtigen,3754,100.0,,,,https://trinkwasser.ch/de/versorger/1024/genossenschaft-wasserversorgung-vorderes-diemtigtal-wvd/3130/bachlen,Groundwater
+Hilterfingen - Hünibach,,CH0929,Hilterfingen,"3626, 3652",100.0,,,,https://trinkwasser.ch/de/versorger/1028/wasserversorgung-gemeinde-hilterfingen/3312/hilterfingen-hunibach,Groundwater
+Biglen,,CH0603,Biglen,3507,100.0,,,,https://trinkwasser.ch/de/versorger/1036/einwohnergemeinde-biglen/3752/biglen,Groundwater
+Adelboden,,CH0561,Adelboden,3715,99.0,1.0,,,https://trinkwasser.ch/de/versorger/1045/adelwasser-ag-adelboden/784/adelboden,Groundwater
+Riggisberg - Im Herzen des Gantrischgebietes,,CH0879,Riggisberg,"3099, 3128, 3132",100.0,,,,https://trinkwasser.ch/de/versorger/1049/riggisberg/2741/riggisberg-im-herzen-des-gantrischgebietes,Groundwater
+WV Zulgtal Reservoir Farnere & Flue: Gemeinde Buchholterberg & Wachseldorn,,CH0923,Buchholterberg,"3615, 3618",100.0,,,,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3140/wv-zulgtal-reservoir-farnere-flue-gemeinde-buchholterberg-wachseldorn,Groundwater
+Laupen und Anschlussgemeinden,,CH0667,Laupen,3177,,100.0,,,https://trinkwasser.ch/de/versorger/1122/wasserversorgung-laupen-be/3757/laupen-und-anschlussgemeinden,Groundwater
+Orvin,,CH0438,Orvin,2534,80.0,20.0,,,https://trinkwasser.ch/de/versorger/1141/commune-municipale-dorvin/3444/orvin,Groundwater
+IBI AG,,CH0581,Interlaken,3800,80.0,20.0,,,https://trinkwasser.ch/de/versorger/1191/industrielle-betriebe-interlaken-ag/3825/ibi-ag,Groundwater
+Wasserversorgung Gemeinde Sigriswil,,CH0938,Sigriswil,3654,97.0,3.0,,,https://trinkwasser.ch/de/versorger/731/wasserversorgung-gemeinde-sigriswil/3908/wasserversorgung-gemeinde-sigriswil,Groundwater
+Quellen Breitlohn,,CH0877,Niedermuhlern,3125,100.0,,,,https://trinkwasser.ch/de/versorger/1070/wasserversorgung-toffen/395/quellen-breitlohn,Groundwater
+Quellen Sygart,,CH0884,Toffen,3125,100.0,,,,https://trinkwasser.ch/de/versorger/1070/wasserversorgung-toffen/396/quellen-sygart,Groundwater
+Grundwasserpumpwerk,,CH0884,Toffen,3125,,100.0,,,https://trinkwasser.ch/de/versorger/1070/wasserversorgung-toffen/397/grundwasserpumpwerk,Groundwater
+WVS Zone West,,CH0303,Grossaffoltern,"3054, 3251, 3257, 3262",,,,,https://trinkwasser.ch/de/versorger/1280/gemeindeverband-wasserversorgung-saurenhorn/3194/wvs-zone-west,
+WVS Zone Mitte,,CH0310,Rapperswil (BE),"3054, 3251, 3257, 3262",,,,,https://trinkwasser.ch/de/versorger/1280/gemeindeverband-wasserversorgung-saurenhorn/3196/wvs-zone-mitte,
+WVS Zone Ost,,CH0540,Jegenstorf,"3054, 3251, 3257, 3262",,,,,https://trinkwasser.ch/de/versorger/1280/gemeindeverband-wasserversorgung-saurenhorn/3201/wvs-zone-ost,
+Muri und Gümligen,,CH0356,Muri bei Bern,3073,5.0,95.0,,,https://trinkwasser.ch/de/versorger/1076/gemeindeversorgung-muri-bei-bern/419/muri-und-gumligen,Groundwater
+Feuersteini,,CH0791,Boltigen,3766,100.0,,,,https://trinkwasser.ch/de/versorger/993/wasserversorgung-boltigen/458/feuersteini,Groundwater
+"Wasserversorgung Brienz, untere Druckzone (ohne Axalp)",,CH9089,Brienzersee,3855,99.0,1.0,,,https://trinkwasser.ch/de/versorger/989/wasserversorgung-brienz/3809/wasserversorgung-brienz-untere-druckzone-ohne-axalp,Groundwater
+"Wasserversorgung Brienz, obere Druckzone (ohne Axalp)",,CH0573,Brienz (BE),3855,100.0,,,,https://trinkwasser.ch/de/versorger/989/wasserversorgung-brienz/3810/wasserversorgung-brienz-obere-druckzone-ohne-axalp,Groundwater
+"3627 Heimberg, BE",,CH0928,Heimberg,3612,,100.0,,,https://trinkwasser.ch/de/versorger/839/netzulg-ag-wv-steffisburg/2197/3627-heimberg-be,Groundwater
+Gemeindeverband Wasserversorgung Steinenberg,,CH0988,Seeberg,"3365, 3425, 3429",,,,,https://trinkwasser.ch/de/versorger/1255/gemeindeverband-wasserversorgung-steinenberg/3103/gemeindeverband-wasserversorgung-steinenberg,
+Wasserverbund Region Bern AG: Reservoir Hüenli,,CH0630,Allmendingen,"3004, 3005, 3006, 3011, 3012, 3013, 3014, 3015, 3037",3.0,97.0,,,https://trinkwasser.ch/de/versorger/760/wasserverbund-region-bern-ag/1777/wasserverbund-region-bern-ag-reservoir-huenli,Groundwater
+Horben-Riedern,,CH0762,Diemtigen,3755,100.0,,,,https://trinkwasser.ch/de/versorger/1301/wasserversorgung-horben-riedern/3131/horben-riedern,Groundwater
+Entschwil,,CH0762,Diemtigen,3755,100.0,,,,https://trinkwasser.ch/de/versorger/1302/wasserversorgung-entschwil-allmiried/3133/entschwil,Groundwater
+Allmiried,,CH0762,Diemtigen,3755,100.0,,,,https://trinkwasser.ch/de/versorger/1302/wasserversorgung-entschwil-allmiried/3132/allmiried,Groundwater
+Mürren,,CH0584,Lauterbrunnen,3825,100.0,,,,https://trinkwasser.ch/de/versorger/1352/wasserversorgungsgenossenschaft-murren/1974/murren,Groundwater
+Mattstetten,,CH0543,Mattstetten,3322,42.0,3.0,,,https://trinkwasser.ch/de/versorger/1355/mattstetten-gemeindeverwaltung/2264/mattstetten,Mixed
+Büren an der Aare,,CH0383,Büren an der Aare,3294,51.0,49.0,,,https://trinkwasser.ch/de/versorger/1350/energieversorgung-buren-ag/1093/buren-an-der-aare,Groundwater
+Reichenbach,,CH0567,Reichenbach im Kandertal,3713,70.0,30.0,,,https://trinkwasser.ch/de/versorger/1359/wasserversorgung-reichenach/983/reichenbach,Groundwater
+Gemeinde Amsoldingen,,CH0921,Amsoldingen,3633,86.0,14.0,,,https://trinkwasser.ch/de/versorger/1363/einwohnergemeinde-amsoldingen/2539/gemeinde-amsoldingen,Groundwater
+Verteilnetz Kirchdorf,,CH0872,Kirchdorf (BE),3116,10.0,90.0,,,https://trinkwasser.ch/de/versorger/1351/wasserversorgung-kirchdorf/1011/verteilnetz-kirchdorf,Groundwater
+Gemeinde Rütschelen,,CH0340,Rütschelen,4933,100.0,,,,https://trinkwasser.ch/de/versorger/1364/wasserversorgung-rutschelen/1030/gemeinde-rutschelen,Groundwater
+"Enetkirel, Allmimatte, Fuchsallmi, Brunnenmatte, Gruebe und Rieme",,CH0762,Diemtigen,3756,100.0,,,,https://trinkwasser.ch/de/versorger/1303/wasserversorgung-enetkirel/3135/enetkirel-allmimatte-fuchsallmi-brunnenmatte-gruebe-und-rieme,Groundwater
+Oeyen Zwischenflüh,,CH0762,Diemtigen,3756,100.0,,,,https://trinkwasser.ch/de/versorger/1306/wasserversorgung-oeyen-zwischenfluh/3134/oeyen-zwischenfluh,Groundwater
+Grimmialp,,CH0762,Diemtigen,3757,100.0,,,,https://trinkwasser.ch/de/versorger/1305/wasserversorgung-grimmialp-schwenden/3137/grimmialp,Groundwater
+Alpschopf,,CH0762,Diemtigen,3757,100.0,,,,https://trinkwasser.ch/de/versorger/1305/wasserversorgung-grimmialp-schwenden/3136/alpschopf,Groundwater
+Verteilnetz Münchenbuchsee,,CH0546,Münchenbuchsee,3053,,,,,https://trinkwasser.ch/de/versorger/1391/wasserversorgung-munchenbuchsee/1150/verteilnetz-munchenbuchsee,
+Verteilnetz Diemerswil,,CH0536,Diemerswil,3053,,,,,https://trinkwasser.ch/de/versorger/1391/wasserversorgung-munchenbuchsee/1151/verteilnetz-diemerswil,
+Brandsite,,CH0958,Trachselwald,3453,100.0,,,,https://trinkwasser.ch/de/versorger/1381/wasserversorgung-brandsite-heimisbach/3895/brandsite,Groundwater
+Gemeinde Bäriswil,,CH0403,Bäriswil,3323,42.0,3.0,,,https://trinkwasser.ch/de/versorger/1429/wasserverbund-grauholz-ag/3368/gemeinde-bariswil,Mixed
+Wasserversorgung Kandersteg,,CH0565,Kandersteg,3718,100.0,,,,https://trinkwasser.ch/de/versorger/1440/licht-und-wasserwerk-ag-kandersteg/3745/wasserversorgung-kandersteg,Groundwater
+Wasserversorgung Herzogenbuchsee,,CH0979,Herzogenbuchsee,3360,25.0,75.0,,,https://trinkwasser.ch/de/versorger/1498/ewk-herzogenbuchsee/3079/wasserversorgung-herzogenbuchsee,Groundwater
+Wasserversorgung Schüpfen,,CH0311,Schüpfen,3054,100.0,,,,https://trinkwasser.ch/de/versorger/1500/wasserversorgung-schupfen/3798/wasserversorgung-schupfen,Groundwater
+Niederbipp / Oberbipp,,CH0981,Niederbipp,"4538, 4704",40.0,60.0,,,https://trinkwasser.ch/de/versorger/1112/wasserverbund-bipperamt-wabi-ag/3599/niederbipp-oberbipp,Groundwater
+WV Zulgtal Reservoir Dürren: Gemeinde Oberlangenegg & Süderen,,CH0935,Oberlangenegg,"3615, 3618",100.0,,,,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3165/wv-zulgtal-reservoir-durren-gemeinde-oberlangenegg-suderen,Groundwater
+"WV Zulgtal Reservoir Schwand & Chapferen, Eriz",,CH0924,Eriz,"3615, 3618",100.0,,,,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3166/wv-zulgtal-reservoir-schwand-chapferen-eriz,Groundwater
+"WV Zulgtal Reservoir Unterschwand & Ferienheime, Innereriz",,CH0924,Eriz,"3615, 3618",100.0,,,,https://trinkwasser.ch/de/versorger/1084/gemeindeverband-wv-zulgtal/3167/wv-zulgtal-reservoir-unterschwand-ferienheime-innereriz,Groundwater
+Aarberg,,CH0301,Aarberg,"3270, 3273, 3282",,100.0,,,https://trinkwasser.ch/de/versorger/706/evolon-ag/2876/aarberg,Groundwater
+Arch,,CH0381,Arch,3296,100.0,,,,https://trinkwasser.ch/de/versorger/1567/einwohnergemeinde-arch/3778/arch,Groundwater
+N° 7,,CH0716,Petit-Val,"1964, 1975, 1976",100.0,,,,https://trinkwasser.ch/de/versorger/1527/commune-conthey/3311/ndeg-7,Groundwater
+Oberhofen,,CH0934,Oberhofen am Thunersee,3653,100.0,,,,https://trinkwasser.ch/de/versorger/1623/wasserversorgung-oberhofen/3818/oberhofen,Groundwater
+Oberried,,CH0589,Oberried am Brienzersee,3854,100.0,,,,https://trinkwasser.ch/de/versorger/1624/gemischte-gemeinde-oberried/3819/oberried,Groundwater

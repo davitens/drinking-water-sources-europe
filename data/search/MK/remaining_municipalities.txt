@@ -1,0 +1,33 @@
+Municipalities without a category after the MK pass (2026-12-10)
+status, lau_id, municipality, what is missing
+needs check, MK00102, Градско, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00103, Демир Капија, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00107, Росоман, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+no source found, MK00109, Чашка, no usable statement at all.
+needs check, MK00204, Зрновци, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00205, Карбинци, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+no source found, MK00207, Македонска Каменица, no usable statement at all.
+no source found, MK00208, Пехчево, no usable statement at all.
+needs check, MK00210, Чешиново - Облешево, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00304, Дебрца, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00313, Центар Жупа, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00404, Василево, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+no source found, MK00407, Конче, no usable statement at all.
+needs check, MK00408, Ново Село, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00503, Долнени, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00504, Кривогаштани, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00506, Могила, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00507, Новаци, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00602, Брвеница, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00603, Врапчиште, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00605, Желино, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00606, Јегуновце, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00607, Маврово и Ростуше, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00704, Липково, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+no source found, MK00705, Ранковце, no usable statement at all.
+needs check, MK00802, Арачиново, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00806, Зелениково, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00807, Илинден, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00810, Петровец, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00812, Сопиште, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.
+needs check, MK00813, Студеничани, no intake named anywhere; the 2009 Water Strategy only describes the water-management division.

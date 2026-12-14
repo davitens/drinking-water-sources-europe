@@ -1,0 +1,15 @@
+{
+  "title": "Drinking Water Sources of Europe",
+  "upload_type": "dataset",
+  "description": "The main source of drinking water (groundwater, bank filtration, surface water, mixed or desalinated seawater) for each municipality or supply zone in Europe, with the official source behind every value. Where no source exists, the value is a labelled national or regional average. The data are licensed under CC BY 4.0 and the code under the MIT licence.",
+  "creators": [
+    {"name": "Abert-Fernández, David", "affiliation": "LEQUIA, Institute of the Environment, University of Girona"},
+    {"name": "Vidal Lamolla, Pol", "affiliation": "LEQUIA, Institute of the Environment, University of Girona"},
+    {"name": "Monclús, Hèctor", "affiliation": "LEQUIA, Institute of the Environment, University of Girona"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["drinking water", "groundwater", "surface water", "water supply", "Europe", "municipalities"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/davitens/drinking-water-sources-europe", "relation": "isSupplementTo", "resource_type": "software"}
+  ]
+}

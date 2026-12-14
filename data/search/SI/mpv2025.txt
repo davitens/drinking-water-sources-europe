@@ -1,0 +1,2334 @@
+ MONITORING PITNE VODE 2025
+LETNO POROČILO O PITNI VODI V
+          LETU 2025
+
+
+
+
+        September 2026
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+Naslov: MONITORING PITNE VODE 2025 – LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+
+Izvajalec:                          NACIONALNI LABORATORIJ ZA ZDRAVJE, OKOLJE IN HRANO
+                                    Center za okolje in zdravje
+                                    Oddelek za pitne in kopalne vode
+                                    Prvomajska 1, 2000 MARIBOR
+
+
+Naročnik:                           Ministrstvo za zdravje RS
+                                    Štefanova 5
+                                    1000 Ljubljana
+
+
+Evidenčna oznaka:                   2300-09/1206-25
+Delovni nalogi:                     Pogodba št., C2711-25-145102, z dne 01.01.2025
+                                    Pogodba št., C2711-25-145104, z dne 01.04.2025
+                                    Pogodba št., C2711-25-145105, z dne 01.07.2025
+
+
+Dejavnost:                          2300 – Oddelek za pitne in kopalne vode
+
+
+Poročilo pripravil:                 Primož Tič, mag. biokem.
+
+
+Sodelavci:                          Darja Hojnik, univ. dipl. inž. kem. tehnol.
+
+
+Maribor,                            28. 09. 2026
+
+
+
+
+                                                                   ODDELEK ZA PITNE IN KOPALNE VODE
+Vodja naloge:                                                      Vodja:
+
+
+Sandra Mertik, mag. inž. kem. tehnol.                              Klara Kopše Zorko, mag. san. inž.
+
+
+
+
+Monitoring PV Letno poročilo 2025                             NLZOH lokacija Maribor                   Stran 2 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+Uporaba podatkov iz te publikacije je dovoljena pod pogojem citiranja vira. Ministrstvo za zdravje, Nacionalni
+laboratorij za zdravje, okolje in hrano ter avtorji ne prevzemajo odgovornosti zaradi škode, ki bi bila povzročena
+zaradi objave podatkov iz te publikacije.
+
+
+ZAHVALA
+
+
+Za pomoč in podporo pri pripravi poročila se zahvaljujemo Zdravstvenemu inšpektoratu RS, Nacionalnemu inštitutu
+za javno zdravje ter Ministrstvu za zdravje. Posebna zahvala gre tudi vsej informacijski podpori.
+
+
+
+
+Monitoring PV Letno poročilo 2025                    NLZOH lokacija Maribor                             Stran 3 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+IZVLEČEK LETNEGA POROČILA
+
+Monitoring pitne vode je predpisan z Uredbo o pitni vodi (Ur. l. RS., 61/2023) in določili Pravilnika o pitni vodi (Uradni
+list RS, št. 19/04, 35/04, 26/06, 92/06, 25/09, 74/15, 51/17 in 61/23).
+Namen monitoringa je preverjanje skladnosti pitne vode glede na zahteve Uredbe o pitni vodi in veljavnih členov
+pravilnika. Pitna voda mora izpolnjevati njune zahteve z namenom varovanja zdravja ljudi pred škodljivimi učinki
+kakršnegakoli onesnaženja pitne vode.
+V letu 2025 je bil monitoring pitne vode izveden v skladu s programom monitoringa za leto 2025, ki podrobneje
+opredeljuje pogostost vzorčenja, metodologijo vzorčenja ter fizikalna, kemijska in mikrobiološka preskušanja.
+Vzorčenje pitne vode se je izvajalo na pipah uporabnikov oziroma mestih, kjer se voda uporablja kot pitna voda.
+Znotraj oskrbovalnega območja je bilo določeno eno ali več reprezentativnih mest vzorčenja, vzorci so bili
+enakomerno razporejeni v času in prostoru.
+V informacijskem sistemu monitoringa pitne vode (IS MPV) je bilo v letu 2025 vpisanih 925 oskrbovalnih območij,
+katera so oskrbovala 1.962.193 uporabnikov, kar predstavlja 92 % vseh prebivalcev RS.
+V okviru programa Monitoringa pitne vode za leto 2025 je bilo analizirano 3256 vzorcev pitne vode. Pri vseh vzorcih
+so bila izvedena preskušanja na osnovne informacije o pitni vodi, kot so senzorične lastnosti (vonj, okus), električna
+prevodnost in posledično mineralizacija vode, motnost, mikrobiološka varnost, pa tudi informacije o učinkovitosti
+priprave pitne vode (še zlasti dezinfekcije), kjer se ta uporablja. V primerih, kjer je pitna voda površinskega izvora,
+oziroma nanjo površinska voda vpliva, je bilo pri 1317 vzorcih izvedeno preskušanje na Clostridium perfringens. V
+nadaljevanju so v tabelah 1 in 2 zbrani povzetki rezultatov Monitoringa pitne vode za leto 2025 za neskladne vzorce.
+Skladno z ocenjeno možnostjo tveganja in upoštevajoč lokalne razmere za vsak sistem oskrbe s pitno vodo so se
+opravila tudi preskušanja posameznih ostalih parametrov Priloge I Uredbe o pitni vodi. Kjer je obstajala možnost
+onesnaženja z naftnimi derivati, so se izvedla preskušanja na prisotnost benzena, benzo(a)pirena, živega srebra
+in vsoto policikličnih aromatskih ogljikovodikov. Parametra trihalometani in bromat sta bila vključena v preskušanja
+na oskrbovalnih območjih, kjer bi lahko prišlo do nastanka stranskih produktov zaradi uporabe dezinfekcijskih
+sredstev. Prisotnost pesticidov pa se je ugotavljala na oskrbovalnih območjih, kjer se je na podlagi monitoringov
+preteklih let pričakovala njihova prisotnost. Zaradi ugotovljenega pojavljanja v podtalnici so bili v nabor spremljanih
+parametrov na določenih oskrbovalnih območjih dodani benzotriazoli.
+
+Na osnovi rezultatov izvedenih fizikalnih, kemijskih in mikrobioloških preskušanj so osnovni zaključki naslednji:
+-     Delež skladnih vzorcev je bil za mikrobiološke parametre (Escherichia coli, enterokoki) pri večjih vodovodih
+(nad 5000 uporabnikov) večji od 99 % (uporabljeni so podatki o deležu neskladnih vzorcev po posameznih
+parametrih in vzorcih iz tabel v nadaljevanju).
+
+
+
+
+Monitoring PV Letno poročilo 2025                        NLZOH lokacija Maribor                                Stran 4 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+Tabela 1: Povzetek rezultatov v 2025 – delež neskladnih vzorcev za posamezen parameter.
+
+  Povzetek rezultatov Monitoringa pitne vode za leto 2025 – delež neskladnih vzorcev za posamezen parameter
+  v določenem velikostnem razredu oskrbovalnega območja
+
+                                    Parameter    50–500      501–2000                2001–    > 5000   Skupaj (%)
+                                                    (%)           (%)              5000 (%)      (%)
+
+                                      Motnost      0,85             0,00               0,00     0,00         0,28
+
+                                         Okus      0,19             0,00               0,00     0,00         0,06
+
+                                pH vrednost        0,19             0,17               0,00     0,00         0,15
+
+   Clostridium perfringens (vključno s             3,85             1,82               0,00     0,23         2,13
+                             sporami)
+
+                                    Enterokoki     4,33             1,20               0,00     0,17         2,37
+
+                 Escherichia coli (E. coli)        3,57             0,52               0,00     0,26         2,12
+
+                      Koliformne bakterije        12,04             2,75               0,40     1,46         6,57
+
+                  Število kolonij pri 22°C         5,17             1,89               1,62     0,69         3,41
+
+                  Število kolonij pri 36°C         2,73             1,55               2,02     1,38         2,43
+
+                              Desetil-atrazin      0,00             5,00               0,00     0,00         0,85
+
+                            Metolaklor ESA        45,45             0,00               0,00     1,52         5,08
+
+                                       Svinec      1,19             0,00               0,00     0,00         1,03
+
+                                       Železo      0,00             0,72               0,00     0,00         0,26
+
+
+
+
+Monitoring PV Letno poročilo 2025                         NLZOH lokacija Maribor                          Stran 5 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+- Delež oskrbovalnih območij s skladnimi vzorci je za mikrobiološke parametre (Escherichia coli in enterokoki)
+93,2 %.
+
+Tabela 2: Povzetek rezultatov v 2025 – delež neskladnih vzorcev za posamezen parameter.
+
+ Povzetek rezultatov Monitoringa pitne vode za leto 2025 – delež neskladnih vzorcev za posamezen parameter
+ in oskrbovalna območja
+                                              Število          Število                                   Delež
+                                              območij          neskladnih        Delež neskl Število     neskl.
+ Parameter                                    vzorčenja        obm.              obm. (%)    vseh analiz analiz (%)
+
+    Motnost                                            924                  9          0,97       3.255          0,28
+    Okus                                               924                  2          0,22       3.255          0,06
+    pH vrednost                                        924                  5          0,54       3.255          0,15
+   Clostridium perfringens (vključno s                 403                26           6,45       1.317          2,13
+ sporami)
+    Enterokoki                                         925                63           6,81       3.256          2,36
+    Escherichia coli (E. coli)                         925                54           5,84       3.256          2,12
+    Koliformne bakterije                               925              166           17,95       3.256          6,57
+    Število kolonij pri 22°C                           925                93          10,05       3.256          3,41
+    Število kolonij pri 36°C                           925                72           7,78       3.256          2,43
+    Desetil-atrazin                                       76                1          1,32         118          0,85
+    Metolaklor ESA                                        76                5          6,58         118          5,08
+    Svinec                                             183                  2          1,09         194          1,03
+    Železo                                             272                  1          0,37         382          0,26
+
+
+-      Zagotavljanje mikrobiološke varnosti je problem, ki ga težje obvladujejo predvsem upravljavci manjših
+sistemov za oskrbo s pitno vodo. Po podatkih iz Monitoringa pitne vode MZ za leto 2025 za 1 % oskrbovalnih
+območij ni podatkov o načinu priprave vode. Na teh območjih je bilo v letu 2025 skupno neskladnih 5 % odvzetih
+vzorcev. 14 % oskrbovalnih območij praviloma nima dezinfekcije. Na teh območjih je bila v letu 2025 ugotovljena
+12,9 % mikrobiološka neskladnost vzorcev. 80,6 % oskrbovalnih območij ima stalno dezinfekcijo. Kljub stalni
+dezinfekciji je bilo v letu 2025 na teh območjih ugotovljena mikrobiološka neskladnost pri 6,6 % odvzetih vzorcev.
+Na preostalih 4,4 % se dezinfekcija izvaja ročno oziroma občasno. V letu 2025 je bila mikrobiološka neskladnost
+ugotovljena pri 12 % odvzetih vzorcev. Delež oskrbovalnih območij s stalno pripravo vode se z leti zvišuje, od
+postopkov priprave prevladuje dezinfekcija. Glede na podatke iz leta 2025, je 425.543 prebivalcev Republike
+Slovenije bilo oskrbovanih s pitno vodo, kjer se priprava (dezinfekcija) ni izvajala. Za leto 2025 ni podatka o pripravi
+pitne vode za območja, ki so skupno oskrbovala 1734 uporabnikov.
+-       Vzrok neskladnosti pitne vode je v večini primerov prisotnost indikatorskih mikroorganizmov v številu, ki
+presega predpisano mejno vrednost. Vzrokov za prisotnost teh mikroorganizmov je več in so povezani z razmerami
+na območju vodnih virov, neizvajanjem priprave vode, vključno z dezinfekcijo (slednje še posebej velja za vodne
+vire, ki so površinski viri ali so v stiku s površinskimi vodami, ter za vse vodne vire na območju kraških
+vodonosnikov), z razmerami v distribucijskem sistemu vode (na primer okvare, izvajanje vzdrževalnih del, dotrajani
+cevovodi ...), z vplivi in posledicami nepredvidljivih dogodkov (na primer poplave in povečana količina padavin za
+
+
+Monitoring PV Letno poročilo 2025                       NLZOH lokacija Maribor                               Stran 6 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+vodne vire, ki so površinski ali so v stiku s površinskimi vodami), neustreznimi mesti vzorčenja (vpliv hišnega
+vodovodnega omrežja).
+-     6,57 % je neskladnih vzorcev zaradi prisotnosti koliformnih bakterij, 2,12 % je neskladnih vseh preiskovanih
+vzorcev zaradi prisotnosti Escherichia coli (E. coli), 2,36 % pa zaradi prisotnosti enterokokov.
+-       Delež neskladnih vzorcev zaradi prisotnosti Clostridium perfringens (vključno s sporami) znaša 2,13 %.
+Slednja preskušanja so se izvajala izključno samo na oskrbovalnih območjih, ki so pod vplivom površinske vode.
+V letu 2025 je bila ugotovljena prisotnost Clostridium perfringens na 26 oskrbovalnih območjih, ki skupno oskrbujejo
+15010 uporabnikov.
+-       Glede rezultatov opravljenih analiz v primerjavi s preteklim letom 2024 lahko povzamemo, da se delež
+neskladnih vzorcev, kjer je razlog neskladnosti prisotnost mikroorganizmov, ni bistveno spreminjal v primerjavi s
+preteklim letom . Med letoma 2012 in 2025 se je delež neskladnih vzorcev zaradi parametra E. coli zmanjševal in
+s tem tudi število prebivalcev, ki so bili v posameznem letu izpostavljeni neskladni pitni vodi. Zmanjševal se je tudi
+delež neskladnih vzorcev parametra enterokoki. Delež neskladnih vzorcev zaradi parametra Clostridium
+perfringens oz. število kolonij pri 36 °C pa v tem obdobju ni presegel vrednosti treh odstotkov.
+-      Geografska razporeditev onesnaženosti pitne vode z nitrati je pričakovana in je v tesni povezavi z razmerami
+v podzemni vodi aluvialnih vodonosnikov RS. Povišane koncentracije nitrata (nad 25 mg/l) v pitni vodi se pojavljajo
+predvsem na območjih Pomurja, Savinjske in Podravja, v manjšem obsegu tudi na območjih Koroške in
+Osrednjeslovenske statistične regije. Mejna vrednost (50 mg/l) za nitrat v letu 2025 ni bila presežena pri nobenem
+vzorcu. Na sliki 1 je prikazano število in delež oskrbovalnih območij, kjer je bila v okviru Monitoringa pitnih vod,
+izmerjena vrednost za nitrat >25mg/l.
+
+
+
+
+Monitoring PV Letno poročilo 2025                      NLZOH lokacija Maribor                              Stran 7 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+
+                            Število OO z izmerjenimi vsebnostmi nitrata > 25 mg/l NO3
+
+                                  Zasavska
+                                  Savinjska           3
+                       Primorsko-notranjska
+                                  Posavska
+
+
+
+
+  Statistična regija
+                                  Pomurska                4
+                                 Podravska            4
+                          Osrednjeslovenska       1
+                              Obalno-kraška
+                                   Koroška        1
+                       JugovzhodnaSlovenija
+                                    Goriška
+                                 Gorenjska
+                                              0               10               20                  30                   40
+                                                                      Število OO/delež v %
+
+
+                                  Število OO za [NO3] nad 25mg/l              Delež OO nad 25 mg/l
+
+
+ Slika 1: Pregled oskrbovalnih območij oskrbe s pitno vodo za leto 2025 s koncentracijo nitrata > 25 mg/l NO3.
+
+- Pri pesticidih je najvišja vrednost vsote pesticidov v obdobju zadnjih petih let nihala med 0,174 µg/L in 1,6 µg/L
+in je opazen rahel trend povečevanja števila vzorcev, kjer je bila ugotovljena koncentracija posameznega pesticida
+> 0,10 µg/l, ki je kot mejna vrednost določena v Prilogi I Uredbe o pitni vodi. Med posameznimi pesticidi se je
+parametroma metolaklor OXA in ESA koncentracija skozi leta zmanjševala, pri atrazinu in desetil-atrazinu pa je
+koncentracija ostala približno konstantna. Metabolitoma ESA in OXA se je na osnovi dolgoročnih študij spremenil
+status iz nerelevantnega v relevantnega. V letu 2025 je Ministrstvo za zdravje izdalo dovoljenja za odstopanje
+vrednosti parametra metolaklor ESA od mejne vrednosti Uredbe o pitni vodi za oskrbovalna območja, ki so
+vključena v monitoring pitne vode in se nahajajo v Podravski in Pomurski regiji. Najvišja vrednost atrazina v zadnjih
+5 letih je bila 0,1 µg/L, desetil-atrazina 0,2 µg/L, metolaklora OXA 0,15 µg/L in metolaklora ESA 0,94 µg/L. Najvišje
+vrednosti atrazina se pojavljajo v Podravski regiji, desetil-atrazina v Jugovzhodni, Savinjski in Podravski regiji,
+metolaklora OXA v Pomurski regiji in metolaklora ESA v Pomurski in Jugovzhodni regiji. V letu 2025 je bila v enem
+vzorcu ugotovljena presežena vrednost desetil-atrazina; v vzorcu odvzetem na območju Savinjske regije (0,12
+µg/l), v prejšnjem letu pa v vzorcih iz Jugovzhodne Slovenije (0,13 µg/l) in Savinjske regije (0,11 µg/l). V trinajstih
+vzorcih, odvzetih v Pomurski in Podravski regiji, je bilo ugotovljeno preseganje mejne vrednosti za pesticid
+metolaklor ESA, v letu 2024 so bili trije vzorci iz Pomurske in Podravske regije. Osem vzorcev iz Pomurske regije
+je kljub temu skladnih, saj so bila za oskrbovalna območja preseženih vzorcev izdana dovoljenja za odstopanje
+vrednosti parametra metolaklor ESA.
+- Od kovin je bila v ugotovljena prisotnost svinca, kroma, arzena ter tudi indikatorskih parametrov mangana, železa
+in aluminija. Za mangan (občasno tudi železo) velja, da je praviloma geogenega izvora. Vzrok za prisotnost kroma
+in svinca v pitni vodi povezujemo s sestavo materialov v stiku z vodo (na primer vodovodne armature), pa tudi z
+vgradnjo neustreznih materialov v hišnem vodovodnem omrežju in posledično s korozijo teh materialov. Prisotnost
+težkih kovin in drugih kemijskih elementov, ki so lahko posledica enega ali več vzrokov, kaže na znižanje
+
+
+Monitoring PV Letno poročilo 2025                             NLZOH lokacija Maribor                             Stran 8 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+maksimalnih izmerjenih vrednosti kovin (krom, mangan, svinec, arzen in aluminij). V letu 2025 je eden vzorec
+presegel mejno vrednost za svinec in eden za železo, v letu 2024 pa nobeden vzorec ni presegel mejne vrednosti
+kovin. V obdobju zadnjih petih let je najvišja vrednost svinca nihala med 5 µg/L in 51 µg/L, najvišja vrednost železa
+pa je skozi leta upadala.
+- Koncentracije stranskih produktov dezinfekcije v pitni vodi v letu 2025 so skladne v 100 %. V letu 2024 mejne
+vrednosti prav tako ni presegel nobeden vzorec THM. Prisotnost THM v pitni vodi je posledica uporabe
+dezinfekcijskih sredstev na osnovi aktivnega klora pri zagotavljanju mikrobiološke varnosti. Najvišja vrednost vsote
+trihalometanov je v obdobju zadnjih petih let naraščala.
+- Stanje glede vsebnosti nitrata v primerjavi z letom 2024 se ni bistveno spremenila. Najvišja vrednost nitrata je v
+obdobju zadnjih petih let nihala med 41 mg/L in 49 mg/L. Pri indikatorskem parametru amonij pa je najvišja
+vrednost, v obdobju zadnjih petih let, nihala med 0,044 mg/L in 0,45 mg/L. Najvišji izmerjeni vrednosti parametrov
+v tem obdobju sta pod mejno vrednostjo, ki jo določa Priloga I Uredbe o pitni vodi.
+- V letu 2025 je bila v okviru monitoringa pitne vode večina vzorcev skladnih glede vonja in okusa.
+- Motnost pitne vode se je občasno pojavljala na območju celotne Slovenije, pojav motnosti ni vezan izključno na
+površinski izvor vode. Motnost vode je indikatorski parameter in je ključno merilo za organoleptično kakovost vod.
+Parameter motnost je običajno povezan tudi z mikrobiološko varnostjo.
+
+
+
+
+Monitoring PV Letno poročilo 2025                     NLZOH lokacija Maribor                              Stran 9 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+ANNUAL REPORT SUMMARY
+
+Drinking water monitoring is laid down in the Regulation on drinking water (Official Gazette of the RS 61/2023) and
+the Rules on Drinking Water (Official Gazette of the RS, Nos. 19/2004, 35/2004, 26/2006, 92/2006, 25/2009,
+74/2015, 51/2017 and 61/2023).
+The aim of this monitoring is to verify the compliance of drinking water with the requirements set out in the
+Regulation and Rule, in order to protect people’s health against harmful effects resulting from any type of drinking
+water pollution.
+The monitoring of drinking water in 2025 was carried out in accordance with the programme for the year 2025,
+which specifies the frequency of sampling, the sampling methodology, as well as the physicochemical and
+microbiological analyses required.
+The programme includes drinking water tests at the tap or points where water is used as drinking water within a
+supply zone.
+The drinking water monitoring information system listed 925 water supply zones (WSZ) in 2025. Those 925 water
+supply zones served 1,962,193 users, which represents 92% of all inhabitants of the Republic of Slovenia.
+
+Within the framework of the Drinking Water Monitoring Programme for year 2025, 3256 samples of drinking water
+have been analysed. All samples had basic parameters of drinking water analysed, such as sensory properties
+(odour, taste), electrical conductivity and its mineralisation, turbidity, microbiological safety and also information
+about the efficacy of water treatment (disinfection), where it is carried out. 1317 tests on Clostridium perfringens
+were carried out in the supply areas, where the drinking water is of surface origin or is affected by surface water.
+Tables 1 and 2 show the summaries of results from drinking water monitoring in 2025.
+
+According to the risk assessment and taking into account the local conditions for each drinking water supply system,
+tests of other parameters from Annex I of the Regulation on drinking water were also carried out. These parameters
+tested for the presence of benzene, mineral oils, mercury, benzo(a)pyrene and the sum of polycyclic aromatic
+hydrocarbons in supply areas, where there was a possibility of contamination with petroleum derivatives. The
+parameters trihalomethanes and bromate were included in the tests in the supply areas where the formation of by-
+products due to the use of disinfectants could occur. The authenticity of the pesticides was determined in the supply
+areas, where their presence was expected based on the monitoring of previous years. Due to the established
+occurrence in groundwater, benzotriazoles and were added to the set of accompanying parameters in certain
+supply areas.
+
+
+Based on the results of the physicochemical and microbiological tests performed, the basic conclusions are as
+follows:
+-      The proportion of compliant samples for larger water mains (more than 5000 users) was more than 99 %
+for microbiological parameters (Escherichia coli and enterococci) (according to data on the percentage of non-
+compliant samples for individual parameters and samples from the table below).
+
+
+
+
+Monitoring PV Letno poročilo 2025                      NLZOH lokacija Maribor                             Stran 10 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+Table 1: Summary of results for 2024 - proportion of non-compliant samples for individual parameters.
+  Summary of drinking water monitoring results for 2025 – proportion of non-compliant samples for individual
+  parameters and size classes of supply zones
+
+  Parameter                                       50-500          501-2,000        2001-            >5,000       Total (%)
+                                                  (%)             (%)              5,000 (%)        (%)
+
+                                      Turbidity          0,85                 0                 0            0         0,28
+
+                                         Taste           0,19                 0                 0            0         0,06
+
+                                      pH value           0,19             0,17                  0            0         0,15
+
+    Clostridium perfringens (including                   3,85             1,82                  0        0,23          2,13
+                               spores)
+
+                                    Enterococci          4,33              1,2                  0        0,17          2,37
+
+                 Escherichia coli (E. coli)              3,57             0,52                  0        0,26          2,12
+
+                          Coliform bacteria           12,04               2,75              0,4          1,46          6,57
+
+                   Colony count at 22 °C                 5,17             1,89             1,62          0,69          3,41
+
+                   Colony count at 36 °C                 2,73             1,55             2,02          1,38          2,43
+
+                         Desethyl-atrazine                 0                  5                 0            0         0,85
+
+                          Metolachlor ESA             45,45                   0                 0        1,52          5,08
+
+                                          Lead           1,19                 0                 0            0         1,03
+
+                                           Iron            0              0,72                  0            0         0,26
+
+
+-     There are 93.2 % of supply zones with compliant samples in respect of microbiological parameters
+(Escherichia coli and enterococcci).
+
+
+Table 2: Proportion of non - compliant samples for individual parameters.
+ Parameter                                  Number of Number of Proportion of Total                          Proportion    of
+                                            sampled   non-      non-compliant analyses                       non-compliant
+                                            zones     compliant zones (%)                                    analyses (%)
+                                                      zones
+ Turbidity                                         924                9                  0,97        3.255              0,28
+ Taste                                             924                2                  0,22        3.255              0,06
+ pH value                                          924                5                  0,54        3.255              0,15
+ Clostridium        perfringens                    403               26                  6,45        1.317              2,13
+ (including spores)
+
+
+Monitoring PV Letno poročilo 2025                               NLZOH lokacija Maribor                                Stran 11 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+ Parameter                          Number of Number of Proportion of Total                     Proportion    of
+                                    sampled   non-      non-compliant analyses                  non-compliant
+                                    zones     compliant zones (%)                               analyses (%)
+                                              zones
+ Enterococci                                925             63                   6.81   3,256                2.36
+ Escherichia coli (E. coli)                 925             54                   5.84   3,256                2.12
+ Coliform bacteria                          925           166                   17.95   3,256                6.57
+ Colony count at 22 °C                      925             93                  10.05   3,256                3.41
+ Colony count at 36 °C                      925             72                   7.78   3,256                2.43
+ Desethyl-atrazine                           76              1                   1.32     118                0.85
+ Metolachlor ESA                             76              5                   6.58     118                5.08
+ Lead                                       183              2                   1.09     194                1.03
+ Iron                                       272              1                   0.37     382                0.26
+
+
+-       Providing microbiological safety presents a difficulty particularly for managers of small public drinking water
+supply systems. According to the data of the MH Drinking Water Monitoring for 2025, for 1 % of the supply areas,
+there is no data on the method of water preparation. In these areas, a total of 5 % of samples taken in 2025 were
+non-compliant. 14 % of the supply zones as a rule have no disinfection. In these areas, in 2025, 12.9%
+microbiological non-compliance of samples was found. 80.6 % have continuous disinfection. Despite constant
+disinfection, microbiological non-compliance was found in 6.6 % of samples taken in 2025 in these areas. The
+remaining 4.4 % have occasional or manual disinfection. In 2025, microbiological non-compliance was found in 12
+% of samples taken. The percentage of supply zones with continuous water purification has been rising over the
+years. According to data from 2025, 425.543 inhabitants of the Republic of Slovenia were supplied with drinking
+water where preparation (disinfection) was not carried out. For the year 2025, there is no data on the preparation
+of drinking water for areas that supplied a total of 1.734 users.
+-       In most cases, drinking water non-compliance is due to the increased number of indicator microorganisms
+exceeding the prescribed value. There are several reasons for this and they involve the conditions in the water
+source areas, such as unprotected catchment areas of water sources and the absence of water treatment, including
+disinfection (this particularly applies to water sources from or in contact with surface waters, and all water sources
+in the area of Karst aquifers), certain conditions in the water distribution system (such as breakdowns, maintenance
+works, deteriorated pipelines, etc.), the effects and consequences of unforeseeable events (such as flooding and
+increased rainfall for surface water sources or sources in contact with surface water) and inadequate sampling
+points (the effects of internal piping).
+-     6.57 % of the samples were non-compliant due to the presence of coliform bacteria, 2.12 % were non-
+compliant due to Escherichia coli (E. coli), and 2.36 % due to enterococci.
+-       The proportion of non-compliant samples due to the presence of Clostridium perfringens (including spores)
+amounts to 2.13 %. The tests were carried out exclusively in the supply zones affected by surface water. In 2025,
+Clostridium perfringens was detected in 26 supply zones, affecting 15.010 people.
+-       Regarding the results of the analyses carried out compared to the previous year 2024, we can summarize
+that the proportion of non-compliant samples, where the reason for the non-compliance is the presence of
+microorganisms, has stayed the same, compared to the previous year. Between years 2012 and 2025, the
+
+Monitoring PV Letno poročilo 2025                      NLZOH lokacija Maribor                              Stran 12 od 55
+  LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+  percentage of non-compliant samples caused by E. coli has been decreasing as well as the number of users,
+  who were exposed to non-compliant drinking water per year. Also, the percentage of non-compliant samples
+  caused by enterococci has been decreasing. The percentage of non-compliant samples caused by Clostridium
+  perfringens or colony count at 36 °C did not exceed three percent in this time period.
+
+  The geographic distribution of nitrate loads in drinking water is as expected and in close correlation with the
+  conditions of the groundwater of alluvial aquifers in the Republic of Slovenia. Elevated concentrations of nitrate in
+  drinking water mainly appear in the regions of Podravje, Savinjska and Pomurje, and to a lesser extent in the
+  Koroška and Osrednjeslovenska statistical regions. Limit value (50 mg/l) for nitrate was not exceeded in any
+  sample. Figure 1 shows the number in proportion of supply areas where a nitrate value >25mg/l was measured
+  as part of the Drinking Water Monitoring.
+
+
+
+                            MPV 2025 - Number of WSZ with measured concentration
+                                          of nitrate > 25 mg/l NO3
+                                 Zasavska
+                                 Savinjska           3
+             Primorsko-notranjska
+                                 Posavska
+                                                         4
+
+
+
+    Statistical region
+                                 Pomurska
+                                Podravska                4
+                         Osrednjeslovenska       1
+                            Obalno-kraška
+                                  Koroška        1
+     JugovzhodnaSlovenija
+                                  Goriška
+                                Gorenjska
+                                             0               10           20           30                     40
+                                                              Number of WSZ/proportion %
+
+                                         Number of WSZ for (NO3)>25 mg/l NO3
+                                         Proportion of WSZ (%) for No3>25 mg/l
+
+Figure 1: Diagram of public drinking water supply zones for the year 2025 with nitrate concentrations >25 mg/l NO3
+on tap.
+
+  -            Regarding pesticides, the maximum value of the sum of pesticides in the last five years fluctuated
+  between the values 0.174 µg/L and 1.6 µg/L and a slight trend of increasing number of samples, where the
+  concentration of an individual pesticide > 0.1 µg/l was found, the designated threshold value in Annex I of recast
+  DWD, has been observed. Individual pesticides, such as metolachlor OXA and ESA, have during the past years
+  shown a trend of decreasing concentrations, while atrazine and desethyl-atrazine concentrations remained mostly
+  the same. Based on long-term studies, the status of metabolites metolachlor ESA and OXA changed from
+  irrelevant to relevant. In year 2025, derogation permits for metolachlor ESA have been issued by the Ministry of
+  Health for water supply zones included in drinking water monitoring and are part of Podravska and Pomurska
+  region. The highest measured value for atrazine in the last five years was 0.1 µg/L, for desethyl-atrazine 0.2
+
+
+  Monitoring PV Letno poročilo 2025                             NLZOH lokacija Maribor                      Stran 13 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+µg/L, for metolachlor OXA 0.15 µg/L and for metolachlor ESA 0.94 µg/L. The highest values for atrazine were
+found in the Podravska region, for desethyl-atrazine in the Jugovzhodna Slovenija, Savinjska and Podravska
+regions, for metolachlor OXA in the Pomurska region and for metolachlor ESA in the Pomurska and Jugovzhodna
+Slovenija regions. In year 2025, one sample exceeded the threshold value for desethyl-atrazine, namely one in
+the Savinjska region (0,12 µg/l). In the previous year, two samples exceeded the threshold values for desethyl-
+atrazine, namely one in the Jugovzhodna Slovenija region (0,13 µg/l) and one in Savinjska region (0,11 µg/l).
+Thirteen samples, taken in the Pomurska and Podravska regions, exceeded the threshold value for the pesticide
+metolachlor ESA set in recast DWD. In year 2024, three samples from Pomurska and Podravska regions
+exceeded the threshold value. Eight samples from Pomurska region are considered as compliant, because of the
+issued derogation permits with higher value limits of metolachlor ESA.
+-      Analysing for metals, the presence of lead, chromium, arsenic as well as indicator parameters manganese,
+iron and aluminium, was found. Manganese (occasionally also iron) is generally of geogenic origin. Chromium and
+lead presence in drinking water is associated with materials being in contact with water. The presence of heavy
+metals and other chemical elements, which may be the result of one or more causes, indicates a decrease in the
+maximum measured values for metals (chromium, manganese, lead, arsenic and aluminum). In 2025, one sample
+was found to exceed the threshold value as stated in the Regulation on drinking water for lead and one for iron. In
+2024 no sample exceeded the value limit. In the last five years, the maximum value for lead was between 5 µg/L
+in 51 µg/L, while the maximum value of iron steadily decreased.
+
+-      The concentrations of disinfection by-products in drinking water in 2025, are assessed to be consistent for
+trihalomethanes in 100 %. In the previous year also no THM samples exceeded the threshold value. The
+presence of THMs in drinking water is the result of the use of disinfectants based on active chlorine to ensure
+microbiological safety. The maximum values of the sum of trihalomethanes have increased in the last five years.
+
+-      Comparing data regarding nitrate to the previous year, it’s value has not changed much. In the last five
+years, the maximum value of nitrate was between 41 mg/L in 49 mg/L. The indicator parameter ammoniums
+maximum values in the last five years have fluctuated between the values 0,044 mg/L and 0,45 mg/L. The
+maximum values for both parameters did not exceed the threshold values set in Annex I of DWD.
+
+-      In 2025, within the framework of drinking water monitoring, the majority of samples were consistent in
+terms of smell and taste.
+-      Water turbidity occasionally occurs in the entire area of Slovenia and its occurrence is not limited solely to
+surface water sources. Water turbidity is an indicator parameter and the key criterion for organoleptic water quality
+and microbiological safety.
+
+
+
+
+Monitoring PV Letno poročilo 2025                     NLZOH lokacija Maribor                             Stran 14 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+VSEBINA
+
+
+IZVLEČEK LETNEGA POROČILA ........................................................................................................................ 4
+
+ANNUAL REPORT SUMMARY ........................................................................................................................... 10
+
+PITNA VODA V SLOVENIJI – UVOD ................................................................................................................... 18
+
+OCENA RAZMER V OSKRBI S PITNO VODO V LETU 2025 .................................................................................. 26
+
+1            MIKROBIOLOŠKA SKLADNOST IN ZDRAVSTVENA USTREZNOST TER DEZINFEKCIJA VODE .................... 26
+       1.1       DEZINFEKCIJA VODE ............................................................................................................................... 26
+       1.2       MIKROBIOLOŠKA SKLADNOST VODE ...................................................................................................... 27
+
+2            KEMIJSKI PARAMETRI............................................................................................................................ 33
+       2.1       AMONIJ, NITRAT, NITRIT .......................................................................................................................... 33
+       2.2       PESTICIDI ................................................................................................................................................ 34
+       2.3       TEŽKE KOVINE IN DRUGI KEMIJSKI ELEMENTI ........................................................................................ 37
+       2.4       KOVINE IZ SKUPINE INDIKATORsKIH PARAMETROV ............................................................................... 38
+       2.5       STRANSKI PRODUKTI DEZINFEKCIJE – TRIHALOMETANI IN BROMAT ..................................................... 38
+       2.6       OGLJIKOVODIKI IN ŽIVO SREBRO ............................................................................................................ 40
+
+3            SENZORIČNI IN ORGANOLEPTIČNI PARAMETRI ...................................................................................... 41
+       3.1       ORGANOLEPTIČNE LASTNOSTI PITNE VODE .......................................................................................... 41
+       3.2       MOTNOST ................................................................................................................................................ 41
+       3.3       KISLOST/BAZIČNOST VODE ..................................................................................................................... 42
+       3.4       ELEKTRIČNA PREVODNOST IN MINERALIZACIJA .................................................................................... 42
+
+4            NOTRANJI NADZOR PITNE VODE 2025 .................................................................................................... 44
+
+5            NEVARNI DOGODKI ................................................................................................................................ 46
+
+PRILOGE ......................................................................................................................................................... 47
+
+I.           PROGRAM MONITORINGA ...................................................................................................................... 47
+
+II.          PRAVNI OKVIR RS ZA PODROČJE kakovosti PITNE VODE IN IZVAJANJE PROGRAMA MONITORINGA ....... 50
+
+III.         METODOLOGIJA IZVEDBE ...................................................................................................................... 52
+
+
+
+
+Monitoring PV Letno poročilo 2025                                                  NLZOH lokacija Maribor                                                    Stran 15 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+SEZNAM TABEL
+
+Tabela 1: Povzetek rezultatov v 2025 – delež neskladnih vzorcev za posamezen parameter..................................... 5
+Tabela 2: Povzetek rezultatov v 2025 – delež neskladnih vzorcev za posamezen parameter..................................... 6
+Tabela 3: Število prebivalcev (uporabnikov) in porazdelitev oskrbovalnih območij po statističnih regijah. ............. 20
+Tabela 4: Primerjava neskladnosti zaradi E. coli v preteklih letih na oskrbovalnih območjih, vključenih v MPV....... 23
+Tabela 5: Primerjava neskladnosti zaradi E. coli v preteklih letih na oskrbovalnih območjih, ki oskrbujejo več kot
+      5000 uporabnikov. .................................................................................................................................. 24
+Tabela 6: Pregled deležev vzorcev (%), kjer je ugotovljena prisotnost mikroorganizmov v 100 ml vzorca. .............. 27
+Tabela 7: Število neskladnih preiskovanih vzorcev – prisotnost koliformnih bakterij: ........................................... 28
+Tabela 8: Število neskladnih preiskovanih vzorcev – prisotnost Escherichia coli ................................................. 28
+Tabela 9: Število neskladnih preiskovanih vzorcev – prisotnost enterokokov....................................................... 29
+Tabela 10: Število neskladnih preiskovanih vzorcev – prisotnost Clostridium perfringens .................................... 29
+Tabela 11: Število neskladnih preiskovanih vzorcev – prisotnost Skupnega števila mikroorganizmov pri 36 ºC ...... 30
+Tabela 12: Osnovni podatki za parametre amonij, nitrit in nitrat v letu 2025. ......................................................... 33
+Tabela 13: Prisotnost pesticidov - aktivnih snovi v pitni vodi v letu 2025.............................................................. 35
+Tabela 14: Pregled statističnih podatkov o koncentracijah kovin in drugih kemijskih elementov v pitni vodi v letu
+      2025. ...................................................................................................................................................... 38
+Tabela 15: Pregled izmerjenih koncentracij za THM v pitni vodi v letu 2025 po posameznih regijah........................ 39
+Tabela 16: Osnovni parametri onesnaženja pitne vode z naftnimi derivati. ........................................................... 40
+Tabela 17: Pregled stanja motnosti v pitni vodi za leto 2025. ............................................................................... 42
+Tabela 18: Pregled oddanih letnih poročil po razredih v letu 2025. ....................................................................... 44
+Tabela 19: Število neskladnih mikrobioloških preskusov po razredih................................................................... 44
+Tabela 20: Število neskladnih kemijskih preskusov po razredih. ......................................................................... 45
+Tabela 21: Pregled števila oskrbovalnih območij in števila uporabnikov*, vključenih v program monitoringa po letih
+      izvajanja................................................................................................................................................. 48
+Tabela 22: Pregled parametrov ......................................................................................................................... 52
+
+
+
+
+Monitoring PV Letno poročilo 2025                                            NLZOH lokacija Maribor                                                  Stran 16 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+SEZNAM SLIK
+
+Slika 1: Pregled oskrbovalnih območij oskrbe s pitno vodo za leto 2025 s koncentracijo nitrata > 25 mg/l NO3. ....... 8
+Slika 2: Število prebivalcev, vključenih v javno oskrbo s pitno vodo/vir: Monitoring pitne vode MZ/celotno
+       prebivalstvo Slovenije/SURS_Prebivalstvo ............................................................................................... 19
+Slika 3: Število oskrbovalnih območij (OO) in delež prebivalstva, ki se oskrbuje s pitno vodo iz sistema za oskrbo s
+       pitno vodo, vključenega v MPV 2025. ....................................................................................................... 20
+Slika 4: Deleži neskladnih območij za posamezen mikrobiološki parameter in velikostni razred OO glede števila
+       uporabnikov. .......................................................................................................................................... 21
+Slika 5: Število uporabnikov izpostavljenih prisotnosti Escherichia coli v letih 2011-2025. .................................... 24
+Slika 6: Delež neskladnih vzorcev in delež oskrbovalnih območij z vzorci, neskladnimi zaradi prisotnosti E. coli ... 25
+Slika 7: Pregled izvajanja dezinfekcije pitne vode na oskrbovalnih območjih za leto 2025. .................................... 27
+Slika 8: Prikaz mest vzorčenja z ugotovljeno prisotnostjo enterokokov > 0 CFU/100 ml, vsaj enkrat v letu 2025. ..... 31
+Slika 9: Prikaz mest vzorčenja z ugotovljeno prisotnostjo E.coli > 0 CFU/100 ml, vsaj enkrat v letu 2025. ............... 31
+Slika 10: Prikaz mest vzorčenja z ugotovljeno prisotnostjo Clostridium perfringens > 0 CFU/100 ml, vsaj enkrat v letu
+       2025. ...................................................................................................................................................... 32
+Slika 11: Prikaz mest vzorčenja z koncentracijo nitrata nad 25 mg/l NO 3 v letu 2025.............................................. 34
+Slika 12: Koncentracija atrazina in desetilatrazina na oskrbovalnem območju OO1 Ptuj. ....................................... 35
+Slika 13: Prikaz mest vzorčenja in ugotovljene vsote pesticidov v pitni vodi v letu 2025. ....................................... 36
+Slika 14: Število uporabnikov izpostavljenih preseženim koncentracijam pesticidov atrazina in desetil-atrazina v
+       letih 2011-2025........................................................................................................................................ 37
+Slika 15: Prikaz oskrbovalnih območij MPV, kjer je bilo v letu 2025 potrebno vodo prekuhavati za prehranske
+       namene oziroma je veljala omejitev ali prepoved uporabe. ......................................................................... 46
+
+
+
+
+Monitoring PV Letno poročilo 2025                                            NLZOH lokacija Maribor                                                   Stran 17 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+PITNA VODA V SLOVENIJI – UVOD
+
+Letno poročilo o pitni vodi v letu 2025 obravnava kakovost pitne vode v Sloveniji na podlagi izvedenih preskušanj
+v okviru monitoringa pitne vode v letu 2025. Monitoring je bil izveden v skladu z načrtovanim programom za leto
+2025. Program monitoringa je objavljen na spletnem naslovu www.mpv.si.
+Vsi podatki o načinu načrtovanja, izvajanja in ocenjevanja izmerjenih vrednosti iz Monitoringa pitne vode, ki ga
+zagotovi Ministrstvo za zdravje RS, so opisani v prilogi I.
+V okviru programa Monitoringa pitne vode za leto 2025 je bilo izvedenih 3256 preskušanj parametrov skupine A,
+pri 1317 vzorcih se je izvedlo tudi preskušanje na Clostridium perfringens.
+Parametri posameznih vzorcev so bili izbrani na podlagi rezultatov preteklih let (programov spremljanja pitne in
+podzemne vode), priporočil Svetovne zdravstvene organizacije in potencialnega tveganja na posameznem
+oskrbovalnem območju.
+Oskrbo s pitno vodo v Sloveniji, na podlagi Uredbe o pitni vodi (Ur. l. RS., 61/2023), zagotavljata na splošno dve
+skupini upravljavcev:
+- občinske gospodarske javne službe,
+- lastna (zasebna) oskrba s pitno vodo.
+V program Monitoringa pitne vode za leto 2025 so bila vključena oskrbovalna območja, ki so oskrbovala več kot 49
+oseb ali zagotavljala v povprečju vsaj 10 m3 vode na dan oziroma se je na oskrbovalnem območju nahajal javni
+objekt, vključeni so bili javni vodovodni sistemi, ki so oskrbovali manj kot 50 oseb ter zasebni vodovodni sistemi, ki
+so oskrbovali 50 ali manj oseb in se je pitna voda uporabljala za preskrbo javnih objektov. Ta oskrbovalna območja
+s pitno vodo oskrbujejo 1.962.193 prebivalcev (slika 2) - podatek za leto 2025, glej tudi sliko 3. V primerjavi z letom
+2024 je bilo v letu 2025 v okviru programa monitoringa pitne vode vzorčenih na 77 oskrbovalnih območij več, ki
+večinoma predstavljajo planinske koče, turistične kmetije in apartmaje, ki imajo lasten vir pitne vode.
+Delež prebivalstva, ki se oskrbuje s pitno vodo iz sistemov za oskrbo s pitno vodo, ki so vključeni v program
+monitoringa pitne vode (MPV), je po posameznih območjih Slovenije različen: od 75 % na Koroškem, v Primorsko-
+notranjski do 98 %, kar kažeta tabela in slika 3. Podatek hkrati razkrije delež prebivalstva, ki se oskrbuje s pitno
+vodo iz zasebnih vodnih virov in sistemov za oskrbo s pitno vodo, manjših od 10 m3/dan, oz. iz sistemov, ki
+oskrbujejo manj kot 50 oseb.
+Na posameznih geografskih območjih Slovenije je delež prebivalcev, ki se oskrbuje iz zasebnih sistemov za oskrbo
+s pitno vodo pomemben in znaša na posameznih geografskih območjih tudi 25 % (podatek vključuje vse sisteme
+za oskrbo s pitno vodo, ki iz različnih vzrokov niso vključeni v evidenco sistemov za oskrbo s pitno vodo).
+
+
+
+
+Monitoring PV Letno poročilo 2025                      NLZOH lokacija Maribor                              Stran 18 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+
+              2200000
+
+
+
+
+              2100000
+
+
+
+
+              2000000
+
+
+
+
+              1900000
+
+
+    Prebivalstvo
+
+              1800000
+
+
+
+
+              1700000
+
+
+
+
+              1600000
+
+
+
+
+              1500000
+                        2004 2006 2008 2010 2012 2014 2016 2018 2020 2022 2024
+                                                   Leto
+                                              MPV       Celotno prebivalstvo - SURS
+
+Slika 2: Število prebivalcev, vključenih v javno oskrbo s pitno vodo/vir: Monitoring pitne vode MZ1/celotno prebivalstvo
+Slovenije/SURS_Prebivalstvo2
+
+
+
+
+1
+       MONITORING PITNE VODE, Poročila v obdobju 2004–2025, (www.mpv.si).
+2
+      https://pxweb.stat.si/pxweb/Dialog/Saveshow.asp
+
+Monitoring PV Letno poročilo 2025                       NLZOH lokacija Maribor                               Stran 19 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+                                                          100
+                                                           90
+
+
+
+
+              Delež oskrbe s pitno vodo (%)/ število OO
+                                                           80
+                                                                135                                                                      133
+                                                           70                                                                                                                                                         122
+                                                           60
+                                                                            111
+                                                           50
+                                                                                          74                                                                  71                      66
+                                                           40                                                    62                                                                                                                     59
+                                                           30
+                                                           20                                                                                                             23                      28
+                                                           10
+                                                                                                                             11
+                                                            0
+
+
+                                                                Gorenjska
+
+                                                                                                                                         Osrednjeslovenska
+                                                                                                                                                                                                                                       Zasavska
+                                                                                                                         Obalno-kraška
+                                                                            Goriška
+
+
+
+                                                                                                                                                                                               Primorska-notranjska
+                                                                                                               Koroška                                       Podravska   Pomurska   Posavska                          Savinjska
+
+
+
+                                                                                       Jugovzhodna Slovenija
+
+
+
+                                                                                                                               Statistična regija
+                                                                                            Delež oskrbe                                                                 Število OO
+
+
+
+
+ Slika 3: Število oskrbovalnih območij (OO) in delež prebivalstva, ki se oskrbuje s pitno vodo iz sistema za oskrbo s pitno
+ vodo, vključenega v MPV 2025.
+
+Značilnosti geografskega območja posamezne statistične regije, predvsem vrsta vodnih virov oz. vodonosnikov, ki
+se izkoriščajo za oskrbo s pitno vodo (medzrnski, razpoklinski, dolomitni in kraški vodonosniki) in posredno celovito
+ravnanje z vodnim prostorom, so v preteklosti narekovali dinamiko in učinkovitost razvoja sistemov za oskrbo s
+pitno vodo. Na območju vseh statističnih regij številčno prevladujejo oskrbovalna območja velikostnega razreda do
+5000 uporabnikov (manjši vodovodi).
+V tabeli 3 so zbrani nekateri ključni podatki, ki se nanašajo na statistične regije in monitoring pitne vode.
+
+Tabela 3: Število prebivalcev (uporabnikov) in porazdelitev oskrbovalnih območij po statističnih regijah.
+
+                                                                                      Prebivalstvo:   Uporabniki   Število Delež uporabnikov v MPV*
+    Slovenija/statistična regija                                                      SURS 2025       MPV*         OO      2025 (%)
+    SLOVENIJA                                                                               2.130.850    1.962.193    925                           92
+    Gorenjska                                                                                 209.921     196.134     144                           93
+    Goriška                                                                                   118.096     108.538     117                           92
+    Jugovzhodna Slovenija                                                                     148.670     139.037      76                           94
+    Koroška                                                                                    70.358      53.053      62                           75
+    Obalno-kraška                                                                             119.627     110.246      12                           92
+    Osrednjeslovenska                                                                         569.475     525.093     135                           92
+    Podravska                                                                                 331.815     303.492      73                           91
+    Pomurska                                                                                  113.172     109.072      23                           96
+    Posavska                                                                                   75.993      70.053      67                           92
+    Primorsko-notranjska                                                                       53.826      52.809      29                           98
+
+
+
+Monitoring PV Letno poročilo 2025                                                                                        NLZOH lokacija Maribor                                                                                   Stran 20 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+                                      Prebivalstvo:   Uporabniki  Število Delež uporabnikov v MPV*
+    Slovenija/statistična regija      SURS 2025       MPV*        OO      2025 (%)
+    Savinjska                                 262.814     239.140    127                           91
+    Zasavska                                   57.083      55.526     60                           97
+Opomba:
+* Kot uporabniki na oskrbovalnem območju se šteje število ljudi, ki se običajno oskrbujejo iz oskrbovalnih območij.
+Število uporabnikov je lahko višje od števila stalno prijavljenih prebivalcev. Število prebivalcev iz registra SURS je
+podano samo za oceno deleža uporabnikov. Na spletnih straneh SURS so zadnji dostopni podatki o številu
+prebivalcev posamezne statistične regije v letu 2025.
+
+
+Neskladni vzorci iz programa Monitoringa pitne vode MZ za leto 2025 so prikazani na sliki 4, kjer je prikazana
+porazdelitev neskladnih območij glede na število prebivalcev posameznega OO.
+
+
+
+
+ Slika 4: Deleži neskladnih območij za posamezen mikrobiološki parameter in velikostni razred OO glede števila
+ uporabnikov.
+
+
+
+
+Monitoring PV Letno poročilo 2025                      NLZOH lokacija Maribor                             Stran 21 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+Za primerjavo so v tabeli 4 prikazani rezultati neskladnih vzorcev iz sistemov za oskrbo s pitno vodo v preteklih
+letih, grafični prikaz je prikazan na sliki 5.
+
+
+
+
+Monitoring PV Letno poročilo 2025                   NLZOH lokacija Maribor                            Stran 22 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+Tabela 4: Primerjava neskladnosti zaradi E. coli v preteklih letih na oskrbovalnih območjih, vključenih v MPV
+
+
+ Velikost OO                Delež neskladnih Število vseh OO          Število             Št. uporabnikov na OO,
+ (število                   vzorcev zaradi E.                         neskladnih OO, kjer je vsaj enkrat
+ prebivalcev)               coli (%)                                  kjer je vsaj enkrat ugotovljena prisotnost
+                                                                      ugotovljena         E.coli
+                                                                      prisotnost E. coli
+ Slovenija/vsa OO  1,44                       817                    34                  17.263
+ 50 (2025)
+ Slovenija/vsa OO  1,77                       848                    46                   12.638
+ 50 (2024)
+ Slovenija/vsa OO  1,97                       859                    52                   23.450
+ 50 (2023)
+ Slovenija/vsa OO  2,27                       868                    69                   90.247
+ 50 (2022)
+ Slovenija/vsa OO  1,59                       870                    42                   8.360
+ 50 (2021)
+ Slovenija/vsa OO  2,24                       873                    64                   30.452
+ 50 (2020)
+ Slovenija/vsa OO  1,52                       858                    50                   46.145
+ 50 (2019)
+ Slovenija/vsa OO  2,23                       858                    70                   47.909
+ 50 (2018)
+ Slovenija/vsa OO  2,63                       866                    90                   70.824
+ 50 (2017)
+ Slovenija/vsa OO  2,98                       869                    99                   107.877
+ 50 (2016)
+ Slovenija/vsa OO  3,01                       886                    99                   150.971
+ 50 (2015)
+ Slovenija/vsa OO  3,62                       849                    124                  114.766
+ 50 (2014)
+ Slovenija/vsa OO  4,2                        885                    161                  208.479
+ 50 (2013)
+ Slovenija/vsa OO  6,4                        919                    202                  201.493
+ 50 (2012)
+ Slovenija/vsa OO  6,85                       928                    253                  324.902
+ 50 (2011)
+
+
+
+
+Monitoring PV Letno poročilo 2025                          NLZOH lokacija Maribor                               Stran 23 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+                             350.000
+
+
+                             300.000
+
+
+                             250.000
+
+
+
+
+       Število prebivalcev
+                             200.000
+
+
+                             150.000                                                                                                   E. coli
+
+
+                             100.000
+
+
+                              50.000
+
+
+                                  0
+                                         2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+                                                                                Leto
+
+
+
+                                       Slika 5: Število uporabnikov izpostavljenih prisotnosti Escherichia coli v letih 2011-2025.
+
+
+
+V tabeli 5 so navedeni podatki o deležu neskladnih vzorcev preteklih let zaradi prisotnosti E. coli za oskrbovalna
+območja z več kot 5000 uporabniki.
+
+
+Tabela 5: Primerjava neskladnosti zaradi E. coli v preteklih letih na oskrbovalnih območjih, ki oskrbujejo več kot 5000
+uporabnikov.
+
+ Velikost OO (število Delež neskladnih vzorcev Število                                          Število neskladnih OO, kjer je vsaj enkrat
+ prebivalcev)         zaradi E. coli (%)       vseh OO                                          ugotovljena prisotnost E. coli
+ Slovenija/OO > 5000 0,26                                                        84             1
+ (2025)
+ Slovenija/OO > 5000 0,00                                                        83             0
+ (2024)
+ Slovenija/OO > 5000 0,17                                                        83             1
+ (2023)
+ Slovenija/OO > 5000 0,17                                                        83             2
+ (2022)
+ Slovenija/OO > 5000 0,00                                                        83             0
+ (2021)
+ Slovenija/OO > 5000 0,03                                                        82             1
+ (2020)
+ Slovenija/OO > 5000 0,08                                                        83             3
+ (2019)
+
+
+
+Monitoring PV Letno poročilo 2025                                               NLZOH lokacija Maribor                               Stran 24 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+ Velikost OO (število Delež neskladnih vzorcev Število                       Število neskladnih OO, kjer je vsaj enkrat
+ prebivalcev)         zaradi E. coli (%)       vseh OO                       ugotovljena prisotnost E. coli
+ Slovenija/OO > 5000 0,14                                     84             2
+ (2018)
+ Slovenija/OO > 5000 0,22                                     82             3
+ (2017)
+ Slovenija/OO > 5000 0,15                                     83             2
+ (2016)
+ Slovenija/OO > 5000 0,23                                     83             3
+ (2015)
+ Slovenija/OO > 5000 0,19                                     79             3
+ (2014)
+ Slovenija/OO > 5000 0,64                                     78             7
+ (2013)
+ Slovenija/OO > 5000 0,85                                     80             9
+ (2012)
+ Slovenija/OO > 5000 0,79                                     78             11
+ (2011)
+
+
+Na sliki 6 sta prikazana delež neskladnih vzorcev in delež neskladnih oskrbovalnih območij (OO) zaradi
+prisotnosti E. coli, v obdobju izvajanja monitoringa 2004 – 2025.
+
+
+           60
+
+
+           50
+
+
+           40
+
+
+           30
+
+
+           20
+
+
+           10
+
+
+             0
+
+
+
+                                             Odstotek neskladnih vzorcev zaradi E.coli (%)
+                                             Odstotek neskladnih OO zaradi E.coli (%)
+
+
+
+         Slika 6: Delež neskladnih vzorcev in delež oskrbovalnih območij z vzorci, neskladnimi zaradi prisotnosti E. coli
+
+
+
+
+Monitoring PV Letno poročilo 2025                            NLZOH lokacija Maribor                                 Stran 25 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+OCENA RAZMER V OSKRBI S PITNO VODO V LETU 2025
+
+
+1        MIKROBIOLOŠKA SKLADNOST IN ZDRAVSTVENA USTREZNOST TER DEZINFEKCIJA VODE
+
+1.1      DEZINFEKCIJA VODE
+
+V registru Monitoringa pitne vode za leto 2025 je bilo vpisanih 925 oskrbovalnih območij. 14 % teh nima nobene
+priprave vode, redna dezinfekcija se izvaja na 80,6 % oskrbovalnih območij, kar kaže slika 7.
+Po podatkih Monitoringa pitne vode za leto 2025 je bilo 19,9 % vzorcev odvzetih na oskrbovalnih območjih, kjer se
+ne izvaja nobena priprava vode oziroma se ta izvaja le občasno.
+Ne glede na navedene podatke o stanju priprave vode v sistemih za oskrbo s pitno vodo je treba poudariti, da so
+postopki priprave vode praviloma urejeni v večjih sistemih (tudi zaradi zavedanja o pomembnosti zagotavljanja
+mikrobiološke varnosti), v manjših sistemih pa v bistveno manjšem obsegu, verjetno zaradi omejenih finančnih
+zmogljivosti.
+Podatki o uporabljenih postopkih dezinfekcije (in na splošno o snoveh, s katerimi se voda pripravlja, v sistemu za
+oskrbo s pitno vodo) se dopolnjujejo vsako leto. Glede na podatke monitoringa v letu 2025 je uporaba dezinfekcije
+na oskrbovalnih območjih naslednja:
+-     na 115 oskrbovalnih območjih je v uporabi plinski klor, bodisi samostojno bodisi v kombinaciji s filtracijo ali
+      drugo pripravo vode, oskrbovanih je 922.527 ljudi,
+-     na 432 oskrbovalnih območjih je v uporabi natrijev hipoklorit, bodisi samostojno bodisi v kombinaciji s filtracijo
+      ali drugo pripravo vode, oskrbovanih je 501.682 ljudi,
+-     na 143 oskrbovalnih območjih je v uporabi dezinfekcija z ultravijoličnimi žarki, samostojno ali v kombinaciji z
+      drugo pripravo vode, oskrbovanih je 389.411 ljudi,
+-     na 12 oskrbovalnih območjih je v uporabi klorov dioksid, bodisi samostojno bodisi v kombinaciji s filtracijo ali
+      drugo pripravo vode, oskrbovanih je 42.042 ljudi,
+-     na petih oskrbovalnih območjih je v uporabi ozon, bodisi samostojno bodisi v kombinaciji s filtracijo ali drugo
+      pripravo vode, oskrbovanih je 108.557 ljudi.
+Filtracija se izvaja na 89 oskrbovalnih območjih od skupno 925 oskrbovalnih območij, vedno v kombinaciji še s
+postopkom kemijske dezinfekcije. Na 14 oskrbovalnih območjih se dodatno uporabljajo še sredstva za flokulacijo
+oziroma koagulacijo.
+
+
+
+
+Monitoring PV Letno poročilo 2025                       NLZOH lokacija Maribor                              Stran 26 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+
+                         Ni priprave       Ni podatka   Stalna priprava (dezinfekcija)   Občasna dezinfekcija
+
+
+          Slika 7: Pregled izvajanja dezinfekcije pitne vode na oskrbovalnih območjih za leto 2025.
+
+
+
+
+1.2      MIKROBIOLOŠKA SKLADNOST VODE
+
+Največjo nevarnost za mikrobiološko onesnaženje pitne vode predstavljajo človeški in živalski iztrebki, ki pridejo v
+stik s pitno vodo, ne smemo pa zanemariti niti drugih možnosti izpostavljenosti pitne vode mikrobiološkemu
+onesnaženju. Nalezljive bolezni, ki jih povzročajo patogene bakterije, virusi in paraziti (protozoa), so najbolj pogosta
+in razširjena zdravstvena tveganja, povezana s pitno vodo.
+Na osnovi terenskih ogledov in poznavanja razmer na lokacijah vodnih zajetij, vključenih v sisteme za oskrbo s
+pitno vodo, povzemamo, da so pri manjših sistemih za oskrbo s pitno vodo zagotovitev in nadzor vodovarstvenih
+območij ter izvajanje vzdrževalnih del ključni problemi, od katerih je odvisna tudi mikrobiološka skladnost oskrbe s
+pitno vodo.
+Iz podatkov Monitoringa pitne vode za leto 2025 je razvidno tudi, da je delež vzorcev, odvzetih na oskrbovalnih
+območjih, kjer se dezinfekcija ne izvaja (oziroma samo občasno), na območju celotne Slovenije 18,9 %.
+
+Tabela 6: Pregled deležev vzorcev (%), kjer je ugotovljena prisotnost mikroorganizmov v 100 ml vzorca.
+
+ Slovenija/statistična              Delež vzorcev Delež vzorcev – Delež vzorcev – Delež vzorcev Delež
+ regija                             - brez priprave prisotnost    prisotnost E. coli –    prisotnost vzorcev     –
+                                    (%)             koliformnih   (%)                enterokokov     prisotnost
+                                                    bakterij (%)                     (%)             Clostridium
+                                                                                                     perfringens
+                                                                                                     (%)
+ SLOVENIJA                                   18,9                  6,2                   2,0              2,3           2,1
+                 Gorenjska                   26,9                  7,0                   3,1              1,9              0
+                     Goriška                   4,5                 5,5                   0,6              1,6           1,7
+             Jugovzhodna                       6,1                 3,4                   0,8              1,1           2,6
+                 Slovenija
+                    Koroška                  20,5                  9,6                   2,4              2,4              0
+            Obalno-kraška                      8,2                 8,2                   6,2              7,2           4,1
+
+Monitoring PV Letno poročilo 2025                             NLZOH lokacija Maribor                            Stran 27 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+ Slovenija/statistična              Delež vzorcev Delež vzorcev – Delež vzorcev – Delež vzorcev Delež
+ regija                             - brez priprave prisotnost    prisotnost E. coli –    prisotnost vzorcev     –
+                                    (%)             koliformnih   (%)                enterokokov     prisotnost
+                                                    bakterij (%)                     (%)             Clostridium
+                                                                                                     perfringens
+                                                                                                     (%)
+      Osrednjeslovenska                      26,7                6,0                   2,0       2,2              4,7
+                 Podravska                   30,8                5,8                   1,6       1,9              1,7
+                  Pomurska                   10,1                4,2                   0,8       0,8                 0
+                  Posavska                    6,2                5,2                   0,5       2,1              1,6
+   Primorsko-notranjska                       7,2                7,2                   3,6       2,7                 0
+                  Savinjska                   3,7                5,3                   2,1       2,3              1,6
+                  Zasavska                    2,3              10,9                    2,3       5,1              3,6
+
+
+Glede na rezultate preskušanj monitoringa v letu 2025 je mikrobiološko stanje naslednje:
+- zaradi prisotnosti koliformnih bakterij je bilo neskladnih 6,57 % vseh preiskovanih vzorcev (tabela 7);
+
+Tabela 7: Število neskladnih preiskovanih vzorcev – prisotnost koliformnih bakterij:
+
+
+                                                      Koliformne bakterije
+                                           Leto             Neskladni vzorci [%]
+                                           2012             16,2
+                                           2013             12,7
+                                           2014             10,7
+                                           2015             10,5
+                                           2016             10,3
+                                           2017             9,3
+                                           2018             8,1
+                                           2019             7,3
+                                           2020             7,6
+                                           2021             6
+                                           2022             7,28
+                                           2023             6,99
+                                           2024             6,7
+                                           2025             6,6
+
+
+- 2,1 % vseh preskušanih vzorcev je neskladnih zaradi prisotnosti Escherichia coli (E. coli), ki je kazalnik fekalnega
+onesnaženja (tabela 8);
+
+
+Tabela 8: Število neskladnih preiskovanih vzorcev – prisotnost Escherichia coli
+
+
+                                                        Escherichia coli
+                                           Leto           Neskladni vzorci [%]
+                                           2012           6,4
+                                           2013           4,2
+                                           2014           3,6
+
+
+Monitoring PV Letno poročilo 2025                           NLZOH lokacija Maribor                        Stran 28 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+                                     2015               3
+                                     2016               2,9
+                                     2017               2,6
+                                     2018               2,2
+                                     2019               1,6
+                                     2020               2,2
+                                     2021               1,6
+                                     2022               2,27
+                                     2023               1,97
+                                     2024               1,8
+                                     2025               2,1
+
+- prisotnost enterokokov je prav tako kazalnik fekalnega onesnaženja. Neskladnih vzorcev zaradi prisotnosti
+enterokokov je bilo 2,4 % (tabela 9);
+
+
+
+Tabela 9: Število neskladnih preiskovanih vzorcev – prisotnost enterokokov
+
+                                                        Enterokoki
+                                     Leto               Neskladni vzorci [%]
+                                     2012               12,5
+                                     2013               7,9
+                                     2014               7,8
+                                     2015               6,6
+                                     2016               6,8
+                                     2017               5,6
+                                     2018               3,5
+                                     2019               3,3
+                                     2020               2,2
+                                     2021               1,6
+                                     2022               4,62
+                                     2023               3,55
+                                     2024               2,3
+                                     2025               2,4
+
+- delež neskladnih vzorcev zaradi prisotnosti Clostridium perfringens (vključno s sporami) znaša 2,1 % (tabela
+10);
+
+Tabela 10: Število neskladnih preiskovanih vzorcev – prisotnost Clostridium perfringens
+
+
+                                                 Clostridium perfringens
+                                     Leto               Neskladni vzorci [%]
+                                     2012               2,78
+                                     2013               2,9
+                                     2014               2,7
+                                     2015               1,6
+                                     2016               1,64
+                                     2017               2,63
+                                     2018               1,94
+                                     2019               1,8
+                                     2020               1,1
+                                     2021               0,7
+
+
+Monitoring PV Letno poročilo 2025                         NLZOH lokacija Maribor                       Stran 29 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+                                       2022               1,97
+                                       2023               1,65
+                                       2024               1,9
+                                       2025               2,1
+
+- v letu 2025 je v 2,4 % vzorcev ugotovljeno povišano število kolonij pri 36 C (tabela 11);
+
+
+Tabela 11: Število neskladnih preiskovanih vzorcev – prisotnost Skupnega števila mikroorganizmov pri 36 ºC
+
+
+                                           Skupno število mikroorganizmov pri 36 ºC
+                                    Leto             Neskladni vzorci [%]
+                                    2012             2,67
+                                    2013             2
+                                    2014             2,2
+                                    2015             2,3
+                                    2016             1,2
+                                    2017             1,4
+                                    2018             1,1
+                                    2019             1,2
+                                    2020             1,49
+                                    2021             0,8
+                                    2022             1,95
+                                    2023             1,74
+                                    2024             2,0
+                                    2025             2,4
+
+
+Skladno z rezultati opravljenih mikrobioloških analiz je ugotovljeno, da je delež neskladnih vzorcev zaradi
+prisotnosti mikroorganizmov (C. perfringens in E. coli) v primerjavi z letom 2024 približno enak.
+
+Iz tabele 1 v povzetku je razvidno, da se delež neskladnih vzorcev zmanjšuje z velikostjo oskrbovalnih območij
+(prisotnosti koliformnih bakterij, Escherichia coli in enterokokov je pogostejša na manjših oskrbovalnih območjih).
+Ponavljajoče se neskladnosti zaradi prisotnosti E. coli in/ali enterokokov v pitni vodi lahko nakazujejo neustrezno
+zaščito zajetij, iz katerih se črpa voda za oskrbo s pitno vodo, neustrezno pripravo pitne vode ali težave z
+vodovodnim omrežjem.
+
+Za ugotovljene neskladnosti pitne vode zaradi prisotnosti E. coli veljajo podobne ugotovitve kot pri koliformnih
+bakterijah: obratno sorazmerno z velikostjo oskrbovalnih sistemov so pogostejši problemi z zagotavljanjem
+vodovarstvenih območij in učinkovito pripravo vode, na večjih sistemih pa se pojavljajo predvsem problemi
+posameznih mest vzorčenja na oskrbovalnih območjih. Pogostost vzorcev, kjer je ugotovljena prisotnost E. coli, je
+največja na oskrbovalnih območjih do 500 prebivalcev. Prisotnost fekalnih pokazateljev – bakterij Escherichia coli
+je bila ugotovljena v 63 vzorcih (2 % vzorcev) ter prisotnost enterokokov v 73 vzorcih. Skupno je bila prisotnost ali
+enih ali drugih fekalnih pokazateljev v letu 2025 ugotovljena na skupno 74 odvzemnih mestih, na 74 oskrbovalnih
+območjih (sliki 8 in 9).
+
+
+
+
+Monitoring PV Letno poročilo 2025                          NLZOH lokacija Maribor                            Stran 30 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+
+       Slika 8: Prikaz mest vzorčenja z ugotovljeno prisotnostjo enterokokov > 0 CFU/100 ml, vsaj enkrat v letu 2025.
+
+
+
+
+ Slika 9: Prikaz mest vzorčenja z ugotovljeno prisotnostjo E.coli > 0 CFU/100 ml, vsaj enkrat v letu 2025.
+
+Pogostost primerov prisotnosti Clostridium perfringens (vključno s sporami) je največja na oskrbovalnih območjih z
+do 500 prebivalci. Pri oceni števila prebivalstva, ki je občasno oskrbovano s pitno vodo s prisotnostjo Clostridium
+perfringens (vključno s sporami), je treba upoštevati, da se ugotovljene neskladnosti pojavljajo praviloma na
+manjših oskrbovalnih območjih. Pomembno je tudi, da je pri večini vzorcev, kjer je ugotovljena prisotnost
+Clostridium perfringens (vključno s sporami), presežen vsaj še en mikrobiološki parameter, največkrat so sočasno
+prisotne koliformne bakterije in E. coli. V letu 2025 je bilo izvedenih 1317 preskušanj na Clostridium perfringens
+
+
+Monitoring PV Letno poročilo 2025                          NLZOH lokacija Maribor                                Stran 31 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+(vključno s sporami). Vzorcev, kjer je bila ugotovljena prisotnost Clostridium perfringens (vključno s sporami), je 26
+(slika 10).
+
+
+
+
+ Slika 10: Prikaz mest vzorčenja z ugotovljeno prisotnostjo Clostridium perfringens > 0 CFU/100 ml, vsaj enkrat v letu 2025.
+
+
+
+Povišano število kolonij pri 22 °C in pri 36 °C nakazuje nekoliko drugačen problem v primerjavi s prejšnjimi primeri
+mikrobiološke neskladnosti. Prisotnost kolonij pri 36 C je povezana z obvladovanjem transporta vode, zlasti na
+oskrbovalnih območjih brez priprave oziroma brez dezinfekcije z rezidualnim učinkom. Pogostost neskladnih
+vzorcev zaradi prisotnosti kolonij pri 36 °C je porazdeljena med oskrbovalna območja vseh velikostnih razredov.
+
+
+
+
+Monitoring PV Letno poročilo 2025                         NLZOH lokacija Maribor                                 Stran 32 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+2        KEMIJSKI PARAMETRI
+
+2.1      AMONIJ, NITRAT, NITRIT
+
+Tabela 12: Osnovni podatki za parametre amonij, nitrit in nitrat v letu 2025.
+
+                                    Parameter    Št. vzorcev         Največja vrednost [mg/L]
+                                     Amonij          387                      0,081
+                                      Nitrit         384                       0,11
+                                      Nitrat         387                        41
+V tabeli 12 so prikazani osnovni podatki za parametre amonij, nitrit in nitrat za leto 2025, pri čemer so bili vsi rezultati
+parametrov skladni. Amonij je v tleh in podzemni vodi prisoten posledično kot razgradnji produkt organskih snovi,
+ki vsebujejo dušik. Amonij je indikatorski parameter za fekalno onesnaženje vode, vendar je lahko naravno prisoten
+v podzemni vodi iz globljih vodonosnikov (mineralne vode). V letu 2025 je najvišja izmerjena koncentracija znašala
+0,081 mg/l, mejna vrednost 0,50 mg/l, ni bila presežena v nobenem vzorcu.
+Nitrat in nitrit sta naravni sestavini vode, ki sta del ciklusa kroženja dušika v naravi. Antropogeni viri nitrata so
+mineralna gnojila oz. njihova uporaba na kmetijskih zemljiščih s tradicionalnim načinom kmetovanja, čeprav ni
+enoznačnih dokazov o prispevkih drugih virov nitrata. Nitrat lahko nastaja tudi v procesu nitrifikacije:
+NH 4   O 2
+                   NO2 in NO2  NO3 . Anaerobne razmere v podzemni vodi so pogoj za nastajanje
+                                          O 2
+
+
+
+
+nitrita: NO2  NO3 .
+
+V sistemu za oskrbo s pitno vodo pa lahko nitrit nastaja v primerih uporabe dezinfekcijskih sredstev na osnovi
+kloramina, v primeru uporabe dezinfekcijskih sredstev na osnovi aktivnega klora pri vodah, onesnaženih z
+amonijem, ter kot vmesni produkt pri mikrobioloških procesih pretvarjanja organskih snovi (v primerih
+onesnaženosti vode). Naravne koncentracije nitrata v podzemni vodi so nizke, praviloma pod 10 mg/l NO 3.
+Povišane koncentracije nitrata, ki presegajo mejno vrednost 50 mg/l NO3, so posledica onesnaženja podzemne
+vode in posledično tudi pitne vode, običajno zaradi aktivnosti na površini tal.
+V okviru programa Monitoringa pitne vode za leto 2025 je povprečna koncentracija za nitrat v pitni vodi 6,5 mg/l
+NO3 (2024: 7,2 mg/l, 2023: 7,5 mg/l, 2022: 7,7 mg/l; 2021: 7,8 mg/l, 2020: 7,02 mg/l; 2019: 7,2 mg/l NO3, 2018: 8,3
+mg/l NO3, 2017: 6,5 mg/l, 2016: 6,2 mg/l NO3, 2015: 8,2 mg/l NO3, 2014: 8,8 mg/l NO3, 2013: 8,3 mg/l NO3, v 2012:
+7,5 mg/l NO3, 2011 in 2010: 12 mg/l NO3). Najvišja izmerjena koncentracija nitrata je v letu 2025 znašala 41 mg/l,
+kar je pod dovoljeno mejno vrednostjo 50 mg/l.
+Koncentracije nitrata na območju med 10 in 50 mg/l NO3 je v Sloveniji smiselno spremljati z vidika trendov
+naraščanja onesnaženosti podzemne vode z nitrati.
+Geografska razporeditev onesnaženosti pitne vode z nitrati je pričakovana in je v tesni povezavi z razmerami v
+podzemni vodi aluvialnih vodonosnikov RS, kar kaže slika 11. Povišane koncentracije nitrata v pitni vodi sistemov
+oskrbe s pitno vodo se pojavljajo predvsem na območju Pomurja in Podravja, nekaj malega v Savinjski in
+Osrednjeslovenski. V preteklih letih smo presežene koncentracije nitrata ugotovili vsaj na treh oskrbovalnih
+območjih. V letu 2025 mejna vrednost za nitrat (50 mg/l) ni bila presežena v nobenem vzorcu.
+
+
+
+
+Monitoring PV Letno poročilo 2025                             NLZOH lokacija Maribor                            Stran 33 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+
+       Slika 11: Prikaz mest vzorčenja z koncentracijo nitrata nad 25 mg/l NO3 v letu 2025.
+
+
+
+Koncentracija nitrita v letu 2025 je nizka in je v večini vzorcev pod mejo določanja analiznih metod. Maksimalna
+izmerjena koncentracija ni presegla mejne vrednosti 0,50 mg/l NO2.
+
+
+
+2.2      PESTICIDI
+
+Pesticidi so sredstva (kemikalije) za uničevanje škodljivcev na pridelovalnih površinah. Glede na namen uporabe
+so pesticidni pripravki (sestavljeni so lahko iz ene ali več aktivnih spojin) razvrščeni na: herbicide (za uničevanje
+plevela in škodljivih rastlin), insekticide (uničevanje žuželk), fungicide (uničevanje plesni) itd. Po svojem izvoru so
+lahko naravne snovi, izolirane iz rastlin, ali pa spojine, pridobljene s kemijsko sintezo. Na njihovo obstojnost v okolju
+in porazdelitev v zrak, tla/zemljo in vodo (površinske vode, podzemno vodo, pitno vodo) vplivajo številni dejavniki
+(med drugim absorpcijske lastnosti, kislinske lastnosti spojine, sposobnosti biokoncentracije, hidrofobne/hidrofilne
+lastnosti). Pomembno vlogo imajo tudi vremenske razmere, značilne za posamezno geografsko območje, in način
+uporabe pesticidnih pripravkov. Razpolovni čas za posamezno spojino je lahko od nekaj dni do več deset let.
+Na obremenitve podzemne vode s pesticidi in posledično na njihovo prisotnost v pitni vodi vplivajo številni dejavniki,
+med drugim način uporabe, povezan s kolobarjenjem kmetijskih kultur na posameznem geografskem območju,
+vremenske razmere ter pedološke in geološke lastnosti tal. Močno povišane koncentracije posameznega pesticida
+v pitni vodi kažejo na uporabo pesticidnega pripravka v neustreznih razmerah oz. na neustrezen način. Pojavljanje
+novih aktivnih snovi (glej tudi v nadaljevanju) in spremljanje prisotnosti atrazina in njegovih razgradnih produktov
+pa zahtevata skrbno načrtovanje programa monitoringa tudi v prihodnje.
+V letu 2025 je bila v okviru programa Monitoringa pitne vode MZ ugotovljena prisotnost aktivnih snovi iz tabele 13.
+Vse navedene aktivne spojine so, glede na namen uporabe, razvrščene v skupino herbicidov, kot mejne vrednosti
+so privzete vrednosti Priloge I Uredbe o pitni vodi. V letu 2025 je Ministrstvo za zdravje izdalo dovoljenja za
+odstopanje vrednosti parametra metolaklora ESA od mejne vrednosti, določene v Uredbi o pitni vodi. Zaradi
+veljavnosti dovoljenj, je sedem vzorcev metolaklora ESA skladnih.
+Na sliki 12 so prikazane izmerjene koncentracije atrazina in desetilatrazina na oskrbovalnem območju OO1 Ptuj
+(vodovodni sistem Ptuj) v obdobju 2004–2025. Nihanje koncentracij atrazina in desetilatrazina je povezano s
+hidrološkim stanjem podzemne vode, režimom črpanja ter mešanjem podzemne vode iz globljih in plitvejših
+vodonosnikov. Iz podatkov kakovosti podzemne vode (program ARSO) lahko povzamemo, da je trend upadanja
+
+
+Monitoring PV Letno poročilo 2025                          NLZOH lokacija Maribor                            Stran 34 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+koncentracij atrazina v podzemni vodi na območju vodnega telesa Dravske kotline počasnejši kot v podzemni vodi
+ostalih vodnih teles (npr. Savske kotline).
+
+
+
+                0,6
+
+
+                0,5
+
+
+                0,4
+
+
+                0,3
+
+
+                0,2
+
+
+                0,1
+
+
+                  0
+                       2004              2007              2010         2013             2016         2019          2022        2024
+
+                                                             Atrazin               Desetilatrazin [µg/l]
+
+
+              Slika 12: Koncentracija atrazina in desetilatrazina na oskrbovalnem območju OO1 Ptuj.
+
+
+
+Tabela 13: Prisotnost pesticidov - aktivnih snovi v pitni vodi v letu 2025
+
+                                    Statistični kriterij
+
+    Aktivna spojina                 Število vzorcev koncentracija Število           vzorcev
+                                                                                            Najvišja                       koncentracija
+                                    posamezne snovi > 0,01 µg/l koncentracija posamezne
+                                                                                            µg/l
+                                    (10 % mejne vrednosti)        snovi > 0,10 µg/l
+    Atrazin                         23                                         0                             0,077
+    Desetil-atrazin                 24                                         1                             0,12
+    Metolaklor ESA           * 35                                              13                            1,6
+
+
+Razmere glede onesnaženosti pitne vode s pesticidi so podobne razmeram pri nitratih. Največja pogostost
+prisotnosti pesticidov je ugotovljena na območjih aluvialnih vodonosnikov RS3. S slike 13 je razvidno, da se
+povišane koncentracije pesticidov v pitni vodi sistemov oskrbe s pitno vodo pojavljajo predvsem na območju Murske
+kotline ter Dravske kotline, ter v manjši meri osrednje in jugovzhodne Slovenije.
+Za oceno razmer glede koncentracije pesticidov v pitni vodi so ključnega pomena podatki o aktivni snovi in njenih
+metabolitih ter drugih razgradnih produktih. Z dokumentom Guidance document on the assessment of the
+relevance of the metabolites in groundwater of substances regulated under Council directive 91/414/EEC so
+
+
+3
+   Aluvialni vodonosnik – vodonosnik z medzrnsko poroznostjo v ravninskih delih rečnih dolin,
+http://kazalci.arso.gov.si/ ?data=indicator&ind_id=178 (28. 4. 2016).
+
+Monitoring PV Letno poročilo 2025                                      NLZOH lokacija Maribor                                 Stran 35 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+opredeljena osnovna pravila določanja relevantnosti metabolitov, kar stori praviloma prijavitelj v postopku
+avtorizacije pesticidnega pripravka. Osnovne informacije o samih pesticidih in drugih kemijskih parametrih so
+navedene v dokumentu NIJZ »OPISI KEMIJSKIH PARAMETROV, KI JIH DOLOČAMO V PITNI VODI, Priloga I
+del B Uredbe o pitni vodi in izbrani parametri - verzija 5.verzija 5 z dne 22.01.2025«.
+
+
+
+
+       Slika 13: Prikaz mest vzorčenja in ugotovljene vsote pesticidov v pitni vodi v letu 2025.
+
+
+
+Slika 14 prikazuje število uporabnikov, ki so bili izpostavljeni preseženim koncentracijam pesticidov v obdobju 2011-
+2025. Število uporabnikov po letih niha, saj je na enem od večjih oskrbovalnih območjih izmerjena koncentracija
+atrazina (tudi desetil-atrazina) vsa leta blizu mejne vrednosti 0,10 µg/l. Odvisno od hidroloških razmer in uporabe
+različnih virov pitne vode, koncentracije na tem oskrbovalnem območju v zadnjih letih nihajo med 0,05 µg/l do 0,20
+µg/l.
+
+
+
+
+Monitoring PV Letno poročilo 2025                           NLZOH lokacija Maribor                       Stran 36 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+
+
+                  Število uporabnikov izpostavljenih preseženim
+                   koncentracijam pesticidov v letih 2011-2025
+      100000
+       90000
+       80000
+       70000
+       60000
+       50000                                                                                                Atrazin
+       40000                                                                                                Desetil-atrazin
+
+       30000
+       20000
+       10000
+            0
+
+
+
+
+       Slika 14: Število uporabnikov izpostavljenih preseženim koncentracijam pesticidov atrazina in desetil-atrazina v letih
+       2011-2025.
+
+
+2.3      TEŽKE KOVINE IN DRUGI KEMIJSKI ELEMENTI
+
+Prisotnost težkih kovin in drugih kemijskih elementov je lahko posledica enega ali več vzrokov. V okviru Monitoringa
+pitne vode v letu 2025 je bila ugotovljena prisotnost vseh kemijskih elementov, vključenih v program monitoringa.
+Mejne vrednosti, opredeljene s Prilogo I Uredbe o pitni vodi, so bile presežene pri enem vzorcu svinca. Pregled
+osnovnih statističnih podatkov je razviden iz tabele 14.
+V okviru programa Monitoringa pitne vode za leto 2025 lahko povzamemo:
+-      mejna vrednost za arzen ni bila presežena, koncentracije, višje od 2 µg/l (meja določanja), so ugotovljene le
+       izjemoma, izvor pa je praviloma geogen v železovih – arzenovih mineralih;
+-      mejna vrednost 50 µg/l Cr ni bila presežena, maksimalna izmerjena koncentracija za celokupni krom je 12
+       µg/l Cr;
+-      za krom velja, da ga je zaradi možnih vplivov onesnaženja podzemne vode in zaradi vpliva materialov v stiku
+       z vodo treba spremljati sistematsko, tudi v okviru programov notranjega nadzora,
+-      prisotnost svinca v pitni vodi je praviloma posledica migracij iz materialov, ki so v stiku z vodo. V okviru
+       monitoringa pitne vode je bila v letu 2025 pri enem vzorcu ugotovljena presežena mejna vrednost za svinec
+       (10 µg/l Pb). V letu 2024 je najvišja izmerjena vrednost za svinec znašala 3,4 ug/l, v letu 2025 pa je najvišja
+       izmerjena vrednost znašala 16 ug/l.
+-      Od 1. novembra 2013 je mejna vrednost za svinec 10 µg/l. Do leta 2036 je potrebno vsaj na odjemnem mestu
+       doseči vrednost svinca 5 µg/l. Razmere je treba spremljati ciljano tudi v okviru notranjega nadzora, še posebej
+       v primerih vgradnje nekakovostnih delov interne napeljave (cevi, ventilov in spojk) in posledične korozije ter
+       migracije kovin v pitno vodo.
+
+
+
+
+Monitoring PV Letno poročilo 2025                          NLZOH lokacija Maribor                                 Stran 37 od 55
+ LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+ 2.4       KOVINE IZ SKUPINE INDIKATORSKIH PARAMETROV
+
+ Aluminij in železo sta kovini, ki sta naravno prisotni v zemlji. Železo se pojavlja v pitni vodi tudi kot posledica
+ neustreznih materialov v stiku z vodo oz. nestrokovno izvedenih inštalacij (zaradi katerih prihaja do korozije
+ kovinskih delov). Pogosto izločeni hidratizirani karbonati in sulfati železa spremljajo neraztopljene snovi ter
+ povzročajo v pitni vodi obarvanost in motnost. Posledica je organoleptično neskladna pitna voda. V letu 2025 je v
+ enem izmed odvzetih vzorcev bilo ugotovljeno preseganje mejne vrednosti za parameter železo (200 µg/l Fe).
+
+ Tabela 14: Pregled statističnih podatkov o koncentracijah kovin in drugih kemijskih elementov v pitni vodi v letu 2025.
+
+Kemijski        Mejna vrednost – Št. vzorcev – [Kem. element] – Prioriteta                               Regija - maksimalna
+element         Uredba o pitni preseganje        Maksimalna      možnega izvora                          izmerjena vrednost
+                vodi (µg/l)      mejne vrednosti vrednost (µg/l)
+Arzen           10                   0                     2,3                                           Podravska regija
+Krom            50                   0                     12                         Onesnaženje > Osrednjeslovenska
+                                                                                      materiali v stiku z regija
+                                                                                      vodo
+Mangan          50                   0                     34                         Geogeni izvor > Pomurska regija
+                                                                                      obdelava vode
+Svinec          10                   1                     16                         Materiali v stiku z Osrednjeslovenska
+                                                                                      vodo                regija
+
+Železo          200                  1                     450                        Materiali v stiku z Zasavska regija
+                                                                                      vodo,      naravni
+                                                                                      izvor
+Aluminij        200                  0                     120                        Neznan vzrok       Gorenjska regija
+
+
+
+
+ 2.5       STRANSKI PRODUKTI DEZINFEKCIJE – TRIHALOMETANI IN BROMAT
+
+ Namen dezinfekcije v oskrbi s pitno vodo je zagotoviti mikrobiološko varnost in zdravstveno ustreznost pitne vode.
+ Kot dezinfekcijska sredstva se najpogosteje uporabljajo močni oksidanti, kot so klor, klorov dioksid in ozon. Te
+ spojine imajo močan dezinfekcijski učinek, a žal hkrati reagirajo tudi z drugimi spremljajočimi snovmi v vodi ter
+ tvorijo nezaželene stranske produkte. Nastanek stranskih produktov v visokih koncentracijah ima za posledico
+ zdravstveno neustrezno pitno vodo. Stranski produkti dezinfekcije tako predstavljajo nekakšen kazalnik ravnotežja
+ med kemijsko in mikrobiološko varnostjo pitne vode.
+ Spojine, ki nastajajo kot stranski produkti postopkov dezinfekcije z aktivnim klorom (med drugim natrijev hipoklorit,
+ plinski klor), se kot skupina »trihalometani« (v nadaljevanju: THM) določajo v pitni vodi zaradi svojih negativnih
+ učinkov (kot tudi druge halogenirane organske spojine) in posredno tudi zaradi spremljanja izvajanja dezinfekcijskih
+ postopkov.
+ Trihalometani so halogen substituirane monoogljikove spojine, s splošno formulo CHX3, kjer je X = fluor, klor, jod,
+ brom ali kombinacija le-teh.
+ Z vidika onesnaženja pitne vode so pomembni triklorometan CHCl3, bromodiklorometan CHBrCl2,
+ dibromoklorometan CHBr2Cl, tribromometan CHBr3.
+ Spojine iz skupine THM nastajajo pri reakciji klorove (I) kisline (HClO) in bromidnih ionov z organskimi snovmi v
+ vodi (na primer huminske in fulvinske kisline).
+
+
+
+ Monitoring PV Letno poročilo 2025                           NLZOH lokacija Maribor                                  Stran 38 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+Koncentracija THM v sistemu za oskrbo s pitno vodo je odvisna od koncentracije že omenjenih organskih snovi v
+vodi ter od zadrževalnega časa vode v sistemu.
+V surovi pitni vodi jih običajno ne najdemo (razen v primeru, ko pride do onesnaženja vira pitne vode s temi
+spojinami), z razdaljo od vodnega zajetja pa se koncentracija povečuje in na končnih mestih distribucijskega
+omrežja lahko dosega visoke vrednosti.
+Iz tabele 15 je razvidno, da v okviru programa Monitoringa pitne vode za leto 2025 izmerjene koncentracije THM
+niso presegale mejne vrednosti, določene v Prilogi I Uredbe o pitni vodi (100 µg/l).
+Prisotnost THM v pitni vodi je neizogibna posledica uporabe dezinfekcijskih sredstev na osnovi aktivnega klora pri
+zagotavljanju mikrobiološke varnosti pitne vode. Zaradi njihovih škodljivih učinkov tudi slovenski upravljavci
+sistemov oskrbe s pitno vodo iščejo nadomestne načine priprave vode (npr. sistem počasne filtracije, UV
+dezinfekcija).
+Prizadevanja za zmanjšanje možnosti tvorbe stranskih produktov dezinfekcije je zahteva 8. člena Uredbe o pitni
+vodi (Ur. l. RS., 61/2023) in priporočilo Svetovne zdravstvene organizacije (WHO). Učinek razkuževanja pri tem ne
+sme biti ogrožen tam, kjer je razkuževanje pitne vode potrebno.
+Pri pripravi pitne vode z ozonom se del bromida oksidira v bromat.
+Bromat smo spremljali na oskrbovalnih območjih, za katere obstajajo podatki o uporabi ozona. V nobenem vzorcu
+(N = 10) niso bile ugotovljene koncentracije, ki bi presegale 10 µg/l.
+
+Tabela 15: Pregled izmerjenih koncentracij za THM v pitni vodi v letu 2025 po posameznih regijah
+
+Regija                                   [THM]Mediana (µg/l)                        [THM]Maksimalna (µg/l)
+
+Gorenjska                                2,6                                        5,6
+Goriška                                  3,5                                        11
+
+Jugovzhodna Slovenija                    5,9                                        60
+
+Koroška                                  1,9                                        11
+
+Obalno-kraška                            18,5                                       23
+Osrednjeslovenska                        1,55                                       19
+
+Podravska                                1,8                                        8,5
+Pomurska                                 2,3                                        15
+
+Posavska                                 2                                          6,2
+
+Primorsko-notranjska                     14                                         23
+
+Savinjska                                1,6                                        7,6
+
+Zasavska                                 2                                          6,4
+
+
+
+
+Monitoring PV Letno poročilo 2025                         NLZOH lokacija Maribor                             Stran 39 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+2.6      OGLJIKOVODIKI IN ŽIVO SREBRO
+
+Onesnaženje z naftnimi derivati predstavlja veliko okoljsko težavo, ki lahko pomembno vpliva na zdravstveno
+ustreznost pitne vode. Kjer je obstajala možnost onesnaženja z naftnimi derivati, so se izvedla preskušanja
+onesnaženosti, pri katerih se je preverjala prisotnost benzena, benzo(a)pirena, živega srebra ter vsote
+policikličnih aromatskih ogljikovodikov (PAH). Analize so bile izvedene z namenom natančne ocene tveganja za
+okolje in zdravje ljudi, saj ti onesnaževalci sodijo med najnevarnejše organske in anorganske spojine, ki se lahko
+pojavljajo v tleh, podtalnici ali odpadnih materialih na območjih, kjer se uporabljajo ali skladiščijo naftni proizvodi.
+
+Dodatno so se opravile tudi analize na prisotnost benzotriazolov, saj ti predstavljajo pomemben kazalnik
+industrijskega in prometnega onesnaženja zaradi svoje obstojnosti in pogoste uporabe v tehničnih tekočinah.
+
+V tabeli 16 so zbrani podatki o omenjenih onesnaževalih za leto 2025.
+
+Tabela 16: Osnovni parametri onesnaženja pitne vode z naftnimi derivati.
+
+               Parameter   Št. vzorcev         Največja vrednost [µg/L]           Regija največje vrednosti
+                Benzen           5                    pod LOQ                                /
+             Benzo(a)piren       5                    pod LOQ                                /
+              Živo srebro       14                      0,017                             Goriška
+                 PAH             5                    pod LOQ                                /
+              1 metil-1H-
+                                 5                     pod LOQ                                /
+              benzotriazol
+                  1H-
+                                 5                       0,037                           Podravska
+              benzotriazol
+              4-metil-1H-
+                                 5                        0,02                           Podravska
+              benzotriazol
+              5-metil-1H-
+                                 5                       0,015                           Podravska
+              benzotriazol
+
+
+
+
+Monitoring PV Letno poročilo 2025                        NLZOH lokacija Maribor                               Stran 40 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+3        SENZORIČNI IN ORGANOLEPTIČNI PARAMETRI
+
+Senzorični in organoleptični parametri so indikatorji stabilnosti sistema. Njihova nihanja nakazujejo hidravlične,
+biološke in kemijske spremembe v omrežju ter omogočajo zgodnje zaznavanje odstopanj, ki lahko vodijo do
+neskladnosti pitne vode. Neskladnost je pogosto posledica okoljskih obremenitev ter omejitev infrastrukture in
+njenega upravljanja.
+
+3.1      ORGANOLEPTIČNE LASTNOSTI PITNE VODE
+
+Med najmanj zaželena onesnaževala pitne vode uvrščamo tista, ki lahko neposredno vplivajo na javno zdravje.
+Uporabniki običajno vodo ocenjujejo na podlagi organoleptičnih lastnosti, saj se pitna voda uživa večkrat na dan.
+Zahteve zakonodaje glede organoleptičnih lastnosti živila (pitne vode) so navedene v 6. členu Zakona o zdravstveni
+ustreznosti živil in izdelkov ter snovi, ki prihajajo v stik z živili (ZZUZIS, Ur. list RS št. 52/2000 in Ur. list RS št.
+42/2002, 47/2004-ZdZPZ). Zahteve so naslednje:
+-      da živilo (pitna voda) ni mehansko onesnaženo s primesmi ali tujki, ki so lahko škodljivi za zdravje ljudi, ki
+       povzročajo odpor pri potrošnikih ali neposredno ogrožajo zdravje, oziroma organoleptične lastnosti (okus,
+       vonj, videz4) zaradi fizikalnih, kemičnih, mikrobioloških ali drugih procesov niso tako spremenjene, da je živilo
+       (pitna voda) namensko neuporabno.
+Seveda pa pitna voda, ki zaradi nesprejemljivega videza, barve, vonja in motnosti kaže na zdravstveno
+neustreznost, še ne pomeni nujno nevarnosti za zdravje.
+Prav tako moramo poudariti, da imajo neskladni organoleptični parametri širši strokovno informativni pomen.
+
+
+
+3.2      MOTNOST
+
+Motnost v vodi povzročajo neraztopljene ali koloidne snovi, ki ovirajo prehod svetlobe skozi vodo.
+Pojav motnosti v omrežju je lahko posledica prisotnosti sedimenta ali biofilma, lahko pa tudi vdora onesnažene
+vode.
+Motnost lahko povzročajo anorganske ali organske snovi oziroma kombinacija obeh.
+Med anorganskimi snovmi običajno najdemo glinene delce, karbonatne delce ali netopna železov in manganov
+oksid.
+Biološki del predstavljajo mikroorganizmi (bakterije, virusi, praživali – protozoa), ki se v motni vodi hitro pritrdijo na
+trdne delce. Mehanska odstranitev delcev s filtracijo in posledično zmanjšanje motnosti bistveno zmanjša
+mikrobiološko kontaminacijo v pripravljeni vodi. Motnost merimo turbidimetrično in izražamo v NTU (nefelometrične
+turbidimetrične enote). S prostim očesom zaznamo vrednosti nekje nad 4 NTU.
+Za zagotavljanje učinkovite dezinfekcije je treba vzdrževati motnost vsaj pod 1 NTU (poudarjeno je »vsaj«, saj sta
+učinkovitost dezinfekcije in količina nastalih stranskih produktov odvisni od snovi, ki so vzrok motnosti vode). Nizka
+motnost (manj od 1 NTU) je torej nujna za učinkovitost dezinfekcije s klorovimi preparati in UV-dezinfekcijo, zato
+se z leti večajo tudi kombinacije priprave vode, filtracija in dezinfekcija.
+V letu 2025 je bilo v okviru monitoringa pitne vode ugotovljenih 65 primerov z motnostjo, večjo od 1 NTU (oz. 2 %
+vzorcev) in 9 primerov, ko je izmerjena motnost presegala 4 NTU, kar pomeni 0,3 % preiskovanih vzorcev (tabela
+17). Število vzorcev s povišano motnostjo je nekoliko nižja kot v letu 2024, ko je znašala 2,5 %.
+Motnost je v monitoringu izmerjena na mestu uporabe. Zahteva Uredbe o pitni vodi (Ur. l. RS 61/2023) je, da je
+"motnost sprejemljiva za uporabnike in je brez neobičajnih sprememb". V primeru priprave pitne vode iz površinske
+vode motnost ne sme presegati 1,0 NTU v vodi po odstranitvi delcev in pred dezinfekcijo.
+
+
+4
+    Videz zajema obarvanost in motnost vode ter prisotnost neraztopljenih snovi.
+
+Monitoring PV Letno poročilo 2025                        NLZOH lokacija Maribor                               Stran 41 od 55
+ LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+ Po podatkih Svetovne zdravstvene organizacije je izgled vode z motnostjo do 4 NTU običajno še
+ sprejemljiv za uporabnike; zaradi mikrobiološke varnosti vode priporočajo čim nižjo motnost.
+ Ne glede na povedano je ocenjeno, da je skladnost pitne vode v Sloveniji glede motnosti visoka.
+ Če povzamemo, so neskladnosti zaradi motnosti nekoliko nižje v primerjavi s preteklimi leti.
+
+ Tabela 17: Pregled stanja motnosti v pitni vodi za leto 2025.
+
+Slovenija/statistična regija         Število vzorcev z motnostjo > 1 NTU Število oskrbovalnih območij z motnostjo
+                                                                         > 1 NTU
+SLOVENIJA                            65                                       49
+Gorenjska                            7                                        5
+Goriška                              0                                        0
+Jugovzhodna Slovenija                7                                        6
+Koroška                              0                                        0
+Obalno-kraška                        6                                        3
+Osrednjeslovenska                    7                                        6
+Podravska                            0                                        0
+Pomurska                             0                                        0
+Posavska                             10                                       8
+Primorsko-notranjska                 2                                        1
+Savinjska                            19                                       13
+Zasavska                             7                                        7
+
+
+
+  3.3     KISLOST/BAZIČNOST VODE
+
+ Minimalna izmerjena pH-vrednost je v letu 2025 znašala 6,2. Delež neskladnih vzorcev zaradi prenizke pH-
+ vrednosti je z vidika vplivov na oceno razmer v oskrbi s pitno vodo zanemarljiv (< 0,5 %). Praviloma je pitna voda
+ z nizkim pH značilna za Podravsko regijo, posamezni primeri so tudi v Koroški in Zasavski regiji. Podobna
+ ugotovitev velja za letno obdobje 2004–2025.
+
+
+
+  3.4     ELEKTRIČNA PREVODNOST IN MINERALIZACIJA
+
+ Električna prevodnost je merilo za lastnost vode, da prevaja električni tok. Najpomembnejše anorganske sestavine
+ (soli) so v pitni vodi disociirane kot ioni, zato dobro prevajajo električni tok. Električna prevodnost je dober skupinski
+ kazalnik za koncentracijo topnih, disociiranih snovi (elektrolitov) v vodi, z drugimi besedami, električna prevodnost
+ je merilo za mineralizacijo vode.
+ V pitni vodi so prisotni predvsem kalcijevi, magnezijevi, natrijevi, hidrogenkarbonatni, sulfatni, kloridni in nitratni
+ ioni.
+ Srednja vrednost rezultatov meritev električne prevodnosti v letu 2025 je 389 µS/cm. Izmerjene vrednosti so med
+ 7 in 813 µS/cm, mejna vrednost 2500 µS/cm pa ni bila presežena. Širok interval rezultatov meritev električne
+ prevodnosti kaže na raznovrstno mineraloško sestavo pitne vode v sistemih za oskrbo s pitno vodo v Sloveniji.
+
+
+
+ Monitoring PV Letno poročilo 2025                           NLZOH lokacija Maribor                            Stran 42 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+Mineralizacija pitne vode in s tem povezana trdota pitne vode, ni regulirana, znane so le splošne ugotovitve5, da
+mineralizacija pod 75 mg/l lahko negativno vpliva na mineraloško ravnotežje v telesu, podatki o negativnih vplivih
+vode z nizko mineralizacijo na nekatere druge bolezni pa so statistično nezanesljivi. Kljub temu je pri obravnavanju
+zdravstvenih razmer na posameznih geografskih območjih smiselno upoštevati primere skrajne mineralizacije (pod
+100 mg/l in nad 400 do 500 mg/l)6.
+Varna voda, namenjena za prehrano ljudi, pomeni ne le, da ne vsebuje škodljivih mikroorganizmov in snovi, temveč
+tudi, da vsebuje določene količine naravnih mineralov in bistvenih elementov, ob upoštevanju, da lahko dolgoročno
+uživanje demineralizirane vode ali vode z zelo nizko vsebnostjo bistvenih elementov, kot sta kalcij in magnezij,
+škoduje zdravju ljudi. Določena količina takšnih mineralov je nujno potrebna tudi za zagotovitev, da voda,
+namenjena za prehrano ljudi, ni agresivna ali jedka ter da se izboljša okus te vode.
+
+
+
+
+5
+ Hardness in Drinking water, Background document for development of WHO Guidelines for Drinking Water
+Quality, WHO/SDE/WSH03.04/06.
+6
+  Deborah V. Chapman, Water quality assessments: a guide to the use of biota, sediments, and water in
+environmental monitoring, WHO, UNEP, Edition: 2, ISBN 0419215905, 9780419215905, Taylor & Francis
+(1996), http://www.who.int/water_sanitation_health/resourcesquality/wqa/en/index.html.
+
+Monitoring PV Letno poročilo 2025                     NLZOH lokacija Maribor                            Stran 43 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+4          NOTRANJI NADZOR PITNE VODE 2025
+
+Notranji nadzor pitne vode se je v letu 2025 izvajal glede na Uredbo o pitni vodi (Ur. l. RS., 61/2023) in določila
+Pravilnika o pitni vodi (Uradni list RS, št. 19/04, 35/04, 26/06, 92/06, 25/09, 74/15, 51/17 in 61/23). Pravilnik o pitni
+vodi v 10. členu določa, da mora upravljavec izvajati notranji nadzor. Notranji nadzor temelji na načelih HACCP
+sistema, kateri predpisuje periodiko vzorčenja, mesta vzorčenja ter prepoznavanje mikrobioloških, kemijskih in
+fizikalnih agensov. Upravljavci so morali pripraviti letno poročilo o notranjem nadzoru do 31.03.2026 (34. člen
+Pravilnika o pitni vodi). Za leto 2025 je v informacijskem sistemu zabeleženih 305 upravljavcev, ki imajo pripisano
+vsaj eno letno poročilo, od katerih je 131 upravljavcev del letnih poročil tudi oddalo.
+Tabela 18 nam prikazuje število oddanih letnih poročil po razredih. Iz tabele je razvidno, da v razredu med 50 in
+500 uporabniki manjka največ oddanih letnih poročil, medtem ko so upravljavci večjih razredov oddali večino letnih
+poročil vzorčenj notranjega nadzora.
+
+Tabela 18: Pregled oddanih letnih poročil po razredih v letu 2025.
+
+ Razred                                Število OO razreda                       Število vpisanih OO razreda
+ 0 - 49                                               134                                          36
+ 50 - 500                                             546                                         302
+ 501 – 5.000                                          203                                         149
+ 5.001 – 10.000                                       31                                           24
+ 10.001 – 20.000                                      31                                           25
+ 20.001 – 50.000                                      17                                           15
+ 50.001 – 100.000                                      4                                           4
+ >100.000                                              1                                           1
+
+
+Tabeli 19 in 20 nam prikazujeta število neskladnih preskusov rezultatov vzorčenja na mestu uporabe po razredih v
+letu 2025.
+
+Tabela 19: Število neskladnih mikrobioloških preskusov po razredih.
+
+    Razred                          Koliformne bakterije             E. coli         Enterokoki     C. perfringens
+    0–49                                        29                      21                16                  7
+    50–500                                      79                      12                 6                  1
+    501–5.000                                   40                       2                 0                  2
+    5.001–10.000                                11                       0                 1                  0
+    10.001–20.000                               31                       1                 0                  0
+    20.001–50.000                               26                       0                 0                  0
+    50.001–100.000                              19                       0                 0                  0
+    > 100.000                                   5                        0                 0                  0
+
+
+
+
+Monitoring PV Letno poročilo 2025                           NLZOH lokacija Maribor                                Stran 44 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+V tabeli 19 so zbrani rezultati mikrobioloških preskusov po razredih. Največ neskladnih preskusov se je pojavilo v
+manjših velikostnih razredih.
+
+Tabela 20: Število neskladnih kemijskih preskusov po razredih.
+
+
+ Razred                             Metolaklor ESA    Mangan          Klorat       Železo   Svinec   Glufosinat
+ 0–49                                       0              0              1           0        0           0
+ 50–500                                     3              1              0           1        1           1
+ 501–5.000                                  2              0              1           0        0           0
+ 5.001–10.000                               0              0              0           0        0           0
+ 10.001–20.000                              1              0              0           0        0           0
+ 20.001–50.000                              0              0              0           1        0           1
+ 50.001–100.000                             0              0              0           1        1           0
+ > 100.000                                  0              0              0           1        0           1
+
+
+V tabeli 20 vidimo, da se je največ neskladnih preskusov kemijskih parametrov pojavilo pri manjših in srednjih
+velikostnih razredih (razred do 5000 uporabnikov), neskladnosti pa so prisotne tudi pri največjih velikostnih
+razredih. Prevladujoči neskladni kemijski parametri spadajo v naslednje skupine: med pesticide, elemente, ki so
+naravno prisotni v okolju in snovi, ki so v stiku s pitno vodo.
+
+
+
+
+Monitoring PV Letno poročilo 2025                         NLZOH lokacija Maribor                         Stran 45 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+5        NEVARNI DOGODKI
+
+V letu 2025 sta bila izvedena 102 ukrepa, kot je prekuhavanje vode oziroma omejitve ali prepoved uporabe pitne
+vode. Ukrepi so se izvedli na 65 oskrbovalnih območjih, prizadetih je bilo 107.596 uporabnikov. Vzroki za ukrep
+prekuhavanja vode so najpogosteje pojav motnosti vode zaradi dolgotrajnega deževja, prelomi in okvare na
+cevovodu, nedelovanje dezinfekcijske naprave. Za ukrep prekuhavanja ali omejitev rabe vode se odloči
+upravljavec, ko presodi, da lahko uporaba pitne vode ogrozi zdravje ljudi. Prikaz oskrbovalnih območij v okviru
+Monitoringa pitne vode, kjer so v letu 2025 pitno vodo prekuhavali, je na sliki 15.
+V letu 2025 so bili v okviru MPV izvedeni ukrepi za 17 vzorcev, ki so presegali mikrobiološki parameter E. coli, za
+24 vzorcev zaradi enterokokov, za indikatorske parametre za 39 vzorcev zaradi števila kolonij pri 36 °C ter za 76
+vzorcev zaradi preseganja mejne vrednosti za koliformne bakterije. Parameter motnost so presegli trije vzorci,
+kemični parameter metolaklor ESA pa dva. Eden od vzorcev je bil na območju z dovoljenjem za odstopanje.
+Večinoma so bili izvedeni kratkoročni ukrepi, ki niso trajali več kot 30 dni. Deset ukrepov se je izvedlo za odstranitev
+oz. omejitev vzroka neskladnosti na vodovarstvenem območju, 27 na notranji napeljavi objekta, 26 na javnem
+omrežju, v 12 primerih pa pri pripravi vode. Pri 33 ukrepih ni bilo potrebe po ukrepanju, pri 17 ukrepih se je izvajalo
+prekuhavanje vode, 9 ukrepov pa je bilo uvrščenih med druge ukrepe na sistemu za oskrbo s pitno vodo.
+V letu 2025 na ravni Evropske unije nismo poročali o nobenem nevarnem dogodku, ki bi prizadel več kot 1000
+uporabnikov in trajal več kot 10 dni.
+
+
+
+
+ Slika 15: Prikaz oskrbovalnih območij MPV, kjer je bilo v letu 2025 potrebno vodo prekuhavati za prehranske namene
+      oziroma je veljala omejitev ali prepoved uporabe.
+
+
+
+
+Monitoring PV Letno poročilo 2025                       NLZOH lokacija Maribor                              Stran 46 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+PRILOGE
+
+
+      I.    PROGRAM MONITORINGA
+
+Namen monitoringa pitne vode (v nadaljevanju: monitoring) je preverjanje skladnosti pitne vode z zahtevami, ki jih
+mora izpolnjevati pitna voda na mestu uporabe, in z namenom varovanja zdravja ljudi pred škodljivimi učinki zaradi
+kakršnegakoli onesnaženja pitne vode.
+Program monitoringa se načrtuje za enoletno obdobje in se izvaja v skladu z določili Uredbe o pitni vodi (Ur. list RS
+št. 61/2023) in veljavnimi določili Pravilnika o pitni vodi (Uradni list RS, št. 19/04, 35/04, 26/06, 92/06, 25/09, 74/15,
+51/17 in 61/23). Predlog programa monitoringa za leto 2025 je pripravil Nacionalni laboratorij za zdravje okolje in
+hrano v sodelovanju z Nacionalnim inštitutom za javno zdravje (NIJZ), Zdravstvenim inšpektoratom RS, Uradom
+za kemikalije in Ministrstvom za zdravje.
+V programu so opredeljeni število mest vzorčenja, pogostost vzorčenja, metodologija vzorčenja in metodologija
+fizikalnih meritev ter kemijskih in mikrobioloških preskušanj. S programom so določeni tudi drugi pogoji, povezani
+z izvajanjem programa (na primer način vnašanja podatkov v podatkovno bazo).
+Minimalni okvir števila mest vzorčenja in pogostosti vzorčenja je določen z Uredbo o pitni vodi, ki predpisuje število
+vzorcev v odvisnosti od količine distribuirane vode na oskrbovalnem območju. Končno število mest vzorčenj in
+pogostost vzorčenja sta določena še z upoštevanjem realnih razmer glede kakovosti pitne vode na posameznih
+oskrbovalnih območjih in ugotovljenih trendov obremenitev za posamezna onesnaževala ter z njimi povezanimi
+zdravstvenimi tveganji.
+Vzorci iz posameznega sistema za oskrbo s pitno vodo morajo biti reprezentativni za pitno vodo, ki se uporablja
+prek celega leta. Število vzorcev je enakomerno razporejeno v času in prostoru, zato je pripravljen tedenski
+razpored izvajanja monitoringa pitne vode za preskušanja parametrov skupine A in preskušanja preostalih
+parametrov, ki so navedeni v Prilogi I Uredbe o pitni vodi. Z obsegom preskušanj skupine A se zagotavljajo osnovne
+informacije o pitni vodi, pa tudi informacije o učinkovitosti priprave pitne vode (še zlasti dezinfekcije), kjer se ta
+uporablja. Pogostost vzorčenja se lahko zmanjša in določen parameter se lahko črta s seznama parametrov, ki jih
+je treba spremljati samo, če ocena tveganja potrdi, da ni verjetno, da bi katerikoli dejavnik povzročil poslabšanje
+vrednosti parametrov pitne vode. Končni seznam parametrov je določen s kakovostjo pitne vode na posameznih
+oskrbovalnih območjih in ugotovljenimi trendi obremenitev za posamezna onesnaževala oz. škodljive snovi ter z
+njimi povezanih zdravstvenih tveganj.
+Vzorci vode se odvzemajo na mestih, kjer se voda uporablja kot pitna voda npr. na pipi uporabnika na
+oskrbovalnega območja. Oskrbovalno območje je zemljepisno določeno območje, ki se oskrbuje s pitno vodo iz
+enega ali več vodnih virov in znotraj katerega so vrednosti preskušanih parametrov v pitni vodi približno enake.7
+Program monitoringa vključuje preskušanja pitne vode na pipah oziroma mestih, kjer se voda uporablja kot pitna
+voda znotraj oskrbovalnega območja. Glede na to, da je osnovni namen monitoringa določitev skladnosti pitne
+vode na mestu uporabe, so obseg in značilnosti poselitvenega območja izhodišče za določitev mesta vzorčenja.
+Dodaten pomemben kriterij so hidravlične lastnosti vodovoda na posameznem oskrbovalnem območju, ki jih določi
+upravljavec vodovoda na podlagi izkušenj ali s hidravličnim modelom. Iz navedenega sledi, da so bila mesta
+vzorčenja določena v sodelovanju z upravljavci vodovodov. Razmere na oskrbovalnih območjih se lahko
+spreminjajo, med drugim s priključitvijo novega naselja na oskrbovalno območje, z združevanjem oskrbovalnih
+sistemov pa tudi s spremembami, povezanimi z objekti, v katerih se odvzemajo vzorci vode. V vseh navedenih
+primerih smo na osnovi spremenjenih razmer na oskrbovalnem območju ocenili pomen teh sprememb in prilagodili
+program monitoringa, pri čemer je bilo upoštevano osnovno pravilo načrtovanja in izvajanja programa monitoringa,
+to je stalnost programa znotraj letnega obdobja in vključevanje sprememb v naslednjem letnem obdobju.
+
+
+
+
+7
+  Sistem za oskrbo s pitno vodo ali vodovod ima eno ali več oskrbovalnih območij. V praksi je vodovod razdeljen na več oskrbovalnih območij
+v primeru, ko se oskrbuje z različnih virov oziroma ima različno pripravo pitne vode.
+
+
+
+
+Monitoring PV Letno poročilo 2025                                NLZOH lokacija Maribor                                      Stran 47 od 55
+ LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+ Pri pripravi programa so bili uporabljeni podatki o oskrbovalnih območjih iz leta 20248, dopolnjeni s spremembami
+ na oskrbovalnih območjih ter z njimi povezanimi spremembami števila in razporeditve mest znotraj posameznega
+ oskrbovalnega območja, evidentiranimi v letu 2024, kar kaže tabela 21 v nadaljevanju.
+
+ Tabela 21: Pregled števila oskrbovalnih območij in števila uporabnikov*, vključenih v program monitoringa po letih izvajanja
+
+                     500<Nu          1000<Nu    5000<Nu    10000<Nu 20000<Nu             50000<Nu
+Leto Nu<501                                                                                        100000<Nu              Skupaj
+                      <1001            <5001     <10001      <20001   <50001              <100001
+2004        706           85              112         32          22       15                    4          1           977
+2005        721           90              109         32          24       14                    4          1           995
+2006        692           90              111         32          23       15                    4          1           968
+2007        697           91              111         31          24       16                    3          1           974
+2008        695         104               110         26          26       13                    4          1           979
+2009        688         102               105         33          27       12                    5          1           973
+2010        669         113               108         33          27       12                    5          1           968
+2011        635         109               111         33          28       11                    5          1           933
+2012        613         111               115         32          31       11                    5          1           919
+2013        584         104               117         32          28       14                    5          1           885
+2014        547         105               119         29          27       17                    4          1           849
+2015        579         106               120         31          29       17                    4          1           887
+2016        573           99              115         31          30       17                    4          1           870
+2017        576           94              114         29          30       18                    4          1           866
+2018        573           91              111         29          33       16                    4          1           858
+2019        573           91              111         29          33       16                    4          1           858
+2020        586           92              113         28          35       14                    4          1           873
+2021        582           91              114         28          35       15                    4          1           870
+2022        580           91              113         29          36       14                    4          1           868
+2023        572           89              115         29          35       14                    4          1           859
+2024        562           87              116         31          33       14                    4          1           848
+2025        636           88              117         32          33       14                    4          1           925
+           68,8          9,5             12,6        3,5         3,6      1,5                  0,4        0,1          MPV
+2004   119622           60545         257466     237706       304223          431573        292000         137000 1.840.135
+2005   120712           63495         249602     233540       334488          403647        292000         137000 1.834.484
+2006   115467           63881         252175     229876       323988          431688        292000         137000 1.846.075
+2007   115692           65618         249523     220533       334102          481406        241000         137000 1.844.874
+2008   111761           73197         248623     236392       369044          373443        300494         104600 1.817.554
+2009   110155           74009         236644     227033       381635          324145        353605         104600 1.811.826
+2010   104708           79237         241403     218627       385525          324145        353774         104600 1.812.019
+2011   103307           75845         246601     231986       406507          306982        358774         104600 1.834.602
+2012   101051           78483         253814     220651       454777          321241        357657         118700 1.906.374
+2013    99719           75323         251779     358775       403868         393.566        358775         123124 1.928.330
+2014    96816           74388         260001     203134       374241         460.308        283775         120561 1.922.124
+
+ 8
+  MONITORING PITNE VODE 2024 POROČILO O PITNI VODI V REPUBLIKI SLOVENIJI, Nacionalni laboratorij za zdravje,
+ okolje in hrano, Maribor (julij 2025).
+
+
+
+
+ Monitoring PV Letno poročilo 2025                          NLZOH lokacija Maribor                                 Stran 48 od 55
+ LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+2015 99730     75392   260992    219398      404710    460303      285119     120561 1.926.205
+2016 98070     70744   250849    218788      416154    467077      285119     124363 1.931.164
+2017 100500    66757   252538    206220      415458    497662      284643     124363 1.948.141
+2018 97721     64910   249028    205740      468040    463787      271165     124919 1.949.416
+2019 96518     65046   249344    205740      468040    465738      271165     124919 1.946.510
+2020 98594     65649   263633    200718      502290    412738      277296     154867 1.975.785
+2021 97277     65068   264731    200809      495554    427621      282387     158061 1.991.508
+2022 97006     63455   263116    207228      495856    426646      284639     154921 1.992.867
+2023 96016     62689   267435    207385      497377    405926      284281     138695 1.959.804
+2024 95821     61685   267491    226538      478033    406517      284281     138695 1.959.061
+2025 94207     62611   268104    231575      470183    405829      290989     138695 1.962.193
+     4,8    3,2      13,7     11,8      24,0        20,7      14,8        7,1
+ Opomba:
+ *Število uporabnikov je število ljudi, ki običajno pije vodo na določenem oskrbovalnem območju. Število
+ uporabnikov ni nujno enako številu stalno prijavljenih prebivalcev.
+
+
+
+
+ Monitoring PV Letno poročilo 2025               NLZOH lokacija Maribor                       Stran 49 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+II.        PRAVNI OKVIR RS ZA PODROČJE KAKOVOSTI PITNE VODE IN IZVAJANJE PROGRAMA
+           MONITORINGA
+
+Pravni okvir zagotavljanja kakovosti pitne vode v Sloveniji predstavljajo predpisi:
+-      Zakon o zdravstveni ustreznosti živil in izdelkov ter snovi, ki prihajajo v stik z živili (Ur. list RS, št. 52/00,
+42/02 in 47/04 – ZdZPZ);
+-        Uredbe o pitni vodi (Ur. list RS št. 61/2023);
+-        Pravilnik o pitni vodi (Uradni list RS,št. 19/04, 35/04, 26/06, 92/06, 25/09, 74/15, 51/17 in 61/23).
+Dodatno se na vidike vode kot naravne prvine okolja in splošnega javnega dobrega nanaša:
+-       Zakon o vodah (Uradni list RS, št. 67/02, 2/04 – ZZdrI-A, 41/04 – ZVO-1, 57/08, 57/12, 100/13, 40/14, 56/15,
+65/20).
+Pravno-tehnične vidike oskrbe s pitno vodo opredeljuje:
+-        Uredba o oskrbi s pitno vodo (Uradni list RS, št. 88/12 in 44/22 – ZVO-2).
+V skladu z določili 11. člena Pravilnika o pitni vodi zagotavlja ministrstvo, pristojno za zdravje, spremljanje pitne
+vode:
+»Za preverjanje, ali pitna voda izpolnjuje zahteve tega pravilnika ter zlasti zahteve za mejne vrednosti parametrov,
+določene v prilogi I, zagotavlja ministrstvo, pristojno za zdravje, spremljanje pitne vode (v nadaljnjem besedilu:
+monitoring). Nosilec monitoringa je javni zdravstveni zavod, ki je ustanovljen za spremljanje izvajanja ukrepov za
+odkrivanje in odpravljanje zdravju škodljivih ekoloških in drugih dejavnikov za območje države in ga imenuje
+minister, pristojen za zdravje. Minister, pristojen za zdravje, izmed javnih zdravstvenih zavodov, ki imajo laboratorij
+za mikrobiološka in kemijska preskušanja pitne vode, akreditiran v skladu s standardom SIST EN ISO/IEC 17025,
+za izvajalca monitoringa imenuje tisti javni zdravstveni zavod, ki ima največ akreditiranih metod za preskušanje
+pitne vode.«
+Upravljavec sistema oskrbe s pitno vodo (v nadaljevanju: upravljavec) izvaja v skladu z 10. členom pravilnika
+notranji nadzor:
+»Upravljavec mora izvajati notranji nadzor. Notranji nadzor mora biti vzpostavljen na osnovah HACCP sistema, ki
+omogoča prepoznavanje mikrobioloških, kemičnih in fizikalnih agensov, ki lahko predstavljajo potencialno
+nevarnost za zdravje ljudi, izvajanje potrebnih ukrepov ter vzpostavljanje stalnega nadzora na tistih mestih (kritičnih
+kontrolnih točkah) v oskrbi s pitno vodo, kjer se tveganja lahko pojavijo. HACCP načrt mora vsebovati tudi mesta
+vzorčenja, vrsto preskušanj in najmanjšo frekvenco vzorčenja. Notranji nadzor se izvaja v skladu s predpisi, ki
+urejajo zdravstveno ustreznost živil.«
+Pravni okvir Republike Slovenije za področje pitne vode priznava pomen varne oskrbe s pitno vodo za socialno in
+ekonomsko blaginjo ljudi. Voda je nujna za življenje in varna oskrba s pitno vodo je potrebna za ohranjanje javnega
+zdravja. To so bila tudi osnovna vodila pri odločitvi Ministrstva za zdravje pri načrtovanju in izvajanju programa
+Monitoringa pitne vode v Sloveniji v letu 2004.
+V skladu z določili 2. čl. Uredbe o pitni vodi (Ur. l. RS., 61/2023) je pitna voda (navedbe iz Uredbe):
+»1. voda v njenem prvotnem stanju ali po pripravi, namenjena pitju, kuhanju, pripravi hrane ali za druge
+gospodinjske namene, ne glede na njeno poreklo in ne glede na to, ali se dobavlja iz vodovodnega omrežja sistema
+za oskrbo s pitno vodo, cistern ali kot predpakirana voda, 2. vsa voda, ki se uporablja za proizvodnjo in promet
+živil.«
+V skladu z določili 6. čl. Uredbe o pitni vodi (Ur. l. RS., 61/2023) je voda zdravstveno ustrezna, ko (navedbe iz
+Uredbe):
+»1. ne vsebuje mikroorganizmov, parazitov in njihovih razvojnih oblik v številu, ki lahko predstavlja nevarnost za
+zdravje ljudi, 2. ne vsebuje snovi v koncentracijah, ki same ali skupaj z drugimi snovmi lahko predstavljajo nevarnost
+za zdravje ljudi, 3. je skladna z zahtevami, določenimi v delih A in B Priloge I, ki je sestavni del te Uredbe.
+Skladnost z mejnimi vrednostmi parametrov (v nadaljnjem besedilu: skladnost) je skladnost z zahtevami za mejne
+vrednosti parametrov iz priloge I, ki se po potrebi dopolni z dodatnimi parametri in njihovimi mejnimi vrednostmi.«
+
+Monitoring PV Letno poročilo 2025                         NLZOH lokacija Maribor                             Stran 50 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+To letno poročilo je pripravljeno na podlagi določil 36. člena pravilnika. Poročilo predstavlja pregled rezultatov
+fizikalno-kemijskih in mikrobioloških preskušanj vzorcev pitne vode, odvzetih na mestih uporabe za obdobje od 10.
+tedna (začetek izvajanja) do 49. tedna (zaključek izvajanja monitoringa). V poročilo so vključeni tudi podatki za
+obdobje 2004–2024, s katerimi so predstavljeni trendi za posamezna področja videnja razmer v oskrbi s pitno vodo.
+
+
+
+
+Monitoring PV Letno poročilo 2025                    NLZOH lokacija Maribor                            Stran 51 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+III.        METODOLOGIJA IZVEDBE
+
+FIZIKALNO-KEMIJSKA IN MIKROBIOLOŠKA PRESKUŠANJA
+Program monitoringa vključuje parametre, opredeljene s Prilogo I Uredbe o pitni vodi. V skladu z Uredbo o pitni
+vodi so parametri razvrščeni v skupino A in na ostale parametre.
+Z obsegom parametrov skupine A se zagotavljajo osnovne informacije o pitni vodi, pa tudi informacije o učinkovitosti
+priprave pitne vode (še zlasti dezinfekcije), kjer se ta uporablja.
+Ostali parametri Priloge I Uredbo o pitni vodi so namenjeni pridobivanju informacij o skladnosti pitne vode, kjer je
+poudarek na ugotavljanju prisotnosti onesnaževal.
+Pri izboru parametrov smo v okviru pričakovanega tveganja upoštevali lokalne razmere za vsak sistem oskrbe s
+pitno vodo. Parametri trihalometani in bromat so bili vključeni v preskušanja le na oskrbovalnih območjih, kjer bi
+lahko prišlo do nastanka stranskih produktov zaradi uporabe dezinfekcijskih sredstev. Benzen, benzo(a)piren in
+vsoto policikličnih aromatskih ogljikovodikov smo preskušali na oskrbovalnih območjih, kjer je obstajal utemeljen
+sum na možnost onesnaženja vodnih virov (npr. kot posledica gašenja požara, izliv nevarnih snovi, ugotovljene
+prisotnosti v podtalnici ipd). V tabeli 22 so navedeni parametri preskušanj, razvrščeni po posameznih skupinah
+parametrov.
+Pri presoji analiziranih podatkov ter načrtovanju nadaljnjih programov monitoringa pitne vode po posameznih
+območjih se pojavita dve večji težavi. Prva je omejitve manjših vodovodnih sistemov v smislu manj vzorčenj, večja
+sezonska nihanja in omejena tehnična dokumentacija. Druga so območja brez podatkov o pripravi vode, zato ni
+mogoče zanesljivo oceniti, kaj je vzrok neskladnosti (surova voda, priprava, omrežje).
+
+Tabela 22: Pregled parametrov
+
+                   Skupina parametrov   Preskušanja
+                   Terenske meritve     Temperatura vode v času zajema vzorca.
+                                        Električna prevodnost
+                                        Koncentracija vodikovih ionov (pH vrednost)
+                                        Koncentracija prostega klora (Cl2) ali klorovega dioksida
+                                        (ClO2)
+                                        Senzorična preskušanja: vonj, okus
+                                        Motnost
+
+
+                   Kemijski parametri   Barva
+                                        Težke kovine in drugi kemijski elementi:
+                                        Antimon (Sb), aluminij (Al), arzen (As), baker (Cu), bor (B,)
+                                        kadmij (Cd),nikelj (Ni), krom – celokupni (Cr), mangan (Mn),
+                                        natrij (Na), selen (Se), svinec (Pb), železo (Fe), uran (U)
+                                        Spojine ogljika kot celokupni organski ogljik (TOC).
+                                        Spojine dušika: amonij (NH4), nitrit (NO2), nitrat (NO3).
+                                        Ostali anioni: klorid (Cl), sulfat (SO4) , fluorid
+                                        Hlapni halogenirani ogljikovodiki (topila): 1,2-dikloroetan,
+                                        1,1,2-trikloroeten, tetrakloroeten
+                                        Stranski produkti dezinfekcije:
+                                        triklorometan,       tribromometan,           bromdiklorometan,
+                                        dibromklorometan, bromat (BrO3),
+                                        nonilfenol, beta-estradiol
+                                        benzen, živo srebro
+
+
+Monitoring PV Letno poročilo 2025                     NLZOH lokacija Maribor                              Stran 52 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+                   Skupina parametrov    Preskušanja
+                                         Pesticidi, benzotriazoli
+                                         Benzo(a)piren, benzo(b)fluoranten, benzo(k)fluoranten,
+                                         benzo(ghi)perilen, indeno(1,2,3-c,d)piren, acenaften,
+                                         benzo(a)antracen,        dibenzo(a,h,)antracen,       fluoren,
+                                         fluoranten, krizen, acenaftilen, piren, fenantren, naftalen
+                   Mikrobiološki         Escherichia coli (E. coli)
+                   parametri             Enterokoki
+                                         Clostridium perfringens (vključno s sporami) 3)
+                                         Koliformne bakterije
+                                         Število kolonij pri 22 °C
+                                         Število kolonij pri 36 °C
+
+Opomba
+1)      Pesticidi: Osnove za sestavo nabora pesticidov, ki so predmet programa monitoringa pitne vode, so določila
+Pravilnika o pitni vodi in podatki o porabi/prometu pesticidov. Uporabljeni so podatki Uprave RS za varno hrano,
+veterinarstvo in varstvo rastlin o registraciji pesticidov in o njihovi porabi v RS. Upoštevani so verjetnost za pojav
+ostankov pesticidov v podzemni vodi, posledično v pitni vodi, ki je odvisna od načina uporabe in fizikalno-kemičnih
+lastnosti posameznega pesticida, toksikološki profil posameznega pesticida, smernice Svetovne zdravstvene
+organizacije in Agencije za varstvo okolja ZDA (EPA), priporočila avstrijskega pravilnika o pitni vodi in podatki iz
+monitoringa podzemne vode v Avstriji, priporočila Urada RS za kemikalije in tehnološke zmogljivosti laboratorijev,
+ki izvajajo program.
+2)      Glede na to, da v času načrtovanja programa monitoringa niso bili na voljo reprezentativni podatki o porabi
+pesticidnih pripravkov na posameznih geografskih območjih Slovenije oz. na geografskih območjih posameznih
+oskrbovalnih območij s pitno vodo, je načrtovani nabor pesticidov enak za celotno Slovenijo.
+- Seznam spojin vključuje:
+atrazin, klortoluron, izoproturon, monuron, linuron, monolinuron, klorbromuron, dimetenamid, metolaklor, desetil-
+atrazin, desizopropil-atrazin, simazin, propazin, prometrin, terbutilazin, terbutrin, bromacil, 2,6-Diklorobenzamid,
+sebutilazin, metazaklor, desetil-terbutilazin, diuron, metalaksil, metamitron, metobromuron, metoksuron,
+metribuzin, klomazon, klorfenvinfos, kloridazon, klorpirifos-etil, petoksamid, propikonazol, N.N-dietil-m-toluamid
+(DEET),2,4,5-T, 2,4-DP, bentazon, dikamba, malation, MCPA, MCPP, MCPB, mezotrion, 2,4 – DB, 2,4-D,
+metolaklor ESA, metolaklor OXA, aklonifen, bifenoks, kvinoksifen, tribenuron-metil, tepraloksidim, tiofanat-metil,
+cimoksanil, mandipropamid, karbendazim, flutriafol, zoksamid. tolilfluanid
+- Preskušanja na pesticide se izvedejo samo na oskrbovalnih območij, kjer se prisotnost pesticidov lahko pričakuje
+3)     Clostridium perfringens se določa le v pitnih vodah, ki so po poreklu površinske vode ali pa površinska voda
+nanje vpliva, in tam, kjer smo jih že našli v monitoringu.
+4)     Za parametre, ki v Uredbi o pitni vodi nimajo določene številčne mejne vrednosti, temveč samo opisno
+(Priloga I, del C): barva, celotni organski ogljik (TOC), motnost, vonj, okus, število kolonij pri 22 °C, je številčno
+mejno vrednost za potrebe monitoringa v letu 2017 na osnovi strokovnih kriterijev določil nosilec monitoringa v
+sodelovanju z NIJZ9. Številčne vrednosti se uporabijo kot priporočene indikativne vrednosti, prav tako se upoštevajo
+vrednosti iz preteklih obdobij. Tako pridobljena ocena razmer je podlaga za izvajanje aktivnosti v sistemih oskrbe
+s pitno vodo z namenom izboljšanja razmer: dogovorjena mejna vrednost za okus: brez okusa, za število kolonij
+pri 22 °C je dogovorjena priporočena vrednost: manj kot 100/ml, za vonj: brez vonja ter vonj po kloru, za barvo:
+0,50 m-1 (rezultat je podan v -1- spektralni absorpcijski koeficient), za TOC je dogovorjena priporočena vrednost 4
+mg/l C, upoštevaje stalnost obremenitev oz. trendov, za motnost je za oceno skladnosti dogovorjena priporočena
+vrednost 4 NTU za vodo na mestu uporabe. Če se motnost vode kontrolira pri izstopu iz naprave za pripravo vode
+
+
+9
+ Guidelines for Drinking – water Quality, 4th edition, 2011, WHO, ISBN 978 92 4 154815 1, WHO Library
+Cataloguing-in-Publication Data
+
+Monitoring PV Letno poročilo 2025                      NLZOH lokacija Maribor                             Stran 53 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+in je uporabljena voda površinska voda ali če površinska voda nanjo vpliva, pa je 1 NTU, upoštevaje stalnost
+obremenitve oz. trende.
+
+
+Poročilo o monitoringu pitne vode za leto 2025 je pripravil Nacionalni laboratorij za zdravje okolje in hrano, Center
+za okolje in zdravje Maribor.
+
+
+
+
+Monitoring PV Letno poročilo 2025                     NLZOH lokacija Maribor                             Stran 54 od 55
+LETNO POROČILO O PITNI VODI V LETU 2025
+
+
+ZAGOTAVLJANJE KAKOVOSTI
+
+
+Vzorčenje izvaja usposobljena oseba – vzorčevalec ustrezne izobrazbe, ki ima dokazila o usposabljanju v skladu
+z določili SIST EN ISO/IEC 17025. Vzorčevalec pozna kriterije določanja mest vzorčenja in kriterije določanja
+nadomestnih mest vzorčenja.
+Kakovost vzorčenja in preskušanj smo preverjali z občasnimi primerjalnimi vzorci. V letu 2025 smo odvzeli 28
+primerjalnih vzorcev pitnih voda, v katerih smo določali skupno 13 parametrov in sodelovali na eni shemi
+medlaboratorijskih preskušanj. S statistično primerjavo smo ugotovili, da so rezultati vzporednega vzorčenja
+primerljivi in v okviru merilne negotovosti uporabljene metode, rezultati medlaboratorijskih preskušanj so skladni z
+predpisanimi dovoljenimi odstopanji.
+
+
+Terenske meritve, fizikalno-kemijska in mikrobiološka preskušanja se izvajajo z metodami, ki so validirane v skladu
+z določili SIST EN ISO/IEC 17025 oz. standardov za posamezno metodo preskušanja.
+
+
+
+
+Monitoring PV Letno poročilo 2025                     NLZOH lokacija Maribor                            Stran 55 od 55
+

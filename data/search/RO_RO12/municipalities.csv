@@ -1,0 +1,415 @@
+CNTR_CODE,LAU_ID,LAU_NAME,POP_2021,county_code,county
+RO,1017,Municipiul Alba Iulia,74617.0,RO121,Alba
+RO,1874,Municipiul Sebeş,32507.0,RO121,Alba
+RO,1696,Oraş Cugir,25461.0,RO121,Alba
+RO,1213,Municipiul Aiud,25118.0,RO121,Alba
+RO,1348,Municipiul Blaj,20466.0,RO121,Alba
+RO,1794,Oraş Ocna Mureş,13898.0,RO121,Alba
+RO,1936,Oraş Zlatna,7790.0,RO121,Alba
+RO,1455,Oraş Câmpeni,7272.0,RO121,Alba
+RO,8096,Oraş Teiuş,7184.0,RO121,Alba
+RO,4927,Ighiu,6950.0,RO121,Alba
+RO,7099,Săsciori,6459.0,RO121,Alba
+RO,8826,Vinţu de Jos,5439.0,RO121,Alba
+RO,5103,Jidvei,5254.0,RO121,Alba
+RO,1151,Oraş Abrud,5110.0,RO121,Alba
+RO,8158,Unirea,4860.0,RO121,Alba
+RO,3039,Bistra,4535.0,RO121,Alba
+RO,7865,Şona,4369.0,RO121,Alba
+RO,4366,Galda de Jos,4336.0,RO121,Alba
+RO,2915,Oraş Baia de Arieş,3745.0,RO121,Alba
+RO,6217,Pianu,3553.0,RO121,Alba
+RO,5700,Mihalţ,3199.0,RO121,Alba
+RO,1071,Ciugud,3164.0,RO121,Alba
+RO,4240,Daia Română,3083.0,RO121,Alba
+RO,3958,Cetatea de Baltă,3058.0,RO121,Alba
+RO,8354,Valea Lungă,3054.0,RO121,Alba
+RO,7384,Sântimbru,2951.0,RO121,Alba
+RO,5336,Lupşa,2938.0,RO121,Alba
+RO,8014,Şugag,2860.0,RO121,Alba
+RO,5577,Meteş,2713.0,RO121,Alba
+RO,6761,Roşia Montană,2704.0,RO121,Alba
+RO,7348,Sâncel,2597.0,RO121,Alba
+RO,5210,Lopadea Nouă,2548.0,RO121,Alba
+RO,5309,Lunca Mureşului,2547.0,RO121,Alba
+RO,7945,Şpring,2499.0,RO121,Alba
+RO,7767,Stremţ,2412.0,RO121,Alba
+RO,7810,Şibot,2373.0,RO121,Alba
+RO,7044,Săliştea,2328.0,RO121,Alba
+RO,9026,Bucerdea Grânoasă,2271.0,RO121,Alba
+RO,4188,Crăciunelu de Jos,2136.0,RO121,Alba
+RO,4482,Gârbova,2092.0,RO121,Alba
+RO,4142,Cricău,1984.0,RO121,Alba
+RO,2130,Albac,1983.0,RO121,Alba
+RO,5755,Mirăslău,1965.0,RO121,Alba
+RO,2988,Berghin,1941.0,RO121,Alba
+RO,4767,Horea,1933.0,RO121,Alba
+RO,4106,Câlnic,1926.0,RO121,Alba
+RO,6048,Noşlac,1814.0,RO121,Alba
+RO,7446,Sohodol,1669.0,RO121,Alba
+RO,3805,Cergău,1612.0,RO121,Alba
+RO,6930,Roşia de Secaş,1592.0,RO121,Alba
+RO,2381,Arieşeni,1570.0,RO121,Alba
+RO,8425,Vidra,1558.0,RO121,Alba
+RO,7197,Scărişoara,1555.0,RO121,Alba
+RO,4525,Gârda de Sus,1510.0,RO121,Alba
+RO,4302,Fărău,1473.0,RO121,Alba
+RO,2577,Avram Iancu,1460.0,RO121,Alba
+RO,6976,Sălciua,1409.0,RO121,Alba
+RO,3459,Bucium,1377.0,RO121,Alba
+RO,8229,Vadu Moţilor,1306.0,RO121,Alba
+RO,6547,Rădeşti,1271.0,RO121,Alba
+RO,9019,Cut,1261.0,RO121,Alba
+RO,2309,Almaşu Mare,1211.0,RO121,Alba
+RO,5167,Livezile,1173.0,RO121,Alba
+RO,4703,Hopârta,1137.0,RO121,Alba
+RO,4008,Ciuruleasa,1123.0,RO121,Alba
+RO,6271,Poiana Vadului,1043.0,RO121,Alba
+RO,6592,Râmetea,998.0,RO121,Alba
+RO,4268,Doştat,994.0,RO121,Alba
+RO,3761,Cenade,979.0,RO121,Alba
+RO,6468,Poşaga,916.0,RO121,Alba
+RO,3397,Blandiana,882.0,RO121,Alba
+RO,5826,Mogoş,745.0,RO121,Alba
+RO,6164,Ohaba,606.0,RO121,Alba
+RO,6397,Ponor,584.0,RO121,Alba
+RO,4981,Întregalde,565.0,RO121,Alba
+RO,6119,Ocoliş,516.0,RO121,Alba
+RO,6627,Râmeţ,493.0,RO121,Alba
+RO,3841,Ceru-Băcăinţi,237.0,RO121,Alba
+RO,40198,Municipiul Braşov,288112.0,RO122,Braşov
+RO,40278,Municipiul Făgăraş,37886.0,RO122,Braşov
+RO,40438,Municipiul Săcele,36939.0,RO122,Braşov
+RO,40492,Oraş Zărneşti,26201.0,RO122,Braşov
+RO,40241,Municipiul Codlea,25692.0,RO122,Braşov
+RO,40367,Oraş Râşnov,18481.0,RO122,Braşov
+RO,42003,Tărlungeni,11206.0,RO122,Braşov
+RO,41667,Prejmer,9737.0,RO122,Braşov
+RO,41925,Sânpetru,9559.0,RO122,Braşov
+RO,40465,Oraş Victoria,8200.0,RO122,Braşov
+RO,40955,Feldioara,7584.0,RO122,Braşov
+RO,40214,Oraş Ghimbav,7402.0,RO122,Braşov
+RO,41088,Hărman,7033.0,RO122,Braşov
+RO,40900,Cristian,6062.0,RO122,Braşov
+RO,40394,Oraş Rupea,5978.0,RO122,Braşov
+RO,40606,Bod,5351.0,RO122,Braşov
+RO,40633,Bran,5289.0,RO122,Braşov
+RO,40928,Dumbrăviţa,5218.0,RO122,Braşov
+RO,41177,Hoghiz,5216.0,RO122,Braşov
+RO,42398,Vulcan,5185.0,RO122,Braşov
+RO,40688,Budila,5034.0,RO122,Braşov
+RO,41033,Hălchiu,4992.0,RO122,Braşov
+RO,40303,Oraş Predeal,4795.0,RO122,Braşov
+RO,41471,Moieciu,4640.0,RO122,Braşov
+RO,42058,Teliu,4602.0,RO122,Braşov
+RO,41854,Şinca,3802.0,RO122,Braşov
+RO,41701,Racoş,3704.0,RO122,Braşov
+RO,40526,Apaţa,3674.0,RO122,Braşov
+RO,42183,Vama Buzăului,3628.0,RO122,Braşov
+RO,41382,Măieruş,3401.0,RO122,Braşov
+RO,41738,Recea,3355.0,RO122,Braşov
+RO,41621,Poiana Mărului,3290.0,RO122,Braşov
+RO,42307,Voila,3199.0,RO122,Braşov
+RO,40857,Comana,3141.0,RO122,Braşov
+RO,42456,Crizbav,3032.0,RO122,Braşov
+RO,41417,Mândra,3031.0,RO122,Braşov
+RO,41818,Şercaia,2922.0,RO122,Braşov
+RO,40704,Buneşti,2871.0,RO122,Braşov
+RO,41284,Jibert,2789.0,RO122,Braşov
+RO,40768,Caţa,2723.0,RO122,Braşov
+RO,41248,Homorod,2620.0,RO122,Braşov
+RO,42156,Ungra,2354.0,RO122,Braşov
+RO,42101,Ucea,2351.0,RO122,Braşov
+RO,41113,Hârseni,2320.0,RO122,Braşov
+RO,42236,Viştea,2238.0,RO122,Braşov
+RO,41578,Părău,2228.0,RO122,Braşov
+RO,42498,Augustin,2187.0,RO122,Braşov
+RO,41943,Şoarş,2178.0,RO122,Braşov
+RO,41541,Ormeniş,2111.0,RO122,Braşov
+RO,40820,Cincu,2031.0,RO122,Braşov
+RO,40544,Beclean,1865.0,RO122,Braşov
+RO,41346,Lisa,1809.0,RO122,Braşov
+RO,42449,Şinca Nouă,1599.0,RO122,Braşov
+RO,42464,Sambata de Sus,1583.0,RO122,Braşov
+RO,42472,Holbav,1357.0,RO122,Braşov
+RO,42076,Ticuşu,1115.0,RO122,Braşov
+RO,42480,Drăgus,1074.0,RO122,Braşov
+RO,40991,Fundata,726.0,RO122,Braşov
+RO,63394,Municipiul Sfântul Gheorghe,63112.0,RO123,Covasna
+RO,63740,Municipiul Târgu Secuiesc,19419.0,RO123,Covasna
+RO,63526,Oraş Covasna,10878.0,RO123,Covasna
+RO,63580,Oraş Întorsura Buzăului,9362.0,RO123,Covasna
+RO,63447,Oraş Baraolt,9043.0,RO123,Covasna
+RO,64942,Vâlcele,5623.0,RO123,Covasna
+RO,64318,Ghelinţa,5179.0,RO123,Covasna
+RO,64041,Brăduţ,5174.0,RO123,Covasna
+RO,65011,Zagon,5147.0,RO123,Covasna
+RO,63688,Sita Buzăului,4819.0,RO123,Covasna
+RO,63802,Băţani,4723.0,RO123,Covasna
+RO,65048,Zăbala,4699.0,RO123,Covasna
+RO,64639,Ozun,4652.0,RO123,Covasna
+RO,64826,Sânzieni,4633.0,RO123,Covasna
+RO,64194,Cernat,4025.0,RO123,Covasna
+RO,63633,Barcani,3997.0,RO123,Covasna
+RO,64871,Turia,3859.0,RO123,Covasna
+RO,64602,Ojdula,3676.0,RO123,Covasna
+RO,64096,Breţcu,3497.0,RO123,Covasna
+RO,64130,Catalina,3311.0,RO123,Covasna
+RO,63937,Boroşneu Mare,3298.0,RO123,Covasna
+RO,63866,Belin,3245.0,RO123,Covasna
+RO,64345,Ghidfalău,2646.0,RO123,Covasna
+RO,63893,Bodoc,2602.0,RO123,Covasna
+RO,64906,Valea Crişului,2479.0,RO123,Covasna
+RO,64390,Hăghig,2417.0,RO123,Covasna
+RO,64773,Reci,2304.0,RO123,Covasna
+RO,64265,Dobârlău,2201.0,RO123,Covasna
+RO,64425,Ilieni,2043.0,RO123,Covasna
+RO,64461,Lemnia,1844.0,RO123,Covasna
+RO,65139,Micfalau,1797.0,RO123,Covasna
+RO,64997,Vârghiş,1745.0,RO123,Covasna
+RO,64719,Poian,1712.0,RO123,Covasna
+RO,65121,Bixad,1708.0,RO123,Covasna
+RO,65113,Arcuş,1667.0,RO123,Covasna
+RO,63777,Aita Mare,1605.0,RO123,Covasna
+RO,64238,Chichiş,1515.0,RO123,Covasna
+RO,64005,Brateş,1399.0,RO123,Covasna
+RO,65105,Mereni,1268.0,RO123,Covasna
+RO,64568,Moacşa,1241.0,RO123,Covasna
+RO,65099,Valea Mare,1139.0,RO123,Covasna
+RO,65154,Estelnic,1128.0,RO123,Covasna
+RO,64504,Malnaş,1020.0,RO123,Covasna
+RO,63553,Comandău,952.0,RO123,Covasna
+RO,65147,Dalnic,932.0,RO123,Covasna
+RO,83320,Municipiul Miercurea Ciuc,41031.0,RO124,Harghita
+RO,83133,Municipiul Odorheiu Secuiesc,37741.0,RO124,Harghita
+RO,83561,Municipiul Gheorgheni,19425.0,RO124,Harghita
+RO,83632,Municipiul Topliţa,15513.0,RO124,Harghita
+RO,83525,Oraş Cristuru Secuiesc,10672.0,RO124,Harghita
+RO,83749,Oraş Vlăhiţa,7596.0,RO124,Harghita
+RO,83464,Oraş Bălan,7410.0,RO124,Harghita
+RO,85341,Praid,6954.0,RO124,Harghita
+RO,84175,Corund,6528.0,RO124,Harghita
+RO,85412,Remetea,6396.0,RO124,Harghita
+RO,85760,Sândominic,6277.0,RO124,Harghita
+RO,86366,Zetea,6006.0,RO124,Harghita
+RO,84344,Ditrău,5763.0,RO124,Harghita
+RO,84558,Joseni,5744.0,RO124,Harghita
+RO,84656,Lunca de Jos,5626.0,RO124,Harghita
+RO,85920,Suseni,5193.0,RO124,Harghita
+RO,83981,Ciucsângeorgiu,5054.0,RO124,Harghita
+RO,84825,Lupeni,4764.0,RO124,Harghita
+RO,84086,Ciumani,4303.0,RO124,Harghita
+RO,84264,Dealu,4170.0,RO124,Harghita
+RO,85984,Şimoneşti,3899.0,RO124,Harghita
+RO,85528,Sărmaş,3786.0,RO124,Harghita
+RO,84415,Frumoasa,3773.0,RO124,Harghita
+RO,85840,Sânsimion,3632.0,RO124,Harghita
+RO,84629,Lueta,3624.0,RO124,Harghita
+RO,85127,Mugeni,3623.0,RO124,Harghita
+RO,84594,Lăzarea,3580.0,RO124,Harghita
+RO,83197,Feliceni,3516.0,RO124,Harghita
+RO,84754,Lunca de Sus,3382.0,RO124,Harghita
+RO,86133,Tulgheş,3103.0,RO124,Harghita
+RO,83785,Atid,3036.0,RO124,Harghita
+RO,84923,Mărtiniş,2888.0,RO124,Harghita
+RO,86461,Ciceu,2885.0,RO124,Harghita
+RO,85582,Secuieni,2866.0,RO124,Harghita
+RO,85289,Plăieşii de Jos,2802.0,RO124,Harghita
+RO,85074,Mihăileni,2765.0,RO124,Harghita
+RO,83847,Avrămeşti,2764.0,RO124,Harghita
+RO,85626,Siculeni,2759.0,RO124,Harghita
+RO,84102,Cârţa,2712.0,RO124,Harghita
+RO,85680,Sâncrăieni,2646.0,RO124,Harghita
+RO,83491,Oraş Borsec,2641.0,RO124,Harghita
+RO,86453,Tomeşti,2580.0,RO124,Harghita
+RO,83936,Bilbor,2573.0,RO124,Harghita
+RO,84460,Gălăuţaş,2374.0,RO124,Harghita
+RO,86479,Leliceni,2350.0,RO124,Harghita
+RO,85788,Sânmartin,2349.0,RO124,Harghita
+RO,86446,Cozmeni,2280.0,RO124,Harghita
+RO,86519,Sântimbru,2252.0,RO124,Harghita
+RO,86438,Mădăraş,2218.0,RO124,Harghita
+RO,84237,Dăneşti,2187.0,RO124,Harghita
+RO,86188,Tuşnad,2178.0,RO124,Harghita
+RO,83963,Căpâlniţa,2162.0,RO124,Harghita
+RO,83151,Brădeşti,2131.0,RO124,Harghita
+RO,86501,Satu Mare,2098.0,RO124,Harghita
+RO,83375,Păuleni-Ciuc,2047.0,RO124,Harghita
+RO,86339,Voşlăbeni,1942.0,RO124,Harghita
+RO,86487,Porumbeni,1914.0,RO124,Harghita
+RO,85877,Subcetate,1763.0,RO124,Harghita
+RO,86311,Vărşag,1712.0,RO124,Harghita
+RO,86495,Racu,1627.0,RO124,Harghita
+RO,83428,Oraş Băile Tuşnad,1625.0,RO124,Harghita
+RO,84148,Corbu,1435.0,RO124,Harghita
+RO,85056,Mereşti,1340.0,RO124,Harghita
+RO,85243,Ocland,1313.0,RO124,Harghita
+RO,85467,Săcel,1226.0,RO124,Harghita
+RO,86222,Ulieş,1167.0,RO124,Harghita
+RO,84380,Dârjiu,1042.0,RO124,Harghita
+RO,114319,Municipiul Târgu Mureş,145534.0,RO125,Mureş
+RO,114809,Municipiul Reghin,37179.0,RO125,Mureş
+RO,114514,Municipiul Sighişoara,32953.0,RO125,Mureş
+RO,114925,Municipiul Târnăveni,25253.0,RO125,Mureş
+RO,114710,Oraş Luduş,17161.0,RO125,Mureş
+RO,114417,Sângeorgiu de Mureş,10915.0,RO125,Mureş
+RO,114854,Oraş Sovata,10173.0,RO125,Mureş
+RO,114382,Sâncraiu de Mureş,9723.0,RO125,Mureş
+RO,117827,Oraş Iernut,9634.0,RO125,Mureş
+RO,119894,Oraş Ungheni,7801.0,RO125,Mureş
+RO,119242,Oraş Sărmaşu,6743.0,RO125,Mureş
+RO,115389,Band,6626.0,RO125,Mureş
+RO,114603,Albeşti,6333.0,RO125,Mureş
+RO,114453,Sântana de Mureş,6331.0,RO125,Mureş
+RO,114355,Cristeşti,6301.0,RO125,Mureş
+RO,115959,Ceuaşu de Câmpie,6203.0,RO125,Mureş
+RO,116652,Ernei,6145.0,RO125,Mureş
+RO,118691,Pănet,6089.0,RO125,Mureş
+RO,117319,Gurghiu,6040.0,RO125,Mureş
+RO,118281,Oraş Miercurea Nirajului,6012.0,RO125,Mureş
+RO,116493,Daneş,5926.0,RO125,Mureş
+RO,117177,Gorneşti,5529.0,RO125,Mureş
+RO,119331,Oraş Sângeorgiu de Pădure,5372.0,RO125,Mureş
+RO,115076,Adămuş,5354.0,RO125,Mureş
+RO,117426,Hodac,5074.0,RO125,Mureş
+RO,115637,Bălăuşeri,4936.0,RO125,Mureş
+RO,116796,Fântânele,4908.0,RO125,Mureş
+RO,118209,Mica,4833.0,RO125,Mureş
+RO,114970,Acăţari,4760.0,RO125,Mureş
+RO,119466,Sânpaul,4515.0,RO125,Mureş
+RO,120254,Vânători,4389.0,RO125,Mureş
+RO,116288,Crăciuneşti,4366.0,RO125,Mureş
+RO,116545,Deda,4205.0,RO125,Mureş
+RO,117550,Ibăneşti,4198.0,RO125,Mureş
+RO,115520,Batoş,4190.0,RO125,Mureş
+RO,116590,Eremitu,4009.0,RO125,Mureş
+RO,117925,Livezeni,3892.0,RO125,Mureş
+RO,115897,Brâncoveneşti,3865.0,RO125,Mureş
+RO,120487,Corunca,3837.0,RO125,Mureş
+RO,117113,Glodeni,3707.0,RO125,Mureş
+RO,115307,Bahnea,3658.0,RO125,Mureş
+RO,118995,Râciu,3524.0,RO125,Mureş
+RO,116938,Găneşti,3519.0,RO125,Mureş
+RO,117042,Ghindari,3341.0,RO125,Mureş
+RO,115183,Apold,3283.0,RO125,Mureş
+RO,120370,Zau de Câmpie,3166.0,RO125,Mureş
+RO,118799,Petelea,3107.0,RO125,Mureş
+RO,115147,Aluniş,3077.0,RO125,Mureş
+RO,118469,Nadeş,3029.0,RO125,Mureş
+RO,119590,Solovăstru,3016.0,RO125,Mureş
+RO,116983,Gheorghe Doja,2982.0,RO125,Mureş
+RO,119974,Valea Largă,2906.0,RO125,Mureş
+RO,119527,Sânpetru de Câmpie,2709.0,RO125,Mureş
+RO,115575,Băgaciu,2639.0,RO125,Mureş
+RO,118575,Ogra,2631.0,RO125,Mureş
+RO,116046,Cheţani,2497.0,RO125,Mureş
+RO,116867,Găleşti,2459.0,RO125,Mureş
+RO,115851,Breaza,2444.0,RO125,Mureş
+RO,119723,Suseni,2364.0,RO125,Mureş
+RO,118370,Miheşu de Câmpie,2359.0,RO125,Mureş
+RO,119386,Sânger,2343.0,RO125,Mureş
+RO,117998,Lunca,2322.0,RO125,Mureş
+RO,119661,Suplac,2282.0,RO125,Mureş
+RO,119206,Saschiz,2277.0,RO125,Mureş
+RO,115708,Beica de Jos,2213.0,RO125,Mureş
+RO,117783,Ideciu de Jos,2166.0,RO125,Mureş
+RO,119153,Ruşii-Munţi,2130.0,RO125,Mureş
+RO,117667,Iclănzel,2029.0,RO125,Mureş
+RO,119750,Şăulia,2021.0,RO125,Mureş
+RO,118824,Pogăceaua,1998.0,RO125,Mureş
+RO,120218,Viişoara,1983.0,RO125,Mureş
+RO,120076,Vărgata,1979.0,RO125,Mureş
+RO,118058,Lunca Bradului,1942.0,RO125,Mureş
+RO,120138,Vătava,1876.0,RO125,Mureş
+RO,116439,Cuci,1849.0,RO125,Mureş
+RO,115824,Bogata,1808.0,RO125,Mureş
+RO,120316,Voivodeni,1782.0,RO125,Mureş
+RO,117275,Grebenişu de Câmpie,1777.0,RO125,Mureş
+RO,118931,Răstoliţa,1762.0,RO125,Mureş
+RO,118753,Păsăreni,1756.0,RO125,Mureş
+RO,116723,Fărăgău,1744.0,RO125,Mureş
+RO,120478,Chibed,1737.0,RO125,Mureş
+RO,120502,Madaraş,1621.0,RO125,Mureş
+RO,120496,Sărăţeni,1600.0,RO125,Mureş
+RO,119803,Şincai,1562.0,RO125,Mureş
+RO,116126,Chiheru de Jos,1545.0,RO125,Mureş
+RO,116171,Coroisânmărtin,1526.0,RO125,Mureş
+RO,115236,Aţintiş,1474.0,RO125,Mureş
+RO,119625,Stânceni,1392.0,RO125,Mureş
+RO,118094,Măgherani,1363.0,RO125,Mureş
+RO,118511,Neaua,1336.0,RO125,Mureş
+RO,120343,Zagăr,1300.0,RO125,Mureş
+RO,116395,Cucerdea,1282.0,RO125,Mureş
+RO,120511,Bereni,1277.0,RO125,Mureş
+RO,117505,Hodoşa,1203.0,RO125,Mureş
+RO,119858,Tăureni,942.0,RO125,Mureş
+RO,116340,Crăieşti,834.0,RO125,Mureş
+RO,118637,Papiu Ilarian,825.0,RO125,Mureş
+RO,115771,Bichiş,770.0,RO125,Mureş
+RO,120174,Veţca,741.0,RO125,Mureş
+RO,115600,Băla,627.0,RO125,Mureş
+RO,116224,Cozma,504.0,RO125,Mureş
+RO,143450,Municipiul Sibiu,167124.0,RO126,Sibiu
+RO,143619,Municipiul Mediaş,56021.0,RO126,Sibiu
+RO,143735,Oraş Cisnădie,24385.0,RO126,Sibiu
+RO,144054,Oraş Avrig,15383.0,RO126,Sibiu
+RO,143557,Şelimbăr,14718.0,RO126,Sibiu
+RO,143682,Oraş Agnita,11472.0,RO126,Sibiu
+RO,143806,Oraş Dumbrăveni,8387.0,RO126,Sibiu
+RO,145827,Oraş Tălmaciu,8239.0,RO126,Sibiu
+RO,145408,Roşia,6144.0,RO126,Sibiu
+RO,145499,Oraş Sălişte,6014.0,RO126,Sibiu
+RO,143771,Oraş Copşa Mică,5807.0,RO126,Sibiu
+RO,143520,Răşinari,5659.0,RO126,Sibiu
+RO,145765,Şura Mare,5087.0,RO126,Sibiu
+RO,144928,Oraş Miercurea Sibiului,4766.0,RO126,Sibiu
+RO,145667,Şeica Mare,4654.0,RO126,Sibiu
+RO,143487,Cristian,4442.0,RO126,Sibiu
+RO,143851,Oraş Ocna Sibiului,4278.0,RO126,Sibiu
+RO,144116,Axente Sever,4248.0,RO126,Sibiu
+RO,144731,Laslea,4226.0,RO126,Sibiu
+RO,144349,Brateiu,4143.0,RO126,Sibiu
+RO,144152,Bazna,4048.0,RO126,Sibiu
+RO,145603,Slimnic,4044.0,RO126,Sibiu
+RO,144599,Gura Râului,3801.0,RO126,Sibiu
+RO,145104,Moşna,3755.0,RO126,Sibiu
+RO,144713,Jina,3619.0,RO126,Sibiu
+RO,144553,Dârlos,3515.0,RO126,Sibiu
+RO,145792,Şura Mica,3448.0,RO126,Sibiu
+RO,144651,Iacobeni,3420.0,RO126,Sibiu
+RO,145140,Nocrich,3412.0,RO126,Sibiu
+RO,143646,Târnava,3395.0,RO126,Sibiu
+RO,145202,Orlat,3318.0,RO126,Sibiu
+RO,145293,Porumbacu de Jos,3230.0,RO126,Sibiu
+RO,144198,Biertan,3024.0,RO126,Sibiu
+RO,145998,Vurpăr,2989.0,RO126,Sibiu
+RO,145355,Racoviţa,2906.0,RO126,Sibiu
+RO,144795,Loamneş,2859.0,RO126,Sibiu
+RO,143959,Arpaşu de Jos,2830.0,RO126,Sibiu
+RO,145471,Sadu,2681.0,RO126,Sibiu
+RO,144615,Hoghilag,2505.0,RO126,Sibiu
+RO,145934,Turnu Roşu,2473.0,RO126,Sibiu
+RO,145275,Poiana Sibiului,2358.0,RO126,Sibiu
+RO,144303,Blăjel,2345.0,RO126,Sibiu
+RO,144232,Bârghiş,2210.0,RO126,Sibiu
+RO,145961,Valea Viilor,2205.0,RO126,Sibiu
+RO,144991,Micăsasa,2129.0,RO126,Sibiu
+RO,144456,Chirpăr,1885.0,RO126,Sibiu
+RO,146012,Alma,1876.0,RO126,Sibiu
+RO,143888,Alţina,1874.0,RO126,Sibiu
+RO,145220,Păuca,1840.0,RO126,Sibiu
+RO,145738,Şeica Mica,1830.0,RO126,Sibiu
+RO,143502,Poplaca,1797.0,RO126,Sibiu
+RO,143995,Aţel,1658.0,RO126,Sibiu
+RO,144376,Brădeni,1612.0,RO126,Sibiu
+RO,144964,Merghindeal,1596.0,RO126,Sibiu
+RO,146021,Boita,1583.0,RO126,Sibiu
+RO,145907,Tilişca,1433.0,RO126,Sibiu
+RO,144535,Cârţişoara,1371.0,RO126,Sibiu
+RO,143922,Apoldu de Jos,1267.0,RO126,Sibiu
+RO,144508,Cârţa,1211.0,RO126,Sibiu
+RO,145042,Mihăileni,1118.0,RO126,Sibiu
+RO,144410,Bruiu,959.0,RO126,Sibiu
+RO,144893,Marpod,955.0,RO126,Sibiu
+RO,144866,Ludoş,685.0,RO126,Sibiu
+RO,145382,Râu Sadului,565.0,RO126,Sibiu

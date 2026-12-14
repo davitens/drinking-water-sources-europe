@@ -1,0 +1,247 @@
+province,book_code,book_name,file,page,acquedotto,gestore,pozzi,sorgenti,superficiali,surface_at,surface_comune,n_intakes
+AN,42001,AGUGLIANO,Libro-bianco-Ancona.pdf,30,Gorgovivo,Gorgovivo,True,True,False,,,5
+AN,42002,ANCONA,Libro-bianco-Ancona.pdf,32,Gorgovivo,Gorgovivo,True,True,False,,,15
+AN,42003,ARCEVIA,Libro-bianco-Ancona.pdf,35,Arcevia capoluogo,comune,True,True,False,,,15
+AN,42004,BARBARA,Libro-bianco-Ancona.pdf,38,Consortile e Comunale,Comune e Consorzio,True,True,False,,,1
+AN,42005,BELVEDERE OSTRENSE,Libro-bianco-Ancona.pdf,40,Gorgovivo,Gorgovivo,False,True,False,,,1
+AN,42006,CAMERANO,Libro-bianco-Ancona.pdf,42,gorgovivo,gorgovivo,True,True,False,,,9
+AN,42007,CAMERATA PICENA,Libro-bianco-Ancona.pdf,44,gorgovivo,gorgovivo,False,True,False,,,1
+AN,42008,CASTELBELLINO,Libro-bianco-Ancona.pdf,46,Gorgovivo,Cis,False,True,False,,,1
+AN,42009,CASTEL COLONNA,Libro-bianco-Ancona.pdf,48,comunale,comune,True,False,False,,,2
+AN,42010,CASTELFIDARDO,Libro-bianco-Ancona.pdf,50,Castreccioni,CIGAD,True,False,True,"lago ""Castreccioni""",CINGOLI,9
+AN,42011,CASTELLEONE DI SUASA,Libro-bianco-Ancona.pdf,52,comunale,comune,True,False,False,,,2
+AN,42012,CASTELPLANIO,Libro-bianco-Ancona.pdf,54,Borgo Loreto,Comune,True,True,False,,,6
+AN,42013,CERRETO D'ESI,Libro-bianco-Ancona.pdf,56,Vena -Macere,comune,True,True,False,,,9
+AN,42014,CHIARAVALLE,Libro-bianco-Ancona.pdf,58,gorgovivo,gorgovivo,False,True,False,,,1
+AN,42015,CORINALDO,Libro-bianco-Ancona.pdf,60,comunale,comune,True,False,False,,,4
+AN,42016,CUPRAMONTANA,Libro-bianco-Ancona.pdf,62,Avenella-Val di Castro,Cis,True,True,False,,,6
+AN,42017,FABRIANO,Libro-bianco-Ancona.pdf,64,comunale,comune,True,True,False,,,15
+AN,42018,FALCONARA MARITTIMA,Libro-bianco-Ancona.pdf,67,gorgovivo,gorgovivo,True,True,False,,,14
+AN,42019,FILOTTRANO,Libro-bianco-Ancona.pdf,70,Castreccioni,CIGAD,False,False,True,"lago ""Castreccioni""",CINGOLI,0
+AN,42020,GENGA,Libro-bianco-Ancona.pdf,72,"Stazione,S.Vittore,Colcello",comune,True,True,False,,,16
+AN,42021,JESI,Libro-bianco-Ancona.pdf,75,Gorgovivo,gorgovivo,False,True,False,,,3
+AN,42022,LORETO,Libro-bianco-Ancona.pdf,77,Recanati,AST,True,False,False,,,0
+AN,42023,MAIOLATI SPONTINI,Libro-bianco-Ancona.pdf,79,Gorgovivo,Cis,True,True,False,,,4
+AN,42024,MERGO,Libro-bianco-Ancona.pdf,81,gorgovivo,cis,True,True,False,,,1
+AN,42025,MONSANO,Libro-bianco-Ancona.pdf,83,Gorgovivo,Gorgovivo,False,True,False,,,0
+AN,42026,MONTECAROTTO,Libro-bianco-Ancona.pdf,85,Rocchetta,cis,True,True,False,,,3
+AN,42027,MONTEMARCIANO,Libro-bianco-Ancona.pdf,87,gorgovivo,gorgovivo,False,True,False,,,1
+AN,42028,MONTERADO,Libro-bianco-Ancona.pdf,89,comunale,comune,True,False,False,,,2
+AN,42029,MONTE ROBERTO,Libro-bianco-Ancona.pdf,91,Gorgovivo,Cis,False,True,False,,,1
+AN,42030,MONTE SAN VITO,Libro-bianco-Ancona.pdf,93,gorgovivo,gorgovivo,False,True,False,,,1
+AN,42031,MORRO D'ALBA,Libro-bianco-Ancona.pdf,95,gorgovivo,gorgovivo,False,True,False,,,1
+AN,42032,NUMANA,Libro-bianco-Ancona.pdf,97,castreccioni,CIGAD,False,False,True,"lago ""Castreccioni""",CINGOLI,0
+AN,42033,OFFAGNA,Libro-bianco-Ancona.pdf,99,osimo,gorgovivo,True,False,False,,,0
+AN,42034,OSIMO,Libro-bianco-Ancona.pdf,101,Castreccioni e pozzi Osimo,ASPEA,True,False,True,"lago ""Castreccioni""",CINGOLI,15
+AN,42035,OSTRA,Libro-bianco-Ancona.pdf,104,comunale,comune,True,False,False,,,5
+AN,42036,OSTRA VETERE,Libro-bianco-Ancona.pdf,106,consorziale,consorzio,True,True,False,,,8
+AN,42037,POGGIO SAN MARCELLO,Libro-bianco-Ancona.pdf,108,Borgo Loreto,Cis,True,True,False,,,4
+AN,42038,POLVERIGI,Libro-bianco-Ancona.pdf,110,gorgovivo,ASP,True,True,False,,,6
+AN,42039,RIPE,Libro-bianco-Ancona.pdf,112,Brugnetto-Passo Ripe,comune,True,True,False,,,4
+AN,42040,ROSORA,Libro-bianco-Ancona.pdf,114,gorgovivo,gorgovivo,False,True,False,,,1
+AN,42041,SAN MARCELLO,Libro-bianco-Ancona.pdf,116,gorgovivo,gorgovivo,False,True,False,,,1
+AN,42042,SAN PAOLO DI JESI,Libro-bianco-Ancona.pdf,118,Gorgovivo,Cis,False,True,False,,,1
+AN,42043,SANTA MARIA NUOVA,Libro-bianco-Ancona.pdf,120,gorgovivo,Cis,False,True,False,,,1
+AN,42044,SASSOFERRATO,Libro-bianco-Ancona.pdf,122,del capoluogo,comune,True,True,False,,,16
+AN,42045,SENIGALLIA,Libro-bianco-Ancona.pdf,125,gorgovivo,gorgovivo,False,True,False,,,1
+AN,42046,SERRA DE' CONTI,Libro-bianco-Ancona.pdf,127,comunale,comune,True,False,False,,,4
+AN,42047,SERRA SAN QUIRICO,Libro-bianco-Ancona.pdf,129,via Clementina,Cis,True,True,False,,,6
+AN,42048,SIROLO,Libro-bianco-Ancona.pdf,131,castreccioni,CIGAD,True,False,True,"lago ""Castreccioni""",CINGOLI,0
+AN,42049,STAFFOLO,Libro-bianco-Ancona.pdf,133,Val di Castro,Cis,False,True,False,,,3
+AP,44001,ACQUASANTA TERME,Libro-bianco-Ascoli.pdf,30,Pescara - Capodacqua,CIIP,False,True,False,,,7
+AP,44002,ACQUAVIVA PICENA,Libro-bianco-Ascoli.pdf,34,"""Pescara""",CIIP,False,True,False,,,0
+AP,44003,ALTIDONA,Libro-bianco-Ascoli.pdf,36,Sibillini,CIIP,False,True,False,,,0
+AP,44004,AMANDOLA,Libro-bianco-Ascoli.pdf,38,Acq Vettore + Acq Comunale,Vettore S.p.A.,False,True,False,,,12
+AP,44005,APPIGNANO DEL TRONTO,Libro-bianco-Ascoli.pdf,41,Pescara-Capodacqua,CIIP,False,True,False,,,0
+AP,44006,ARQUATA DEL TRONTO,Libro-bianco-Ascoli.pdf,43,Pescara - Capodacqua,CIIP,False,True,False,,,5
+AP,44007,ASCOLI PICENO,Libro-bianco-Ascoli.pdf,46,Pescara,CIIP,False,True,False,,,5
+AP,44008,BELMONTE PICENO,Libro-bianco-Ascoli.pdf,48,Sibillini,CIIP,False,True,False,,,0
+AP,44009,CAMPOFILONE,Libro-bianco-Ascoli.pdf,50,Monti Sibillini(Foce),CIIP,False,True,False,,,0
+AP,44010,CARASSAI,Libro-bianco-Ascoli.pdf,52,Monte Sibillini (Foce),CIIP,False,True,False,,,1
+AP,44011,CASTEL DI LAMA,Libro-bianco-Ascoli.pdf,54,Pescara,CIIP,False,True,False,,,0
+AP,44012,CASTIGNANO,Libro-bianco-Ascoli.pdf,56,Pescara,CIIP,False,True,False,,,0
+AP,44013,CASTORANO,Libro-bianco-Ascoli.pdf,58,Pescara,CIIP,False,True,False,,,0
+AP,44014,COLLI DEL TRONTO,Libro-bianco-Ascoli.pdf,60,Pescara,CIIP,False,True,False,,,0
+AP,44015,COMUNANZA,Libro-bianco-Ascoli.pdf,62,Vettore,Vettore spa,False,True,False,,,3
+AP,44016,COSSIGNANO,Libro-bianco-Ascoli.pdf,64,Monti Sibillini (Foce),CIIP,False,True,False,,,0
+AP,44017,CUPRA MARITTIMA,Libro-bianco-Ascoli.pdf,66,Monti Sibillini(Foce),CIIP,False,True,False,,,0
+AP,44018,FALERONE,Libro-bianco-Ascoli.pdf,68,Tennacola,Consorzio el Tennacola,False,True,False,,,0
+AP,44019,FERMO,Libro-bianco-Ascoli.pdf,70,Sibillini,CIIP,False,True,False,,,0
+AP,44020,FOLIGNANO,Libro-bianco-Ascoli.pdf,72,Pescara,CIIP,False,True,False,,,0
+AP,44021,FORCE,Libro-bianco-Ascoli.pdf,74,Vettore,Vettore spa,False,True,False,,,0
+AP,44022,FRANCAVILLA D'ETE,Libro-bianco-Ascoli.pdf,76,Tennacola,Consorzio Tennacola,False,True,False,,,0
+AP,44023,GROTTAMMARE,Libro-bianco-Ascoli.pdf,78,Monti Sibillini,CIIP,False,True,False,,,0
+AP,44024,GROTTAZZOLINA,Libro-bianco-Ascoli.pdf,80,Sibillini (Foce),CIIP,False,True,False,,,0
+AP,44025,LAPEDONA,Libro-bianco-Ascoli.pdf,82,Sibillini,CIIP,False,True,False,,,0
+AP,44026,MAGLIANO DI TENNA,Libro-bianco-Ascoli.pdf,84,Tennacola,Consorzio del Tennacola,False,True,False,,,0
+AP,44027,MALTIGNANO,Libro-bianco-Ascoli.pdf,86,Ruzzo,Ruzzo,False,True,False,,,0
+AP,44028,MASSA FERMANA,Libro-bianco-Ascoli.pdf,88,Tennacola,Consorzio del Tennacola,False,True,False,,,0
+AP,44029,MASSIGNANO,Libro-bianco-Ascoli.pdf,90,Sibillini (foce),CIIP,False,True,False,,,0
+AP,44030,MONSAMPIETRO MORICO,Libro-bianco-Ascoli.pdf,92,Sibillini,CIIP,False,True,False,,,0
+AP,44031,MONSAMPOLO DEL TRONTO,Libro-bianco-Ascoli.pdf,94,Capodacqua-Pescara,CIIP,False,True,False,,,0
+AP,44032,MONTALTO DELLE MARCHE,Libro-bianco-Ascoli.pdf,96,Monte Sibillini(Foce),CIIP,False,False,False,,,0
+AP,44033,MONTAPPONE,Libro-bianco-Ascoli.pdf,98,Tennacola,Consorzio idrico del Tennacola,False,False,False,,,0
+AP,44034,MONTEDINOVE,Libro-bianco-Ascoli.pdf,100,Monti Sibillini(sorg Foce),CIIP,False,True,False,,,0
+AP,44035,MONTEFALCONE APPENNINO,Libro-bianco-Ascoli.pdf,102,Vettore,Vettore S.p.A.,False,True,False,,,0
+AP,44036,MONTEFIORE DELL'ASO,Libro-bianco-Ascoli.pdf,104,Monte Sibillini(Foce),CIIP,False,True,False,,,0
+AP,44037,MONTEFORTINO,Libro-bianco-Ascoli.pdf,106,Acquedotto di Montefortino,Vettore S.p.A.,False,True,False,,,3
+AP,44038,MONTEGALLO,Libro-bianco-Ascoli.pdf,108,Acq Vettore,Vettore spa,False,True,False,,,1
+AP,44039,MONTE GIBERTO,Libro-bianco-Ascoli.pdf,110,Sibillini (Foce),CIIP,False,True,False,,,0
+AP,44040,MONTEGIORGIO,Libro-bianco-Ascoli.pdf,112,Tennacola,Consorzio idrico Tennacola,False,True,False,,,0
+AP,44041,MONTEGRANARO,Libro-bianco-Ascoli.pdf,114,Tennacola + campo pozzi,Consorzio idrico del Tennacola,True,True,False,,,0
+AP,44042,MONTELEONE DI FERMO,Libro-bianco-Ascoli.pdf,116,Sibillini (Foce),CIIP,False,True,False,,,0
+AP,44043,MONTELPARO,Libro-bianco-Ascoli.pdf,118,sibillini - foce,CIIP,False,True,False,,,0
+AP,44044,MONTEMONACO,Libro-bianco-Ascoli.pdf,120,Montemonaco,Vettore Servizi Ambientali,False,True,False,,,8
+AP,44045,MONTEPRANDONE,Libro-bianco-Ascoli.pdf,122,Pescara,CIIP,False,True,False,,,0
+AP,44046,MONTE RINALDO,Libro-bianco-Ascoli.pdf,124,Monte Sibillini -foce,CIIP,False,True,False,,,0
+AP,44047,MONTERUBBIANO,Libro-bianco-Ascoli.pdf,126,Monte sibillini (Foce),CIIP,False,True,False,,,0
+AP,44048,MONTE SAN PIETRANGELI,Libro-bianco-Ascoli.pdf,128,Tennacola + Campo pozzi,Consorzio idrico del Tennacola,True,True,False,,,0
+AP,44049,MONTE URANO,Libro-bianco-Ascoli.pdf,130,Tennacola + Campo Pozzi,Consorzio idrico del Tennacola,True,True,False,,,0
+AP,44050,MONTE VIDON COMBATTE,Libro-bianco-Ascoli.pdf,132,Monti sibillini(Foce),CIIP,False,True,False,,,0
+AP,44051,MONTE VIDON CORRADO,Libro-bianco-Ascoli.pdf,134,Tennacola,Consorzio idrico del Tennacola,False,True,False,,,0
+AP,44052,MONTOTTONE,Libro-bianco-Ascoli.pdf,136,Monte Sibillini (Foce),CIIP,False,True,False,,,0
+AP,44053,MORESCO,Libro-bianco-Ascoli.pdf,138,Monte Sibillini (Foce),CIIP,False,True,False,,,0
+AP,44054,OFFIDA,Libro-bianco-Ascoli.pdf,140,Pescara,CIIP,False,True,False,,,0
+AP,44055,ORTEZZANO,Libro-bianco-Ascoli.pdf,142,Monti Sibillini (Foce),CIIP,False,True,False,,,0
+AP,44056,PALMIANO,Libro-bianco-Ascoli.pdf,144,Vettore,Vettore spa,False,True,False,,,1
+AP,44057,PEDASO,Libro-bianco-Ascoli.pdf,146,Monte Sibillini(Foce),CIIP,False,True,False,,,0
+AP,44058,PETRITOLI,Libro-bianco-Ascoli.pdf,148,Sibillini,CIIP,False,True,False,,,0
+AP,44059,PONZANO DI FERMO,Libro-bianco-Ascoli.pdf,150,Monti Sibillini,CIIP,False,True,False,,,0
+AP,44060,PORTO SAN GIORGIO,Libro-bianco-Ascoli.pdf,152,Sibillini + pozzi S.Caterina,CIIP,True,True,False,,,0
+AP,44061,PORTO SANT'ELPIDIO,Libro-bianco-Ascoli.pdf,154,Consorzio Tennacola,Tennacola,True,True,False,,,0
+AP,44062,RAPAGNANO,Libro-bianco-Ascoli.pdf,156,Tennacola,Consorzio del Tennacola,True,True,False,,,1
+AP,44063,RIPATRANSONE,Libro-bianco-Ascoli.pdf,158,Monte Sibillini(Foce),CIIP,True,True,False,,,0
+AP,44064,ROCCAFLUVIONE,Libro-bianco-Ascoli.pdf,160,Pescara,CIIP,False,True,False,,,0
+AP,44065,ROTELLA,Libro-bianco-Ascoli.pdf,162,Monte Sibilini(Foce),CIIP,False,True,False,,,1
+AP,44066,SAN BENEDETTO DEL TRONTO,Libro-bianco-Ascoli.pdf,164,Monte sibilini(Foce),CIIP,False,True,False,,,0
+AP,44067,SANTA VITTORIA IN MATENANO,Libro-bianco-Ascoli.pdf,166,Monte Sibillini,CIIP,False,True,False,,,0
+AP,44068,SANT'ELPIDIO A MARE,Libro-bianco-Ascoli.pdf,168,Tennacola,Consorzio idrico Tennacola,True,True,False,,,1
+AP,44069,SERVIGLIANO,Libro-bianco-Ascoli.pdf,170,Sibillini,CIIP,False,True,False,,,0
+AP,44070,SMERILLO,Libro-bianco-Ascoli.pdf,172,Vettore,Vettore SpA,False,True,False,,,0
+AP,44071,SPINETOLI,Libro-bianco-Ascoli.pdf,174,Pescara,CIIP,False,True,False,,,0
+AP,44072,TORRE SAN PATRIZIO,Libro-bianco-Ascoli.pdf,176,Tennacola,Consorzio Idrico del Tennacola,True,True,False,,,0
+AP,44073,VENAROTTA,Libro-bianco-Ascoli.pdf,178,Pescara,CIIP,False,True,False,,,0
+MC,43001,ACQUACANINA,Libro-bianco-Macerata.pdf,28,COMUNITARIO DELL'ACQUASANTA,COMUNE,False,True,False,,,1
+MC,43002,APIRO,Libro-bianco-Macerata.pdf,30,ACQUEDOTTO COMUNALE CREVALCORE,COMUNE,False,True,False,,,4
+MC,43003,APPIGNANO,Libro-bianco-Macerata.pdf,32,"""MADONNA DELL' 0SPEDALE""",COMUNE,True,False,False,,,1
+MC,43004,BELFORTE DEL CHIENTI,Libro-bianco-Macerata.pdf,34,"CENTRALE "" CAMPO SPORTIVO""",ASSM,True,False,False,,,2
+MC,43005,BOLOGNOLA,Libro-bianco-Macerata.pdf,36,""" COMUNITARIO DEL FARGNO""",COMUNE,False,True,False,,,3
+MC,43006,CALDAROLA,Libro-bianco-Macerata.pdf,38,COMUNALE POZZO CAMPO POLIVALENTE,COMUNE / ASSM,True,True,False,,,5
+MC,43007,CAMERINO,Libro-bianco-Macerata.pdf,40,"""COLLATTONI """,COMUNE,False,True,False,,,10
+MC,43008,CAMPOROTONDO DI FIASTRONE,Libro-bianco-Macerata.pdf,42,""" MADONNA DELLA VALLE""",COMUNE,False,True,False,,,2
+MC,43009,CASTELRAIMONDO,Libro-bianco-Macerata.pdf,44,"""S.CROCEFISSO""",COMUNE,False,True,False,,,9
+MC,43010,CASTELSANTANGELO SUL NERA,Libro-bianco-Macerata.pdf,47,"""DELLA SPUGNA""",COMUNE,False,True,False,,,9
+MC,43011,CESSAPALOMBO,Libro-bianco-Macerata.pdf,49,"""INVERNALE""",COMUNE,False,True,False,,,3
+MC,43012,CINGOLI,Libro-bianco-Macerata.pdf,51,"CENTRALE ""VILLA POZZO""",CIGAD,False,True,True,"lago ""Castreccioni""",CINGOLI,8
+MC,43013,CIVITANOVA MARCHE,Libro-bianco-Macerata.pdf,54,COMUNALE,ATAC,True,False,False,,,1
+MC,43014,COLMURANO,Libro-bianco-Macerata.pdf,56,"""TENNACOLA""",COMUNE,False,True,False,,,1
+MC,43015,CORRIDONIA,Libro-bianco-Macerata.pdf,58,"""Centrale sollevamento zona industriale""",COMUNE,True,False,False,,,2
+MC,43016,ESANATOGLIA,Libro-bianco-Macerata.pdf,60,"""LE VENE""",COMUNE,False,True,False,,,3
+MC,43017,FIASTRA,Libro-bianco-Macerata.pdf,62,COMUNITARIO DELL'ACQUA SANTA,COMUNE,False,True,False,,,7
+MC,43018,FIORDIMONTE,Libro-bianco-Macerata.pdf,64,COMUNITARIO DELL'ACQUASANTA,COMUNE,False,True,False,,,2
+MC,43019,FIUMINATA,Libro-bianco-Macerata.pdf,66,"COMUNALE""ROCCA DI LORI"" - ""LA SPONGA""",COMUNE,False,True,False,,,10
+MC,43020,GAGLIOLE,Libro-bianco-Macerata.pdf,68,COMUNALE,COMUNE,False,True,False,,,4
+MC,43021,GUALDO,Libro-bianco-Macerata.pdf,70,"""TENNACOLA""",COMUNE,False,True,False,,,1
+MC,43022,LORO PICENO,Libro-bianco-Macerata.pdf,72,"""TENNACOLA""",COMUNE,False,True,False,,,1
+MC,43023,MACERATA,Libro-bianco-Macerata.pdf,74,"CENTRALE "" ROTACUPA""",APM,True,True,False,,,3
+MC,43024,MATELICA,Libro-bianco-Macerata.pdf,77,"""POZZI CAPRIGLIA"" E ""SORGENTI""",COMUNE,True,True,False,,,11
+MC,43025,MOGLIANO,Libro-bianco-Macerata.pdf,80,"""TENNACOLA""",CONSORZIO DEL TENNACOLA,False,True,False,,,1
+MC,43026,MONTECASSIANO,Libro-bianco-Macerata.pdf,82,"CENTRALE ""ACQUESALATE""",AST,True,False,False,,,1
+MC,43027,MONTECAVALLO,Libro-bianco-Macerata.pdf,84,"""COL DEL LUPO""",COMUNE,False,True,False,,,9
+MC,43028,MONTECOSARO,Libro-bianco-Macerata.pdf,86,COMUNALE,COMUNE,True,False,False,,,1
+MC,43029,MONTE FANO,Libro-bianco-Macerata.pdf,88,COMUNALE,ASPEA,True,False,False,,,1
+MC,43030,MONTE LUPONE,Libro-bianco-Macerata.pdf,90,COMUNALE,AST,True,False,False,,,1
+MC,43031,MONTE SAN GIUSTO,Libro-bianco-Macerata.pdf,92,"""TENNACOLA""",CONSORZIO DEL TENNACOLA,True,True,False,,,2
+MC,43032,MONTE SAN MARTINO,Libro-bianco-Macerata.pdf,94,"""GARULLA""",COMUNE,False,True,False,,,1
+MC,43033,MORROVALLE,Libro-bianco-Macerata.pdf,96,COMUNALE,COMUNE,True,False,False,,,1
+MC,43034,MUCCIA,Libro-bianco-Macerata.pdf,98,COMUNALE DELLE SALETTE,COMUNE,False,True,False,,,5
+MC,43035,PENNA SAN GIOVANNI,Libro-bianco-Macerata.pdf,100,"""TENNACOLA""",COMUNE,False,True,False,,,1
+MC,43036,PETRIOLO,Libro-bianco-Macerata.pdf,102,"""TENNACOLA""",CONSORZIO DEL TENNACOLA,False,True,False,,,2
+MC,43037,PIEVEBOVIGLIANA,Libro-bianco-Macerata.pdf,104,"""LE VENE""",COMUNE,False,True,False,,,16
+MC,43038,PIEVETORINA,Libro-bianco-Macerata.pdf,107,DELLE SALETTE1-2-3,COMUNE,False,True,False,,,16
+MC,43039,PIORACO,Libro-bianco-Macerata.pdf,110,""" S.GIOVANNI""",COMUNE,False,True,False,,,4
+MC,43040,POGGIO SAN VICINO,Libro-bianco-Macerata.pdf,112,""" SASSO DELLA PIETRA""",COMUNE,False,True,False,,,2
+MC,43041,POLLENZA,Libro-bianco-Macerata.pdf,114,"""ACQUEVIVE""","Consorzio ""Macerata,Corridonia,Pollenza""",True,True,False,,,2
+MC,43042,PORTO RECANATI,Libro-bianco-Macerata.pdf,116,"""S. MARIA IN POTENZA""",AST,True,False,False,,,1
+MC,43043,POTENZA PICENA,Libro-bianco-Macerata.pdf,118,"""MAROLINO""",AST,True,False,False,,,1
+MC,43044,RECANATI,Libro-bianco-Macerata.pdf,120,"""VALLE MEMORIA""-""CHIARINO""",AST,True,False,False,,,2
+MC,43045,RIPE SAN GINESIO,Libro-bianco-Macerata.pdf,122,"""Acquedotto Tennacola""",Consorzio del Tennacola,False,True,False,,,1
+MC,43046,SAN GINESIO,Libro-bianco-Macerata.pdf,124,COMUNITARIO DEL FARGNO,CONSORZIO INTERCOMUNALE DEL FARGNO,False,True,False,,,3
+MC,43047,SAN SEVERINO MARCHE,Libro-bianco-Macerata.pdf,127,"""S. GIOVANNI""",ASSEM,False,True,False,,,9
+MC,43048,SANT'ANGELO IN PONTANO,Libro-bianco-Macerata.pdf,130,"""TENNACOLA""",CONSORZIO DEL TENNACOLA,False,True,False,,,1
+MC,43049,SARNANO,Libro-bianco-Macerata.pdf,132,"""CARONI""",COMUNE,False,True,False,,,8
+MC,43050,SEFRO,Libro-bianco-Macerata.pdf,134,"""S. GIOVANNI""",COMUNE,False,True,False,,,6
+MC,43051,SERRAPETRONA,Libro-bianco-Macerata.pdf,136,"""VALLE CHIOCCHIO""",COMUNE,True,True,False,,,8
+MC,43052,SERRAVALLE DEL CHIENTI,Libro-bianco-Macerata.pdf,138,"""VALZACCHERA""",COMUNE,False,True,False,,,16
+MC,43053,TOLENTINO,Libro-bianco-Macerata.pdf,141,"""POTABILIZZATORE""-""POZZI PIANIBIANCHI""",ASSM,True,True,True,"lago ""Le Grazie""",TOLENTINO,2
+MC,43054,TREIA,Libro-bianco-Macerata.pdf,144,"""Madonna dell'Ospedale""-Sorgenti loc S.Lorenzo",APM,True,True,False,,,6
+MC,43055,URBISAGLIA,Libro-bianco-Macerata.pdf,146,"""TENNACOLA""",CONSORZIO DEL TENNACOLA,False,True,False,,,1
+MC,43056,USSITA,Libro-bianco-Macerata.pdf,148,"""PANICO""-""DELL'ORSO""",COMUNE,False,True,False,,,7
+MC,43057,VISSO,Libro-bianco-Macerata.pdf,150,"""LE VENE""-""VARGANNUTOLA""",COMUNE,False,True,False,,,14
+PU,41001,ACQUALAGNA,pesaro1.pdf,2,ACQUEDOTTO DEL NERONE,MEGAS ACQUE,True,True,True,Invaso Crivellini,CAGLI,8
+PU,41002,APECCHIO,pesaro1.pdf,5,Gestore MEGAS ACQUE,MEGAS ACQUE,True,True,False,,,16
+PU,41003,AUDITORE,pesaro1.pdf,9,ex CONSORZIO DI SASSOCORVARO,MEGAS ACQUE,True,True,True,Mercatale,SASSOCORVARO,4
+PU,41004,BARCHI,pesaro1.pdf,11,CONSORZIO IDRICO DI MONDAVIO,COMUNE,False,True,False,,,0
+PU,41005,BELFORTE ALL'ISAURO,pesaro1.pdf,13,ex ACQUEDOTTO CONSORTILE DI PIANDIMELET,MEGAS ACQUE,False,True,False,,,2
+PU,41006,BORGOPACE,pesaro1.pdf,15,Gestore MEGAS ACQUE,MEGAS ACQUE,False,True,False,,,16
+PU,41007,CAGLI,pesaro1.pdf,18,RETE IDRICA DI CAGLI,COMUNE,True,True,False,,,16
+PU,41008,CANTIANO,pesaro1.pdf,22,COMUNALE,COMUNE/ACQUAGEST,False,True,False,,,14
+PU,41009,CARPEGNA,pesaro1.pdf,25,Gestore INTER.IMM,INTER.IMM,True,True,False,,,16
+PU,41010,CARTOCETO,pesaro1.pdf,28,ACQUEDOTTO DI PESARO,ASPES,True,True,True,S.Lazzaro,FOSSOMBRONE,2
+PU,41011,CASTELDELCI,pesaro1.pdf,31,CONSORZIO IDRICO DEL SENATELLO,MEGAS ACQUE,False,True,False,,,10
+PU,41012,COLBORDOLO,pesaro1.pdf,33,ACQUEDOTTO DI PESARO,ASPES,True,True,True,S.Lazzaro,FOSSOMBRONE,4
+PU,41013,FANO,pesaro1.pdf,36,ACQUEDOTTO DI FANO,ASET,True,True,True,Tavernelle,SERRUNGARINA,32
+PU,41014,FERMIGNANO,pesaro1.pdf,40,ACQUEDOTTO DEL NERONE,ASPES,True,True,True,San Silvestro,FERMIGNANO,4
+PU,41015,FOSSOMBRONE,pesaro1.pdf,43,COMUNALE,MEGAS ACQUE,True,True,False,,,32
+PU,41016,FRATTEROSA,pesaro1.pdf,46,CONSORZIO IDRICO DI MONDAVIO,MEGAS ACQUE,False,True,False,,,0
+PU,41017,FRONTINO,pesaro1.pdf,48,ex ACQUEDOTTO CONSORTILE DI PIANDIMELET,MEGAS ACQUE,True,True,False,,,12
+PU,41018,FRONTONE,pesaro1.pdf,50,COMUNALE,MEGAS ACQUE,True,True,False,,,20
+PU,41019,GABICCE MARE,pesaro1.pdf,52,RETE IDRICA DI GABICCE,HERA,True,False,True,Capriola,MONTECOPIOLO,2
+PU,41020,GRADARA,pesaro1.pdf,55,ACQUEDOTTO DI PESARO,ASPES,True,False,True,S.Lazzaro,FOSSOMBRONE,0
+PU,41021,ISOLA DEL PIANO,pesaro2.pdf,78,COMUNALE,MEGAS ACQUE,True,True,False,,,4
+PU,41022,LUNANO,pesaro2.pdf,80,ex ACQUEDOTTO CONSORTILE DI PIANDIMELET,MEGAS ACQUE,True,True,False,,,3
+PU,41023,MACERATA FELTRIA,pesaro3.pdf,82,COMUNALE,COMUNE,False,True,True,Capriola,MONTECOPIOLO,3
+PU,41024,MAIOLO,pesaro3.pdf,85,MACCHIA GROSSA,COMUNE,True,True,False,,,1
+PU,41025,MERCATELLO SUL METAURO,pesaro3.pdf,87,Gestore MEGAS ACQUE,MEGAS ACQUE,False,True,True,Pian Marzolino,MERCATELLO SUL METAURO,2
+PU,41026,MERCATINO CONCA,pesaro3.pdf,89,Gestore MEGAS ACQUE,MEGAS ACQUE,True,True,False,,,2
+PU,41027,MOMBAROCCIO,pesaro3.pdf,91,ACQUEDOTTO DI PESARO,ASPES,True,False,True,S.Lazzaro,FOSSOMBRONE,2
+PU,41028,MONDAVIO,pesaro3.pdf,93,CONSORZIO IDRICO DI MONDAVIO,COMUNE,True,True,False,,,3
+PU,41029,MONDOLFO,pesaro3.pdf,95,RETE IDRICA DI MONDOLFO E MAROTTA,COMUNE,True,False,False,,,4
+PU,41030,MONTE CALVO IN FOGLIA,pesaro3.pdf,97,ex CONSORZIO DI SASSOCORVARO,MEGAS ACQUE,True,False,True,Mercatale,SASSOCORVARO,2
+PU,41031,MONTE CERIGNONE,pesaro3.pdf,99,Gestore MEGAS ACQUE,MEGAS ACQUE,True,True,False,,,10
+PU,41032,MONTECICCARDO,pesaro3.pdf,101,ACQUEDOTTO DI PESARO,ASPES,True,False,True,S.Lazzaro,FOSSOMBRONE,2
+PU,41033,MONTECOPIOLO,pesaro3.pdf,103,COMUNALE,COMUNE,True,True,False,,,5
+PU,41034,MONTEFELCINO,pesaro3.pdf,105,COMUNALE,MEGAS ACQUE,True,False,False,,,2
+PU,41035,MONTEGRIMANO,pesaro3.pdf,107,Gestore HERA,HERA,True,True,False,,,7
+PU,41036,MONTELABBATE,pesaro3.pdf,109,ACQUEDOTTO DI PESARO,ASPES,True,False,True,S.Lazzaro,FOSSOMBRONE,0
+PU,41037,MONTEMAGGIORE AL METAURO,pesaro3.pdf,111,ACQUEDOTTO DI PESARO,ASPES,True,False,True,S.Lazzaro,FOSSOMBRONE,1
+PU,41038,MONTEPORZIO,pesaro3.pdf,113,COMUNALE,COMUNE,True,False,False,,,1
+PU,41039,NOVAFELTRIA,pesaro3.pdf,115,CONSORZIO IDRICO DEL SENATELLO,HERA,True,True,False,,,7
+PU,41040,ORCIANO DI PESARO,pesaro4.pdf,117,CONSORZIO IDRICO DI MONDAVIO,COMUNE,True,True,False,,,0
+PU,41041,PEGLIO,pesaro4.pdf,119,ACQUEDOTTO DEL NERONE,MEGAS ACQUE,True,True,False,,,0
+PU,41042,PENNABILLI,pesaro4.pdf,121,FONTEGIORGIO; VALLE ORSAIA,MEGAS ACQUE,True,True,False,,,16
+PU,41043,PERGOLA,pesaro4.pdf,124,RETE IDRICA DI PERGOLA,MEGAS ACQUE,True,True,False,,,14
+PU,41044,PESARO,pesaro4.pdf,128,ACQUEDOTTO DI PESARO,ASPES,True,False,True,S.Lazzaro,FOSSOMBRONE,3
+PU,41045,PETRIANO,pesaro4.pdf,131,ACQUEDOTTO COMUNALE,COMUNE,True,True,False,,,2
+PU,41046,PIAGGE,pesaro4.pdf,133,COMUNALE,MEGAS ACQUE,True,False,False,,,3
+PU,41047,PIANDIMELETO,pesaro4.pdf,135,ex ACQUEDOTTO CONSORTILE DI PIANDIMELET,MEGAS ACQUE,True,True,False,,,8
+PU,41048,PIETRARUBBIA,pesaro4.pdf,137,Gestore MEGAS ACQUE,MEGAS ACQUE,False,True,False,,,5
+PU,41049,PIOBBICO,pesaro4.pdf,139,Gestore ACQUAGEST,ACQUAGEST,False,True,False,,,16
+PU,41050,SALTARA,pesaro5.pdf,142,COMUNALE,MEGAS ACQUE,True,False,True,Tavernelle,SERRUNGARINA,2
+PU,41051,SAN COSTANZO,pesaro5.pdf,145,CONSORZIO IDRICO DI MONDAVIO,ASPES,True,True,True,Tavernelle,SERRUNGARINA,0
+PU,41052,SAN GIORGIO DI PESARO,pesaro5.pdf,148,CONSORZIO IDRICO DI MONDAVIO,MEGAS ACQUE,False,True,False,,,0
+PU,41053,SAN LEO,pesaro5.pdf,150,PIETRACUTA e METELLA,HERA,True,True,False,,,8
+PU,41054,SAN LORENZO IN CAMPO,pesaro5.pdf,153,RETE IDRICA DI S. LORENZO IN CAMPO,MEGAS ACQUE,True,True,False,,,6
+PU,41055,SANT'AGATA FELTRIA,pesaro5.pdf,155,CONSORZIO IDRICO DEL SENATELLO,MEGAS ACQUE,False,True,False,,,6
+PU,41056,SANT'ANGELO IN LIZZOLA,pesaro5.pdf,157,ACQUEDOTTO DI PESARO,ASPES,True,False,True,S.Lazzaro,FOSSOMBRONE,7
+PU,41057,SANT'ANGELO IN VADO,pesaro5.pdf,160,ACQUEDOTTO DEL NERONE,MEGAS ACQUE,True,True,True,Invaso Crivellini,CAGLI,7
+PU,41058,SANT'IPPOLITO,pesaro5.pdf,162,COMUNALE,MEGAS ACQUE,True,False,False,,,1
+PU,41059,SASSOCORVARO,pesaro5.pdf,164,ex CONSORZIO DI SASSOCORVARO,MEGAS ACQUE,True,True,True,Mercatale,SASSOCORVARO,9
+PU,41060,SASSOFELTRIO,pesaro5.pdf,167,Gestore MEGAS ACQUE,MEGAS ACQUE,True,True,False,,,4
+PU,41061,SERRA SANT'ABBONDIO,pesaro5.pdf,169,COMUNALE,COMUNE,False,True,False,,,4
+PU,41062,SERRUNGARINA,pesaro5.pdf,171,COMUNALE,MEGAS ACQUE,True,False,False,,,3
+PU,41063,TALAMELLO,pesaro5.pdf,173,CONSORZIO IDRICO DEL SENATELLO,MEGAS ACQUE,True,True,False,,,7
+PU,41064,TAVOLETO,pesaro5.pdf,175,ex CONSORZIO DI SASSOCORVARO,MEGAS ACQUE,True,True,False,,,7
+PU,41065,TAVULLIA,pesaro5.pdf,177,ACQUEDOTTO DI PESARO,ASPES,True,False,True,S.Lazzaro,FOSSOMBRONE,1
+PU,41066,URBANIA,pesaro5.pdf,179,ACQUEDOTTO DEL NERONE,MEGAS ACQUE,True,True,True,Pozzi Cioppi,URBANIA,7
+PU,41067,URBINO,pesaro5.pdf,182,ACQUEDOTTO DEL NERONE,MEGAS ACQUE,True,True,True,Ca' Spadone,URBINO,14

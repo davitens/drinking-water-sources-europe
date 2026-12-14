@@ -1,0 +1,87 @@
+{
+  "_note": "Comuni served by each Abruzzo water utility, transcribed from ERSI, 'Relazione sullo stato del Servizio Idrico Integrato - Anno 2025', Tabella 2 'Perimetro gestionale gestori abruzzesi', pp. 12-13, https://www.ersi-abruzzo.it/ERSI/wp-content/uploads/2025/12/4583-2025-Relazione_SII_2025.pdf . Names are GISCO LAU 2021 names of the 305 comuni of ITF1 where they differ from the ERSI spelling.",
+  "GSA": [
+    "Acciano", "Barisciano", "Cagnano Amiterno", "Capestrano", "Caporciano",
+    "Carapelle Calvisio", "Castelvecchio Calvisio", "Collepietro", "Fagnano Alto",
+    "Fontecchio", "Fossa", "L'Aquila", "Lucoli", "Montereale", "Navelli", "Ocre",
+    "Ofena", "Pizzoli", "Poggio Picenze", "Prata d'Ansidonia", "Rocca di Cambio",
+    "Rocca di Mezzo", "San Benedetto in Perillis", "San Demetrio ne' Vestini",
+    "San Pio delle Camere", "Sant'Eusanio Forconese", "Santo Stefano di Sessanio",
+    "Scoppito", "Tione degli Abruzzi", "Tornimparte", "Villa Sant'Angelo",
+    "Villa Santa Lucia degli Abruzzi"
+  ],
+  "CAM": [
+    "Aielli", "Avezzano", "Balsorano", "Bisegna", "Capistrello", "Cappadocia",
+    "Carsoli", "Castellafiume", "Celano", "Cerchio", "Civita d'Antino",
+    "Collarmele", "Collelongo", "Gioia dei Marsi", "Lecce nei Marsi",
+    "Luco dei Marsi", "Magliano de' Marsi", "Massa d'Albe", "Morino", "Oricola",
+    "Ortona dei Marsi", "Ortucchio", "Ovindoli", "Pereto", "Pescina",
+    "Rocca di Botte", "San Benedetto dei Marsi", "San Vincenzo Valle Roveto",
+    "Sante Marie", "Scurcola Marsicana", "Tagliacozzo", "Trasacco",
+    "Villavallelonga"
+  ],
+  "SACA": [
+    "Ateleta", "Bugnara", "Campo di Giove", "Cansano", "Castel di Ieri",
+    "Castel di Sangro", "Castelvecchio Subequo", "Civitella Alfedena", "Cocullo",
+    "Corfinio", "Gagliano Aterno", "Goriano Sicoli", "Introdacqua",
+    "Molina Aterno", "Opi", "Pescasseroli", "Pescocostanzo",
+    "Pettorano sul Gizio", "Pratola Peligna", "Prezza", "Raiano", "Rivisondoli",
+    "Roccacasale", "Roccaraso", "Scanno", "Scontrone", "Secinaro", "Sulmona",
+    "Villalago", "Vittorito"
+  ],
+  "ACA": [
+    "Arsita", "Atri", "Bisenti", "Castiglione Messer Raimondo", "Castilenti",
+    "Montefino", "Silvi", "Abbateggio", "Alanno", "Bolognano", "Brittoli",
+    "Cappelle sul Tavo", "Caramanico Terme", "Carpineto della Nora",
+    "Castiglione a Casauria", "Catignano", "Cepagatti", "Citta' Sant'Angelo",
+    "Civitaquana", "Civitella Casanova", "Collecorvino", "Cugnoli", "Elice",
+    "Farindola", "Lettomanoppello", "Loreto Aprutino", "Manoppello",
+    "Montebello di Bertona", "Montesilvano", "Moscufo", "Nocciano", "Penne",
+    "Pescara", "Pescosansonesco", "Pianella", "Picciano", "Pietranico", "Popoli",
+    "Roccamorice", "Rosciano", "Salle", "Scafa", "Serramonacesca", "Spoltore",
+    "Tocco da Casauria", "Torre de' Passeri", "Turrivalignani", "Vicoli",
+    "Villa Celiera", "Bucchianico", "Casalincontrada", "Chieti",
+    "Fara Filiorum Petri", "Francavilla al Mare", "Miglianico", "Pretoro",
+    "Rapino", "Ripa Teatina", "Roccamontepiano", "San Giovanni Teatino",
+    "Torrevecchia Teatina"
+  ],
+  "Ruzzo Reti": [
+    "Alba Adriatica", "Ancarano", "Basciano", "Bellante", "Campli", "Canzano",
+    "Castel Castagna", "Castellalto", "Castelli", "Cellino Attanasio",
+    "Cermignano", "Civitella del Tronto", "Colledara", "Colonnella",
+    "Controguerra", "Corropoli", "Cortino", "Crognaleto", "Giulianova",
+    "Isola del Gran Sasso d'Italia", "Martinsicuro", "Montorio al Vomano",
+    "Morro d'Oro", "Mosciano Sant'Angelo", "Nereto", "Notaresco",
+    "Penna Sant'Andrea", "Pietracamela", "Pineto", "Rocca Santa Maria",
+    "Roseto degli Abruzzi", "Sant'Egidio alla Vibrata", "Sant'Omero", "Teramo",
+    "Torano Nuovo", "Torricella Sicura", "Tortoreto", "Tossicia",
+    "Valle Castellana"
+  ],
+  "SASI": [
+    "Altino", "Archi", "Ari", "Arielli", "Atessa", "Bomba", "Borrello",
+    "Canosa Sannita", "Carpineto Sinello", "Carunchio", "Casacanditella",
+    "Casalanguida", "Casalbordino", "Casoli", "Castel Frentano",
+    "Castelguidone", "Castiglione Messer Marino", "Celenza sul Trigno",
+    "Civitaluparella", "Civitella Messer Raimondo", "Colledimacine", "Crecchio",
+    "Cupello", "Dogliola", "Fara San Martino", "Filetto", "Fossacesia", "Fraine",
+    "Fresagrandinaria", "Frisa", "Furci", "Gamberale", "Gessopalena", "Gissi",
+    "Giuliano Teatino", "Guardiagrele", "Guilmi", "Lama dei Peligni", "Lanciano",
+    "Lentella", "Lettopalena", "Liscia", "Montazzoli", "Montebello sul Sangro",
+    "Montelapiano", "Montenerodomo", "Monteodorisio", "Mozzagrogna", "Orsogna",
+    "Ortona", "Paglieta", "Palena", "Palmoli", "Palombaro", "Pennapiedimonte",
+    "Perano", "Pietraferrazzana", "Pizzoferrato", "Poggiofiorito", "Pollutri",
+    "Quadri", "Rocca San Giovanni", "Roccascalegna", "Roccaspinalveti",
+    "Rosello", "San Buono", "San Giovanni Lipioni", "San Martino sulla Marrucina",
+    "San Salvo", "San Vito Chietino", "Santa Maria Imbaro",
+    "Sant'Eusanio del Sangro", "Scerni", "Schiavi di Abruzzo",
+    "Taranta Peligna", "Tollo", "Torino di Sangro", "Tornareccio", "Torrebruna",
+    "Torricella Peligna", "Treglio", "Tufillo", "Vacri", "Vasto",
+    "Villa Santa Maria", "Villalfonsina", "Villamagna"
+  ],
+  "in economia": [
+    "Colledimezzo", "Fallo", "Monteferrante", "Pacentro", "Alfedena", "Anversa degli Abruzzi",
+    "Barete", "Bussi sul Tirino", "Calascio", "Canistro", "Capitignano",
+    "Castel del Monte", "Civitella Roveto", "Fano Adriano", "Rocca Pia",
+    "San Valentino in Abruzzo Citeriore", "Barrea", "Villetta Barrea"
+  ]
+}

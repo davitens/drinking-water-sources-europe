@@ -1,0 +1,17 @@
+# raw downloads and large external inputs (see README)
+data/raw/
+data/external/
+# generated, too large for the repository
+data/places_communes.gpkg
+__pycache__/
+*.pyc
+# search agents: downloaded documents and crawled pages stay local (URLs go in the READMEs)
+data/search/**/*.pdf
+data/search/**/*.xlsx
+data/search/**/*.xls
+data/search/**/*.log
+data/search/**/pages/
+data/search/**/crawl*.json
+
+# Manuscript drafts are kept out of the public repository
+manuscript/

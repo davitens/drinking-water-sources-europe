@@ -1,0 +1,422 @@
+{
+ "03123": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Voda se crpi na crpilištu Vinogradi, a postoji mogućnost zahvaćanja i sa zahvata Pampas na rijeci Dravi dok se distribucija vrši preko pogona za preradu vode Nebo Pustara“ — the operating source is the Vinogradi well field.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "00655": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Čepinski sustav funkcionira sa svojim crpilištem kapaciteta 42 l/s i vodotornjem“.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "01104": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Sustav Dalj (općina Erdut) potrebnu srednju dnevnu količinu vode cca 11 l/s, ostvaruje sa crpilišta u Dalju kapaciteta 24 l/s“.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "01031": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Grad Đakovo se opskrbljuje sa crpilišta Trslana kapaciteta 80 l/s, te crpilišta Pašin bunar i Šumarija kapaciteta 12 l/s.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "03867": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Naselje Semeljci i ostatak Općine Semeljci se opskrbljuje sa crpilišta Semeljci kapaciteta 25 l/s.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "03611": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Crpilište Ivanovci – Kuševac s kapacitetom 5 l/s opskrbljuje vodom naselja od Kuševca do Josipovca Punitovačkog i Jurjevca Punitovačkog.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "04944": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Crpilište Viškovci s kapacitetom 10 l/s opskrbljuje naselje Viškovci“.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "02305": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Crpilište Breznica Đakovačka opskrbljuje naselja Breznica Đakovačka i Levanjska Varoš.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "00949": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Crpilište Kućanci Đakovački s kapacitetom 12 l/s opskrbljivati će naselja Općine Drenje, nakon ishođenja uporabne dozvole.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "Subsystem commissioned during the plan period."
+ },
+ "04219": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Crpilište Strizivojna-Vrpolje s kapacitetom 15 l/s opskrbljuje naselja Vrpolje, Čajkovci i dio naselja Strizivojna.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "Covers part of the municipality."
+ },
+ "00868": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Postojeći sustav vodoopskrbe D. Miholjca … Kapacitet crpilišta je 40 l/s“.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "02780": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Najveće crpilište našičkog područja je u Velimirovcu, kapaciteta 90 l/s i ono je osnova opskrbe sustava.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "01066": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Sustav vodoopskrbe Đurđenovac se opskrbljuje sa crpilišta iz pogona DIK Đurđenovac kapaciteta 20 l/s“.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "02054": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Voda se iz ovog crpilišta [Velimirovac] po potrebi distribuira i prema Općini Koška koja je u vodoopskrbnom sustavu Valpovo.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "Part of the Valpovo system; the Valpovo system also takes Drava water."
+ },
+ "04715": {
+  "cat": "Mixed",
+  "conf": "medium",
+  "ev": "„Valpovački sustav … osigurava distribucijom iz crpilišta Jarčevac (13 l/s), iz crpilišta Velimirovac (2 l/s) i iz crpilišta u Belišću (14 l/s)“ — 15 l/s from wells, 14 l/s from the Drava intake.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "Near 50/50: groundwater slightly ahead; no single kind above 50% with confidence."
+ },
+ "00167": {
+  "cat": "Surface water",
+  "conf": "high",
+  "ev": "„Sustav Belišća se opskrbljuje sa zahvata vode na rijeci Dravi kapaciteta 56 l/s.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "River intake."
+ },
+ "02577": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Vodoopskrbni sustav Belišće baziran je na vodozahvatu vode na rijeci Dravi u krugu Kombinata Belišće, a obuhvaća Belišće, Bistrinci, Gat, Kitišanci, Tiborjanci, Veliškovci, Črnkovci, Kunišinci…“ — Črnkovci and Kunišinci are settlements of Marijanci.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "Only part of the municipality is on the Drava-based Belišće system."
+ },
+ "00132": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Sustav vodoopskrbe Beli Manastir se opskrbljuje sa crpilišta Livade kapaciteta 42 l/s“.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "00663": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Vodoopskrbni sustav Darda funkcionira preko crpilišta Konkološ kapaciteta 75 l/s“.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "00647": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Na sustav su spojena i naselja Čeminac i Novi Čeminac koja spadaju u vodoopskrbni sustav Beli Manastir“ (crpilište Livade).",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": ""
+ },
+ "03468": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Za vodoopskrbu mjesta Kneževo i Popovac koristi se zdenac načinjen u mjestu Kneževo.“",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "Well in a neighbouring settlement."
+ },
+ "00027": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "00213": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "00230": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "00914": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "01112": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "01163": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "01244": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "01953": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "02712": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "03255": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "03271": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "03409": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "03816": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "04618": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "04855": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05177": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05762": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05789": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "05797": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "06092": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ },
+ "06149": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "The county water-supply plan describes every supply system in Osijek-Baranja as drawing from well fields („crpilišta“); the only surface-water intake it names is the Drava intake at Belišće. No separate intake is named for this municipality.",
+  "src": "Hrvatske vode — Novelacija plana razvitka vodoopskrbe Osječko-baranjske županije (Hidroing, Osijek, 2010)",
+  "url": "https://www.voda.hr/sites/default/files/2021-11/i-1064-09-novelacija_plana_razvitka_obz.pdf",
+  "year": "2010",
+  "status": "found",
+  "note": "County-level (system inventory), not a municipality-specific intake statement."
+ }
+}
