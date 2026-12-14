@@ -15,3 +15,6 @@ data/search/**/crawl*.json
 
 # Manuscript drafts are kept out of the public repository
 manuscript/
+
+# agent worktrees (see CONTRIBUTING.md)
+.worktrees/

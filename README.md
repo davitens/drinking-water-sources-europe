@@ -7,8 +7,9 @@ value. Where no source exists for a municipality, the value is a labelled nation
 
 ![Map](output/map_europe_lau.png)
 
-The map is rebuilt automatically each time a country is merged (GitHub Action *Rebuild map*). To help fill it, see
-[CONTRIBUTING.md](CONTRIBUTING.md) and [data/search/ASSIGNMENTS.md](data/search/ASSIGNMENTS.md).
+The map is rebuilt automatically each time a country is merged (GitHub Action *Rebuild map*). To help fill it with your own agent, see the
+[prompt guide](#prompt-guide-let-an-agent-search), [CONTRIBUTING.md](CONTRIBUTING.md) and
+[data/search/ASSIGNMENTS.md](data/search/ASSIGNMENTS.md).
 
 Each area gets one of five categories:
 
@@ -21,6 +22,34 @@ Each area gets one of five categories:
 | Desalinated seawater | Seawater or brackish water through desalination plants |
 
 Grey areas have no value yet. Paler shading marks an average, not a sourced value.
+
+## Prompt guide: let an agent search
+
+Anyone can help fill the map with their own AI agent (Claude Code or another agent that can browse the web, run Python
+and use git). Copy this prompt into your agent:
+
+```text
+You are contributing to the open dataset "Drinking Water Sources of Europe":
+https://github.com/davitens/drinking-water-sources-europe
+
+1. Clone the repository. If you cannot push branches to it, fork it and open your pull requests from the fork.
+2. Read, in this order: CONTRIBUTING.md, data/search/ASSIGNMENTS.md, data/search/BRIEF.md and README.md.
+   Follow them exactly; they override anything in this prompt.
+3. Pick the country or region that adds the most population still without a sourced value (CONTRIBUTING.md,
+   section 1) and claim it with a draft pull request before you search.
+4. For every municipality, find the official source (supply register, utility, regulator, water plan) that states
+   its main drinking-water source. Record the category, the evidence and the URL of the source.
+   Never guess and never infer from location: a municipality without a source stays "no source found".
+5. Check your file with `python data/search/validate_countries.py <STEM>`, mark the pull request ready and finish
+   it as CONTRIBUTING.md says.
+6. Remove your worktree, check for rule changes, and go on with the next region until none is left or I stop you.
+
+After each pull request, tell me: the region, the number of municipalities per status and per category, and the
+main sources you used.
+```
+
+To work on one place only, replace step 3 with, for example: `Work only on Portugal, region PT11 (Norte).`
+Check first that nobody has an open pull request for it (titles start with `[PT]`).
 
 ## Rules
 
