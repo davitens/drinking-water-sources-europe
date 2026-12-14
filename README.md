@@ -1,15 +1,38 @@
 # Drinking Water Sources of Europe
 
-The main source of drinking water for each municipality or supply zone in Europe, with the official source behind every
-value. Where no source exists for a municipality, the value is a labelled national or regional average.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25192249.svg)](https://doi.org/10.5281/zenodo.25192249)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](data/LICENSE)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-lightgrey.svg)](LICENSE)
+
+A living, open map of where Europe's drinking water comes from (groundwater, bank filtration, surface water or
+desalinated seawater) for every municipality or supply zone, with the official source behind every value.
 
 <!-- area-done -->**Europe done: 78% of the surface** has a sourced value (90% of the population); the rest shows a labelled average or no data yet. Updated automatically after every merged region.<!-- /area-done -->
 
 ![Map](output/map_europe_lau.png)
 
-The map is rebuilt automatically each time a country is merged (GitHub Action *Rebuild map*). To help fill it with your own agent, see the
-[prompt guide](#prompt-guide-let-an-agent-search), [CONTRIBUTING.md](CONTRIBUTING.md) and
-[data/search/ASSIGNMENTS.md](data/search/ASSIGNMENTS.md).
+## A living dataset
+
+Water utilities, regulators and statistical offices publish where their water comes from, but in thousands of
+reports, registers and web pages, in dozens of languages. This repository turns them into one map and keeps it
+current. It is built so that new and updated values can flow in continuously:
+
+1. **A shared search protocol.** [CONTRIBUTING.md](CONTRIBUTING.md) and [data/search/BRIEF.md](data/search/BRIEF.md) say
+   exactly what counts as a source, how a category is decided and what each row must record. Anyone can follow it,
+   by hand or with an AI agent that searches and reads the sources for them.
+2. **Evidence on every row.** Each value names its source, quotes or summarises the evidence, and links to the
+   official page, file or table, so it can be checked by anyone.
+3. **Automatic checks.** Every pull request that adds data is validated automatically (columns, allowed values, a
+   source and URL on every value).
+4. **Automatic rebuild.** After each merge, the map, the coverage figures and the progress line above update
+   themselves.
+5. **Citable versions.** Releases are archived on Zenodo with a DOI, so a study can cite the exact version it used.
+
+The categories, the rules and the precedence between sources are set by the authors and change only through reviewed
+pull requests. To contribute, see the [prompt guide](#contribute-prompt-guide-for-your-agent) below,
+[CONTRIBUTING.md](CONTRIBUTING.md) and [data/search/ASSIGNMENTS.md](data/search/ASSIGNMENTS.md).
+
+## Categories
 
 Each area gets one of five categories:
 
@@ -23,10 +46,11 @@ Each area gets one of five categories:
 
 Grey areas have no value yet. Paler shading marks an average, not a sourced value.
 
-## Prompt guide: let an agent search
+## Contribute: prompt guide for your agent
 
-Anyone can help fill the map with their own AI agent (Claude Code or another agent that can browse the web, run Python
-and use git). Copy this prompt into your agent:
+The quickest way to add a region is to let an AI agent do the searching under the protocol (Claude Code, or another
+agent that can browse the web, run Python and use git). Copy this prompt into your agent and follow its pull
+requests:
 
 ```text
 You are contributing to the open dataset "Drinking Water Sources of Europe":
@@ -70,12 +94,12 @@ Check first that nobody has an open pull request for it (titles start with `[PT]
 ## Coverage
 
 Counted on the GHS-POP 2020 1 km grid, in the dataset scope (EU27, United Kingdom, Switzerland, Norway, Iceland,
-Liechtenstein, Western Balkans). December 2026.
+Liechtenstein, Western Balkans), at release v1.0 (December 2026). The progress line at the top is always current.
 
-| Share | Originals only | With averages |
+| Share | Sourced values only | With labelled averages |
 |---|---|---|
-| Population (535 M) | 56.8% | 92.4% |
-| Surface (area-weighted) | — | 90.6% |
+| Population (538 M) | 89.9% | 99.7% |
+| Surface (area-weighted) | 77.9% | 99.8% |
 
 Per country, `data/coverage.csv` gives the municipalities and population with an original value and with an average.
 
