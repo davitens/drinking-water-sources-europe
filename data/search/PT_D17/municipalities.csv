@@ -1,0 +1,198 @@
+country,lau_id,municipality,population
+PT,170101,Alijó,2635.0
+PT,170107,Favaios,1064.0
+PT,170108,Pegarinhos,465.0
+PT,170109,Pinhão,648.0
+PT,170112,Sanfins do Douro,1495.0
+PT,170113,Santa Eugénia,333.0
+PT,170114,São Mamede de Ribatua,728.0
+PT,170116,Vila Chã,533.0
+PT,170117,Vila Verde,622.0
+PT,170118,Vilar de Maçada,915.0
+PT,170120,União das freguesias de Carlão e Amieiro,800.0
+PT,170121,União das freguesias de Castedo e Cotas,618.0
+PT,170122,União das freguesias de Pópulo e Ribalonga,508.0
+PT,170123,"União das freguesias de Vale de Mendiz, Casal de Loivos e Vilarinho de Cotas",578.0
+PT,170203,Beça,843.0
+PT,170208,Covas do Barroso,262.0
+PT,170210,Dornelas,338.0
+PT,170213,Pinho,401.0
+PT,170215,Sapiãos,488.0
+PT,170217,Alturas do Barroso e Cerdedo,544.0
+PT,170218,Ardãos e Bobadela,579.0
+PT,170219,Boticas e Granja,1510.0
+PT,170220,"Codessoso, Curros e Fiães do Tâmega",298.0
+PT,170221,Vilar e Viveiro,487.0
+PT,170301,Águas Frias,746.0
+PT,170302,Anelhe,476.0
+PT,170305,Bustelo,519.0
+PT,170309,Cimo de Vila da Castanheira,479.0
+PT,170310,Curalha,469.0
+PT,170312,Ervededo,646.0
+PT,170313,Faiões,873.0
+PT,170314,Lama de Arcos,316.0
+PT,170316,Mairos,344.0
+PT,170317,Moreiras,273.0
+PT,170318,Nogueira da Montanha,529.0
+PT,170320,Oura,602.0
+PT,170321,Outeiro Seco,938.0
+PT,170322,Paradela,262.0
+PT,170324,Redondelo,527.0
+PT,170327,Sanfins,236.0
+PT,170329,Santa Leocádia,324.0
+PT,170330,Santo António de Monforte,454.0
+PT,170331,Santo Estêvão,607.0
+PT,170333,São Pedro de Agostém,1419.0
+PT,170334,São Vicente,227.0
+PT,170340,Tronco,218.0
+PT,170341,Vale de Anta,1543.0
+PT,170343,Vila Verde da Raia,993.0
+PT,170344,Vilar de Nantes,2084.0
+PT,170345,Vilarelho da Raia,558.0
+PT,170347,Vilas Boas,195.0
+PT,170348,Vilela Seca,276.0
+PT,170349,Vilela do Tâmega,409.0
+PT,170350,Santa Maria Maior,12019.0
+PT,170353,Planalto de Monforte (União das freguesias de Oucidres e Bobadela),299.0
+PT,170354,União das freguesias da Madalena e Samaiões,2669.0
+PT,170355,"União das freguesias das Eiras, São Julião de Montenegro e Cela",970.0
+PT,170356,União das freguesias de Calvão e Soutelinho da Raia,503.0
+PT,170357,União das freguesias de Loivos e Póvoa de Agrações,739.0
+PT,170358,União das freguesias de Santa Cruz/Trindade e Sanjurge,3430.0
+PT,170359,União das freguesias de Soutelo e Seara Velha,515.0
+PT,170360,União das freguesias de Travancas e Roriz,566.0
+PT,170361,"Vidago (União das freguesias de Vidago, Arcossó, Selhariz e Vilarinho das Paranheiras)",1991.0
+PT,170401,Barqueiros,701.0
+PT,170402,Cidadelhe,171.0
+PT,170403,Oliveira,391.0
+PT,170407,Vila Marim,1243.0
+PT,170408,Mesão Frio (Santo André),1927.0
+PT,170501,Atei,1352.0
+PT,170502,Bilhó,546.0
+PT,170505,São Cristóvão de Mondim de Basto,3273.0
+PT,170508,Vilar de Ferreiros,1136.0
+PT,170509,União das freguesias de Campanhó e Paradança,721.0
+PT,170510,União das freguesias de Ermelo e Pardelhas,465.0
+PT,170601,Cabril,553.0
+PT,170603,Cervos,271.0
+PT,170604,Chã,748.0
+PT,170607,Covelo do Gerês,194.0
+PT,170609,Ferral,397.0
+PT,170612,Gralhas,208.0
+PT,170616,Morgade,228.0
+PT,170618,Negrões,177.0
+PT,170619,Outeiro,156.0
+PT,170623,Pitões das Junias,161.0
+PT,170625,Reigoso,167.0
+PT,170626,Salto,1429.0
+PT,170627,Santo André,218.0
+PT,170629,Sarraquinhos,294.0
+PT,170631,Solveira,154.0
+PT,170632,Tourém,151.0
+PT,170635,Vila da Ponte,178.0
+PT,170636,"União das freguesias de Cambeses do Rio, Donões e Mourilhe",309.0
+PT,170637,União das freguesias de Meixedo e Padornelos,333.0
+PT,170638,União das freguesias de Montalegre e Padroso,1923.0
+PT,170639,"União das freguesias de Paradela, Contim e Fiães",308.0
+PT,170640,União das freguesias de Sezelhe e Covelães,277.0
+PT,170641,União das freguesias de Venda Nova e Pondras,393.0
+PT,170642,União das freguesias de Viade de Baixo e Fervidelas,762.0
+PT,170643,União das freguesias de Vilar de Perdizes e Meixide,548.0
+PT,170701,Candedo,1002.0
+PT,170703,Fiolhoso,452.0
+PT,170704,Jou,654.0
+PT,170705,Murça,2136.0
+PT,170708,Valongo de Milhais,329.0
+PT,170710,União das freguesias de Carva e Vilares,472.0
+PT,170711,União das freguesias de Noura e Palheiros,907.0
+PT,170802,Fontelas,781.0
+PT,170805,Loureiro,1154.0
+PT,170809,Sedielos,911.0
+PT,170810,Vilarinho dos Freires,950.0
+PT,170813,União das freguesias de Galafura e Covelinhas,886.0
+PT,170814,União das freguesias de Moura Morta e Vinhós,1024.0
+PT,170815,União das freguesias de Peso da Régua e Godim,9959.0
+PT,170816,União das freguesias de Poiares e Canelas,1466.0
+PT,170901,Alvadia,196.0
+PT,170902,Canedo,390.0
+PT,170906,Santa Marinha,558.0
+PT,170908,União das freguesias de Cerva e Limões,2615.0
+PT,170909,União das freguesias de Ribeira de Pena (Salvador) e Santo Aleixo de Além-Tâmega,2785.0
+PT,171001,Celeirós,222.0
+PT,171002,Covas do Douro,444.0
+PT,171004,Gouvinhas,267.0
+PT,171005,Parada de Pinhão,309.0
+PT,171007,Paços,762.0
+PT,171009,Sabrosa,1202.0
+PT,171011,São Lourenço de Ribapinhão,407.0
+PT,171013,Souto Maior,487.0
+PT,171014,Torre do Pinhão,342.0
+PT,171015,Vilarinho de São Romão,294.0
+PT,171016,"União das freguesias de Provesende, Gouvães do Douro e São Cristóvão do Douro",612.0
+PT,171017,União das freguesias de São Martinho de Antas e Paradela de Guiães,1013.0
+PT,171101,Alvações do Corgo,477.0
+PT,171102,Cumieira,1146.0
+PT,171103,Fontes,835.0
+PT,171106,Medrões,505.0
+PT,171110,Sever,714.0
+PT,171111,União das freguesias de Lobrigos (São Miguel e São João Baptista) e Sanhoane,3010.0
+PT,171112,União das freguesias de Louredo e Fornelos,669.0
+PT,171201,Água Revés e Crasto,342.0
+PT,171203,Algeriz,570.0
+PT,171205,Bouçoães,419.0
+PT,171206,Canaveses,237.0
+PT,171209,Ervões,636.0
+PT,171211,Fornos do Pinhal,320.0
+PT,171212,Friões,619.0
+PT,171215,Padrela e Tazem,359.0
+PT,171216,Possacos,446.0
+PT,171217,Rio Torto,362.0
+PT,171219,Santa Maria de Emeres,406.0
+PT,171220,Santa Valha,415.0
+PT,171221,Santiago da Ribeira de Alhariz,603.0
+PT,171222,São João da Corveira,537.0
+PT,171223,São Pedro de Veiga de Lila,304.0
+PT,171224,Serapicos,246.0
+PT,171227,Vales,257.0
+PT,171229,Vassal,460.0
+PT,171230,Veiga de Lila,261.0
+PT,171231,Vilarandelo,984.0
+PT,171232,Carrazedo de Montenegro e Curros,1780.0
+PT,171233,"Lebução, Fiães e Nozelos",784.0
+PT,171234,Sonim e Barreiros,450.0
+PT,171235,Tinhela e Alvarelhos,333.0
+PT,171236,Valpaços e Sanfins,4752.0
+PT,171302,Alfarela de Jales,401.0
+PT,171303,Bornes de Aguiar,2057.0
+PT,171304,Bragado,544.0
+PT,171305,Capeludos,440.0
+PT,171310,Soutelo de Aguiar,638.0
+PT,171311,Telões,1485.0
+PT,171312,Tresminas,415.0
+PT,171313,Valoura,376.0
+PT,171314,Vila Pouca de Aguiar,3303.0
+PT,171315,Vreia de Bornes,652.0
+PT,171316,Vreia de Jales,967.0
+PT,171317,Sabroso de Aguiar,684.0
+PT,171319,Alvão,875.0
+PT,171320,União das freguesias de Pensalvos e Parada de Monteiros,350.0
+PT,171401,Abaças,965.0
+PT,171403,Andrães,1389.0
+PT,171404,Arroios,1117.0
+PT,171406,Campeã,1375.0
+PT,171409,Folhadela,2261.0
+PT,171410,Guiães,478.0
+PT,171414,Lordelo,3169.0
+PT,171415,Mateus,3400.0
+PT,171416,Mondrões,1065.0
+PT,171420,Parada de Cunhos,1939.0
+PT,171426,Torgueda,1382.0
+PT,171429,Vila Marim,1742.0
+PT,171431,União das freguesias de Adoufe e Vilarinho de Samardã,2895.0
+PT,171432,União das freguesias de Borbela e Lamas de Olo,2761.0
+PT,171433,União das freguesias de Constantim e Vale de Nogueiras,1856.0
+PT,171434,União das freguesias de Mouçós e Lamares,3402.0
+PT,171435,União das freguesias de Nogueira e Ermida,964.0
+PT,171436,"União das freguesias de Pena, Quintã e Vila Cova",819.0
+PT,171437,União das freguesias de São Tomé do Castelo e Justes,1283.0
+PT,171438,Vila Real,17588.0
