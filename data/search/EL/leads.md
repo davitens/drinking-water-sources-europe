@@ -20,8 +20,19 @@ answer (2026-12-10) plus the maintainer's earlier notes; each opened and checked
 
 ## What this means for the search
 
-- No open national table gives the source per municipality. Search per municipality (`units/EL.csv`, 333 dimoi),
-  largest first, starting with the DEYA's own site ("Ύδρευση", "πηγές υδροδότησης", "γεωτρήσεις", "πηγές").
-- Attica: EYDAP's statement plus its served areas (above).
-- Thessaloniki: EYATH (https://www.eyath.gr/), Aliakmonas river and boreholes; check its own shares.
-- Check the River Basin Management Plans first if you have time left: they could cover the whole country at once.
+- Done (2026-12-21): every region has a search file. The river basin plans (`EL/rbmp_extract.py`,
+  `EL/rbmp_region.py`) set 308 of 333 municipalities, 94% of the population. Attica and Thessaloniki also used the
+  EYDAP and EYATH statements.
+- **Further refinement: search the 25 municipalities that are left one by one**, largest first, starting with the
+  DEYA's or the municipality's own site ("Ύδρευση", "πηγές υδροδότησης", "γεωτρήσεις", "αφαλάτωση"). The region-wide
+  sources have nothing more to give for them. Each region's README gives the reason for each one.
+  - needs check, shares unknown: Kifisia (EL-4605), Pylaia-Chortiatis (EL-0712), Delta (EL-0704),
+    Oraiokastro (EL-0714), Alexandreia (EL-0802, plan figures do not add up), Metsovo (EL-1807).
+  - needs check, coastal water body as main source (the plan does not say it is desalinated; check for desalination
+    plants): Argostoli (EL-3501), Lixouri (EL-3502), Sami (EL-3503), Ithaca (EL-3401), Skyros (EL-2908),
+    Alonnisos (EL-2502), Hydra (EL-5202).
+  - no source found (provider not in any plan, or nothing stated): Komotini (EL-0101), Thermaikos (EL-0705),
+    Lagkadas (EL-0709), Chalkidona (EL-0713), West Lesvos (EL-5302), Agia Varvara (EL-4702), Volvi (EL-0703),
+    Didymoteicho (EL-0302), Platanias (EL-7406), Rigas Feraios (EL-2405), Paxoi (EL-3202), Mount Athos (EL-9901).
+- Rows set from the plans (notes start `region-wide: RBMP`) can also be checked one by one later: the figures are
+  for 2020/2021 abstractions, and water bought from another provider is only in the plans for EL07 (EYDAP).
