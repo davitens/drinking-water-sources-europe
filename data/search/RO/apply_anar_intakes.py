@@ -34,10 +34,11 @@ ZIP = PAGE + "/resource/894d0009-19cc-44c1-b590-015dade0fa54/download/captari.zi
 NAME = "ANAR, Zone protejate: Captari de apă destinate potabilizării (data.gov.ro)"
 KIND = {"GW": "Groundwater", "RW": "Surface water", "LW": "Surface water"}
 # Private, industrial and institutional intakes are not the public supply; a company intake counts only for a
-# water or communal-services utility; a named reservoir ("Acumulare …") usually feeds a city, not the commune
+# water or communal-services utility; a named reservoir ("Acumulare …") usually feeds a city, not the commune;
+# intakes "in executie" (being built), "in conservare" (mothballed) or "rezerva" (backup) are not the current supply
 NOT_PUBLIC = (r"dezafect|hotel|pensiun|\bferm[aei]?\b|fabric|\bind\b|industr|spital|manast|cabana|motel|camping|tabara|"
               r"scoala|\bum\s?\d|militar|abator|\blact|\blapte\b|\bcarne\b|\bbere\b|mobila|ciment|\bmina\b|cariera|"
-              r"plasament|agro|avicol|\bpui\b|vinalcool|peco|benzinar|\bsca\b|imbuteliere|^acumulare|^lac\b|brutar|vama|frontier|sanatate|cooperativ|sucuri|platforma|transare|\bf\b")
+              r"plasament|agro|avicol|\bpui\b|vinalcool|peco|benzinar|\bsca\b|imbuteliere|^acumulare|^lac\b|brutar|vama|frontier|sanatate|cooperativ|sucuri|platforma|transare|\bf\b|in executie|in conservare|rezerva")
 UTILITY = (r"(?<!cu )\bapa\b|aquaserv|apaserv|aqua calimani|servicii|gospodari|comunal|utilit|harviz|\bgo\b|"
            r"nova apa|vital|aquabis")
 

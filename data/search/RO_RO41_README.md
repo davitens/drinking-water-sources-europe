@@ -128,3 +128,19 @@ The 177 rows without a source are the communes no county document names:
 | Municipiul Motru | Groundwater / medium | DSP Gorj 2024 | "MOTRU : profunzime;15 foraje de mare adancime" present; deep boreholes = groundwater. |
 | Municipiul Calafat | Surface water / high | CAO UAT table + Dolj PATJ | CAO table row 11: "sursa de suprafata- fluviul Dunarea"; PATJ: "utilizează ca sursă de apă fluviul Dunărea". |
 | Oraș Horezu | Surface water / medium | Vâlcea strategy 2023-2030 | "Sursa Rimești - surse de suprafață ce asigură alimentarea orașului Horezu și a localităților limitrofe" present; surface intakes. |
+
+## Follow-up, 2026-12-22: ANAR drinking-water protection zones
+
+76 `not searched (time box)` rows were typed (234,888 people): **70 Groundwater**, **6 Surface water**, all
+`low` confidence, notes starting `region-wide: ANAR drinking-water protection zones`. Script and rule:
+`python data/search/RO/apply_anar_intakes.py RO_RO41 <LAU_RG_01M_2021_4326.shp>`, described in `RO_RO12_README.md`
+(follow-up section) and `RO/leads.md`. In short: a unit is typed when every public drinking-water protection zone whose
+name contains the unit's name, and which lies in it, is of one kind (EU code GW = groundwater, RW/LW = surface); private,
+industrial and institutional intakes are dropped first. Agreement with the Romanian rows already typed from other sources
+is 92%; the misses are mostly suburban communes that also take a city's surface water.
+
+Largest typed: Şimian, Oraş Turceni, Bâlteni, Băleşti (Groundwater); Padeş, Baia de Fier, Alunu, Peştişani (Surface water).
+Rechecked against the freshly downloaded layer (code and name): Şimian (ROAB02GW00090), Oraş Turceni (ROAB02GW00009), Bâlteni (ROAB02GW00014), Băleşti (ROAB02GW00157), Mihăeşti (ROAB03GW00083).
+
+After this pass: found 345 (1,851,571 people), needs check 2,
+no source found 101 (255,181 people), of which 101 still `not searched (time box)`.
