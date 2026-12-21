@@ -38,9 +38,11 @@ KIND = {"GW": "Groundwater", "RW": "Surface water", "LW": "Surface water"}
 # intakes "in executie" (being built), "in conservare" (mothballed) or "rezerva" (backup) are not the current supply
 NOT_PUBLIC = (r"dezafect|hotel|pensiun|\bferm[aei]?\b|fabric|\bind\b|industr|spital|manast|cabana|motel|camping|tabara|"
               r"scoala|\bum\s?\d|militar|abator|\blact|\blapte\b|\bcarne\b|\bbere\b|mobila|ciment|\bmina\b|cariera|"
-              r"plasament|agro|avicol|\bpui\b|vinalcool|peco|benzinar|\bsca\b|imbuteliere|^acumulare|^lac\b|brutar|vama|frontier|sanatate|cooperativ|sucuri|platforma|transare|\bf\b|in executie|in conservare|rezerva")
-UTILITY = (r"(?<!cu )\bapa\b|aquaserv|apaserv|aqua calimani|servicii|gospodari|comunal|utilit|harviz|\bgo\b|"
-           r"nova apa|vital|aquabis")
+              r"plasament|agro|avicol|\bpui\b|vinalcool|peco|benzinar|\bsca\b|imbuteliere|^acumulare|^lac\b|brutar|"
+              r"vama|frontier|sanatate|cooperativ|sucuri|platforma|transare|\bf\b|in executie|in conservare|rezerva|"
+              r"agrement|\bcentrul? de\b|medicin|universit|miniera|petroleum|club|cartier rezidential")
+UTILITY = (r"compania de apa|apa canal|apa tarnavei|apa prod|apa serv|aquaserv|apaserv|aqua calimani|aquatim|"
+           r"servicii|gospod|comunal|utilit|harviz|\bgo\b|nova apa|vital|aquabis|secom|edilaqua")
 
 
 def norm(s):
@@ -58,7 +60,7 @@ lau = lau[lau.CNTR_CODE == "RO"].to_crs(zones.crs)[["LAU_ID", "LAU_NAME", "geome
 j = gpd.sjoin(zones, lau, predicate="within")
 j["nm"] = j.nametext.map(norm)
 j = j[[re.search(rf"\b{re.escape(norm(l))}\b", n) is not None for l, n in zip(j.LAU_NAME, j.nm)]]
-j = j[~j.nm.str.contains(NOT_PUBLIC) & ~(j.nm.str.contains(r"\bsc\b|\bsrl\b|\bsa\b") &~j.nm.str.contains(UTILITY))]
+j = j[~j.nm.str.contains(NOT_PUBLIC) & ~(j.nm.str.contains(r"\bs ?c\b|\bsrl\b|\bsa\b") & ~j.nm.str.contains(UTILITY))]
 
 # Self-check: agreement with Romanian rows already typed from other sources (not from this rule)
 pred = j.groupby("LAU_ID").localid.agg(lambda s: set(s.str[6:8].map(KIND)))
