@@ -140,3 +140,19 @@ are mostly rural communes:
    50.0 l/s", "Valea Alba - 10.0 l/s", "Tur - 15.0 l/s" confirmed.
 5. **Sălacea** (Bihor, Groundwater): DSP Bihor 2024 report — "Zap afectat: Sălacea - Otomani / Sursa de
    apă: adâncime" confirmed.
+
+## Follow-up, 2026-12-22: ANAR drinking-water protection zones
+
+88 `not searched (time box)` rows were typed (283,850 people): **80 Groundwater**, **8 Surface water**, all
+`low` confidence, notes starting `region-wide: ANAR drinking-water protection zones`. Script and rule:
+`python data/search/RO/apply_anar_intakes.py RO_RO11 <LAU_RG_01M_2021_4326.shp>`, described in `RO_RO12_README.md`
+(follow-up section) and `RO/leads.md`. In short: a unit is typed when every public drinking-water protection zone whose
+name contains the unit's name, and which lies in it, is of one kind (EU code GW = groundwater, RW/LW = surface); private,
+industrial and institutional intakes are dropped first. Agreement with the Romanian rows already typed from other sources
+is 92%; the misses are mostly suburban communes that also take a city's surface water.
+
+Largest typed: Oraş Săcueni, Oraş Valea Lui Mihai, Oraş Livada, Diosig (Groundwater); Gilău, Bixad, Ruscova, Călineşti (Surface water).
+Rechecked against the freshly downloaded layer (code and name): Oraş Săcueni (ROAB08GW000051), Oraş Valea Lui Mihai (ROAB08GW002631), Gilău (ROAB09LW00016), Bixad (ROAB09RW00059), Oraş Livada (ROAB09GW0010).
+
+After this pass: found 235 (2,243,780 people), needs check 2,
+no source found 209 (567,247 people), of which 207 still `not searched (time box)`.
