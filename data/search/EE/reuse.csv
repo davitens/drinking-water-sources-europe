@@ -1,0 +1,4 @@
+source_name,terms_url,reuse,licence,quote,checked,notes
+"Keskkonnaagentuur (Keskkonnaportaal, Veekasutus API)",https://keskkonnaportaal.ee/et/avaandmed/veekasutuse-andmestik,allowed with conditions,CC-BY 4.0,"Litsents: CC-BY 4.0",2026-12-21,attribution required; dataset distributions table explicitly lists CC-BY 4.0 for Veekasutus (t_awtabel004_curr)
+"AS Tallinna Vesi",https://www.tallinnavesi.ee/en/water-consumer/drinking-water,not stated,,,2026-12-21,no licence or reuse terms stated on the drinking-water page
+"AS Narva Vesi",https://www.narvavesi.ee/,not stated,,"Autoriőigus © Narva Vesi AS",2026-12-21,footer shows copyright notice only; no licence or reuse terms page found
