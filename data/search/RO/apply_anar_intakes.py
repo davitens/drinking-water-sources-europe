@@ -37,7 +37,7 @@ KIND = {"GW": "Groundwater", "RW": "Surface water", "LW": "Surface water"}
 # water or communal-services utility; a named reservoir ("Acumulare …") usually feeds a city, not the commune
 NOT_PUBLIC = (r"dezafect|hotel|pensiun|\bferm[aei]?\b|fabric|\bind\b|industr|spital|manast|cabana|motel|camping|tabara|"
               r"scoala|\bum\s?\d|militar|abator|\blact|\blapte\b|\bcarne\b|\bbere\b|mobila|ciment|\bmina\b|cariera|"
-              r"plasament|agro|avicol|\bpui\b|vinalcool|peco|benzinar|\bsca\b|imbuteliere|^acumulare|^lac\b")
+              r"plasament|agro|avicol|\bpui\b|vinalcool|peco|benzinar|\bsca\b|imbuteliere|^acumulare|^lac\b|brutar|vama|frontier|sanatate|cooperativ|sucuri|platforma|transare|\bf\b")
 UTILITY = (r"(?<!cu )\bapa\b|aquaserv|apaserv|aqua calimani|servicii|gospodari|comunal|utilit|harviz|\bgo\b|"
            r"nova apa|vital|aquabis")
 
