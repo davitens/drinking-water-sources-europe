@@ -33,6 +33,8 @@ BOUNDS = {
            ROOT / "data" / "search" / "BA" / "municipalities.csv"),
     # ONS Local Authority Districts Dec 2025, ultra generalised (BUC), Scotland and Northern Ireland only (OGL v3)
     "GB": (ROOT / "data" / "search" / "GB" / "ons_lad_dec2025_buc_sct_ni.geojson", "LAD25CD", None),
+    # geoBoundaries gbOpen XKX ADM2 (XKX-ADM2-46174442), simplified, 38 municipalities (CC BY-SA 2.0)
+    "XK": (ROOT / "data" / "search" / "XK" / "gb_xkx_adm2_simplified.geojson", "shapeID", None),
 }
 
 
