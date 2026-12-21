@@ -10,7 +10,8 @@ pages and local news. A row is kept only if its status is "found" with a categor
 source found" rows are left out. Confidence and notes go into the evidence column (many rows are utility-level, see
 the country READMEs).
 
-Countries with GISCO LAU units join on LAU_ID. Countries without (Montenegro, Bosnia and Herzegovina) are written as polygons from the
+Countries with GISCO LAU units join on LAU_ID. Countries without (Montenegro, Bosnia and Herzegovina, the UK's Scotland
+and Northern Ireland council areas) are written as polygons from the
 boundary layer the search used (BOUNDS), so build_map.py draws them like the zone layers.
 
 Outputs: data/places_search_communes.csv (value_type original), data/places_<cc>_search_zones.gpkg
@@ -30,6 +31,8 @@ BOUNDS = {
     "ME": (ROOT / "data" / "search" / "ME" / "gb_mne_adm1.geojson", "shapeISO", None),  # geoBoundaries MNE ADM1 2017
     "BA": (ROOT / "data" / "search" / "BA" / "bih_adm3.geojson", "shapeID",               # geoBoundaries BIH ADM3
            ROOT / "data" / "search" / "BA" / "municipalities.csv"),
+    # ONS Local Authority Districts Dec 2025, ultra generalised (BUC), Scotland and Northern Ireland only (OGL v3)
+    "GB": (ROOT / "data" / "search" / "GB" / "ons_lad_dec2025_buc_sct_ni.geojson", "LAD25CD", None),
 }
 
 
