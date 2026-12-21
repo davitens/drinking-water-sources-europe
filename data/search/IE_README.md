@@ -7,32 +7,41 @@ statements are in the script; `IE/municipalities.csv` is the search list).
 
 | Status | Electoral areas |
 |---|---|
-| found, Surface water (low) | 36: Dublin's four councils (31 areas, River Liffey); Cork City (5 areas, River Lee) |
-| found, Surface water (medium) | 9: Galway City (3, River Corrib), Limerick City (3, River Shannon), Waterford City and Tramore (3, Rivers Clodiagh and Mahon, Ballyshunnock impoundment) |
-| no source found | 121: `not searched (time box)` |
+| found, cities (#39) | 45: Dublin's four councils (31, River Liffey, low); Cork City (5, River Lee, low); Galway, Limerick and Waterford cities (9, medium) |
+| found, Surface water, town supplies | 44 (17 medium, 27 low), e.g. Tuam (Lough Corrib), Mullingar (Lough Owel), Dundalk South (River Fane), Navan (Rivers Blackwater and Boyne), Kilkenny (River Nore), Tralee and Killarney (Lough Guitane) |
+| found, Groundwater, town supplies | 19 (4 medium, 15 low), e.g. Ennis (Drumcliff spring), Portlaoise (nine boreholes), Arklow (Woodenbridge wellfield), Dungarvan (four boreholes) |
+| found, Mixed / Bank filtration | 3 low: Enniscorthy (River Slaney and boreholes), Ardee (River Dee and a borehole), Fermoy (infiltration gallery on the Blackwater) |
+| no source found | 55: `not searched (time box)` |
 
-45 of 166 areas found, 1.8 million of 4.76 million people (38%). The other 121 keep the county averages of
+111 of 166 areas found, 3.44 million of 4.76 million people (72%). The other 55 keep the county averages of
 `scripts/build_ie.py` on the map.
 
 ## How it was set
-- Region-wide pass from supply statements (notes start `region-wide: city supply statements`):
-  - Dublin: Uisce Éireann, "The River Liffey supplies 85% of the water requirements for 1.7 million people in Dublin,
-    Meath, Kildare and Wicklow" (https://www.water.ie/projects/national-projects/water-supply-project-east-1). Applied to
-    all 31 areas of Dublin City, Fingal, South Dublin and Dún Laoghaire-Rathdown: utility-level, low.
-  - Cork City: EPA audits of the city's two supplies, both River Lee (Lee Road: 87,265 people; Inniscarra, Cork City and
-    Harbour). Which supply serves which area is not stated: utility-level, low.
-  - Galway, Limerick, Waterford: a statement naming the city and its source (Uisce Éireann news, the city council, the
-    EPA East Waterford audits): medium.
-- Every quote was checked against the opened page or PDF text.
+- Cities: supply statements of Uisce Éireann, the city councils and the EPA (notes `region-wide: city supply
+  statements`), see #39.
+- Town supplies (notes `region-wide: EPA audit reports`), largest areas first:
+  - Inputs: the EPA audit reports (1,150 site-visit reports listed on epa.ie by council; the first three pages of each
+    PDF were read) and the EPA register of public schemes for 2024 (SAFER, downloaded by a person in a browser; not
+    committed). `IE/match_schemes.py` lists, per area, the public schemes of its council named after a place in the
+    area's name or named in an audit introduction that names the area's town, with the audits' source sentences.
+  - Each candidate was then read and chosen by hand: the area gets the category of the supply of its main town when the
+    audit states that supply's sources. A river or lake is Surface water, boreholes or springs Groundwater, both with
+    no share given Mixed (a river with a 10% borehole stays Surface water).
+  - Confidence: medium when the cited supplies serve at least half of the area's 2021 population, otherwise low; low
+    as well for Tralee, Killarney and Castleisland (one supply shared by the three) and the two Sligo areas (the audit
+    does not name the towns served). The notes give the people served and the area's population.
+  - Utility-level: an area also has villages on other public supplies, group water schemes or private wells.
+- Every quote (72) was checked against the text of its audit PDF.
 
-## Not covered
-- The EPA register of all public schemes (source type, population, county) is behind a bot check
-  (eparesearch.epa.ie, Azure WAF JS challenge) and was not read. A person can download it; it names schemes and
-  counties, not electoral areas.
-- Kildare, Meath and Wicklow areas partly on the Greater Dublin supply: not set, the statement does not say which.
-- Cork harbour towns (Carrigaline, Cobh, Midleton) are probably on the Cork City and Harbour supply (River Lee), but
-  no page opened names them.
-- Group water schemes and private wells (rural) are not public supplies and not counted.
+## Not covered (55 areas)
+- No candidate supply, or no audit stating its source: e.g. Naas, Newbridge, Maynooth, Celbridge, Leixlip, Clane,
+  Kildare, Athy (Kildare; Poulaphouca, Leixlip and Barrow regional supplies, "Mixture" in the register, no audit text
+  naming their sources was found in the first pages), Bray (Wicklow), Drogheda, Letterkenny, Castlebar.
+- Candidates of both kinds with no share (e.g. Carlow: River Burren and Oak Park boreholes; Mallow: River Clyda and Box
+  Cross boreholes; Gorey; Gort-Kinvara; Cappamore-Kilmallock), or a supply only partly described (Laytown-Bettystown:
+  half from Kiltrough boreholes, half from Staleen WTP; Ashbourne/Ratoath: Rath WTP supplies "in part").
+- Cork harbour towns (Carrigaline, Cobh) are probably on the Cork Harbour and City supply, but no page opened names
+  them.
 
 ## Reuse terms
-All five sources `not checked` (`IE/reuse.csv`).
+All sources `not checked` (`IE/reuse.csv`).
