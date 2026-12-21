@@ -26,9 +26,11 @@ of municipalities, towns and communes of the six counties (e.g. Alba 78 = 4 muni
 
 | Status | Rows | Population |
 |---|---|---|
-| found | 149 | 1,638,629 (63%) |
+| found | 221 | 1,973,676 (75%) |
 | needs check | 13 | 103,626 |
-| no source found | 252 | 877,791 |
+| no source found | 180 | 541,744 |
+
+(After the December 2026 follow-up, below. First pass: 149 found, 252 no source found.)
 
 Category (found rows): **Surface water 124**, **Groundwater 25**, Mixed 0.
 Confidence: low 49, medium 100, high 1.
@@ -174,3 +176,31 @@ of them:
 - `data/search/RO_RO12/make_csv.py` — writes the CSV from the parsed sources and the decision tables
 
 Downloaded PDFs are not committed (git-ignored); their URLs are above.
+
+## Follow-up, 2026-12-22: ANAR drinking-water protection zones
+
+72 of the 239 `not searched (time box)` rows were typed (335,047 people): **62 Groundwater, 10 Surface water**,
+all `low` confidence, notes starting `region-wide: ANAR drinking-water protection zones`. Script:
+`python data/search/RO/apply_anar_intakes.py RO_RO12 <LAU_RG_01M_2021_4326.shp>` (shared by all Romanian regions).
+
+- **Source:** ANAR, "Captări de apă destinate potabilizării" (data.gov.ro, CC BY 4.0), the 3,577 sanitary
+  protection zones of drinking-water intakes. The zone's EU code gives the water body kind (GW groundwater,
+  RW river, LW lake); its name usually says whose supply it is, e.g. "Alimentare Cu Apa Zarnesti Izvoare
+  Gura Raului" (ROAB03GW00046), "Sc Compania Aquaserv Sa Tg Mures Suc Ludus Iernut Mures" (ROAB07RW00016).
+- **Rule:** a LAU is typed when every zone whose name contains the LAU's name, and which lies in that LAU, is of
+  one kind. The location only separates communes with the same name; a zone is never assigned by location
+  alone (CONTRIBUTING: protected areas are "wrong level" when matched by location only).
+- **Dropped first:** zones named as farms, factories, bottlers, hospitals, hotels, army units, and companies
+  (SC, SRL, SA) that are not water or communal-services utilities; reservoirs named "Acumulare …", which feed
+  cities.
+- **Accuracy:** the script compares the rule with every Romanian row already typed from other sources:
+  1,040 rows, 92% agree. The misses are mostly suburban communes with their own wells that also take a city's
+  surface water (Ilfov, around Brașov and Timișoara), so a typed commune near a city may be `Mixed` in reality.
+
+Largest typed: Zărnești, Râșnov, Tălmaciu, Cristian (Groundwater); Gheorgheni, Toplița, Cristuru Secuiesc,
+Sovata, Iernut (Surface water). Rechecked against the freshly downloaded layer: Zărnești (ROAB03GW00046),
+Gheorgheni (ROAB07RW00001), Toplița (ROAB07RW00002_3), Iernut (ROAB07RW00016), Dumbrăveni (ROAB07GW00022).
+
+Still `no source found`: 167 unsearched rows with no public zone named after them, or zones of both kinds,
+plus the 13 Alba communes with no supply zone. Făgăraș (37,886) is among them: its only named zone is a
+decommissioned factory well.
