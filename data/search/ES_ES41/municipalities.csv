@@ -1,0 +1,597 @@
+country,lau_id,municipality,population
+ES,05005,Albornos,172.0
+ES,05008,Aldeaseca,219.0
+ES,05013,"Arenal, El",943.0
+ES,05015,Arevalillo,67.0
+ES,05016,Arévalo,7881.0
+ES,05017,Aveinte,82.0
+ES,05018,Avellaneda,26.0
+ES,05027,"Berlanas, Las",334.0
+ES,05037,Bohoyo,231.0
+ES,05039,Brabos,42.0
+ES,05044,Cabezas del Villar,257.0
+ES,05045,Cabizuela,80.0
+ES,05046,Canales,39.0
+ES,05049,Cardeñosa,427.0
+ES,05055,Casillas,646.0
+ES,05062,Collado de Contreras,158.0
+ES,05065,Crespos,494.0
+ES,05074,Fontiveros,734.0
+ES,05075,Fresnedilla,110.0
+ES,05077,Fuente el Saúz,157.0
+ES,05078,Fuentes de Año,96.0
+ES,05080,Gallegos de Sobrinos,36.0
+ES,05085,Gil García,42.0
+ES,05089,Guisando,522.0
+ES,05093,Herradón de Pinares,436.0
+ES,05095,Higuera de las Dueñas,266.0
+ES,05101,Hoyocasero,278.0
+ES,05104,Hoyos del Collado,31.0
+ES,05106,Hoyos de Miguel Muñoz,26.0
+ES,05107,Hurtumpascual,45.0
+ES,05108,Junciana,40.0
+ES,05109,Langa,467.0
+ES,05110,Lanzahíta,815.0
+ES,05112,"Losar del Barco, El",109.0
+ES,05113,"Llanos de Tormes, Los",58.0
+ES,05118,Mancera de Arriba,72.0
+ES,05119,Manjabálago y Ortigosa de Rioalmar,21.0
+ES,05122,Martínez,111.0
+ES,05124,Medinilla,104.0
+ES,05128,Mingorría,377.0
+ES,05129,"Mirón, El",114.0
+ES,05131,Mirueña de los Infanzones,84.0
+ES,05132,Mombeltrán,934.0
+ES,05133,Monsalupe,60.0
+ES,05136,Muñico,80.0
+ES,05139,Muñogrande,71.0
+ES,05140,Muñomer del Peco,108.0
+ES,05144,Narrillos del Álamo,71.0
+ES,05147,Narros del Castillo,159.0
+ES,05149,Narros de Saldueña,106.0
+ES,05152,Nava de Arévalo,714.0
+ES,05155,Navaescurial,46.0
+ES,05156,Navahondilla,358.0
+ES,05157,Navalacruz,221.0
+ES,05158,Navalmoral,340.0
+ES,05160,Navalosa,322.0
+ES,05165,Navarredonda de Gredos,424.0
+ES,05166,Navarredondilla,175.0
+ES,05168,"Navas del Marqués, Las",5231.0
+ES,05169,Navatalgordo,243.0
+ES,05171,Neila de San Miguel,65.0
+ES,05175,"Oso, El",149.0
+ES,05178,Palacios de Goda,387.0
+ES,05179,Papatrigo,228.0
+ES,05181,Pascualcobo,41.0
+ES,05185,Peñalba de Ávila,116.0
+ES,05190,Pozanco,49.0
+ES,05195,Riofrío,196.0
+ES,05201,San Bartolomé de Pinares,521.0
+ES,05206,San Esteban de los Patos,23.0
+ES,05207,San Esteban del Valle,736.0
+ES,05209,San García de Ingelmos,71.0
+ES,05210,San Juan de la Encinilla,74.0
+ES,05211,San Juan de la Nava,466.0
+ES,05214,San Lorenzo de Tormes,33.0
+ES,05215,San Martín de la Vega del Alberche,163.0
+ES,05218,San Miguel de Serrezuela,112.0
+ES,05219,San Pascual,43.0
+ES,05220,San Pedro del Arroyo,445.0
+ES,05222,Santa Cruz de Pinares,162.0
+ES,05225,Santa María del Berrocal,373.0
+ES,05226,Santa María de los Caballeros,66.0
+ES,05229,Santo Domingo de las Posadas,72.0
+ES,05230,Santo Tomé de Zabarcos,69.0
+ES,05234,Sigeres,41.0
+ES,05235,Sinlabajos,141.0
+ES,05237,Solana de Rioalmar,145.0
+ES,05238,Solosancho,815.0
+ES,05240,Sotillo de la Adrada,4721.0
+ES,05243,Tolbaños,76.0
+ES,05256,Villaflor,103.0
+ES,05259,Villanueva del Aceral,105.0
+ES,05261,Villar de Corneja,37.0
+ES,05264,Viñegra de Moraña,50.0
+ES,05266,Zapardiel de la Cañada,85.0
+ES,05267,Zapardiel de la Ribera,100.0
+ES,05901,San Juan de Gredos,255.0
+ES,05903,Diego del Carpio,117.0
+ES,09010,Alcocero de Mola,33.0
+ES,09012,Alfoz de Santa Gadea,105.0
+ES,09027,Arraya de Oca,46.0
+ES,09034,"Balbases, Los",321.0
+ES,09036,Bañuelos de Bureba,31.0
+ES,09037,Barbadillo de Herreros,112.0
+ES,09039,Barbadillo del Pez,65.0
+ES,09046,Bascuñana,21.0
+ES,09048,Belorado,1754.0
+ES,09052,Berzosa de Bureba,27.0
+ES,09056,Briviesca,6465.0
+ES,09066,Campolara,56.0
+ES,09070,Carazo,30.0
+ES,09076,Carrias,25.0
+ES,09082,Castildelgado,33.0
+ES,09083,Castil de Peones,25.0
+ES,09098,Cerezo de Río Tirón,532.0
+ES,09100,Cerratón de Juarros,52.0
+ES,09113,Covarrubias,539.0
+ES,09130,Fresneña,69.0
+ES,09178,Ibrillos,37.0
+ES,09183,Jaramillo de la Fuente,42.0
+ES,09184,Jaramillo Quemado,10.0
+ES,09189,Junta de Traslaloma,123.0
+ES,09191,Jurisdicción de Lara,31.0
+ES,09202,Manciles,22.0
+ES,09214,Merindad de Montija,730.0
+ES,09215,Merindad de Sotoscueva,409.0
+ES,09216,Merindad de Valdeporres,431.0
+ES,09230,Navas de Bureba,31.0
+ES,09242,Padilla de Abajo,75.0
+ES,09243,Padilla de Arriba,86.0
+ES,09248,Palazuelos de la Sierra,87.0
+ES,09269,Pinilla de los Moros,40.0
+ES,09273,Prádanos de Bureba,56.0
+ES,09289,Quintanar de la Sierra,1596.0
+ES,09297,"Quintanillas, Las",379.0
+ES,09303,Rábanos,82.0
+ES,09307,Redecilla del Camino,104.0
+ES,09308,Redecilla del Campo,63.0
+ES,09310,Reinoso,15.0
+ES,09318,Riocavado de la Sierra,57.0
+ES,09321,Roa,2196.0
+ES,09330,Salas de los Infantes,1980.0
+ES,09334,Salinillas de Bureba,51.0
+ES,09340,San Millán de Lara,69.0
+ES,09351,Santa María del Invierno,66.0
+ES,09356,Santibáñez del Val,54.0
+ES,09360,San Vicente del Valle,27.0
+ES,09381,Tinieblas de la Sierra,28.0
+ES,09394,Trespaderne,757.0
+ES,09407,Valmala,24.0
+ES,09409,Valle de Manzanedo,132.0
+ES,09410,Valle de Mena,3987.0
+ES,09411,Valle de Oca,169.0
+ES,09412,Valle de Tobalina,901.0
+ES,09413,Valle de Valdebezana,456.0
+ES,09414,Valle de Valdelaguna,194.0
+ES,09416,Valle de Zamanzas,50.0
+ES,09424,Viloria de Rioja,38.0
+ES,09425,Vilviestre del Pinar,532.0
+ES,09429,Villaescusa la Sombría,57.0
+ES,09433,Villagalijo,58.0
+ES,09447,Villamiel de la Sierra,44.0
+ES,09476,Villoruebo,68.0
+ES,09478,Vizcaínos,46.0
+ES,09903,Villarcayo de Merindad de Castilla la Vieja,4029.0
+ES,09904,Valle de las Navas,530.0
+ES,09906,Merindad de Río Ubierna,1436.0
+ES,09907,Alfoz de Quintanadueñas,2163.0
+ES,24007,Arganza,788.0
+ES,24016,Benuza,464.0
+ES,24021,Boñar,1819.0
+ES,24022,Borrenes,306.0
+ES,24027,Cabañas Raras,1331.0
+ES,24030,Cacabelos,4888.0
+ES,24034,Camponaraya,4105.0
+ES,24038,Carracedelo,3403.0
+ES,24039,Carrizo,2266.0
+ES,24043,Castrillo de Cabrera,108.0
+ES,24049,Castropodame,1605.0
+ES,24055,Cimanes del Tejar,737.0
+ES,24056,Cistierna,3038.0
+ES,24057,Congosto,1431.0
+ES,24060,Crémenes,522.0
+ES,24064,Cubillos del Sil,1796.0
+ES,24069,Escobar de Campos,33.0
+ES,24070,Fabero,4346.0
+ES,24071,Folgoso de la Ribera,1034.0
+ES,24076,Garrafe de Torío,1589.0
+ES,24083,Igüeña,1109.0
+ES,24090,Lucillo,377.0
+ES,24091,Luyego,564.0
+ES,24092,Llamas de la Ribera,807.0
+ES,24100,Molinaseca,891.0
+ES,24114,"Pola de Gordón, La",3060.0
+ES,24137,Sabero,1108.0
+ES,24143,Sancedo,536.0
+ES,24157,Santa María del Páramo,3109.0
+ES,24166,Soto de la Vega,1518.0
+ES,24189,Valverde de la Virgen,7442.0
+ES,24198,Vega de Valcarce,578.0
+ES,24199,Vegaquemada,426.0
+ES,24202,Villablino,8226.0
+ES,24206,Toral de los Vados,1809.0
+ES,24222,Villaquilambre,18597.0
+ES,24901,Villamanín,912.0
+ES,34004,Aguilar de Campoo,6711.0
+ES,34005,Alar del Rey,908.0
+ES,34006,Alba de Cerrato,83.0
+ES,34010,Ampudia,600.0
+ES,34015,Arconada,43.0
+ES,34017,Astudillo,1021.0
+ES,34027,Barruelo de Santullán,1187.0
+ES,34031,Belmonte de Campos,26.0
+ES,34033,Boada de Campos,18.0
+ES,34050,Castrillo de Don Juan,196.0
+ES,34051,Castrillo de Onielo,104.0
+ES,34057,Cevico de la Torre,479.0
+ES,34058,Cevico Navero,186.0
+ES,34066,Cubillas de Cerrato,63.0
+ES,34073,Fresno del Río,186.0
+ES,34074,Frómista,777.0
+ES,34080,Guardo,5786.0
+ES,34082,Hérmedes de Cerrato,78.0
+ES,34086,Hontoria de Cerrato,102.0
+ES,34089,Itero de la Vega,152.0
+ES,34100,Mantinos,140.0
+ES,34104,Melgar de Yuso,254.0
+ES,34108,Monzón de Campos,596.0
+ES,34129,Pino del Río,174.0
+ES,34132,Población de Campos,135.0
+ES,34133,Población de Cerrato,112.0
+ES,34152,Revenga de Campos,147.0
+ES,34157,Saldaña,2950.0
+ES,34163,San Mamés de Campos,49.0
+ES,34174,Santoyo,188.0
+ES,34179,Tabanera de Valdavia,24.0
+ES,34180,Támara de Campos,74.0
+ES,34181,Tariego de Cerrato,485.0
+ES,34184,Torremormojón,47.0
+ES,34186,Valbuena de Pisuerga,46.0
+ES,34196,Valle de Cerrato,88.0
+ES,34199,Velilla del Río Carrión,1187.0
+ES,34201,Vertavillo,169.0
+ES,34205,Villaconancio,60.0
+ES,34211,Villaherreros,203.0
+ES,34214,Villalba de Guardo,191.0
+ES,34221,Villamediana,182.0
+ES,34230,Villarmentero de Campos,18.0
+ES,34240,Villerías de Campos,86.0
+ES,34246,Villovieco,68.0
+ES,34901,Osorno la Mayor,1171.0
+ES,37002,Agallas,128.0
+ES,37005,"Alameda de Gardón, La",67.0
+ES,37009,Alba de Yeltes,216.0
+ES,37010,"Alberca, La",1065.0
+ES,37011,"Alberguería de Argañán, La",107.0
+ES,37013,Aldeacipreste,100.0
+ES,37014,Aldeadávila de la Ribera,1181.0
+ES,37015,Aldea del Obispo,252.0
+ES,37018,Aldeanueva de la Sierra,110.0
+ES,37019,Aldearrodrigo,147.0
+ES,37024,Aldeavieja de Tormes,100.0
+ES,37026,Aldehuela de Yeltes,193.0
+ES,37027,Almenara de Tormes,289.0
+ES,37029,Anaya de Alba,188.0
+ES,37030,Añover de Tormes,91.0
+ES,37034,"Arco, El",93.0
+ES,37035,Armenteros,192.0
+ES,37037,"Atalaya, La",108.0
+ES,37041,Barbalos,74.0
+ES,37042,Barceo,44.0
+ES,37044,Barruecopardo,443.0
+ES,37047,Beleña,227.0
+ES,37051,Berrocal de Salvatierra,83.0
+ES,37052,Boada,299.0
+ES,37056,"Bouza, La",55.0
+ES,37059,Buenamadre,119.0
+ES,37063,"Cabeza de Béjar, La",60.0
+ES,37065,Cabeza del Caballo,257.0
+ES,37067,Cabrerizos,4284.0
+ES,37071,"Calzada de Béjar, La",91.0
+ES,37073,Calzada de Valdunciel,698.0
+ES,37074,Campillo de Azaba,155.0
+ES,37078,Candelario,874.0
+ES,37086,Carpio de Azaba,116.0
+ES,37089,Casafranca,61.0
+ES,37091,Casillas de Flores,191.0
+ES,37092,Castellanos de Moriscos,2809.0
+ES,37096,Castillejo de Martín Viejo,211.0
+ES,37100,Cerezal de Peñahorcada,64.0
+ES,37106,Cipérez,255.0
+ES,37107,Ciudad Rodrigo,12065.0
+ES,37109,Colmenar de Montemayor,177.0
+ES,37112,Cristóbal,159.0
+ES,37114,Chagarcía Medianero,64.0
+ES,37115,Dios le Guarde,117.0
+ES,37119,"Encina, La",104.0
+ES,37124,Endrinal,210.0
+ES,37125,Escurial de la Sierra,241.0
+ES,37127,Espeja,220.0
+ES,37130,Forfoleda,198.0
+ES,37131,Frades de la Sierra,182.0
+ES,37134,Fresno Alhándiga,196.0
+ES,37136,Fuenteguinaldo,674.0
+ES,37138,Fuenterroble de Salvatierra,264.0
+ES,37140,Fuentes de Oñoro,1119.0
+ES,37143,Galinduste,414.0
+ES,37144,Galisancho,353.0
+ES,37145,Gallegos de Argañán,268.0
+ES,37147,Garcibuey,189.0
+ES,37155,Guijo de Ávila,71.0
+ES,37157,Herguijuela de Ciudad Rodrigo,68.0
+ES,37158,Herguijuela de la Sierra,241.0
+ES,37159,Herguijuela del Campo,69.0
+ES,37161,Horcajo de Montemayor,133.0
+ES,37162,Horcajo Medianero,223.0
+ES,37166,Ituero de Azaba,204.0
+ES,37167,Juzbado,199.0
+ES,37169,Larrodrigo,185.0
+ES,37171,Ledrada,466.0
+ES,37172,Linares de Riofrío,938.0
+ES,37181,Martiago,254.0
+ES,37182,Martinamor,81.0
+ES,37183,Martín de Yeltes,408.0
+ES,37184,Masueco,274.0
+ES,37185,Castellanos de Villiquera,653.0
+ES,37189,Membribe de la Sierra,111.0
+ES,37190,Mieza,189.0
+ES,37191,"Milano, El",99.0
+ES,37193,Miranda del Castañar,382.0
+ES,37194,Mogarraz,260.0
+ES,37195,Molinillo,42.0
+ES,37196,Monforte de la Sierra,61.0
+ES,37197,Monleón,96.0
+ES,37200,Montejo,207.0
+ES,37201,Montemayor del Río,267.0
+ES,37203,Monterrubio de la Sierra,154.0
+ES,37205,Morille,227.0
+ES,37207,Moriscos,487.0
+ES,37209,Mozárbez,507.0
+ES,37211,Narros de Matalayegua,210.0
+ES,37213,Nava de Béjar,86.0
+ES,37214,Nava de Francia,118.0
+ES,37217,Navalmoral de Béjar,58.0
+ES,37221,Navasfrías,408.0
+ES,37226,Palacios del Arzobispo,175.0
+ES,37233,Pastores,51.0
+ES,37234,"Payo, El",313.0
+ES,37237,Pedrosillo de los Aires,323.0
+ES,37241,Pelarrodríguez,173.0
+ES,37242,Pelayos,80.0
+ES,37243,"Peña, La",87.0
+ES,37245,Peñaparda,339.0
+ES,37246,Peñaranda de Bracamonte,6123.0
+ES,37250,Pereña de la Ribera,327.0
+ES,37251,Peromingo,125.0
+ES,37252,Pinedas,104.0
+ES,37255,Pizarral,54.0
+ES,37258,Puebla de Azaba,140.0
+ES,37259,Puebla de San Medel,37.0
+ES,37261,Puente del Congosto,218.0
+ES,37263,Puerto de Béjar,370.0
+ES,37264,Puerto Seguro,58.0
+ES,37267,Retortillo,182.0
+ES,37269,Robleda,470.0
+ES,37272,Saelices el Chico,159.0
+ES,37275,Saldeana,98.0
+ES,37277,Salvatierra de Tormes,76.0
+ES,37280,Sanchón de la Ribera,79.0
+ES,37282,Sanchotello,231.0
+ES,37284,San Esteban de la Sierra,357.0
+ES,37286,San Martín del Castañar,228.0
+ES,37287,San Miguel de Valero,332.0
+ES,37288,San Morales,332.0
+ES,37291,San Pedro de Rozados,276.0
+ES,37292,San Pelayo de Guareña,96.0
+ES,37298,Santibáñez de la Sierra,178.0
+ES,37299,Santiz,253.0
+ES,37300,"Santos, Los",595.0
+ES,37301,Sardón de los Frailes,99.0
+ES,37302,Saucelle,275.0
+ES,37303,"Sahugo, El",186.0
+ES,37307,Serradilla del Llano,147.0
+ES,37309,"Sierpe, La",41.0
+ES,37313,Sotoserrano,553.0
+ES,37315,"Tala, La",80.0
+ES,37325,"Tornadizo, El",92.0
+ES,37327,Torresmenudas,201.0
+ES,37331,Valdefuentes de Sangusín,188.0
+ES,37332,Valdehijaderos,73.0
+ES,37333,Valdelacasa,211.0
+ES,37334,Valdelageve,65.0
+ES,37335,Valdelosa,404.0
+ES,37336,Valdemierque,64.0
+ES,37337,Valderrodrigo,136.0
+ES,37338,Valdunciel,103.0
+ES,37340,Valsalabroso,133.0
+ES,37341,Valverde de Valdelacasa,66.0
+ES,37342,Valverdón,277.0
+ES,37344,Vecinos,239.0
+ES,37346,"Veguillas, Las",284.0
+ES,37349,"Vídola, La",107.0
+ES,37350,Vilvestre,411.0
+ES,37356,Villar de Argañán,91.0
+ES,37357,Villar de Ciervo,260.0
+ES,37359,Villar de la Yegua,162.0
+ES,37361,Villar de Samaniego,87.0
+ES,37364,Villarino de los Aires,789.0
+ES,37367,Villasbuenas,181.0
+ES,37378,Zamarra,82.0
+ES,37379,Zamayón,198.0
+ES,37381,"Zarza de Pumareda, La",138.0
+ES,40002,Adrada de Pirón,39.0
+ES,40005,Alconada de Maderuelo,22.0
+ES,40007,Aldealengua de Pedraza,80.0
+ES,40019,Arahuetes,28.0
+ES,40020,Arcones,171.0
+ES,40021,Arevalillo de Cega,17.0
+ES,40026,Basardilla,168.0
+ES,40033,Brieva,94.0
+ES,40049,Castroserna de Abajo,33.0
+ES,40053,Cerezo de Abajo,115.0
+ES,40059,Collado Hermoso,129.0
+ES,40060,Condado de Castilnovo,85.0
+ES,40062,Cubillo,76.0
+ES,40063,Cuéllar,9620.0
+ES,40077,Espirdo,1452.0
+ES,40093,Gallegos,99.0
+ES,40113,"Losa, La",521.0
+ES,40123,Matabuena,183.0
+ES,40125,"Matilla, La",80.0
+ES,40136,Muñoveros,141.0
+ES,40139,Navafría,299.0
+ES,40141,Navalmanzano,1048.0
+ES,40150,Orejana,66.0
+ES,40152,Otero de Herreros,957.0
+ES,40155,Palazuelos de Eresma,5597.0
+ES,40156,Pedraza,342.0
+ES,40157,Pelayos del Arroyo,52.0
+ES,40159,Pinarejos,175.0
+ES,40163,Puebla de Pedraza,43.0
+ES,40165,Rebollo,73.0
+ES,40168,Riaguas de San Bartolomé,26.0
+ES,40170,Riaza,2135.0
+ES,40177,San Cristóbal de Cuéllar,147.0
+ES,40179,Sanchonuño,980.0
+ES,40181,Real Sitio de San Ildefonso,5237.0
+ES,40182,San Martín y Mudrián,243.0
+ES,40188,Santiuste de Pedraza,85.0
+ES,40190,Santo Domingo de Pirón,59.0
+ES,40191,Santo Tomé del Puerto,259.0
+ES,40195,Sepúlveda,987.0
+ES,40198,Sotillo,29.0
+ES,40199,Sotosalbos,137.0
+ES,40203,Torrecaballeros,1389.0
+ES,40205,Torreiglesias,261.0
+ES,40206,Torre Val de San Pedro,197.0
+ES,40207,Trescasas,1072.0
+ES,40213,Valdevacas y Guijar,96.0
+ES,40220,Valleruela de Pedraza,73.0
+ES,40224,Ventosilla y Tejadilla,17.0
+ES,40901,Ortigosa del Monte,580.0
+ES,40904,Navas de Riofrío,367.0
+ES,40906,San Cristóbal de Segovia,3102.0
+ES,42004,Ágreda,3006.0
+ES,42009,Aldealafuente,86.0
+ES,42016,Aliud,22.0
+ES,42020,Almazán,5411.0
+ES,42022,Almenar de Soria,233.0
+ES,42025,Arcos de Jalón,1477.0
+ES,42026,Arenillas,47.0
+ES,42031,Barcones,21.0
+ES,42038,Borjabad,33.0
+ES,42042,Buitrago,72.0
+ES,42044,Cabrejas del Campo,48.0
+ES,42049,Candilichera,100.0
+ES,42052,Caracena,14.0
+ES,42053,Carrascosa de Abajo,18.0
+ES,42056,Castilfrío de la Sierra,35.0
+ES,42061,Cidones,302.0
+ES,42069,Covaleda,1621.0
+ES,42078,Duruelo de la Sierra,1066.0
+ES,42079,Escobosa de Almazán,20.0
+ES,42082,Estepa de San Juan,9.0
+ES,42084,Fresno de Caracena,20.0
+ES,42087,Fuentecantos,66.0
+ES,42088,Fuentelmonge,64.0
+ES,42089,Fuentelsaz de Soria,63.0
+ES,42094,Garray,750.0
+ES,42096,Gómara,294.0
+ES,42098,Herrera de Soria,9.0
+ES,42117,Molinos de Duero,158.0
+ES,42121,Montenegro de Cameros,51.0
+ES,42129,Navaleno,755.0
+ES,42134,Ólvega,3668.0
+ES,42141,"Póveda de Soria, La",112.0
+ES,42153,Rello,15.0
+ES,42157,"Riba de Escalote, La",11.0
+ES,42160,"Royo, El",260.0
+ES,42164,San Leonardo de Yagüe,2042.0
+ES,42165,San Pedro Manrique,655.0
+ES,42166,Santa Cruz de Yanguas,62.0
+ES,42172,Soliedra,31.0
+ES,42174,Sotillo del Rincón,178.0
+ES,42183,Tejado,92.0
+ES,42184,Torlengua,51.0
+ES,42206,Villanueva de Gormaz,8.0
+ES,42209,Villar del Río,154.0
+ES,42215,Vinuesa,837.0
+ES,42218,Yanguas,113.0
+ES,47002,Aguasal,17.0
+ES,47009,Amusquillo,100.0
+ES,47013,Barcial de la Loma,86.0
+ES,47016,Benafarces,68.0
+ES,47019,Berrueces,102.0
+ES,47023,Boecillo,4219.0
+ES,47024,Bolaños de Campos,277.0
+ES,47026,Bustillo de Chaves,63.0
+ES,47027,Cabezón de Pisuerga,3747.0
+ES,47028,Cabezón de Valderaduey,41.0
+ES,47029,Cabreros del Monte,63.0
+ES,47034,Canillas de Esgueva,78.0
+ES,47039,Castrillo-Tejeriego,162.0
+ES,47044,Castronuevo de Esgueva,379.0
+ES,47047,Castroverde de Cerrato,196.0
+ES,47048,Ceinos de Campos,209.0
+ES,47055,Corcos,203.0
+ES,47057,Cubillas de Santa Marta,352.0
+ES,47060,Encinas de Esgueva,221.0
+ES,47061,Esguevillas de Esgueva,269.0
+ES,47062,Fombellida,166.0
+ES,47070,Gatón de Campos,27.0
+ES,47073,Herrín de Campos,119.0
+ES,47086,Medina de Rioseco,4550.0
+ES,47092,Montealegre de Campos,103.0
+ES,47094,Moral de la Reina,150.0
+ES,47096,Morales de Campos,141.0
+ES,47103,Olivares de Duero,313.0
+ES,47105,Olmos de Esgueva,185.0
+ES,47109,Palazuelo de Vedija,174.0
+ES,47111,"Pedraja de Portillo, La",1122.0
+ES,47117,Piña de Esgueva,318.0
+ES,47130,Quintanilla de Trigueros,105.0
+ES,47131,Rábano,169.0
+ES,47133,Renedo de Esgueva,3875.0
+ES,47144,San Martín de Valvení,80.0
+ES,47152,Santa Eufemia del Arroyo,71.0
+ES,47153,Santervás de Campos,110.0
+ES,47155,Santovenia de Pisuerga,4604.0
+ES,47158,"Seca, La",1066.0
+ES,47164,Tordehumos,406.0
+ES,47169,Torre de Esgueva,66.0
+ES,47174,Trigueros del Valle,309.0
+ES,47175,Tudela de Duero,8648.0
+ES,47178,Urueña,191.0
+ES,47181,Valdenebro de los Valles,193.0
+ES,47184,Valoria la Buena,678.0
+ES,47185,Valverde de Campos,88.0
+ES,47187,Vega de Ruiponce,85.0
+ES,47195,Villabáñez,492.0
+ES,47196,Villabaruz de Campos,26.0
+ES,47197,Villabrágima,1044.0
+ES,47198,Villacarralón,72.0
+ES,47200,Villaco,75.0
+ES,47203,Villafrades de Campos,61.0
+ES,47205,Villafrechós,462.0
+ES,47206,Villafuerte,86.0
+ES,47207,Villagarcía de Campos,282.0
+ES,47208,Villagómez la Nueva,63.0
+ES,47209,Villalán de Campos,35.0
+ES,47211,Villalba de la Loma,46.0
+ES,47214,Villalón de Campos,1526.0
+ES,47215,Villamuriel de Campos,49.0
+ES,47219,Villanueva de la Condesa,58.0
+ES,47220,Villanueva de los Caballeros,178.0
+ES,47221,Villanueva de los Infantes,105.0
+ES,47222,Villanueva de San Mancio,89.0
+ES,47224,Villarmentero de Esgueva,102.0
+ES,47226,Villavaquerín,162.0
+ES,47232,"Zarza, La",118.0
+ES,49009,Andavías,449.0
+ES,49029,Burganes de Valverde,639.0
+ES,49048,Cernadilla,113.0
+ES,49050,Cobreros,552.0
+ES,49062,Espadañedo,109.0
+ES,49069,Figueruela de Arriba,317.0
+ES,49085,Galende,960.0
+ES,49094,Hermisende,214.0
+ES,49112,Manzanal de los Infantes,125.0
+ES,49127,Morales del Vino,3030.0
+ES,49130,Morales de Valverde,155.0
+ES,49142,Palacios del Pan,246.0
+ES,49145,Pedralba de la Pradería,199.0
+ES,49157,Pino del Oro,183.0
+ES,49177,Rionegro del Puente,250.0
+ES,49220,"Torre del Valle, La",138.0
