@@ -33,6 +33,17 @@ FOUND = {
                 "All 5,500 of surface water is agricultural (the totals row repeats the drinking-water 1,747)."),
 }
 
+EL06_URL = "https://wfdver.ypeka.gr/wp-content/uploads/2026/02/EL06_2REV_P6.8_Oikonomiki_Analysi.pdf"
+EL06_NAME = "Ministry of Environment and Energy, RBMP EL06 2nd revision, economic analysis (Tables 4.3-2, 4.3-3)"
+LOUTRAKI = (
+    'RBMP EL06 (Attica) 2nd revision, Table 4.3-2 "απολήψεις ανά ΥΣ, πάροχο και χρήση (χιλ. m3), 2021" '
+    "[abstractions per water body, provider and use, thousand m3; first column Ύδρευση, drinking water]: "
+    '"ΔΕΥΑ Λουτρακίου - Αγ. Θεοδώρων EL0600010 1.209,9 ... EL0600020 1.209,9 ... EL0600030 670,6 ... '
+    'Σύνολο - Υπόγεια ΥΣ 3.090,4" [groundwater 3,090 for drinking water] (p.47 of the PDF, printed p.38). '
+    'Table 4.3-3: "Συνολική προμηθευθείσα ποσότητα 3.769 ... Απολήψεις παρόχου 3.090 ... Προμήθεια από ΕΥΔΑΠ ΑΕ 678" '
+    "[total supplied 3,769 for drinking water: own abstractions 3,090, bought from EYDAP 678] = 82% own groundwater "
+    "(p.49, printed p.40).")
+
 with open(BASE + "units_result.csv", "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(head)
@@ -43,12 +54,9 @@ with open(BASE + "units_result.csv", "w", encoding="utf-8", newline="") as f:
             evidence = f"{TABLE}{quote} ({page} of the PDF; printed page in brackets)."
             notes = ("2020 figures; no surface abstraction for drinking water. " + extra).strip()
             row += ["Groundwater", "medium", evidence, NAME, URL, "2020", "found", notes]
-        else:  # EL-4203 Loutraki - Perachora - Agioi Theodoroi
-            row += ["", "", "", "", "", "", "no source found",
-                    "Not a provider in the EL02 or EL03 tables (EL02 puts 5.56% of its area in the basin); the EL06 "
-                    "(Attica) economic analysis was not at the expected URL (HTTP 404). Tried loutraki.gr (timed out "
-                    "twice) and a parliamentary question about its boreholes (HTTP 403). Search snippets mention "
-                    "boreholes and a DEYA of Loutraki-Agioi Theodoroi, with no share."]
+        else:  # EL-4203 Loutraki - Perachora - Agioi Theodoroi: in the Attica district (EL06)
+            row += ["Groundwater", "medium", LOUTRAKI, EL06_NAME, EL06_URL, "2021", "found",
+                    "2021 figures. The rest (18%) is bought from EYDAP, whose water is mainly surface water."]
         w.writerow(row + ["", "", ""])
 
 m = pd.read_csv("data/search/lau_2021_list.csv", dtype=str)
