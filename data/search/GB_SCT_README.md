@@ -6,10 +6,13 @@ no open zone-by-source register, so the council area is the level at which the s
 - **32 rows**, 32 `found` (100%), 0 `needs check`, 0 `no source found`.
 - **Category:** `Surface water` 32.
 - **Confidence:** high 5, medium 17, low 10.
-- **Water body named:** 30 of 32 rows (the two blanks are Clackmannanshire and West Dunbartonshire, where no source
-  was named by any page opened). No coordinates: no source or official register gave an intake point in this pass.
-- **Population:** left blank. No citable per-council population table was opened in this session, so the file carries
-  no population column values and the validator cannot compute "sourced population". Accounts for the merge below.
+- **Water body named:** 31 of 32 rows (the blank is West Dunbartonshire: no page opened names the raw water of
+  Blairlinnans WTW). No coordinates: no source or official register gave an intake point in this pass.
+- **Population:** ONS mid-2025 estimates per council area (Nomis dataset NM_31_1, all ages), in
+  `GB_SCT/municipalities.csv` and copied by `make_csv.py`; the validator's "sourced population" is 100%.
+- **Map:** drawn from ONS council-area boundaries (`GB/ons_lad_dec2025_buc_sct_ni.geojson`, Local Authority Districts
+  December 2025, ultra generalised, Scotland and Northern Ireland only; Open Government Licence v3, contains OS data
+  © Crown copyright and database right 2025), through the `GB` entry of `BOUNDS` in `scripts/build_search.py`.
 
 ## What was searched
 
@@ -48,9 +51,11 @@ get their water from boreholes").
 
 ## What is not covered
 
-- **Clackmannanshire** and **West Dunbartonshire**: no page opened names the raw water of Glendevon WTW or Blairlinnans
-  WTW. Both rows are `found`/`low` on Scottish Water's national statement, with blank `water_body`. A human with the
-  DWQR data return (which lists every raw water source per works) could fill both in minutes.
+- **Clackmannanshire**: the regulator names one of Glendevon WTW's sources, "one of the Glendevon sources (Castlehill
+  reservoir)" (DWQR incident assessment, October 2024); the other sources are not named. Still `low`.
+- **West Dunbartonshire**: no page opened names the raw water of Blairlinnans WTW (DWQR's 2017 audit and 2024 incident
+  assessment do not). `found`/`low` on Scottish Water's national statement, blank `water_body`. A human with the DWQR
+  data return (which lists every raw water source per works) could fill it in minutes.
 - **Partial rows** (works statement covers part of the council area, rest not evidenced): Moray (only Glenlatterach's
   source is documented), Na h-Eileanan Siar (North Uist only), Scottish Borders (Peebles area only), Shetland (Lerwick
   and the Mainland only), Inverclyde and Renfrewshire (works service areas, intake named in a second page), East
@@ -62,13 +67,9 @@ get their water from boreholes").
 ## Notes for the merge
 
 1. **`lau_id` is not a GISCO LAU_ID.** GB has no LAU units in `lau_2021_list.csv`, so `lau_id` holds the **ONS GSS
-   council-area code** (`LAD25CD`, e.g. `S12000049` Glasgow City) — current ONS coding, which differs from older lists
-   that used `S12000046` for Glasgow. The 32 codes and names come from the ONS Open Geography layer
-   `LAD_APR_2025_UK_NC_v2` (queried for `CTRY = S`). The maintainer must add the corresponding zone/boundary entry to
-   `BOUNDS` in `scripts/build_search.py`; this file does not touch it.
-2. **Population is blank**, so the map's population weighting and the "sourced population" check have nothing to use.
-   Rows were worked largest-first from the 2022 census ordering (Glasgow, Edinburgh, Fife, North Lanarkshire, South
-   Lanarkshire, Aberdeenshire, Highland, ...), not from a population column.
+   council-area code** (`LAD25CD`, e.g. `S12000049` Glasgow City). The map joins it to the ONS boundary file named
+   above (`BOUNDS["GB"]` in `scripts/build_search.py`, added 2026-12-21; it also draws `GB_NI`).
+2. **Population** was added on 2026-12-21 (ONS mid-2025, see above).
 3. **Every row is `Surface water`.** That is what the sources say, but it also means the file adds water bodies and
    confidence, not a contrast between categories. A merge that shows Scotland as a single colour is correct.
 4. **Conflict with `README.md`.** The repository's gap table says "Scottish Water says groundwater supplies most

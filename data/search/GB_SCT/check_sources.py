@@ -34,6 +34,8 @@ CHECKS = {
         ["draws its water from the River Dee at Cairnton", "Banchory, Aboyne and Stonehaven"],
     "https://app-sw-sitecore-prod-cd.azurewebsites.net/-/media/scottishwater/document-hub/in-your-area/investments/dores/021219-dores-information-event.pdf":
         ["serves a population equivalent of around 95,000", "served by Lochs Ashie and Duntelchaig"],
+    "https://dwqr.scot/media/uzjp0avd/dwqr-incident-assessment-glendevon-wtw-15075-october-2024.pdf":
+        ["one of the Glendevon sources (Castlehill reservoir)"],
     "https://dwqr.scot/media/wnsh0mb2/public-supplies-annual-report-2024.pdf":
         ["Glendevon WTW serving Fife, Clackmannanshire and Kinross-shire"],
     "https://dwqr.scot/media/jj0l5oof/annual-report-public-supplies-2021.pdf":
