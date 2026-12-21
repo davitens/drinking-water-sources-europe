@@ -40,7 +40,7 @@ NOT_PUBLIC = (r"dezafect|hotel|pensiun|\bferm[aei]?\b|fabric|\bind\b|industr|spi
               r"scoala|\bum\s?\d|militar|abator|\blact|\blapte\b|\bcarne\b|\bbere\b|mobila|ciment|\bmina\b|cariera|"
               r"plasament|agro|avicol|\bpui\b|vinalcool|peco|benzinar|\bsca\b|imbuteliere|^acumulare|^lac\b|brutar|"
               r"vama|frontier|sanatate|cooperativ|sucuri|platforma|transare|\bf\b|in executie|in conservare|rezerva|"
-              r"agrement|\bcentrul? de\b|medicin|universit|miniera|petroleum|club|cartier rezidential")
+              r"agrement|\bcentrul? de\b|medicin|universit|miniera|petroleum|club|cartier rezidential|sportiv")
 UTILITY = (r"compania de apa|apa canal|apa tarnavei|apa prod|apa serv|aquaserv|apaserv|aqua calimani|aquatim|"
            r"servicii|gospod|comunal|utilit|harviz|\bgo\b|nova apa|vital|aquabis|secom|edilaqua")
 
