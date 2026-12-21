@@ -238,3 +238,19 @@ from an earlier pass:
   and Vrancea, `Frecăței` in Brăila and Tulcea, `C.A. Rosetti` in Tulcea and Buzău) were
   resolved on `lau_id`, never on the name.
 - The file adds nothing outside `data/search/`.
+
+## Follow-up, 2026-12-22: ANAR drinking-water protection zones
+
+14 `not searched (time box)` rows were typed (41,497 people): **13 Groundwater**, **1 Surface water**, all
+`low` confidence, notes starting `region-wide: ANAR drinking-water protection zones`. Script and rule:
+`python data/search/RO/apply_anar_intakes.py RO_RO22 <LAU_RG_01M_2021_4326.shp>`, described in `RO_RO12_README.md`
+(follow-up section) and `RO/leads.md`. In short: a unit is typed when every public drinking-water protection zone whose
+name contains the unit's name, and which lies in it, is of one kind (EU code GW = groundwater, RW/LW = surface); private,
+industrial and institutional intakes are dropped first. Agreement with the Romanian rows already typed from other sources
+is 92%; the misses are mostly suburban communes that also take a city's surface water.
+
+Largest typed: Berca, Câmpineanca, Milcovul, Glodeanu-Siliştea (Groundwater); Soveja (Surface water).
+Rechecked against the freshly downloaded layer (code and name): Berca (ROAB05GW00234), Câmpineanca (ROAB10GW00109), Milcovul (ROAB10GW00113), Glodeanu-Siliştea (ROAB05GW00252), Gologanu (ROAB10GW00119).
+
+After this pass: found 339 (2,617,787 people), needs check 3,
+no source found 48 (141,985 people), of which 33 still `not searched (time box)`.
