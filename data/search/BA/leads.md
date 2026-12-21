@@ -1,0 +1,19 @@
+# Leads checked for Bosnia and Herzegovina (BA)
+
+Checked before continuing the municipality-by-municipality follow-up search. Verdicts follow `CONTRIBUTING.md`.
+
+| Lead | URL | Checked | Verdict | What it gives |
+|---|---|---|---|---|
+| BHAS — Public water supply by source, 2024 (`ENV_04_2024`) | https://bhas.gov.ba/data/Publikacije/Saopstenja/2025/ENV_04_2024_Y1_1_BS.pdf | 2026-12-21 | no source type | National-level abstraction only (groundwater 46.7%, springs 32.0%, watercourses 18.9%, lakes 1.5%, reservoirs 0.9%); no per-municipality breakdown |
+| JU Vode Srpske — Water Management Strategy of RS 2015–2024 | http://www.voders.org/images/Strategija%20integralnog%20upravljanja%20vodama%20RS%202015-2024.pdf | 2026-12-21 | partial | Table 3.1.1 gives per-municipality volumes and 2013 census population for RS municipal centres; text names a handful of groundwater intakes (Plazulje/Brčko, Modriča, Šamac, Brod, Gradiška, Doboj Luke, Novi Grad Mlakve, Kozarska Dubica) and records "НЕМА ВС" for Donji Žabar and Kupres (RS); no complete per-municipality intake type table |
+| Agencija za vodno područje rijeke Save (FBiH) | https://www.voda.ba/ | 2026-12-21 | partial | Hosts Sava RBMP 2022–2027, individual sanitary protection-zone news/decisions (e.g. Odžak, Gračanica), and ISV GIS portal; water-supply layer lists reservoirs/pumps/treatment objects without linking municipalities to intake type |
+| Agencija za vodno područje rijeke Save — PD 5 Zaštićena područja (Tabela 5) | https://www.voda.ba/udoc/nacrt%20plana/PD%205%20-%20FBiH%20-%20Zasticena%20podrucja.pdf | 2026-12-21 | usable | Tabela 5 lists drinking-water intakes per municipality across the FBiH Sava River Basin with source type (1=spring, 2=karst groundwater, 3=alluvial groundwater, 4=watercourse, 5=reservoir) and abstraction rate Q SR (l/s); resolved 18+ FBiH municipalities |
+| Agencija za vodno područje Jadranskog mora — PUVPJM 2022–2027 Sažetak | https://avpjm.jadran.ba/uploads/PUVPJM2227/Sazetak_PUVPJM_2022_2027.pdf | 2026-12-21 | partial | Names drinking-water protection zones across Herzegovina (e.g. Tribistovo reservoir, Vrioštica, Borak, Grudsko vrilo, Gabela polje, Komadinovo vrelo, Duman, Letka, Brišnik, Gudaja) without a per-municipality capacity/type table |
+| Udruženje Vodovodi Republike Srpske | https://vodovodirs.org/ | 2026-12-21 | unreachable | Returned HTTP 500 Internal Server Error on direct fetch |
+| FZS (Federalni zavod za statistiku FBiH) | https://fzs.ba/ | 2026-12-21 | no source type | Water-supply volumes without intake source type per municipality |
+| RZS (Republički zavod za statistiku RS) | https://www.rzs.rs.ba/ | 2026-12-21 | no source type | Water-supply statistics without intake source type per municipality |
+| ZZJZ FBiH (Institute for Public Health of FBiH) | https://www.zzjzfbih.ba/ | 2026-12-21 | no source type | Annual health statistical yearbooks aggregate drinking-water safety compliance; no per-municipality source-type table published openly |
+| Institut za javno zdravstvo RS | https://www.phi.rs.ba/ | 2026-12-21 | partial | Performs routine water-quality testing for municipal utilities (individual PDF certificates sometimes hosted on utility sites); no consolidated per-municipality source-type register |
+| WATSAN FBiH (EIB/EBRD project) | https://www.watsanfbih.org/opcine.php | 2026-12-21 | partial | Structured HTML profiles for participating FBiH municipalities naming wells, springs and network shares (e.g. Bosanska Krupa, Bosanski Petrovac) |
+| Aquasan Network in BiH | https://www.aquasanbih.ba/ | 2026-12-21 | no source type | Policy papers and wastewater analyses across BiH; no per-municipality drinking-water source register |
+| Glavna služba za reviziju javnog sektora RS — Performance audit of public water supply | https://www.gsr-rs.org/ | 2026-12-21 | partial | Audit reports examine RS municipal water-supply systems and mention groundwater/surface-water intakes for audited utilities |
