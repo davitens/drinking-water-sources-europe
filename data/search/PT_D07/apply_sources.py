@@ -41,15 +41,15 @@ for uid, who, f, sub in [("PT-0707", "CM de Mora", "CM%20Mora2024AAb.pdf", 6),
                   evidence=ersar("NA", "NA", sub, 0) + f" [{who}: only groundwater intakes, buys and imports no water].",
                   source_name=ERSAR_NAME, source_url=ERSAR + f,
                   notes="Intake counts include intakes not used that year (ERSAR guide).")
-for uid, mun, f, own in [("PT-0713", "Viana do Alentejo", "CM%20VAlentejo2024AAb.pdf", 0),
-                         ("PT-0712", "Vendas Novas", "CM%20VNovas2024AAb.pdf", 0),
+for uid, mun, f, own in [("PT-0712", "Vendas Novas", "CM%20VNovas2024AAb.pdf", 0),
                          ("PT-0706", "Montemor-o-Novo", "CM%20MNovo2024AAb.pdf", 51)]:
-    sub = {"Viana do Alentejo": 2, "Vendas Novas": 12, "Montemor-o-Novo": 30}[mun]
+    sub = {"Vendas Novas": 12, "Montemor-o-Novo": 30}[mun]
     R[uid] = dict(found_category="Groundwater", confidence="medium", year="2025", status="found", water_body="",
                   evidence=agda(mun, sub) + " " + ersar("Águas Públicas do Alentejo, S.A.", "NA", own, 0)
                            + " [the municipal utility has no surface intake and buys only from AgdA].",
                   source_name=AGDA_NAME, source_url=AGDA_URL,
-                  notes=f"All intakes serving {mun}, municipal and AgdA, are groundwater. ERSAR sheet: {ERSAR}{f} . "
+                  notes=f"All intakes serving {mun}, municipal and AgdA, are groundwater; its AgdA system (Bica Fria / Minutos: "
+                        "Arraiolos, Montemor-o-Novo, Vendas Novas) has no surface intake. ERSAR sheet: {ERSAR}{f} . "
                         "AgdA notes about 110 of its wells are low-yield reserve wells.")
 
 CHECK = {
@@ -57,6 +57,9 @@ CHECK = {
                 "5 own wells plus Águas do Vale do Tejo bulk water; AdVT plant and shares not given."),
     "PT-0702": ("CM%20Arraiolos2024AAb.pdf", "Águas Públicas do Alentejo, S.A.", "NA", 12, 1,
                 "1 own surface intake, 12 own wells, AgdA water (21 AgdA wells, AgdA R&C 2025 p.52); shares not given."),
+    "PT-0713": ("CM%20VAlentejo2024AAb.pdf", "Águas Públicas do Alentejo, S.A.", "NA", 0, 0,
+                "All water from AgdA. AgdA R&C 2025 p.52 lists 2 groundwater AgdA intakes in Viana, but Viana is in "
+                "AgdA's Alvito system, which also has a surface intake (listed under Cuba); share not given."),
     "PT-0703": ("CM%20Borba2024AAb.pdf", "Águas do Vale do Tejo, S.A.", "NA", 0, 0,
                 "All water from Águas do Vale do Tejo; which plant supplies Borba not found."),
     "PT-0704": ("CM%20Estremoz2024AAb.pdf", "NA", "NR", "NR", "NR", "ERSAR sheet does not report intakes (NR)."),
