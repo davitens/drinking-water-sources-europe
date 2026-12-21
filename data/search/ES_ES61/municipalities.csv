@@ -1,0 +1,145 @@
+country,lau_id,municipality,population
+ES,04005,Alboloduy,612.0
+ES,04006,Albox,12070.0
+ES,04014,Almócita,197.0
+ES,04016,Antas,3355.0
+ES,04017,Arboleas,4685.0
+ES,04022,Bédar,974.0
+ES,04023,Beires,132.0
+ES,04032,Carboneras,8183.0
+ES,04035,Cuevas del Almanzora,14623.0
+ES,04036,Chercos,288.0
+ES,04045,Fiñana,1977.0
+ES,04048,"Gallardos, Los",3003.0
+ES,04049,Garrucha,9875.0
+ES,04052,Huércal de Almería,17974.0
+ES,04053,Huércal-Overa,19744.0
+ES,04064,Mojácar,7257.0
+ES,04066,Níjar,31458.0
+ES,04069,Olula del Río,6258.0
+ES,04071,Padules,436.0
+ES,04073,Paterna del Río,387.0
+ES,04074,Pechina,4143.0
+ES,04075,Pulpí,10342.0
+ES,04089,Taberno,996.0
+ES,04093,Turre,3892.0
+ES,04102,Vícar,27398.0
+ES,04103,Zurgena,2895.0
+ES,11001,Alcalá de los Gazules,5245.0
+ES,11007,Barbate,22761.0
+ES,11009,Benaocaz,695.0
+ES,11013,Castellar de la Frontera,3070.0
+ES,11019,Grazalema,2030.0
+ES,11021,Jimena de la Frontera,6665.0
+ES,11035,Tarifa,18466.0
+ES,11040,Villaluenga del Rosario,464.0
+ES,11901,Benalup-Casas Viejas,7020.0
+ES,11903,San Martín del Tesorillo,2821.0
+ES,14036,Hornachuelos,4517.0
+ES,14901,Fuente Carreteros,1133.0
+ES,14902,"Guijarrosa, La",1365.0
+ES,18004,Albondón,722.0
+ES,18006,Albuñol,7473.0
+ES,18010,Aldeire,623.0
+ES,18017,Almuñécar,25890.0
+ES,18018,Alquife,561.0
+ES,18020,Arenas del Rey,624.0
+ES,18027,Benalúa,3289.0
+ES,18030,Bérchules,715.0
+ES,18032,Bubión,322.0
+ES,18034,Cacín,555.0
+ES,18042,Capileira,580.0
+ES,18043,Carataunas,200.0
+ES,18069,Dólar,637.0
+ES,18070,Dúdar,362.0
+ES,18076,Fonelas,955.0
+ES,18093,Gualchos,5287.0
+ES,18097,Huéneja,1193.0
+ES,18100,Huétor Tájar,10514.0
+ES,18103,Ítrabo,974.0
+ES,18108,Jérez del Marquesado,954.0
+ES,18114,"Calahorra, La",664.0
+ES,18116,Lanjarón,3612.0
+ES,18123,Lugros,311.0
+ES,18124,Lújar,476.0
+ES,18133,Molvízar,2748.0
+ES,18138,Moraleda de Zafayona,3106.0
+ES,18140,Motril,58545.0
+ES,18141,Murtas,460.0
+ES,18143,Nigüelas,1198.0
+ES,18151,Pampaneira,315.0
+ES,18161,Polícar,261.0
+ES,18162,Polopos,1714.0
+ES,18163,Pórtugos,387.0
+ES,18170,Rubite,384.0
+ES,18173,Salobreña,12472.0
+ES,18176,Soportújar,259.0
+ES,18177,Sorvilán,524.0
+ES,18180,Trevélez,721.0
+ES,18181,Turón,232.0
+ES,18184,Vélez de Benaudalla,2923.0
+ES,18188,Villanueva Mesía,2038.0
+ES,18901,"Taha, La",715.0
+ES,18903,Nevada,1116.0
+ES,18914,Valderrubio,2059.0
+ES,18916,Torrenueva Costa,2892.0
+ES,21055,Palos de la Frontera,12001.0
+ES,23006,Arjona,5450.0
+ES,23007,Arjonilla,3545.0
+ES,23030,Chilluévar,1392.0
+ES,23031,Escañuela,940.0
+ES,23035,Fuerte del Rey,1313.0
+ES,23040,Lahiguera,1652.0
+ES,23041,Higuera de Calatrava,601.0
+ES,23043,Hornos,601.0
+ES,23050,Jaén,111932.0
+ES,23051,Jamilena,3302.0
+ES,23056,Lopera,3640.0
+ES,23060,Martos,24271.0
+ES,23069,Porcuna,6115.0
+ES,23077,Santiago de Calatrava,670.0
+ES,23086,Torredelcampo,14059.0
+ES,23087,Torredonjimeno,13545.0
+ES,23098,Villardompardo,956.0
+ES,23902,Bedmar y Garcíez,2656.0
+ES,29005,Algarrobo,6551.0
+ES,29009,Almáchar,1843.0
+ES,29012,Álora,13336.0
+ES,29014,Alpandeire,261.0
+ES,29019,Arenas,1181.0
+ES,29020,Arriate,4112.0
+ES,29021,Atajate,179.0
+ES,29022,Benadalid,236.0
+ES,29024,Benalauría,436.0
+ES,29026,Benamargosa,1535.0
+ES,29030,"Borge, El",906.0
+ES,29031,"Burgo, El",1805.0
+ES,29037,Cartajima,259.0
+ES,29044,Comares,1349.0
+ES,29049,Cuevas de San Marcos,3614.0
+ES,29050,Cútar,602.0
+ES,29052,Faraján,250.0
+ES,29062,Iznate,912.0
+ES,29064,Jubrique,553.0
+ES,29065,Júzcar,235.0
+ES,29066,Macharaviaya,524.0
+ES,29071,Moclinejo,1244.0
+ES,29074,Montejaque,938.0
+ES,29075,Nerja,21018.0
+ES,29082,Rincón de la Victoria,49790.0
+ES,29086,Sayalonga,1614.0
+ES,29091,Torrox,18937.0
+ES,29092,Totalán,725.0
+ES,29099,Viñuela,2045.0
+ES,41008,Algámitas,1253.0
+ES,41014,Badolatosa,3099.0
+ES,41019,Burguillos,6902.0
+ES,41026,Casariche,5384.0
+ES,41031,"Castillo de las Guardas, El",1512.0
+ES,41032,Cazalla de la Sierra,4752.0
+ES,41037,"Corrales, Los",3985.0
+ES,41057,"Madroño, El",300.0
+ES,41062,Martín de la Jara,2663.0
+ES,41082,"Roda de Andalucía, La",4223.0
+ES,41090,"Saucejo, El",4247.0
+ES,41100,Villanueva de San Juan,1076.0
