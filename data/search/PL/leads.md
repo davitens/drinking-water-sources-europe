@@ -25,3 +25,11 @@ kind of water.
 | PSSE Sanok, county report 2023 | https://www.gov.pl/web/psse-sanok/stan-sanitarno---higieniczny-powiatu-sanockiego2 | 2026-12-22 | usable | Table of waterworks: people supplied and kind of intake |
 | PSSE Kolbuszowa, county report 2025 | https://www.gov.pl/web/psse-kolbuszowa/ocena-stanu-sanitarnego-powiatu-kolbuszowskiego-za-2025-r | 2026-12-22 | usable | All six waterworks of the county are on groundwater intakes |
 | PSSE Łańcut, county report 2025 | https://www.gov.pl/web/psse-lancut/raport---stan-sanitarny-2025 | 2026-12-22 | unreachable | 37 MB archive that is neither PDF nor Word; not read |
+| NIK Kielce, audit of PWiK Starachowice (I/24/005) | https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,lki~i_24_005_202410040946191728027979~id1~01,typ,k.pdf | 2026-12-22 | usable | Starachowice is supplied from the Trębowiec deep-well intake in Mazowieckie |
+| PSSE Staszów, county report 2025 | https://www.gov.pl/attachment/ebcca355-992f-49a5-8e06-8c74fa437d8d | 2026-12-22 | usable | All 13 intakes of the county are groundwater; Połaniec and Osiek supply zones from Wiązownica |
+| PSSE Legnica, county report 2025 | https://www.gov.pl/attachment/b05b0094-3898-414b-a7b9-88331827796e | 2026-12-22 | usable | LPWiK Legnica network supplies Miłkowice, Kunice, Krotoszyce, Legnickie Pole |
+| PSSE Legnica, Legnica city report 2025 | https://www.gov.pl/attachment/71117070-bb91-42a4-bb49-3f0fa1d7d745 | 2026-12-22 | usable | LPWiK uses a surface intake on the Kaczawa |
+| PSSE Dzierżoniów, county report 2024 | https://www.gov.pl/attachment/ec87fd6e-8b17-4144-a456-7a20bf50ab8f | 2026-12-22 | no source type | Names waterworks, not the kind of water |
+| WiK Dzierżoniów, Strategia 2017-2023 | https://wik.dzierzoniow.pl/wp-content/uploads/2024/06/Strategia_2017-2023.pdf | 2026-12-22 | partial | History: Lubachów reservoir intake (1971) plus wells; no current shares |
+| PSSE Toruń, ocena obszarowa gm. Lubicz 2024 | https://www.gov.pl/attachment/fc7cc6d8-7d20-404d-aa91-2e387a0ee1f9 | 2026-12-22 | partial | Lubicz buys from the Toruń network; Toruń uses Mała Nieszawka groundwater and the Drwęca, no shares |
+| Radio Kielce, Sandomierz water (Romanówka) | https://radiokielce.pl/431594/post-105970 | 2026-12-22 | partial | Obrazów partly supplied from the Romanówka groundwater intake; undated news item, share not stated |
