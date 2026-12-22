@@ -156,3 +156,39 @@ Rechecked against the freshly downloaded layer (code and name): Oraş Săcueni (
 
 After this pass: found 235 (2,243,780 people), needs check 2,
 no source found 209 (567,247 people), of which 207 still `not searched (time box)`.
+
+## Follow-up, 2026-12-22: Bistrița-Năsăud county master plan
+
+Source: Aquabis, *Actualizare Master Plan apă și apă uzată județul Bistrița-Năsăud* (2022), chapter 2
+"Analiza situației curente", inside https://www.aquabis.ro/wp-content/uploads/2023/03/master_plan.rar
+(29 MB; opened with 7-Zip). Section 2.9.1 names each zonal system's raw-water source and, subsystem by
+subsystem, which villages are connected to it. Script: `python data/search/RO_RO11/apply_bn_masterplan.py
+[<Cap 2 Situatia existenta_rev.pdf>]`. With the PDF path given it asserts every quote first. It runs after
+`build_csv.py` and `apply_anar_intakes.py`.
+
+- **Surface water (28):**
+  - Bistrița zonal system (Bistrița river, 1,300 l/s, plus the 28–30 l/s Cușma springs): Dumitra, Budacu
+    de Jos, Șintereag, Șieu-Măgheruș, Galații Bistriței, Teaca, Șieu-Odorhei, Nimigea, Nușeni, Lechința,
+    Matei, Cetate.
+  - Bârgău system (Colibița): Livezile, Prundu Bârgăului, Josenii Bârgăului, Tiha Bârgăului.
+  - Beclean (Someșul Mare): Braniștea, Uriu, Petru Rareș, Ciceu-Giurgești, Căianu Mic, Chiuza.
+  - Năsăud (Rebra): Rebrișoara, Feldru, Salva.
+  - Maieru-Rodna (Anieș): Maieru, Rodna.
+  - Lunca Ilvei: local stream intake.
+  - Budacu de Jos, Cetate and Livezile are `low`, because some of their villages are on the Cușma line.
+- **Groundwater (11):**
+  - Springs: Ilva Mare, Șieu, Coșbuc, Șieuț.
+  - Drains: Leșu, Rebra, Măgura Ilvei.
+  - Wells: Milaș, Micești de Câmpie, Sânmihaiu de Câmpie.
+  - Correction: **Oraș Sângeorz-Băi**, previously Surface water at utility level, is now Groundwater. Its
+    system uses 14 wells in the Someșul Mare terrace.
+- **Left open:**
+  - Budești and Mărișelu: listed in the zonal tables, but their connection is not described.
+  - Parva: a spring plus a stream intake, with no split given.
+  - Monor, Urmeniș and Silivașu: supplied by Aquaserv Mureș from the Craiești network; the source is not
+    stated.
+  - Spermezeu, Zagra and Chiochiș: no central system.
+  - Târlișua: only one village has a system.
+  - Telciu: not described.
+
+After this pass: found 273 (2,387,485 people, +38 units / +143,705 people), no source found 171 (423,542).
