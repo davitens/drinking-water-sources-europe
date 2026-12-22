@@ -188,3 +188,10 @@ The 2024 OPUO elaborat on Brač water supply describes the island as part of the
 - The 8 Brač municipalities are typed Surface water (`medium`).
 - Omiš is typed Surface water (`low`) because it is served by branches of the same system.
 - Hvar, Vis and the Zadar area were left open; see leads.
+
+## Follow-up, 2026-12-22: Cres-Lošinj, Vinodol and Rab
+
+- Cres and Mali Lošinj: Surface water (Lake Vrana is the only intake).
+- Crikvenica, Novi Vinodolski and Vinodolska: Groundwater (Žrnovnica karst spring).
+- Rab and Lopar: Surface water (Lika/Gacka water from the HE Senj tunnel; island wells are used at peak season only).
+- All rows are medium. Krk and Gorski kotar remain open (see leads).
