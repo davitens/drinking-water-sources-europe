@@ -1,21 +1,21 @@
 # Czechia, Jihočeský kraj (CZ_CZ03): municipalities from PRVK annex B.2
 
-Output: `data/search/CZ_CZ03.csv`, 135 municipalities (about 83,000 people), all `found`, 133 `Groundwater` and
-2 `Surface water`. These municipalities were `no source found` or `needs check` in `CZ.csv`. That build had only the
+Output: `data/search/CZ_CZ03.csv`, 271 municipalities (about 132,000 people), all `found`, 264 `Groundwater` and
+7 `Surface water`. These municipalities were `no source found` or `needs check` in `CZ.csv`. That build had only the
 MZe group-system tables for Jihočeský kraj, which leave out local supplies.
 
 Build (the PDFs are not committed):
 
 ```bash
-# download https://www.kraj-jihocesky.cz/ku_file/<id>/0 for id 35159..35166 as <id>.pdf into one folder, then
+# download https://www.kraj-jihocesky.cz/ku_file/<id>/0 for id 35157..35173 as <id>.pdf into one folder, then
 python data/search/CZ/read_jck_b2.py <folder>
 ```
 
 ## Source
 
 PRVK Jihočeského kraje, annex **B.2 "Popis vodovodů a kanalizací měst a obcí"**: one file per správní obvod, first
-written in 2004 and last amended by Změna č.2 (05.2008). Files exist for 8 of the 17 districts: Český Krumlov, Dačice,
-Jindřichův Hradec, Kaplice, Milevsko, Písek, Prachatice and Soběslav. Each local part (code `SSSS_OOO_PP`, where `_00` is
+written in 2004 and last amended by Změna č.2 (05.2008). There are files for all 17 districts, 3101 Blatná to 3117 Vodňany
+(ku_file 35157-35173). #105 read 8 of them; the other 9 were added later. Each local part (code `SSSS_OOO_PP`, where `_00` is
 the municipality's main part) has a "Vodovod" section. The current state comes first, and the proposals follow after a
 `******` mark.
 
@@ -45,8 +45,8 @@ the municipality's main part) has a "Vodovod" section. The current state comes f
   an intake or no-public-supply sentence of its own main part or of the largest part.
 - **Left open.** Of the 278 municipalities described, 143 are not written. Some are already `found` elsewhere; the rest
   are untyped (group systems, both kinds, no intake named) or have names that are ambiguous within the kraj.
-- **Not covered.** The other 9 districts, including České Budějovice, Tábor and Strakonice,
-  have no B.2 file online.
+- **Back-up supplies.** A group system named only as a back-up or top-up ("v případě potřeby", "havarijní",
+  "záložní", "doplňkový") does not decide a part's kind.
 
 ## Checks
 
