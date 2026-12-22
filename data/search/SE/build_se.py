@@ -298,6 +298,51 @@ SINGLE = [
      "https://www.uu.se/centrum/blatt-centrum-gotland/fokusomrade-vattenforsorjning", "2026",
      "Region Gotland also uses Tingstäde träsk and desalination; SGU RR 2025:01 classes Gotland as dependent on both "
      "(25-75% groundwater)", ""),
+    # pass 3 (2026-12-22): SGU class-3 kommuner with an own statement
+    ("Jokkmokk", "Surface water", "medium",
+     "Jokkmokk water-services plan, appendix 1, table per waterworks: raw-water type 'Ytvatten' for Tjalmejaur "
+     "(Jokkmokk, 1 025 connected) and Porjus (136); 'Grundvatten - jord/berg' for Vuollerim (397), Kvikkjokk (78), "
+     "Kåbdalis (144) and Murjek (73). Surface water serves 1 161 of 1 853 connected people (63%).",
+     "Jokkmokks kommun, Vattentjänstplan bilaga 1 (sammanställning skyfallsanalys)",
+     "https://jokkmokk.se/media/caclho1p/bilaga-1-sammansta-llning-skyfallsanalys.pdf", "2024",
+     "share computed from the table's 'Antal anslutna (p)' row", "Tjalmejaure"),
+    ("Strängnäs", "Surface water", "low",
+     "Regional water-supply plan for Stockholm county: 'all 26 municipalities of the county and two outside it "
+     "(Knivsta and Strängnäs) receive drinking water from one of them' (Alla 26 kommuner i länet och två kommuner "
+     "utanför länet (Knivsta och Strängnäs) erhåller dricksvatten från någon av dessa); the producers' raw water is "
+     "mainly taken from Östra Mälaren.",
+     "Region Stockholm, Regional vattenförsörjningsplan för Stockholms län", STOCKHOLM_PLAN, "2023",
+     "utility-level (bulk supply from Stockholm Vatten och Avfall's Norsborg works); SGU class 3 because the "
+     "Gorsingeholm groundwater works remains as reserve", "Mälaren"),
+    ("Kumla", "Surface water", "medium",
+     "Kumla VA annual report 2021: 'Kumla kommun producerar dricksvatten från Tisaren, Kumlas enda vattentäkt. Detta "
+     "råvatten pumpas till Blacksta vattenverk för att beredas innan det distribueras till abonnenterna.'",
+     "Kumla kommun, Årsredovisning 2021 Va-enheten",
+     "https://www.kumla.se/download/18.a6134ef18061e087a51d74/1651224930802/%C3%85rsredovisning%20va-enheten.pdf",
+     "2021", "", "Tisaren"),
+    ("Hallsberg", "Surface water", "low",
+     "Kumla VA annual report 2021: Kumla produces its water from Tisaren at Blacksta vattenverk; 'Dricksvatten "
+     "distribueras även till Hallsbergs kommun. Varje år producerar Blacksta vattenverk totalt cirka 2,8 miljoner m3 "
+     "dricksvatten varav cirka 1,0 miljon m3 levereras till Hallsberg.'",
+     "Kumla kommun, Årsredovisning 2021 Va-enheten",
+     "https://www.kumla.se/download/18.a6134ef18061e087a51d74/1651224930802/%C3%85rsredovisning%20va-enheten.pdf",
+     "2021", "utility-level (bulk supply from Blacksta); Hallsberg's own works, if any, not quantified", "Tisaren"),
+    ("Mjölby", "Groundwater", "low",
+     "Mjölby water-services plan: 'Dricksvattenförsörjningen i Mjölby kommun sker från fem grundvattenverk. Det "
+     "största är Högby som försörjer orterna Mjölby, Mantorp, Spångsholm, Sya, Skänninge, Väderstad, Hogstad och "
+     "Öjebro.' 'I Högby sker förstärkning av grundvattnet med infiltration av råvatten från Svartån.'",
+     "Mjölby kommun, Vattentjänstplan (antagen 2024-03-19)",
+     "https://www.mjolby.se/download/18.4d3871fd18e636e367e1918f/1714046079406/Vattentj%C3%A4nstplan-antagen%202024-03-19.pdf",
+     "2024", ESKER, "Högbyåsen"),
+    ("Eksjö", "Surface water", "low",
+     "Eksjö Energi permit application: 'Dricksvatten för Eksjö stad produceras idag vid vattenverket i Ränneslätt.' "
+     "The permit allows groundwater at Ränneslätt ('grundvattentillgången beräknad till i medeltal 13 l/s') and "
+     "'rätt att bortleda 40 l/s i årsmedeltal från sjön Norra Vixen för konstgjord infiltration till "
+     "grundvattenmagasinet i Ränneslätt'.",
+     "Eksjö Energi, Bilaga A Teknisk beskrivning (ansökan, 2025-05-12)",
+     "https://eksjoenergi.se/app/uploads/2025/05/bilaga-a-tb-2025-05-12-inkl-bilagor.pdf", "2025",
+     "artificial recharge from Norra Vixen (40 l/s permitted) exceeds natural recharge (13 l/s), so surface water "
+     "under the project rule; covers Eksjö town, the other localities' works not quantified", "Norra Vixen"),
 ]
 SYD_CONFLICT = ("Sydvatten names the municipality among its 17 owners supplied from Bolmen and Vombsjön (surface "
                 "water), but SGU RR 2025:01 figure 8 classes it as almost wholly dependent on groundwater (95-100%), "
