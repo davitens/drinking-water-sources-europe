@@ -198,5 +198,55 @@
   "year": "2014",
   "status": "found",
   "note": "Sali (Dugi otok) is in the served area, with a local Žman intake; island coverage is not detailed. Hence low."
+ },
+ "00221": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Postotak stanovništva priključen na sustav javne vodoopskrbe iznosi 97% u Gradu Biogradu na Moru, 88% u Općini Pakoštane, 68% u Općini Sv. Filip i Jakov, 87% u Općini Pašman i 92% u Općini Tkon. Vodoopskrba se osigurava iz lokalnih izvora Kakma, Turanjsko jezero, Biba i Begovača.“; „To su: Turanjsko jezero (40 l/s), Kakma (110 l/s), Begovača (15 l/s) i Biba (15 l/s).“",
+  "src": "Studija o procjeni utjecaja na okoliš: Sustav javne vodoopskrbe te odvodnje i pročišćavanja otpadnih voda aglomeracije Biograd (Komunalac d.o.o. Biograd, 2019)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Puo/03_05_2019_Studija_UPOV_Aglomeracija_Biograd.pdf",
+  "year": "2019",
+  "status": "found",
+  "note": "Komunalac Biograd springs in the Vrana polje: Kakma (Selakovo vrelo, 110 l/s), Turanjsko jezero (40 l/s), Biba and Begovača (15 l/s each)."
+ },
+ "04286": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Postotak stanovništva priključen na sustav javne vodoopskrbe iznosi 97% u Gradu Biogradu na Moru, 88% u Općini Pakoštane, 68% u Općini Sv. Filip i Jakov, 87% u Općini Pašman i 92% u Općini Tkon. Vodoopskrba se osigurava iz lokalnih izvora Kakma, Turanjsko jezero, Biba i Begovača.“; „To su: Turanjsko jezero (40 l/s), Kakma (110 l/s), Begovača (15 l/s) i Biba (15 l/s).“",
+  "src": "Studija o procjeni utjecaja na okoliš: Sustav javne vodoopskrbe te odvodnje i pročišćavanja otpadnih voda aglomeracije Biograd (Komunalac d.o.o. Biograd, 2019)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Puo/03_05_2019_Studija_UPOV_Aglomeracija_Biograd.pdf",
+  "year": "2019",
+  "status": "found",
+  "note": "Komunalac Biograd springs in the Vrana polje: Kakma (Selakovo vrelo, 110 l/s), Turanjsko jezero (40 l/s), Biba and Begovača (15 l/s each). Only 68% of the population was connected."
+ },
+ "03174": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Postotak stanovništva priključen na sustav javne vodoopskrbe iznosi 97% u Gradu Biogradu na Moru, 88% u Općini Pakoštane, 68% u Općini Sv. Filip i Jakov, 87% u Općini Pašman i 92% u Općini Tkon. Vodoopskrba se osigurava iz lokalnih izvora Kakma, Turanjsko jezero, Biba i Begovača.“; „Crpilišta \"Biba\" i \"Begovača\", preko zajedničkog cjevovoda profila 300 mm i crpne stanice \"Crkvine\", se direktno uključuju u vodoopskrbu općine Pakoštane“",
+  "src": "Studija o procjeni utjecaja na okoliš: Sustav javne vodoopskrbe te odvodnje i pročišćavanja otpadnih voda aglomeracije Biograd (Komunalac d.o.o. Biograd, 2019)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Puo/03_05_2019_Studija_UPOV_Aglomeracija_Biograd.pdf",
+  "year": "2019",
+  "status": "found",
+  "note": "Komunalac Biograd springs in the Vrana polje: Kakma (Selakovo vrelo, 110 l/s), Turanjsko jezero (40 l/s), Biba and Begovača (15 l/s each). Pakoštane is fed directly from Biba and Begovača."
+ },
+ "03204": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Postotak stanovništva priključen na sustav javne vodoopskrbe iznosi 97% u Gradu Biogradu na Moru, 88% u Općini Pakoštane, 68% u Općini Sv. Filip i Jakov, 87% u Općini Pašman i 92% u Općini Tkon. Vodoopskrba se osigurava iz lokalnih izvora Kakma, Turanjsko jezero, Biba i Begovača.“; „Otok Pašman je vodoopskrbom vezan za kopnene vodne resurse grada Zadra i Šibenika.“",
+  "src": "Studija o procjeni utjecaja na okoliš: Sustav javne vodoopskrbe te odvodnje i pročišćavanja otpadnih voda aglomeracije Biograd (Komunalac d.o.o. Biograd, 2019)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Puo/03_05_2019_Studija_UPOV_Aglomeracija_Biograd.pdf",
+  "year": "2019",
+  "status": "found",
+  "note": "Island supplied partly from the Biograd springs and partly from the Zadar and Šibenik mainland systems, which also rely mainly on groundwater; no split given, hence low."
+ },
+ "05754": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Postotak stanovništva priključen na sustav javne vodoopskrbe iznosi 97% u Gradu Biogradu na Moru, 88% u Općini Pakoštane, 68% u Općini Sv. Filip i Jakov, 87% u Općini Pašman i 92% u Općini Tkon. Vodoopskrba se osigurava iz lokalnih izvora Kakma, Turanjsko jezero, Biba i Begovača.“; „Otok Pašman je vodoopskrbom vezan za kopnene vodne resurse grada Zadra i Šibenika.“",
+  "src": "Studija o procjeni utjecaja na okoliš: Sustav javne vodoopskrbe te odvodnje i pročišćavanja otpadnih voda aglomeracije Biograd (Komunalac d.o.o. Biograd, 2019)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Puo/03_05_2019_Studija_UPOV_Aglomeracija_Biograd.pdf",
+  "year": "2019",
+  "status": "found",
+  "note": "Island supplied partly from the Biograd springs and partly from the Zadar and Šibenik mainland systems, which also rely mainly on groundwater; no split given, hence low."
  }
 }

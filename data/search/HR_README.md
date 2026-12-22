@@ -227,3 +227,11 @@ Vodovod Zadar's 2014 annual report lists the municipalities it supplies. Its reg
 - **Groundwater:**
   - Ploče (medium): Klokun spring, plus Modro oko for Desne.
   - Gradac (low): Gradac, Brist and Podaca are on the Ploče system, while Drvenik and Zaostrog are on the Cetina system.
+
+## Follow-up, 2026-12-22: Biograd area (Komunalac Biograd)
+
+The 2019 EIA study lists the sources: the springs of the Vrana polje (Kakma, Turanjsko jezero, Biba and Begovača).
+
+- Groundwater, medium: Biograd na Moru, Sveti Filip i Jakov and Pakoštane.
+- Groundwater, low: Pašman and Tkon. They are also linked to the Zadar and Šibenik systems.
+- Benkovac remains open, because only part of the Kakma water goes there.
