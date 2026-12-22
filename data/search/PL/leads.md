@@ -1,0 +1,18 @@
+# Poland (PL): leads checked
+
+The map already types almost every gmina from GUS BDL P3928 (water drawn for the public supply by intakes located in
+the gmina). The gminy left without a value have no intake of their own: they buy water from a neighbour or a regional
+wholesaler (GPW Katowice, Aqua Bielsko-Biała, MPWiK Kraków…). The search files `PL_<NUTS2>.csv` fill these from the
+county sanitary inspectorates (PSSE), whose yearly reports and per-gmina area assessments name the supplier and the
+kind of water.
+
+| Lead | URL | Checked | Verdict | What it gives |
+|---|---|---|---|---|
+| GUS BDL P3928, water drawn for the public supply network by intakes in the gmina | https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/9/220/3928 | 2026-12-22 | wrong level | Withdrawal by location of the intake; 0 for gminy that buy all their water, so it cannot type them |
+| PSSE Tychy, county sanitary-state reports 2025 (Mikołów, Pszczyna, Bieruń-Lędziny, Tychy) | https://www.gov.pl/web/psse-tychy/ocena-za-2025-rok | 2026-12-22 | usable | Per gmina: water company and whether the water is surface or groundwater; Bieruń-Lędziny report names the companies only |
+| PSSE Rybnik, sanitary state 2023 (Rybnik, powiat rybnicki, Żory) | https://www.gov.pl/web/psse-rybnik/ocena-stanu-sanitarnego-powiatu-rybnickiego2 | 2026-12-22 | usable | Share of surface vs deep intakes per gmina of powiat rybnicki |
+| PSSE Żywiec, county report 2025 | https://www.gov.pl/web/psse-zywiec/ocena-stanu-sanitarnego-powiatu | 2026-12-22 | usable | Share of people on public supply per gmina; table of waterworks |
+| PSSE Bielsko-Biała, per-gmina area assessments (ocena obszarowa) 2025 | https://www.gov.pl/web/psse-bielsko-biala/ocena-obszarowa-jakosci-wody-przeznaczonej-do-spozycia-za-poszczegolne-lata | 2026-12-22 | partial | Names the producer (Aqua S.A. stations) but not the kind of water |
+| PSSE Gliwice, powiat gliwicki report 2024 | https://www.gov.pl/web/psse-gliwice/ocena-stanu-sanitarnego-za-2024-rok | 2026-12-22 | partial | Gierałtowice listed only as "zakup" (bought water), no kind |
+| PSSE Cieszyn, county report 2024 | https://www.gov.pl/web/psse-cieszyn/ocena-stanu-sanitarnego-powiatu-cieszynskiego-2024r | 2026-12-22 | no source type | Counts of waterworks and samples only |
+| GPW Katowice (regional wholesaler) | https://noweinfogzm.metropoliagzm.pl/wp-content/uploads/2022/11/raport_woda.pdf | 2026-12-22 | partial | Serves 66 Silesian and 3 Małopolska gminy; no list of which gmina gets which intake |
