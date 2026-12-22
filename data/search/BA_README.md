@@ -170,3 +170,18 @@ source, and the cantonal water-supply studies (Tuzla, Zenica-Doboj, Herzegovina-
   municipalities where a document says there is no municipal water system ("НЕМА ВС", RS strategy).
 - The master file `data/municipality_source_search.csv`, `scripts/build_map.py` and other countries' files
   were not touched.
+
+## Follow-up, 2026-12-22: WATSAN FBiH profiles
+
+Script: `python data/search/BA/apply_watsan.py [<saved opcine.php>]`. With the saved page given, it asserts the quotes. The script is idempotent.
+
+- **Groundwater (medium):**
+  - Široki Brijeg: the Lištica vrelo.
+  - Bosansko Grahovo: the Peći spring.
+  - Glamoč: the Vrba and Suvalj boreholes.
+  - Kupres (FBiH): four springs.
+  - Prozor-Rama: the Krupić vrelo.
+- **Bank filtration (low):** Doboj Jug. Three wells draw "vode iz rijeke Bosne".
+- **Left untyped:**
+  - Konjic: its "vodozahvat Ljuta" could be the spring or the river.
+  - Stolac: no profile.
