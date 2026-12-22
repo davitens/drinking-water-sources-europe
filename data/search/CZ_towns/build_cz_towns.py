@@ -1,10 +1,11 @@
-"""Build CZ_CZ02.csv, CZ_CZ04.csv, CZ_CZ06.csv and CZ_CZ08.csv: large towns that CZ.csv leaves at `needs check`.
+"""Build CZ_CZ02.csv, CZ_CZ04.csv, CZ_CZ06.csv, CZ_CZ07.csv and CZ_CZ08.csv: towns that CZ.csv leaves at `needs check`.
 
 CZ.csv (CZ/build_cz.py) types municipalities from the regional PRVK cards; these towns have cards naming both kinds of
 water and no shares. Here each is typed from its operator's own statement. Every quote is asserted against the text of
 the page or PDF (HTML pages are reduced to their visible text).
 
-    python data/search/CZ_towns/build_cz_towns.py <dir with vodakva.html pvk.html msk222.html msk224.html smvak.txt e15.html vkm.txt>
+    python data/search/CZ_towns/build_cz_towns.py <dir with vodakva.html pvk.html msk222.html msk224.html smvak.txt e15.html vkm.txt
+    vodarnazlin.html brezova.txt cgs1622.txt>
 """
 import csv, html, re, sys
 from pathlib import Path
@@ -28,6 +29,12 @@ SOURCES = {   # key: (file, source_name, url, year)
             "https://www.e15.cz/magazin/bude-pit-kladno-vodu-z-prahy-846483", "2010"),
     "vkm": ("vkm.txt", "Vodárny Kladno – Mělník, VKM stanovilo cenu vody pro rok 2020 (tisková zpráva)",
             "https://libis.cz/data/files/tiskova-zprava-vodne-2020.pdf", "2019"),
+    "vz": ("vodarnazlin.html", "Vodárna Zlín, Provozované vodovody",
+           "https://www.vodarnazlin.cz/o-nas/provozovane-vodovody/", "2026"),
+    "brezova": ("brezova.txt", "PRVK Zlínského kraje, karta obce Březová",
+                "https://geoportal.kr-zlinsky.cz/PRVKUK/V_TEXT/V7211_002_01_01469.pdf", "undated"),
+    "cgs": ("cgs1622.txt", "ČGS, Rebilance zásob podzemních vod, průvodní list HGR 1622",
+            "https://cgs.gov.cz/system/files/rebilance/hgr_1622.pdf", "2016"),
 }
 
 OVK = ("Oblastní vodovod Karlovarska je nejrozsáhlejším skupinovým vodovodem na území provozovaném Vodakvou. Zásobuje "
@@ -57,7 +64,36 @@ VKM_NOTE = ("The VKM release of 2019 (" + SOURCES["vkm"][2] + ") still has the M
             "whole Kladno area” and Kralupy; it adds that VKM bought over 5 million litres a day from Prague in summer "
             "(682 thousand m3 a year bought against 15,965 thousand m3 from its own sources). Low: the shares are from 2010.")
 
+KLE = ("Zásobeno z ÚV Klečůvka: Východní část Zlína a dále místní část a obce Štípa, Kostelec, Fryšták, Želechovice nad "
+       "Dřevnicí, Lípa nad Dřevnicí, Březová u Zlína, část obce Kašava, Lukov, Zádveřice, část obce Vizovice, Velíková, "
+       "Ostrata, Hrobice, Veselá, Lužkovice, Lukoveček")
+TLU = ("Zásobeno z ÚV Tlumačov: Západní část Zlína a dále místní části a obce Jaroslavice, Racková, Březnice u Zlína, "
+       "Otrokovice, Napajedla, Machová, Mysločovice, Hostišová, Sazovice, Tlumačov na Moravě, Halenkovice, Žlutava, "
+       "Karlovice u Zlína, Spytihněv, Pohořelice u Napajedel, Oldřichovice u Napajedel, Lhota u Malenovic, Salaš u "
+       "Zlína, Komárov u Napajedel, Lhotka, Chlum, Tečovice, Bohuslavice u Zlína, Šarovy")
+KLE_KIND = "Zdrojem je ÚV Klečůvka (vodárenská nádrž Slušovice)"
+TLU_KIND = ("Nejvýznamnějšími jímacími územími v HGR 1622 jsou Tovačov II, Brodek u Přerova, Troubky, Břest, Plešovec, "
+            "Kroměříž – Hradisko, Kroměříž – Podzámecká zahrada, Hulín, Kvasice, Tlumačov a Otrokovice – Kaplička")
+KLE_NOTE = ("Kind of ÚV Klečůvka from the PRVK card of Březová (" + "https://geoportal.kr-zlinsky.cz/PRVKUK/V_TEXT/"
+            "V7211_002_01_01469.pdf): “" + KLE_KIND + "”. CZ.csv left it open because the Zlín group supply (SV Zlín) "
+            "as a whole has two plants of different kinds.")
+TLU_NOTE = ("Kind of ÚV Tlumačov: the Tlumačov and Kvasice well fields are groundwater intake areas (ČGS rebilance HGR 1622, "
+            "https://cgs.gov.cz/system/files/rebilance/hgr_1622.pdf: “" + TLU_KIND + "”). CZ.csv left it open because "
+            "the Zlín group supply (SV Zlín) as a whole has two plants of different kinds.")
+ZLIN_KLE = [("585211", "Fryšták"), ("500011", "Želechovice nad Dřevnicí"), ("549622", "Lípa nad Dřevnicí"),
+            ("585131", "Březová u Zlína"), ("585467", "Lukov"), ("585998", "Zádveřice"), ("557170", "Ostrata"),
+            ("585262", "Hrobice"), ("585921", "Veselá")]
+ZLIN_TLU = [("585670", "Racková"), ("538744", "Březnice u Zlína"), ("585599", "Otrokovice"), ("585513", "Napajedla"),
+            ("585491", "Machová"), ("585505", "Mysločovice"), ("585254", "Hostišová"), ("585726", "Sazovice"),
+            ("585858", "Tlumačov na Moravě"), ("585220", "Halenkovice"), ("586013", "Žlutava"),
+            ("587052", "Karlovice u Zlína"), ("585793", "Spytihněv"), ("549461", "Pohořelice u Napajedel"),
+            ("549444", "Oldřichovice u Napajedel"), ("573434", "Lhota u Malenovic"), ("549436", "Komárov u Napajedel"),
+            ("549649", "Tečovice"), ("585092", "Bohuslavice u Zlína"), ("585815", "Šarovy")]
+
 ROWS = {   # file: [(lau_id, category, confidence, key, quotes, note, water body)]
+    "CZ_CZ07": [(i, "Surface water", "medium", "vz", [KLE], f"Listed as “{n}”. " + KLE_NOTE, "Slušovice reservoir")
+                for i, n in ZLIN_KLE]
+               + [(i, "Groundwater", "medium", "vz", [TLU], f"Listed as “{n}”. " + TLU_NOTE, "") for i, n in ZLIN_TLU],
     "CZ_CZ02": [
         ("539325", "Surface water", "medium", "pvk", [PVK_TUNNEL],
          "Želivka water (Švihov reservoir) through the Prague supply tunnel; the PRVK card names no intake.",
@@ -112,6 +148,9 @@ def main():
     texts = {k: text(SRC / v[0]) for k, v in SOURCES.items()}
     assert SMVAK in texts["smvak"]
     assert "Mělnická Vrutice jako podzemní zdroj" in texts["e15"]
+    assert KLE_KIND in texts["brezova"] and TLU_KIND in texts["cgs"]
+    for _, n in ZLIN_KLE + ZLIN_TLU:
+        assert n in texts["vz"], n
     lau = {r["LAU_ID"]: r for r in csv.DictReader(open(BASE / "lau_2021_list.csv", encoding="utf-8"))
            if r["CNTR_CODE"] == "CZ"}
     for stem, rows in ROWS.items():
