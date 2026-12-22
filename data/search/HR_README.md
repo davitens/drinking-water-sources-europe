@@ -210,3 +210,11 @@ The 2024 OPUO elaborat on Brač water supply describes the island as part of the
 - Medium: Korčula and Lumbarda (NPKLM from the Prud spring), Janjina, Orebić, Kula Norinska, and Metković (Doljani spring, BiH).
 - Low: Slivno (only some settlements are named).
 - Ploče remains open.
+
+## Follow-up, 2026-12-22: Zadar regional system
+
+Vodovod Zadar's 2014 annual report lists the municipalities it supplies. Its regional system takes water from wells and springs, and uses the Zrmanja river intake only in summer.
+
+- Groundwater, medium: 16 municipalities.
+- Groundwater, low: Obrovac and Sali.
+- The southern municipalities are served by other utilities and remain open.
