@@ -28,5 +28,35 @@
   "year": "2025",
   "status": "found",
   "note": "Drilled wells; about 68% of residents of the distribution area connected."
+ },
+ "00671": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Glavni vodni zahvat na rijeci Pakri Sloboština Q = 57 l/s“",
+  "src": "Elaborat zaštite okoliša: Vodoopskrbni sustav Daruvar (Darkom, 2016)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2016/elaborat_zastite_okolisa_559.pdf",
+  "year": "2016",
+  "status": "found",
+  "note": "Pakra river intake at Sloboština, treated by settling and filtration (Darkom)."
+ },
+ "03905": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Glavni vodni zahvat na rijeci Pakri Sloboština Q = 57 l/s“; „Vodosprema Sirač V=400 m3“",
+  "src": "Elaborat zaštite okoliša: Vodoopskrbni sustav Daruvar (Darkom, 2016)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2016/elaborat_zastite_okolisa_559.pdf",
+  "year": "2016",
+  "status": "found",
+  "note": "utility-level: Sirač reservoir is part of the Daruvar system fed from the Pakra river intake."
+ },
+ "01198": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Korisnici će primati vodu iz vodocrpilišta „Garešnica“. Crpilište čine tri aktivna duboka zdenca“",
+  "src": "Elaborat zaštite okoliša: Rekonstrukcija i dogradnja sustava vodoopskrbe, Grad Garešnica (2023)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2023/EZO%20Rekonstrukcija%20i%20dogradnja%20sustava%20vodoopskrbe,%20Grad%20Gare%C5%A1nica,%20Bjelovarsko-bilogorska%20%C5%BEupanija.pdf",
+  "year": "2023",
+  "status": "found",
+  "note": "Garešnica well field, three deep wells."
  }
 }

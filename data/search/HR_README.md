@@ -164,3 +164,19 @@ intakes. The Osijek-Baranja, Šibenik-Knin and Koprivnica-Križevci results show
 **Not used:** the Cetina system (Sinj, Trilj, Otok). Its Ruda intake sits in a hydropower access tunnel, so the kind of water is unclear.
 
 **Recheck (2026-12-22):** every quote was matched by script against the freshly downloaded PDFs.
+
+## Follow-up: remaining towns, 2026-12-22
+
+27 more municipalities, sourced from Ministry environmental-screening reports (elaborati zaštite okoliša) and one State Audit Office report. Every quote was checked against the downloaded PDF text before it was written to the assign files.
+
+| System | Municipalities | Kind | Conf. |
+|---|---|---|---|
+| Cetinska krajina (Ruda, Kosinac, Šilovka springs) | Sinj, Trilj, Otok (Split-Dalmatia), Dicmo, Hrvace | Groundwater | medium |
+| Imotski (Opačac spring) | Imotski (medium); Proložac, Podbablje, Zmijavci, Runovići (low) | Groundwater | |
+| Regionalni vodovod Makarskog primorja (Cetina at HE Kraljevac) | Makarska | Surface water | medium |
+| Daruvar (Pakra river intake) | Daruvar (medium), Sirač (low) | Surface water | |
+| Pakrac-Lipik (Šumetlica stream intake) | Pakrac, Lipik | Surface water | medium |
+| Garešnica well field | Garešnica | Groundwater | medium |
+| Vodovod Zapadne Slavonije (Bačica reservoir, Šumetlica, Davor wells) | Nova Gradiška and 10 municipalities | Mixed | low |
+
+Still open: Metković, Omiš, Novska, Crikvenica, Benkovac, Ploče and the islands (see `HR/leads.md`).
