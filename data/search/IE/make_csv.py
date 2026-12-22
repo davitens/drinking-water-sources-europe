@@ -294,6 +294,85 @@ AREAS = [
     ("131304", "Granard", "Surface water", 2578, "Lough Kinale",
      [("longford/Granard-PWS-Audit-Report-16.10.2025.pdf", "2025", "deterioration of raw water quality from Lough Kinale")],
      "", ""),
+    # follow-up pass (2026-12-22): areas left `not searched` in the first pass; non-EPA cites carry a full URL
+    ("013504", "Letterkenny", "Surface water", 19647, "Lough Keel; Lough Salt; Lough Greenan",
+     [("donegal/Letterkenny.pdf", "2016",
+       "The source of the supply is from 3 upland lakes: Lough Greenan, Lough Salt and Lough Keel."),
+      ("donegal/Letterkenny-Audit-Report-11.10.2024.pdf", "2024", "serves a population of 19,647 people")],
+     "Letterkenny supply (Goldrum WTP)", ""),
+    ("131404", "Drogheda Urban", "Surface water", 69271, "River Boyne",
+     [("louth/South-Louth-and-East-Meath-PWS-(Staleen-WTP)---Audit-Report-22082023.pdf", "2023",
+       "The South Louth East Meath (SLEM) Public Water Supply (PWS) serves a population of 69,271 people. Water is "
+       "abstracted from the River Boyne and treated at Staleen Water Treatment Plant")],
+     "South Louth East Meath supply (Staleen WTP), whose main town is Drogheda; the audit does not list towns",
+     "low"),
+    ("131404", "Drogheda Rural", "Surface water", 69271, "River Boyne",
+     [("louth/South-Louth-and-East-Meath-PWS-(Staleen-WTP)---Audit-Report-22082023.pdf", "2023",
+       "The South Louth East Meath (SLEM) Public Water Supply (PWS) serves a population of 69,271 people. Water is "
+       "abstracted from the River Boyne and treated at Staleen Water Treatment Plant")],
+     "South Louth East Meath supply (Staleen WTP); the audit does not list towns", "low"),
+    ("131504", "Castlebar", "Surface water", 35879, "Lough Mask",
+     [("mayo/Lough-Mask-Audit-07112024.pdf", "2024",
+       "serves a population of 35,879 people. Raw water is abstracted from Lough Mask."),
+      ("https://www.rte.ie/news/2016/0912/816100-mayo-water", "2016",
+       "The notice applies to the public supply in and around the towns of Ballinrobe, Westport, Castlebar, "
+       "Claremorris, Ballyhaunis and Knock.")],
+     "Lough Mask regional supply (Tourmakeady WTP); the towns it serves are named by RTÉ during the 2016 Lough Mask "
+     "boil-water notice", "low"),
+    ("131504", "Claremorris", "Surface water", 35879, "Lough Mask",
+     [("mayo/Lough-Mask-Audit-07112024.pdf", "2024",
+       "serves a population of 35,879 people. Raw water is abstracted from Lough Mask."),
+      ("https://www.rte.ie/news/2016/0912/816100-mayo-water", "2016",
+       "The notice applies to the public supply in and around the towns of Ballinrobe, Westport, Castlebar, "
+       "Claremorris, Ballyhaunis and Knock.")],
+     "Lough Mask regional supply (Tourmakeady WTP); the towns it serves are named by RTÉ during the 2016 Lough Mask "
+     "boil-water notice", "low"),
+    ("132504", "Bray East", "Surface water", 200000, "Vartry Reservoir",
+     [("dublin-city/Vartry-new-WTP-Audit-Report.pdf", "2021",
+       "There are 7 supplies on the EPA’s Remedial Action List (RAL) which are supplied by Vartry water treatment plant; "
+       "DLR Zone 6 (Roundwood), Wicklow Regional, Bray, Enniskerry, Greystones / Windgates / Templecarrig"),
+      ("https://www.water.ie/projects/local-projects/vartry/faqs", "2026",
+       "Upgrading control measures to ensure efficient supply of water from the Vartry reservoir to the water "
+       "treatment plant.")],
+     "Vartry supply (over 200,000 people in Wicklow and Dublin), which the audit names as supplying Bray", "low"),
+    ("132504", "Bray West", "Surface water", 200000, "Vartry Reservoir",
+     [("dublin-city/Vartry-new-WTP-Audit-Report.pdf", "2021",
+       "There are 7 supplies on the EPA’s Remedial Action List (RAL) which are supplied by Vartry water treatment plant; "
+       "DLR Zone 6 (Roundwood), Wicklow Regional, Bray, Enniskerry, Greystones / Windgates / Templecarrig"),
+      ("https://www.water.ie/projects/local-projects/vartry/faqs", "2026",
+       "Upgrading control measures to ensure efficient supply of water from the Vartry reservoir to the water "
+       "treatment plant.")],
+     "Vartry supply (over 200,000 people in Wicklow and Dublin), which the audit names as supplying Bray", "low"),
+    ("132504", "Greystones", "Surface water", 200000, "Vartry Reservoir",
+     [("dublin-city/Vartry-new-WTP-Audit-Report.pdf", "2021",
+       "There are 7 supplies on the EPA’s Remedial Action List (RAL) which are supplied by Vartry water treatment plant; "
+       "DLR Zone 6 (Roundwood), Wicklow Regional, Bray, Enniskerry, Greystones / Windgates / Templecarrig"),
+      ("https://www.water.ie/projects/local-projects/vartry/faqs", "2026",
+       "Upgrading control measures to ensure efficient supply of water from the Vartry reservoir to the water "
+       "treatment plant.")],
+     "Vartry supply (over 200,000 people in Wicklow and Dublin), which the audit names as supplying Greystones", "low"),
+    ("132104", "Clonmel", "Surface water", 13473, "Glenary River; Comeragh streams",
+     [("tipperary/Glenary---Audit-Report---08052025.pdf", "2025",
+       "The Glenary Public Water Supply (PWS) serves a population of 11,038 and supplies 4565 m3/day to the town of "
+       "Clonmel and the surrounding area. The plant is sourced by the Glenary River and the Glenabbey Spring in "
+       "drought conditions."),
+      ("tipperary/Clonmel-Poulavanogue-05072023.pdf", "2023",
+       "The Clonmel Poulavanogue Public Water Supply (PWS) serves a population of 2,435 [...] Raw water is obtained "
+       "from three sources (Princes, Boulla and Nugents streams).")],
+     "Glenary (11,038) and Poulavanogue (2,435) supplies; Clonmel's other supplies not quantified", ""),
+    ("013804", "Naas", "Surface water", 806000, "River Liffey (Poulaphouca reservoir)",
+     [("dublin-city/BME_12.03.2026---Final-Report.pdf", "2026",
+       "Ballymore Eustace Water Treatment Plant (WTP) is the largest water treatment plant in the country, which "
+       "supplies water to approximately 806,000 people in Dublin City, South County Dublin, Dun Laoghaire Rathdown "
+       "and Kildare."),
+      ("https://water.ie/news/notice-planned-outage-naas-and-surrounds-tuesday-13-august", "2024",
+       "Customers in Naas and surrounds will continue to have interrupted supplies and no water until later this "
+       "evening"),
+      ("https://www.water.ie/projects/national-projects/water-supply-project-east-1", "2026",
+       "The River Liffey supplies 85% of the water requirements for 1.7 million people in Dublin, Meath, Kildare and "
+       "Wicklow.")],
+     "Ballymore Eustace WTP (Liffey water from Poulaphouca); Naas lost supply during the 2024 repair of the "
+     "Ballymore Eustace-Saggart trunk main; parts of Naas are now fed from Srowland WTP (River Barrow)", "low"),
 ]
 
 AREA = {(a[0], a[1]): a for a in AREAS}
@@ -313,9 +392,12 @@ for r in lau:
     elif (r["LAU_ID"][:6], r["LAU_NAME"]) in AREA:
         _, name, cat, served, wb, cites, note, conf = AREA[(r["LAU_ID"][:6], r["LAU_NAME"])]
         conf = conf or ("medium" if served >= 0.5 * int(pop) else "low")
-        ev = " | ".join(f'"{q}" ({EPA}{u})' for u, _, q in cites)
+        full = lambda u: u if u.startswith("http") else EPA + u
+        ev = " | ".join(f'"{q}" ({full(u)})' for u, _, q in cites)
         rows.append(["IE", r["LAU_ID"], r["LAU_NAME"], pop, "", "", cat, conf, ev,
-                     "EPA, drinking water audit report" + ("s" if len(cites) > 1 else ""), EPA + cites[0][0],
+                     "EPA, drinking water audit report" + ("s" if len(cites) > 1 else "")
+                     + ("; Uisce Éireann / RTÉ statements" if any(u.startswith("http") for u, _, _ in cites) else ""),
+                     full(cites[0][0]),
                      max(y for _, y, _ in cites), "found",
                      f"region-wide: EPA audit reports; supply of the area's main town, about {served:,} people served "
                      f"of the area's {int(pop):,}" + (f"; {note}" if note else "") + "; utility-level, not every "

@@ -23,3 +23,8 @@ one) per local electoral area, water supply scheme or supply zone, covering the 
 - Next: the 55 areas left (`IE_README.md`). The Kildare regional supplies (Poulaphouca, Leixlip, Barrow) and Bray
   are probably described in Uisce Éireann's project pages or the later pages of their audits; the Regional Water
   Resources Plan Volume 2 study-area reports may give the sources of every water resource zone.
+| RTÉ News, Mayo boil-water notice (12 Sep 2016) | https://www.rte.ie/news/2016/0912/816100-mayo-water | 2026-12-22 | usable | Names the towns on the Lough Mask supply (Ballinrobe, Westport, Castlebar, Claremorris, Ballyhaunis, Knock) |
+| Uisce Éireann, Vartry FAQ | https://www.water.ie/projects/local-projects/vartry/faqs | 2026-12-22 | usable | Vartry WTP takes water from the Vartry reservoir |
+| Uisce Éireann, Naas outage notice (Ballymore Eustace–Saggart main, Aug 2024) | https://water.ie/news/notice-planned-outage-naas-and-surrounds-tuesday-13-august | 2026-12-22 | usable | Naas is supplied through the Ballymore Eustace trunk main |
+| EPA, Cork Harbour and City PWS audits (2025) | https://www.epa.ie/publications/compliance--enforcement/drinking-water/audit-reports/cork-city/EPA-Audit-Report-Cork-Harbour-and-City-PWS-04032025.pdf | 2026-12-22 | partial | River Lee at Inniscarra, 133–144k people; no towns named (Carrigaline, Cobh not confirmed) |
+| EPA, Leixlip WTP audits (2019, new plant) | https://www.epa.ie/publications/compliance--enforcement/drinking-water/audit-reports/fingal/Leixlip-Water-Treatment-Plant-Audit-24.10.19.pdf | 2026-12-22 | partial | River Liffey; "Ballycoolin, Peamount and Kildare supply lines"; no Kildare towns named |

@@ -45,3 +45,20 @@ statements are in the script; `IE/municipalities.csv` is the search list).
 
 ## Reuse terms
 All sources `not checked` (`IE/reuse.csv`).
+
+## Follow-up pass (2026-12-22)
+
+10 more areas, all Surface water: Letterkenny (medium); Drogheda Urban, Drogheda Rural, Castlebar, Claremorris, Bray
+East, Bray West, Greystones and Naas (low); Clonmel (medium). Result: 121 of 166 found. The `AREAS` entries can now
+cite non-EPA pages by full URL. The new pages are: RTÉ on the 2016 Lough Mask boil-water notice, which names the
+towns on the supply; Uisce Éireann's Vartry FAQ; the Naas outage notice for the Ballymore Eustace trunk main; and the
+Water Supply Project page.
+
+Every quote (20) was checked by script against the downloaded audits and the live pages.
+
+Still open:
+- Kildare outside Naas. The Leixlip audits say only "Kildare supply lines", and Srowland (River Barrow) supplies parts
+  of Naas.
+- Cork harbour (Carrigaline, Cobh). The Cork Harbour and City audits name no towns.
+- Carlow, Mallow and Gorey: mixed candidates with no shares.
+- The rest of the areas with no audit candidate.
