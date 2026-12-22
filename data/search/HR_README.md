@@ -136,3 +136,19 @@ Virovitica-Podravina 16, Split-Dalmatia 41, Zadar 32, Primorje-Gorski Kotar 23, 
 The fastest route for these is OCR (Croatian-trained tesseract) of the scanned Hrvatske vode county plans already
 listed above, or the county institutes of public health annual reports, which list each supply system with its
 intakes. The Osijek-Baranja, Šibenik-Knin and Koprivnica-Križevci results show what those documents yield.
+
+## Follow-up: Panonska Hrvatska (HR02), 2026-12-22
+
+21 municipalities typed from utility and project documents (`HR/assign/{bjelovarsko-bilogorska,sisacko-moslavacka,pozesko-slavonska,brodsko-posavska}.json`):
+
+- **Bjelovar, Kapela:** Delovi well field (three deep wells). Source: OPUO elaborat 2022.
+- **Grubišno Polje:** drilled wells. Source: elaborat 2025.
+- **Sisak, Martinska Ves:** Kupa river intake, so **Surface water**. Source: elaborat for the Petrinja-Sisak main, 2023.
+- **Petrinja:** its own Pecki source (`low`).
+- **Glina:** Prezdan wells.
+- **Požega system** (Požega, Pleternica, Kutjevo, Brestovac, Čaglin, Jakšić, Kaptol, Velika): Orljava alluvium and Papuk springs. Source: Radovi Zavoda … u Požegi, 2012. Utility-level.
+- **Slavonski Brod, Bebrina, Brodski Stupnik, Bukovlje, Oriovac, Sibinj:** the Jelas well field, named in 2018 news on its contamination. Utility-level, `low`.
+
+**Recheck (2026-12-22):** the quotes were matched against the freshly downloaded elaborati and the Požega paper, and the Dnevnik.hr page was refetched.
+
+**Still open in HR02:** Kutina, Novska, Popovača, Daruvar, Garešnica, Čazma, Nova Gradiška, Virovitica, Slatina and most of Virovitica-Podravina. More OPUO elaborati probably exist for these.
