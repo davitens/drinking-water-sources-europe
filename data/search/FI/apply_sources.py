@@ -14,12 +14,14 @@ Espoo, Vantaa and Kauniainen: HSY (member cities, HSY's Pääkaupunkiseudun Vesi
 Run from the repository root: python data/search/FI/apply_sources.py
 """
 import collections
+import io
 import json
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
 import pandas as pd
+import pypdf
 
 HERE = Path(__file__).parent
 SEARCH = HERE.parent
@@ -73,6 +75,51 @@ for _ in range(3):
                 new[t["ostajaVesihuoltoOrganisaatioId"]][k] += q * x / tot
     mix = new
 
+# Åland (not in VEETI): the VASAM table of Åland's larger waterworks and their distribution areas (2024), published by
+# Jomala kommun. Each quote is checked against the freshly fetched PDF text.
+VASAM = "https://jomala.ax/sites/default/files/2024-12/information-om-vattentjanster-14.11.2024-2.pdf"
+VASAM_NAME = "VASAM / Jomala kommun, Information om vattentjänster (12.11.2024): Vattenverk på Åland"
+DALK = ("Dalkarby vattenverk Dalkarby träsk, Markusbölefjärden, Långsjön 2 231 000 Mariehamn, Jomala, Lemland, "
+        "Lumparland, Hammarland, Eckerö, Finström, Geta")
+BOCK = "Bocknäs vattenverk Lavsböle träsk 223 000 Saltvik, Vårdö, Sund"
+SUND = "Sundets vattenverk Borgsjön 36 000 Sund"
+KOK = "Kökar vattenverk Oppsjön 21 000 Kökar"
+BRA = "Brändö vattenverk Grundvatten 5 700 Brändö"
+FOG = "vattenverk för avsaltning av havsvatten finns idag i Föglö"
+GW = "Grundvattenverk finns främst i skärgården (Brändö, Kumlinge, Sottunga)"
+SURF = "Det mesta av det dricksvatten som produceras på Åland idag kommer från ytvattentäkter."
+ALAND = {  # lau_id: (category, confidence, quotes, notes, water body)
+    "478": ("Surface water", "medium", [DALK], "Ålands Vatten, Dalkarby waterworks (three lakes)",
+            "Dalkarby träsk; Markusbölefjärden; Långsjön"),
+    "170": ("Surface water", "medium", [DALK], "Ålands Vatten, Dalkarby waterworks", "Dalkarby träsk; Markusbölefjärden; Långsjön"),
+    "060": ("Surface water", "medium", [DALK], "Ålands Vatten, Dalkarby waterworks", "Dalkarby träsk; Markusbölefjärden; Långsjön"),
+    "417": ("Surface water", "medium", [DALK], "Ålands Vatten, Dalkarby waterworks", "Dalkarby träsk; Markusbölefjärden; Långsjön"),
+    "438": ("Surface water", "low", [DALK], "utility-level: in Ålands Vatten's distribution area; private wells also common",
+            "Dalkarby träsk; Markusbölefjärden; Långsjön"),
+    "076": ("Surface water", "low", [DALK], "utility-level: in Ålands Vatten's distribution area; private wells also common",
+            "Dalkarby träsk; Markusbölefjärden; Långsjön"),
+    "065": ("Surface water", "low", [DALK], "utility-level: in Ålands Vatten's distribution area; private wells also common",
+            "Dalkarby träsk; Markusbölefjärden; Långsjön"),
+    "043": ("Surface water", "low", [DALK, "Storby vattenverk Grundvatten 4 700 Eckerö"],
+            "utility-level: Ålands Vatten (surface) plus the small Storby groundwater works", "Dalkarby träsk"),
+    "736": ("Surface water", "medium", [BOCK, "Tjenan vattenverk Toböle träsk 18 000 Saltvik"],
+            "Bocknäs (Lavsböle träsk) and Tjenan (Toböle träsk) waterworks", "Lavsböle träsk; Toböle träsk"),
+    "771": ("Surface water", "medium", [SUND, BOCK], "Sundets (Borgsjön) and Bocknäs (Lavsböle träsk) waterworks",
+            "Borgsjön; Lavsböle träsk"),
+    "941": ("Surface water", "low", [BOCK], "utility-level: in the Bocknäs waterworks' distribution area", "Lavsböle träsk"),
+    "318": ("Surface water", "medium", [KOK], "Kökar waterworks on lake Oppsjön", "Oppsjön"),
+    "035": ("Groundwater", "medium", [BRA, GW], "Brändö vatten wells", ""),
+    "062": ("Desalinated seawater", "medium", [FOG, "Föglö vattenverk Östersjön 16 000 Föglö"], "Föglö waterworks desalinates Baltic water", ""),
+    "295": ("Groundwater", "low", [GW], "archipelago groundwater works; no utility named", ""),
+    "766": ("Groundwater", "low", [GW], "archipelago groundwater works; no utility named", ""),
+}
+_req = urllib.request.Request(VASAM, headers={"User-Agent": "Mozilla/5.0"})
+_vt = " ".join("\n".join(pg.extract_text() or "" for pg in pypdf.PdfReader(io.BytesIO(
+    urllib.request.urlopen(_req, timeout=120).read())).pages).split())
+for _k, _v in ALAND.items():
+    for _q in _v[2]:
+        assert _q in _vt, (_k, _q)
+
 lau = pd.read_csv(SEARCH / "lau_2021_list.csv", dtype=str)
 lau = lau[lau.CNTR_CODE == "FI"]
 done = set(pd.read_csv(SEARCH.parent / "places_fi_communes.csv", dtype=str).lau_id)
@@ -104,6 +151,10 @@ for _, r in lau.iterrows():
                        notes=f"utility-level: {orgs[o]} runs the kunta's main network"
                              + (" (HSY member city)" if o == HSY else "; connected residents not reported for 2024"),
                        water_body="Päijänne" if o == HSY else "")
+    if r.LAU_ID in ALAND:
+        cat, conf, qs, note, wb = ALAND[r.LAU_ID]
+        row.update(found_category=cat, confidence=conf, year="2023", status="found", source_name=VASAM_NAME,
+                   source_url=VASAM, evidence=" / ".join(f'"{q}"' for q in qs), notes=note, water_body=wb)
     rows.append(row)
 out = pd.DataFrame(rows, columns=COLS)
 out.to_csv(SEARCH / "FI.csv", index=False)
