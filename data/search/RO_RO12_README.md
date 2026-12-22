@@ -264,3 +264,23 @@ Script: `python data/search/RO_RO12/apply_brasov_masterplan.py [<Cap 2 pdf>]`. T
 - Cața is now `no source found` (documented negative): "Nu exista infrastructura".
 
 All rows describe the 2013 situation. After this pass: found 259.
+
+
+## Follow-up, 2026-12-22: Covasna, ADI AQUACOV strategy 2023-2030
+
+Script: `python data/search/RO_RO12/apply_covasna_strategy.py [<hcl-348-anexa.pdf>]`. The quotes are asserted against the PDF.
+
+- **Groundwater:**
+  - Arcuș (`high`): it is connected to the Sfântu Gheorghe wells.
+  - Comandău (`high`): springs and boreholes.
+  - Brăduț (`medium`): the Cormoș drains.
+  - Dalnic, Ojdula and Bixad (`medium`).
+  - Moacșa (`low`): only Pădureni has borehole F10.
+- **Surface water:**
+  - Cernat (`medium`): a bank intake on the Mărcușa.
+  - Bățani (`low`): stream intakes, but only for two of its villages.
+- **Left untyped:**
+  - Vâlcele, Zăbala, Boroșneu Mare, Poian, Estelnic and Valea Mare: the strategy says they have no centralised system.
+  - Dobârlău: "surse proprii", with no type given.
+
+All rows describe the 2023 situation. After this pass: found 268.
