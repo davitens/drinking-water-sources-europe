@@ -180,3 +180,11 @@ intakes. The Osijek-Baranja, Šibenik-Knin and Koprivnica-Križevci results show
 | Vodovod Zapadne Slavonije (Bačica reservoir, Šumetlica, Davor wells) | Nova Gradiška and 10 municipalities | Mixed | low |
 
 Still open: Metković, Omiš, Novska, Crikvenica, Benkovac, Ploče and the islands (see `HR/leads.md`).
+
+## Follow-up, 2026-12-22: Brač and Omiš
+
+The 2024 OPUO elaborat on Brač water supply describes the island as part of the Omiš-Brač-Hvar-Šolta-Vis regional system, whose intake is in the HE Zakučac gate chamber on the Cetina river.
+
+- The 8 Brač municipalities are typed Surface water (`medium`).
+- Omiš is typed Surface water (`low`) because it is served by branches of the same system.
+- Hvar, Vis and the Zadar area were left open; see leads.
