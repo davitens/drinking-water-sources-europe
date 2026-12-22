@@ -202,3 +202,11 @@ The 2024 OPUO elaborat on Brač water supply describes the island as part of the
 - Medium: Delnice, Mrkopalj, Fužine, Čabar, Vrbovsko, Ravna Gora and Baška, from the named springs or wells in the NZZJZ PGŽ 2005 report.
 - Low: Lokve, Brod Moravice and Skrad (unnamed local springs).
 - Low: Krk, Punat, Vrbnik, Dobrinj, Malinska-Dubašnica and Omišalj. The main intake is Vela Fontana groundwater, recharged from the Ponikve reservoir, and mainland spring water is added.
+
+## Follow-up, 2026-12-22: Neretva, Pelješac and Korčula
+
+- Groundwater for all of these municipalities.
+- High: Blato, Vela Luka and Smokvica (Blatsko polje wells, plus NPKLM in summer).
+- Medium: Korčula and Lumbarda (NPKLM from the Prud spring), Janjina, Orebić, Kula Norinska, and Metković (Doljani spring, BiH).
+- Low: Slivno (only some settlements are named).
+- Ploče remains open.

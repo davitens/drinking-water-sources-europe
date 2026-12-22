@@ -28,5 +28,105 @@
   "year": "2023",
   "status": "found",
   "note": "utility-level: Župa system fed from the Ombla spring plant and linked to the Duboka Ljuta spring."
+ },
+ "02046": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba istočnog dijela otoka Korčule danas se obavlja putem regionalnog vodovoda Neretva-Pelješac-Korčula-Lastovo-Mljet (NKPLM) s vodozahvatom na izvoru Prud kod Metkovića.“",
+  "src": "Elaborat zaštite okoliša, crpljenje dodatnih količina podzemne vode u Blatskom polju (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/17_08_2022_Elaborat_Crpljenje_podzemnih_voda_Blatsko_polje.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Eastern Korčula is on the NPKLM regional system. The Prud karst spring counts as groundwater."
+ },
+ "06009": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba istočnog dijela otoka Korčule danas se obavlja putem regionalnog vodovoda Neretva-Pelješac-Korčula-Lastovo-Mljet (NKPLM) s vodozahvatom na izvoru Prud kod Metkovića.“ „na otoku Korčuli (grad Korčula, naselja Žrnovo, Pupnat i Račišće te općina Lumbarda)“",
+  "src": "Elaborat zaštite okoliša, crpljenje dodatnih količina podzemne vode u Blatskom polju (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/17_08_2022_Elaborat_Crpljenje_podzemnih_voda_Blatsko_polje.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Lumbarda is in eastern Korčula, on the NPKLM system (listed by name in the 2007 note). The Prud karst spring counts as groundwater."
+ },
+ "00256": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Zapadni dio otoka (Blato, Vela Luka i Smokvica) opskrbljuje se vodom s 4 bunarska vodozahvata u Blatskom polju“ „ima spoj i s NPKLM sustavom koji se koristi uglavnom ljeti“",
+  "src": "Elaborat zaštite okoliša, crpljenje dodatnih količina podzemne vode u Blatskom polju (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/17_08_2022_Elaborat_Crpljenje_podzemnih_voda_Blatsko_polje.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Four wells in Blatsko polje, topped up from NPKLM (Prud spring) mainly in summer. Both are groundwater."
+ },
+ "04740": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Zapadni dio otoka (Blato, Vela Luka i Smokvica) opskrbljuje se vodom s 4 bunarska vodozahvata u Blatskom polju“ „ima spoj i s NPKLM sustavom koji se koristi uglavnom ljeti“",
+  "src": "Elaborat zaštite okoliša, crpljenje dodatnih količina podzemne vode u Blatskom polju (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/17_08_2022_Elaborat_Crpljenje_podzemnih_voda_Blatsko_polje.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Blatsko polje wells, topped up from NPKLM in summer. Both are groundwater."
+ },
+ "04022": {
+  "cat": "Groundwater",
+  "conf": "high",
+  "ev": "„Zapadni dio otoka (Blato, Vela Luka i Smokvica) opskrbljuje se vodom s 4 bunarska vodozahvata u Blatskom polju“ „ima spoj i s NPKLM sustavom koji se koristi uglavnom ljeti“",
+  "src": "Elaborat zaštite okoliša, crpljenje dodatnih količina podzemne vode u Blatskom polju (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/17_08_2022_Elaborat_Crpljenje_podzemnih_voda_Blatsko_polje.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Blatsko polje wells, topped up from NPKLM in summer. Both are groundwater."
+ },
+ "05991": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„na poluotoku Pelješcu (općina Janjina, naselja općine Orebić od Trstenika do Lovišta te dio općine Trpanj)“ „bit će omogućeno uzimanje 368 l/s na izvorištu Prud“",
+  "src": "Ministarstvo mora, turizma, prometa i razvitka, Vodoopskrbni sustav NPKLM, press materijal (2007)",
+  "url": "https://mmpi.gov.hr/UserDocsImages/arhiva/2007/NPKLM-press%20materijal.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Janjina is connected to the NPKLM system. The Prud karst spring counts as groundwater. Situation as of 2007."
+ },
+ "03085": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„na poluotoku Pelješcu (općina Janjina, naselja općine Orebić od Trstenika do Lovišta te dio općine Trpanj)“ „bit će omogućeno uzimanje 368 l/s na izvorištu Prud“",
+  "src": "Ministarstvo mora, turizma, prometa i razvitka, Vodoopskrbni sustav NPKLM, press materijal (2007)",
+  "url": "https://mmpi.gov.hr/UserDocsImages/arhiva/2007/NPKLM-press%20materijal.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Settlements from Trstenik to Lovište are on NPKLM. The Prud karst spring counts as groundwater. Situation as of 2007."
+ },
+ "02194": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„u dolini Neretve (u gradu Metkoviću naselja Vid i Prud, u gradu Opuzenu općina Kula Norinska, u općini Slivno naselja Podgradina, Blace, Kremerna, Komarna i Klek)“ „bit će omogućeno uzimanje 368 l/s na izvorištu Prud“",
+  "src": "Ministarstvo mora, turizma, prometa i razvitka, Vodoopskrbni sustav NPKLM, press materijal (2007)",
+  "url": "https://mmpi.gov.hr/UserDocsImages/arhiva/2007/NPKLM-press%20materijal.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Kula Norinska is connected to NPKLM. The Prud karst spring counts as groundwater. Situation as of 2007."
+ },
+ "03999": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„u dolini Neretve (u gradu Metkoviću naselja Vid i Prud, u gradu Opuzenu općina Kula Norinska, u općini Slivno naselja Podgradina, Blace, Kremerna, Komarna i Klek)“ „bit će omogućeno uzimanje 368 l/s na izvorištu Prud“",
+  "src": "Ministarstvo mora, turizma, prometa i razvitka, Vodoopskrbni sustav NPKLM, press materijal (2007)",
+  "url": "https://mmpi.gov.hr/UserDocsImages/arhiva/2007/NPKLM-press%20materijal.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Only some Slivno settlements are named. The Prud karst spring counts as groundwater. Situation as of 2007."
+ },
+ "02640": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„grad Metković opskrbljuje vodom iz izvora Doljani u BiH“",
+  "src": "Ministarstvo mora, turizma, prometa i razvitka, Vodoopskrbni sustav NPKLM, press materijal (2007)",
+  "url": "https://mmpi.gov.hr/UserDocsImages/arhiva/2007/NPKLM-press%20materijal.pdf",
+  "year": "2007",
+  "status": "found",
+  "note": "Doljani karst spring in Bosnia and Herzegovina; Vid and Prud settlements are on NPKLM (also a karst spring). Situation as of 2007."
  }
 }
