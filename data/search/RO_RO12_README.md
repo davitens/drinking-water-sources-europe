@@ -253,3 +253,14 @@ every quote first.
   construction, not current supply.
 
 After this pass, RO_RO12 has 254 found units (2,078,151 people): +28 typed, −3 corrected, +69,123 people net.
+
+
+## Follow-up, 2026-12-22: Brașov, Master Plan 2013 second pass
+
+Script: `python data/search/RO_RO12/apply_brasov_masterplan.py [<Cap 2 pdf>]`. The quotes are asserted against the PDF.
+
+- Groundwater: Moieciu, Bunești and Budila (`medium`), and Bran (`low`: springs, but the plan also mentions unquantified surface intakes).
+- Surface water (`medium`): Predeal. The Azuga stream intake gives 100 l/s and the Glăjerie springs give 20 l/s.
+- Cața is now `no source found` (documented negative): "Nu exista infrastructura".
+
+All rows describe the 2013 situation. After this pass: found 259.
