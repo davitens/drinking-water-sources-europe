@@ -204,3 +204,22 @@ Gheorgheni (ROAB07RW00001), Toplița (ROAB07RW00002_3), Iernut (ROAB07RW00016), 
 Still `no source found`: 167 unsearched rows with no public zone named after them, or zones of both kinds,
 plus the 13 Alba communes with no supply zone. Făgăraș (37,886) is among them: its only named zone is a
 decommissioned factory well.
+
+## Follow-up (2026-12-22)
+
+8 more units, added as `ONE_OFF` rows in `make_csv.py`:
+
+- **7 in Covasna**, from the regional operator's service specification (annex to HCL 348/2023).
+  - Groundwater: Întorsura Buzăului, Sita Buzăului and Barcani (Întorsura Buzăului system); Ilieni and Chichiș
+    (Sfântu Gheorghe system); Sânzieni (Târgu Secuiesc system).
+  - Surface water: Brateș (Covasna system, which takes stream water).
+- **Feldioara**: Groundwater, low. In the Brașov master plan (2013), its base option is the Hărman-Sânpetru wells.
+
+The rows were patched into the committed CSV rather than regenerated, because a full rerun needs the
+ANAR step (`RO/apply_anar_intakes.py`) and the GISCO LAU shapefile. A rerun of `make_csv.py` with
+`apply_anar_intakes.py` reproduces them.
+
+All 12 quoted strings were matched against the downloaded PDFs.
+
+Not typed: Făgăraș, Victoria, Șelimbăr, Aiud, Bălan, Zlatna and Câmpeni. Their sources were not found, or the page
+refused scripted fetches. See `RO/leads.md`.
