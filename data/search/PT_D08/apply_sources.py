@@ -60,6 +60,35 @@ for uid, (who, f, imp, sub) in CHECK.items():
                         "shares not given." + (" Loulé is also served by Inframoura, Infralobo and Infraquinta "
                                                "(0 own intakes, Águas do Algarve)." if uid == "PT-0808" else ""))
 
+# Second pass (2026-12-22): ERSAR base data 2023 per utility ("dados de base", sheet Dados_2023) gives water entering
+# the system (dAA048b) and treated water imported (dAA049b). Where the import share times AdA's lowest surface share
+# of 2020-2024 (83%) is above 50%, the concelho is typed Surface water (low).
+DADOS_URL = ("https://ersarwebsitedocsstorage.blob.core.windows.net/documents/docs/dados_indicadores/"
+             "Relatorio_Indicadores_Dados_2023.xlsx")
+DADOS_NAME = "ERSAR, dados de base 2023 (Relatorio_Indicadores_Dados_2023.xlsx) and Águas do Algarve, Relatório e Contas 2024"
+SHARE = {  # unit_id: (ERSAR entity name, Água entrada no sistema, Água tratada importada) in m3, 2023
+    "PT-0801": ("CM de Albufeira", 12677207, 12653289),
+    "PT-0802": ("CM de Alcoutim", 313865, 272299),
+    "PT-0803": ("CM de Aljezur", 1063255, 1063255),
+    "PT-0804": ("CM de Castro Marim", 1493617, 1489489),
+    "PT-0806": ("CM de Lagoa", 6535600, 6292560),
+    "PT-0808": ("CM de Loulé", 8092653, 7294430),
+    "PT-0811": ("EMAR de Portimão", 7496402, 7496402),
+    "PT-0812": ("CM de São Brás de Alportel", 1498255, 1491435),
+    "PT-0814": ("Taviraverde", 2660847, 2640606),
+}
+for uid, (who, entra, imp) in SHARE.items():
+    share = imp / entra
+    assert share * 0.83 > 0.5, uid
+    R[uid].update(
+        found_category="Surface water", confidence="low", status="found", year="2023", source_name=DADOS_NAME,
+        source_url=DADOS_URL,
+        evidence=(f'ERSAR base data 2023, entity "{who}": "Água entrada no sistema" {entra} m3/ano, "Água tratada '
+                  f'importada" {imp} m3/ano [{share:.0%} of the water is bought from Águas do Algarve]. ' + ADA),
+        notes=(f"Utility-level: {share:.0%} of the water entering the system in 2023 was bought from Águas do Algarve, "
+               f"whose intake was 85% surface in 2024 (83-95% in 2020-2024; {ADA_URL} ); so at least "
+               f"{share * 0.83:.0%} of the supply is surface water. " + R[uid]["notes"]))
+
 u = pd.read_csv(SEARCH / "units" / "PT.csv", dtype=str)
 u = u[u.unit_id.str.startswith("PT-08")].drop_duplicates("unit_id")
 out = pd.DataFrame({"country": "PT", "lau_id": u.unit_id, "municipality": u.unit_name, "population": u.unit_pop})
