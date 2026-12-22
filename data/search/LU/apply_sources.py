@@ -8,8 +8,9 @@ merged since 2021, take the group of the commune they are now part of.
 
 An "autonomous" commune (no syndicate, own resources, no outside supply) gets its water "exclusively from their own
 springs and wells" (infocrise.public.lu), so it is Groundwater. Luxembourg City: its own 2024 shares. Every other commune
-buys from a syndicate that mixes its own groundwater with SEBES water from the Lac de la Haute-Sure (surface), with no
-published share per commune: needs check.
+buys from a syndicate that mixes its own groundwater with SEBES water from the Lac de la Haute-Sure (surface). The
+Syndicat des Eaux du Sud (SES) states that about a third of its water is SEBES water and the rest comes from its springs
+and boreholes, so its communes are Groundwater. The other syndicates publish no share: needs check.
 Run from the repository root: python data/search/LU/apply_sources.py
 """
 import io
@@ -24,6 +25,15 @@ DATA_NAME = "Administration de la gestion de l'eau, Syndicats d'eau potable (Pro
 INFO = "https://infocrise.public.lu/en/eau-potable/informations-generales/origine-de-notre-eau-potable.html"
 VDL = "https://www.vdl.lu/sites/default/files/2025-03/rapport%20d'activit%C3%A9%202024_mat%20Deckel.pdf"
 VDL_NAME = "Ville de Luxembourg, Service des eaux, rapport d'activités 2024"
+SES_URL = "https://www.ses-eaux.lu/online/www/navMain/12/43/FRE/index.html"
+SES_NAME = "Syndicat des Eaux du Sud (SES), De la source au robinet"
+SES_MEMBERS = ("Bertrange, Bettembourg, Differdange, Dippach, Dudelange, Esch-sur-Alzette, Frisange, Garnich, Habscht, "
+               "Käerjeng, Kayl, Koerich, Leudelange, Mamer, Mondercange, Pétange, Reckange-sur-Mess, Roeser, Rumelange, "
+               "Sanem, Schifflange et Steinfort")  # https://www.ses-eaux.lu/online/www/navMain/12/41/FRE/index.html
+SES_Q = ('SES: "Notre eau potable provient en grande partie de la nappe du \"Grès de Luxembourg\"" … "Environ un tiers '
+         'de notre eau potable provient du barrage d’Esch-sur-Sûre (SEBES), qui dispose d’une installation pour taiter '
+         'les eaux de surface. Dans le réservoir principal, l’eau du SEBES est mélangée avec l’eau des différentes '
+         'sources et avec l\'eau provenant de trois forages sur le Rebierg."')
 AUTO = ('infocrise.public.lu: "autonomous municipalities providing their supply of drinking water exclusively from '
         'their own springs and wells"')
 COLS = ["country", "lau_id", "municipality", "population", "current_category", "current_value_type", "found_category",
@@ -75,6 +85,20 @@ for i, r in out.iterrows():
         out.loc[i, "evidence"] = (f"{attrs} [not affiliated to a water syndicate, own resources, no outside supply: an "
                                   f"autonomous commune]. {AUTO}.")
         out.loc[i, "notes"] = f"Definition of autonomous communes: {INFO}"
+    elif r.synd == "SES":
+        member = r.municipality in SES_MEMBERS
+        out.loc[i, ["found_category", "confidence", "status", "source_name", "source_url", "year"]] = \
+            ["Groundwater", "low", "found", SES_NAME, SES_URL, "2026"]
+        out.loc[i, "evidence"] = f"{SES_Q} {attrs}."
+        out.loc[i, "notes"] = (
+            "About two thirds spring and borehole water (Luxembourg Sandstone), one third SEBES lake water; "
+            "utility-level share, not measured per commune. Low: the SES's 2019 brochure gave about 40% SEBES and "
+            "2016 delivery volumes suggested nearer half, so the groundwater majority is narrow. "
+            + ("Listed among the SES member communes (https://www.ses-eaux.lu/online/www/navMain/12/41/FRE/index.html). "
+               if member else "Not in the SES member list; the national layer gives SES as its syndicate (the SES "
+               "also supplies some non-member localities). ")
+            + ("The commune also has its own springs or wells (SOUR_PROP 1). " if r.own == "1" else "")
+            + f"Group from {DATA}")
     else:
         who = SYND.get(r.synd, "")
         kind = ("own resources plus outside supply, no syndicate" if r.synd == "none" else
