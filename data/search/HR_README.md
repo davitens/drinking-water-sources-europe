@@ -218,3 +218,12 @@ Vodovod Zadar's 2014 annual report lists the municipalities it supplies. Its reg
 - Groundwater, medium: 16 municipalities.
 - Groundwater, low: Obrovac and Sali.
 - The southern municipalities are served by other utilities and remain open.
+
+## Follow-up, 2026-12-22: Makarska riviera and Ploče
+
+- **Surface water**, from the Makarska regional system, which takes the Cetina at HE Kraljevac (treated at Zadvarje):
+  - Tučepi (medium).
+  - Podgora, Baška Voda and Brela (low): they appear only as member municipalities of Vodovod d.o.o. Makarska.
+- **Groundwater:**
+  - Ploče (medium): Klokun spring, plus Modro oko for Desne.
+  - Gradac (low): Gradac, Brist and Podaca are on the Ploče system, while Drvenik and Zaostrog are on the Cetina system.
