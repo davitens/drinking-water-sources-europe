@@ -138,5 +138,115 @@
   "year": "undated",
   "status": "found",
   "note": "System-level; not named individually."
+ },
+ "03891": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“; „na području: ▪ Grada Sinja (98% priključenosti) i Grada Trilja (94% priključenosti) ▪ općina Otok (92% priključenosti), Dicmo (94% priključenosti) i Hrvace (97% priključenosti)“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Karst springs Ruda, Kosinac and Šilovka (Vodovod i odvodnja Cetinske krajine)."
+ },
+ "04600": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“; „na području: ▪ Grada Sinja (98% priključenosti) i Grada Trilja (94% priključenosti) ▪ općina Otok (92% priključenosti), Dicmo (94% priključenosti) i Hrvace (97% priključenosti)“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Karst springs Ruda, Kosinac and Šilovka (Vodovod i odvodnja Cetinske krajine)."
+ },
+ "03140": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“; „na području: ▪ Grada Sinja (98% priključenosti) i Grada Trilja (94% priključenosti) ▪ općina Otok (92% priključenosti), Dicmo (94% priključenosti) i Hrvace (97% priključenosti)“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Karst springs Ruda, Kosinac and Šilovka (Vodovod i odvodnja Cetinske krajine)."
+ },
+ "00728": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“; „na području: ▪ Grada Sinja (98% priključenosti) i Grada Trilja (94% priključenosti) ▪ općina Otok (92% priključenosti), Dicmo (94% priključenosti) i Hrvace (97% priključenosti)“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Karst springs Ruda, Kosinac and Šilovka (Vodovod i odvodnja Cetinske krajine)."
+ },
+ "01481": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Općina Hrvace opskrbljuje se vodom dijelom iz podsustava Kosinac (južni niži dio Općine) i dijelom iz podsustava Šilovka“; „Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Kosinac and Šilovka springs; Šilovka to be abandoned for Kosinac."
+ },
+ "01554": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“; „smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "Opačac karst spring (Vodovod Imotske krajine); edge areas fed from Bosnia-Herzegovina."
+ },
+ "00884": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“; „Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "utility-level: Opačac karst spring supplies the larger part of the Imotski agglomeration (Vodovod Imotske krajine)."
+ },
+ "03379": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“; „Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "utility-level: Opačac karst spring supplies the larger part of the Imotski agglomeration (Vodovod Imotske krajine)."
+ },
+ "05282": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“; „Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "utility-level: Opačac karst spring supplies the larger part of the Imotski agglomeration (Vodovod Imotske krajine)."
+ },
+ "05916": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“; „Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "utility-level: Opačac karst spring supplies the larger part of the Imotski agglomeration (Vodovod Imotske krajine)."
+ },
+ "02496": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav grada Makarske dio je Regionalnog vodovoda Makarskog primorja.“; „Regionalni vodovod Makarskog primorja zahvaća vodu na rijeci Cetini, u vodnoj komori HE „Kraljevac““",
+  "src": "Elaborat zaštite okoliša: Izmjena sustava vodoopskrbe i odvodnje aglomeracije Makarska (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/09_09_2022_Elaborat_Izmjena_Aglomeracija_Makarska.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Cetina river at HE Kraljevac, treated at UKPV Zadvarje (Regionalni vodovod Makarskog primorja)."
  }
 }

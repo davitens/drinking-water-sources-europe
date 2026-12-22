@@ -78,5 +78,25 @@
   "year": "2012",
   "status": "found",
   "note": "utility-level: Tekija d.o.o. Požega system; Orljava alluvium well fields and Papuk springs, plus a small surface intake (Kutjevačka rika, 10 l/s of 170-310 l/s)."
+ },
+ "03182": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrba Grada Pakraca čini cjelinu s vodoopskrbnim sustavom Grada Lipika, a vezana je, najvećim dijelom, za zahvat na potoku Šumetlica“",
+  "src": "Elaborat zaštite okoliša: Vodoopskrbni sustav Pakrac-Lipik (2020), quoting the Pakrac spatial plan",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/22_12_2020_Elaborat_Vodoopskrbni_sustav_Pakrac_Lipik.pdf",
+  "year": "2020",
+  "status": "found",
+  "note": "Šumetlica stream intake with treatment plant; reserve wells only in emergencies."
+ },
+ "02313": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrba Grada Pakraca čini cjelinu s vodoopskrbnim sustavom Grada Lipika, a vezana je, najvećim dijelom, za zahvat na potoku Šumetlica“",
+  "src": "Elaborat zaštite okoliša: Vodoopskrbni sustav Pakrac-Lipik (2020), quoting the Pakrac spatial plan",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/22_12_2020_Elaborat_Vodoopskrbni_sustav_Pakrac_Lipik.pdf",
+  "year": "2020",
+  "status": "found",
+  "note": "Šumetlica stream intake with treatment plant; reserve wells only in emergencies."
  }
 }
