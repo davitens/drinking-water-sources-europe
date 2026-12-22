@@ -57,6 +57,8 @@ ROWS = {  # lau_id: (source, category, confidence, quote, note)
                      "Oko spring of the Trebišnjica; the intake is in the spring although the Bileća reservoir floods it."),
     "BA-RS-KALINOVIK": (TREB, G, "medium", "Калиновик кoристи воде са врела Врховине (више врела)", "Several Vrhovine springs."),
     "BA-RS-NEVESINJE": (TREB, S, "medium", "Невесиње користи воде из акумулације „Алаговац“", "Alagovac reservoir."),
+    "BA-RS-ISTOCNI-MOSTAR": (TREB, G, "low", "Источни Мостар са локалног изворишта (Зијемља)",
+                             "Local source at Zijemlje; the plan says just before that all built water systems of eastern Herzegovina use captured natural springs (\"Сви изграђени водоводи у Источној Херцеговини користе воду доброг квалитета из каптираних природних врела\"), though it lists Nevesinje on a reservoir, hence low."),
 }
 
 

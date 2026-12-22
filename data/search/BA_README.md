@@ -200,3 +200,14 @@ Script: `python data/search/BA/apply_rs_plans.py [<sava.pdf> <trebisnjica.pdf>]`
   - Groundwater, `medium`: Ljubinje (Bregava spring), Bileća (Oko spring, with its intake in the spring) and Kalinovik (Vrhovine springs).
   - Surface water, `medium`: Nevesinje (Alagovac reservoir).
   - Istočni Mostar's "local source Zijemlja" is not typed.
+
+## Follow-up, 2026-12-22: FBiH Neretva basin, Adriatic plan Tablica 5.2
+
+Script: `python data/search/BA/apply_jadran_plan.py [<plan.pdf> [<esia_ch7.pdf>]]`. Source-type codes in the table: 1 = spring, 2 = groundwater.
+
+- Groundwater, `medium`:
+  - Čapljina: Bjelave, type 2.
+  - Jablanica: Komadinovo vrelo and smaller springs.
+  - Stolac: Bregava spring at Do, plus Rotimlja.
+  - Konjic: springs. Ljuta has no type code, but the motorway ESIA describes it as a karst spring.
+- Istočni Mostar (RS), Groundwater, `low`, added to `apply_rs_plans.py`: a local source at Zijemlje, and the Trebišnjica plan says the region's systems use captured springs.
