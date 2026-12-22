@@ -128,5 +128,15 @@
   "year": "2007",
   "status": "found",
   "note": "Doljani karst spring in Bosnia and Herzegovina; Vid and Prud settlements are on NPKLM (also a karst spring). Situation as of 2007."
+ },
+ "03352": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbi sustav Ploče se zasniva na kaptaži s izvorišta „Klokun“, te manjim dijelom s izvorišta „Modro oko“ za podsustav Desne.“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg vodoopskrbnog sustava naselja Zaostrog, Općina Gradac (Vodovod d.o.o. Makarska, 2022)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/04_03_2022_Elaborat_Vodoopskrba_Zaostrog.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Klokun karst spring, plus Modro oko for the Desne subsystem."
  }
 }

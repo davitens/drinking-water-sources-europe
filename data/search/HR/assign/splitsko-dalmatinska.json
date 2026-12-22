@@ -338,5 +338,55 @@
   "year": "2024",
   "status": "found",
   "note": "Omiš is served by branches of the Cetina-fed regional system; local supply shares are not given, hence low."
+ },
+ "05932": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodovod d.o.o. Makarska opskrbljuje pitkom vodom općinu Tučepi (s izuzetkom gornje zone- Tučepskih zaseoka) putem Regionalnog vodovoda Makarskog primorja.“; „Regionalni sustav Makarskog primorja vodu zahvaća u vodnoj komori HE Kraljevac iz rijeke Cetine“",
+  "src": "Elaborat zaštite okoliša: Izmjena zahvata aglomeracije u naselju Tučepi (Vodovod d.o.o. Makarska, 2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/27_03_2024_Elaborat_aglomeracija_Tucepi.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Cetina river at HE Kraljevac, treated at Zadvarje; the hamlets above Tučepi use the local Orašje spring."
+ },
+ "03395": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Regionalni vodovod Makarskog primorja zahvaća vodu na rijeci Cetini, u vodnoj komori HE „Kraljevac““; „OPĆINA PODGORA“; „Opskrba pitkom vodom; Odvodnja i pročišćavanje otpadnih voda.“",
+  "src": "Elaborat zaštite okoliša: Izmjena sustava vodoopskrbe i odvodnje otpadnih voda aglomeracije Makarska (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/09_09_2022_Elaborat_Izmjena_Aglomeracija_Makarska.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Podgora is a member of Vodovod d.o.o. Makarska (court-register extract in the elaborat; activity: drinking-water supply), whose regional system takes Cetina water; no per-settlement statement, hence low."
+ },
+ "00094": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Regionalni vodovod Makarskog primorja zahvaća vodu na rijeci Cetini, u vodnoj komori HE „Kraljevac““; „OPĆINA BAŠKA VODA“; „Opskrba pitkom vodom; Odvodnja i pročišćavanje otpadnih voda.“",
+  "src": "Elaborat zaštite okoliša: Izmjena sustava vodoopskrbe i odvodnje otpadnih voda aglomeracije Makarska (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/09_09_2022_Elaborat_Izmjena_Aglomeracija_Makarska.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Baška Voda is a member of Vodovod d.o.o. Makarska (court-register extract in the elaborat; activity: drinking-water supply), whose regional system takes Cetina water; no per-settlement statement, hence low."
+ },
+ "00779": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Regionalni vodovod Makarskog primorja zahvaća vodu na rijeci Cetini, u vodnoj komori HE „Kraljevac““; „OPĆINA BRELA“; „Opskrba pitkom vodom; Odvodnja i pročišćavanje otpadnih voda.“",
+  "src": "Elaborat zaštite okoliša: Izmjena sustava vodoopskrbe i odvodnje otpadnih voda aglomeracije Makarska (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/09_09_2022_Elaborat_Izmjena_Aglomeracija_Makarska.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Brela is a member of Vodovod d.o.o. Makarska (court-register extract in the elaborat; activity: drinking-water supply), whose regional system takes Cetina water; no per-settlement statement, hence low."
+ },
+ "01341": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Općina Gradac snabdijeva se pitkom vodom iz dva vodoopskrbna sustava: - regionalnog vodovoda makarskog primorja za naselja Drvenik i Zaostrog i, - vodoopskrbnog sustava Ploče - za naselja Podaca, Brist i Gradac“; „Vodoopskrbi sustav Ploče se zasniva na kaptaži s izvorišta „Klokun““",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg vodoopskrbnog sustava naselja Zaostrog, Općina Gradac (Vodovod d.o.o. Makarska, 2022)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/04_03_2022_Elaborat_Vodoopskrba_Zaostrog.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Split: Gradac, Brist and Podaca on the Ploče system (Klokun spring), Drvenik and Zaostrog on the Cetina regional system; typed by the larger part, hence low."
  }
 }
