@@ -1,0 +1,11 @@
+# Iceland (IS): leads checked
+
+| Lead | URL | Checked | Verdict | What it gives |
+|---|---|---|---|---|
+| Veitur, "Kalt vatn - Vatnsvinnsla 2025" | https://eu-assets.contentstack.com/v3/assets/blt5bf0023ca96cf071/bltd8104cf4ba6549e5/69efe18391ae1f5f1a170902/Kalt_vatn_-_Vatnsvinnsla_2025.pdf | 2026-12-22 | usable | Each Veitur supply with its intakes: Heiðmörk boreholes on two groundwater streams (capital area), Berjadalsá/Óslækur/Slaga (Akranes, surface), springs (Stykkishólmur), boreholes (Grundarfjörður, Borgarnes). Water "dreift til um 45 % landsmanna". |
+| Veitur, Water distribution (cold water) | https://veitur.is/en/distribution-system-cold-water | 2026-12-22 | usable | Areas Veitur supplies (Reykjavík, Álftanes, Stykkishólmur, Grundarfjörður, Borgarnes, Akranes…) and its wholesale to Mosfellsbær and Seltjarnarnes. |
+| Norðurorka, Vatnsveita pages | https://www.no.is/is/veiturnar-okkar/vatnsveita/um-vatnsveituna | 2026-12-22 | usable | Municipalities served (Akureyri, Hrísey, Grímsey, Svalbarðsströnd, parts of Eyjafjarðarsveit and Hörgársveit); Akureyri 75-80% from two spring areas, the rest from the Vaglir protection area. |
+| HS Veitur, Upplýsingar um vatnsveitudreifikerfi | https://www.hsveitur.is/spurt-og-svarad/um-veiturnar/vatnsveita/ | 2026-12-22 | usable | Reykjanesbær (lava fissure at Lágar, fresh groundwater over seawater), Garður and Vogar (boreholes); Vestmannaeyjar water from Syðsta-Mörk with no source kind stated. |
+| MAST, "Skýrsla eftirlit neysluvatn 2020-2022" and 2017-2019 | https://www.mast.is/static/files/eftirlitsnidurstodur/skyrsla-eftirlit-neysluvatn-2020-2022.pdf | 2026-12-22 | no source type | One- and two-page summaries of the supervision results; no list of supplies or sources. |
+| VFÍ, "Íslenskt neysluvatn - yfirlit og staða gæða" | https://www.vfi.is/media/greinar/islenskt_neysluvatn_yfirlit_og_stada_gaeda_final.pdf | 2026-12-22 | partial | National overview: the source register records borehole, well, spring or surface water per supply, but the article gives no per-supply list. |
+| Kópavogur, environmental review of the Vatnsendakrikar wells (2003-2006) | https://www.skipulag.is/media/attachments/Umhverfismat/291/2006030011.PDF | 2026-12-22 | partial | Planned Kópavogur wellfield; no current statement of what Kópavogur, Garðabær or Hafnarfjörður supply. |
