@@ -192,3 +192,5 @@ subsystem, which villages are connected to it. Script: `python data/search/RO_RO
   - Telciu: not described.
 
 After this pass: found 273 (2,387,485 people, +38 units / +143,705 people), no source found 171 (423,542).
+
+Urmeniș and Silivașu de Câmpie: Surface water (low), supplied by the Târgu Mureș zonal system. See the Mureș follow-up in `RO_RO12_README.md`. After this pass: found 275 (2,390,215 people).

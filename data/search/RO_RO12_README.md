@@ -223,3 +223,33 @@ All 12 quoted strings were matched against the downloaded PDFs.
 
 Not typed: Făgăraș, Victoria, Șelimbăr, Aiud, Bălan, Zlatna and Câmpeni. Their sources were not found, or the page
 refused scripted fetches. See `RO/leads.md`.
+
+
+## Follow-up, 2026-12-22: Mureș, ADI Aqua Invest Mureș strategy 2024-2030
+
+Source: https://www.primariaungheni.ro/wp-content/uploads/2024/11/Strategia-servicii-apa-canal-ADI-Aquainvest-Mures-NOI.pdf.
+For each Aquaserv zonal system, the strategy lists the UATs that "apa tratata se distribuie catre": operated by
+Aquaserv or sold at the property limit. It names the raw water of the Reghin plant (Gurghiu river), the Luduș plant
+(Mureș river) and the Sighișoara plant (Târnava Mare).
+
+Script: `python data/search/RO_RO12/apply_mures_strategy.py [<strategy.pdf>]`. With the PDF path given it asserts
+every quote first.
+
+- **Reghin system, Surface water `medium`:** Suseni, Ideciu de Jos, Beica de Jos, Voivodeni, Băla, Batoș, Breaza.
+  Lunca and Gurghiu are `low`: only one village of Lunca has a network, and Gurghiu only buys water at the boundary.
+- **Luduș system, Surface water `medium`:** Sânger, Grebenișu de Câmpie, Șăulia, Mihesu de Câmpie, Bogata, Ațintiș,
+  Bichiș, Chețani.
+- **Sighișoara system, Surface water `medium`:** Albești, where the Târnava Mare intake and the plant are.
+- **Târgu Mureș system, Surface water `low`:** Sărmașu, Band, Râciu, Sânpetru de Câmpie, Pogăceaua, Șincai,
+  Crăiești, Mădăraș. Urmeniș and Silivașu de Câmpie are in Bistrița-Năsăud and so in `RO_RO11.csv`. The strategy
+  does not name the Târgu Mureș plant's raw water, so the rows also cite the operator's company-wide statement
+  (aquaserv.ro/apa, re-read 2026-12-22).
+- **Târnăveni system, Surface water `low`:** Adămuș, Băgaciu. Same reason as Târgu Mureș.
+- **Corrected to `no source found` (documented negative):** Mica, Bahnea, Coroisânmărtin. They were Surface water
+  from the company-level statement, but the strategy says "Localitatile apartinatoare UAT-urilor Mica, Bahnea,
+  Zagar (Seleus), Coroisanmartin, nu dispun de sisteme centralizate de alimentare cu apa". Zagăr is kept as is,
+  because only its village Seleuș lacks a network.
+- **Not used:** the Iernut, Deda and Valea Nirajului extensions, Gănești and Cuci. These are POIM zones under
+  construction, not current supply.
+
+After this pass, RO_RO12 has 254 found units (2,078,151 people): +28 typed, −3 corrected, +69,123 people net.
