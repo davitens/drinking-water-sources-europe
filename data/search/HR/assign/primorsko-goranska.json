@@ -128,5 +128,75 @@
   "year": "undated",
   "status": "found",
   "note": "Utility-level: all KD VIK sources are karst springs and spring-fed wells; no per-municipality share."
+ },
+ "00523": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Okosnicu vodoopskrbnoga sustava otoka čini vodocrpilište na Vranskom jezeru kao trenutno jedino vodocrpilište za otoke Cres i Lošinj.“",
+  "src": "Hrčak paper: lokalni plavi vodni otisak turizma na otocima Cresu i Lošinju",
+  "url": "https://hrcak.srce.hr/file/283417",
+  "year": "2017",
+  "status": "found",
+  "note": "Lake Vrana (freshwater lake) is the islands' only public intake; some hamlets are unconnected."
+ },
+ "02526": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Okosnicu vodoopskrbnoga sustava otoka čini vodocrpilište na Vranskom jezeru kao trenutno jedino vodocrpilište za otoke Cres i Lošinj.“",
+  "src": "Hrčak paper: lokalni plavi vodni otisak turizma na otocima Cresu i Lošinju",
+  "url": "https://hrcak.srce.hr/file/283417",
+  "year": "2017",
+  "status": "found",
+  "note": "Lake Vrana on Cres supplies Lošinj by pipeline."
+ },
+ "00531": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba na području Gradova Crikvenice i Novog Vinodolskog i Općine Vinodolske povjerena je KTD Vodovod Žrnovnica d.o.o.“; „…gotovo čitavo područje opskrbljuje iz jednog izvorišta“ (the Žrnovnica spring).",
+  "src": "Ježić, Resursi vode u crpilištu Žrnovnica (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/481265",
+  "year": "undated",
+  "status": "found",
+  "note": "Karst spring Žrnovnica near Novi Vinodolski; springs count as groundwater."
+ },
+ "02909": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba na području Gradova Crikvenice i Novog Vinodolskog i Općine Vinodolske povjerena je KTD Vodovod Žrnovnica d.o.o.“; „…gotovo čitavo područje opskrbljuje iz jednog izvorišta“ (the Žrnovnica spring).",
+  "src": "Ježić, Resursi vode u crpilištu Žrnovnica (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/481265",
+  "year": "undated",
+  "status": "found",
+  "note": "Karst spring Žrnovnica; springs count as groundwater."
+ },
+ "04880": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba na području Gradova Crikvenice i Novog Vinodolskog i Općine Vinodolske povjerena je KTD Vodovod Žrnovnica d.o.o.“; „…gotovo čitavo područje opskrbljuje iz jednog izvorišta“ (the Žrnovnica spring).",
+  "src": "Ježić, Resursi vode u crpilištu Žrnovnica (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/481265",
+  "year": "undated",
+  "status": "found",
+  "note": "Karst spring Žrnovnica; springs count as groundwater."
+ },
+ "03638": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Zahvat vode vodovoda Hrvatsko primorje - južni ogranak nalazi se u tlačnom tunelu Gusić polje-HE Senj gdje dotječu vode rijeka Like i Gacke.“ „Voda bunara koristi se u pravilu samo u vrhuncu turističke sezone, kada količine vode s kopna nisu dostatne za vodoopskrbu“.",
+  "src": "Vrelo d.o.o. Rab, brošura Sačuvajmo zdravu i pitku vodu (NZZJZ PGŽ, 2024)",
+  "url": "https://zzjzpgz.hr/wp-content/uploads/2024/03/Vrelo-d.o.o.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Mainland water from the Gusić polje–HE Senj tunnel (Lika and Gacka rivers), treated at Hrmotine; island wells (about 50 l/s) are used only at the summer peak."
+ },
+ "06246": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Zahvat vode vodovoda Hrvatsko primorje - južni ogranak nalazi se u tlačnom tunelu Gusić polje-HE Senj gdje dotječu vode rijeka Like i Gacke.“ „Voda bunara koristi se u pravilu samo u vrhuncu turističke sezone, kada količine vode s kopna nisu dostatne za vodoopskrbu“.",
+  "src": "Vrelo d.o.o. Rab, brošura Sačuvajmo zdravu i pitku vodu (NZZJZ PGŽ, 2024)",
+  "url": "https://zzjzpgz.hr/wp-content/uploads/2024/03/Vrelo-d.o.o.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Lopar is on Rab, served by the same Vrelo system."
  }
 }
