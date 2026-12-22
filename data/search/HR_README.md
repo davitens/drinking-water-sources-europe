@@ -152,3 +152,15 @@ intakes. The Osijek-Baranja, Šibenik-Knin and Koprivnica-Križevci results show
 **Recheck (2026-12-22):** the quotes were matched against the freshly downloaded elaborati and the Požega paper, and the Dnevnik.hr page was refetched.
 
 **Still open in HR02:** Kutina, Novska, Popovača, Daruvar, Garešnica, Čazma, Nova Gradiška, Virovitica, Slatina and most of Virovitica-Podravina. More OPUO elaborati probably exist for these.
+
+## Follow-up: HR02 remainder and HR03, 2026-12-22
+
+22 more municipalities, all Groundwater:
+
+- **Virovitica-Podravina:** all 16 municipalities. The 2013 State Audit Office report says "Vodoopskrba Županije temelji se na korištenju podzemnih voda" and names the municipalities each of the four suppliers serves. Seats are `medium`; the other municipalities are `low` and utility-level.
+- **Kutina, Popovača, Velika Ludina:** Ravnik well field (elaborat 2017).
+- **Dubrovnik, Župa dubrovačka, Konavle:** the karst springs Ombla and Ljuta/Duboka Ljuta. Karst springs count as Groundwater, as for Rijeka and Split in the first pass.
+
+**Not used:** the Cetina system (Sinj, Trilj, Otok). Its Ruda intake sits in a hydropower access tunnel, so the kind of water is unclear.
+
+**Recheck (2026-12-22):** every quote was matched by script against the freshly downloaded PDFs.

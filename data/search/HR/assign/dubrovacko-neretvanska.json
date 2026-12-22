@@ -1,0 +1,32 @@
+{
+ "01988": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Konavosko komunalno društvo d.o.o., Čilipi zahvaća vodu na izvorištima Ljuta i Duboka Ljuta.“",
+  "src": "Državni ured za reviziju, Ekonomska opravdanost razlika u cijeni javne vodoopskrbe, Dubrovačko-neretvanska županija (2013)",
+  "url": "https://revizija.hr/UserDocsImages/izvjesca-novo/Revizije%20-%202013/REVIZIJE_UCINKOVITOSTI/EKONOMSKA_OPRAVDANOST_RAZLIKA_U_CIJENI_KOMUNALNIH_JAVNIH_USLUGA/VODNE_USLUGE/DUBROVACKO-NERETVANSKA_ZUPANIJA,_JAVNA_VODOOPSKRBA.pdf",
+  "year": "2012",
+  "status": "found",
+  "note": "Karst springs Ljuta and Duboka Ljuta (Konavosko komunalno društvo)."
+ },
+ "00981": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„rijeku Omblu, vodocrpilište s kojeg se grad Dubrovnik opskrbljuje pitkom vodom“; „izvor Omble nalazi se u III. zoni higijensko – sanitarne zaštite“",
+  "src": "Dubrovnik Press, Utjecaj izgradnje Zračne luke Trebinje na sliv rijeke Omble (II) (2022), via aem.hr",
+  "url": "https://www.aem.hr/wp-content/uploads/2023/02/2.-istrazivanja_u_rs.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Ombla karst spring (Vodovod Dubrovnik); treated at the Ombla plant for turbidity."
+ },
+ "06025": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Aufrüstung der Trinkwasserbehandlungsanlage Ombla, um die VERSORGUNG des Systems in Župa dubrovačka mit genügenden Mengen an konditioniertem Wasser zu sichern“; „Verbindung der Systeme Župa – Duboka Ljuta“",
+  "src": "Advantage Austria, WIMI Wasser 2023 Dubrovnik (Vodovod Dubrovnik EU project)",
+  "url": "https://www.advantageaustria.org/hr/WIMI_Wasser_2023_Dubrovnik.pdf",
+  "year": "2023",
+  "status": "found",
+  "note": "utility-level: Župa system fed from the Ombla spring plant and linked to the Duboka Ljuta spring."
+ }
+}
