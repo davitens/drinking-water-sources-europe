@@ -114,3 +114,17 @@ Searched but left `needs check`:
 - Hudiksvall: "en stor del grundvatten" plus Södra Dellen; no shares.
 - Falkenberg, Karlskoga, Ludvika, Sollefteå, Älmhult, Ronneby, Tranås and Kristinehamn: no statement on the kind,
   or the plan returned 404.
+
+## Follow-up, 2026-12-22: five class-3 kommuner typed
+
+Rows added to `SINGLE` in `SE/build_se.py`:
+
+| Kommun | Type | Confidence | Basis |
+|---|---|---|---|
+| Årjäng | Surface water | high | VA-översikt waterworks table; surface works make about 1,620 of 1,640 m³/d |
+| Söderköping | Surface water | medium | Östergötland regional plan: Hällaån with artificial infiltration serves about 9,000 of 14,600 residents |
+| Gnesta | Groundwater | medium | vattentjänstplan; the existing groundwater works supplies the town until the Klämmingen works opens, planned for 2027 |
+| Surahammar | Groundwater | low | one esker works, partly from induced infiltration |
+| Ånge | Bank filtration | low | most intakes induce Ljungan water |
+
+Still open: Älmhult, Tingsryd and Lessebo. The Kronoberg plan, 2012, gives their main works as groundwater strengthened by artificial infiltration, with no shares. Kinda, Valdemarsvik and Boxholm get only part of their supply from the regional table.
