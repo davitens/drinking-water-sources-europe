@@ -3,8 +3,9 @@ annex B.2 "Popis vodovodů a kanalizací měst a obcí" (per správní obvod, 20
 
     python data/search/CZ/read_jck_b2.py <dir with the B.2 PDFs named <ku_file id>.pdf>
 
-The files are https://www.kraj-jihocesky.cz/ku_file/<id>/0 for ids 35159-35166 (Český Krumlov, Dačice, Jindřichův
-Hradec, Kaplice, Milevsko, Písek, Prachatice, Soběslav). Each has one description per local part (code
+The files are https://www.kraj-jihocesky.cz/ku_file/<id>/0 for ids 35157-35173, one per správní obvod 3101-3117
+(Blatná, České Budějovice, Český Krumlov, Dačice, Jindřichův Hradec, Kaplice, Milevsko, Písek, Prachatice, Soběslav,
+Strakonice, Tábor, Trhové Sviny, Třeboň, Týn nad Vltavou, Vimperk, Vodňany). Each has one description per local part (code
 SSSS_OOO_PP, PP 00 = the municipality's main part). Per part, the "Vodovod" text before the "******" mark (after it come
 the proposals) is typed with classify_cards.kinds, as the PRVK cards are. Per municipality the parts are weighted by
 people supplied ("Zásobených obyvatel ...", else people registered; when the main part gives neither, it alone decides; other parts without a number weigh 1); a kind needs more than 50% of the weight,
@@ -27,12 +28,12 @@ SEARCH = HERE.parent
 sys.path.insert(0, str(HERE))
 from classify_cards import kinds  # noqa: E402
 
-IDS = range(35159, 35167)
+IDS = [*range(35157, 35159), *range(35159, 35167), *range(35167, 35174)]
 URL = "https://www.kraj-jihocesky.cz/ku_file/{}/0"
 COLS = ["country", "lau_id", "municipality", "population", "current_category", "current_value_type", "found_category",
         "confidence", "evidence", "source_name", "source_url", "year", "status", "notes", "water_body",
         "water_body_lat", "water_body_lon"]
-HEAD = re.compile(r"\n\s*(\d{4}_\d{3}_\d{2})\s+([^\n]+?)\s*\n(?:\s*\n)*\s*[Pp]odklady")
+HEAD = re.compile(r"\n\s*(\d{4}_\d{3}_\d{2})[\s_]+([^\n]+?)\s*\n(?:\s*\n)*\s*[Pp]odklady")
 VSJC = re.compile(r"[Vv]odárensk\w* soustav\w* [Jj]ižní\w* Čech|[Jj]ihočesk\w* vodárensk\w* soustav|\bVSJČ\b|\bJVS\b")
 VSJC_Q = "Vodárenská soustava jižní Čechy se zdrojem vody nádrž Římov a úpravnou vody v Plavu"
 GROUP = re.compile(r"skupinov\w* vodovod|vodárensk\w* soustav|\bSKV\b|\bSV [A-ZČŘŠŽ]|oblastn\w* vodovod|"
@@ -41,6 +42,7 @@ GROUP = re.compile(r"skupinov\w* vodovod|vodárensk\w* soustav|\bSKV\b|\bSV [A-Z
 # sentences about farm, company or holiday supplies, or about sources in the past tense, say nothing of the public supply
 DROP = re.compile(r"rekreant|zemědělsk|\bareál|družstv|\bpodnik|\bfirm|\bpivovar|\bbyl[aoy]?\b|již (se )?nepoužív|"
                   r"\bkromě\b", re.I)
+MINOR = re.compile(r"v případě (potřeby|nouze|nedostatku|havárie)|havarijn|záložn|doplňkov|posilov", re.I)
 OVERRIDE = {"3105_022": ("Groundwater", "medium", "Ve vodojemu Pleše dochází ke smíchání s vodou z Bukovska (80 l/s)",
                          "Two sources: the Horusice – J. Hradec group system ('Zdrojem vody jsou podzemní vrty s úpravnou "
                          "vody v Dolním Bukovsku', 80 l/s) and the VSJČ from the Římov reservoir (30 l/s), so about 73% "
@@ -61,11 +63,13 @@ def parts(fid, text):
         body = PAGE.sub(" ", text[a.end():b.start() if b else len(text)])
         m = re.search(r"\n\s*[Vv]odovod\w*\s*\n(.*?)(?:\n\s*[Kk]analizace\s*\n|$)", body, re.S)
         vod = " ".join((m.group(1) if m else "").split("******")[0].split())
-        vod = " ".join(x for x in re.split(r"(?<=\.)\s+", vod) if not DROP.search(x))
+        orig = re.split(r"(?<=\.)\s+", vod)
+        vod = " ".join(x for x in orig if not DROP.search(x))
         found, ev, hh, no_public = kinds(vod)
         sents = re.split(r"(?<=\.)\s+", vod)
-        vs = [x for x in sents if VSJC.search(x)]
-        other = [x for x in sents if GROUP.search(x) and not VSJC.search(x)]
+        # a group system named only as a back-up or top-up supply does not decide the part's kind
+        vs = [x for x in sents if VSJC.search(x) and not MINOR.search(x)]
+        other = [x for x in sents if GROUP.search(x) and not VSJC.search(x) and not MINOR.search(x)]
         kind, how = "", ""
         if vs and not found and not other:
             kind, how, ev = "Surface water", "VSJČ", [("Surface water", vs[0])]
@@ -79,6 +83,8 @@ def parts(fid, text):
             kind, how = "Groundwater", "household"
             ev = [("Groundwater", next((s for s in re.split(r"(?<=\.)\s+", vod) if re.search(r"studn|individuáln|vodovod",
                                                                                          s, re.I)), vod[:200]))]
+        if ev and kind:  # quote the source sentence itself, never two sentences joined across a dropped one
+            ev = [(ev[0][0], next((x for x in orig if ev[0][1][:30] in x), ev[0][1]))]
         yield dict(fid=fid, so=f"{so.group(1)} – {so.group(2).strip()}", code=a.group(1), name=a.group(2).strip(),
                    kind=kind, how=how, ev=ev[0][1] if ev and kind else "",
                    w=num(r"Zásoben\w* obyvatel\w*[^.\d]{0,40}?(\d[\d ]*)", vod)
