@@ -8,9 +8,9 @@
 
 | | Units |
 |---|---|
-| `found` Groundwater | 11 |
+| `found` Groundwater | 16 |
 | `found` Surface water | 1 |
-| `needs check` | 57 |
+| `needs check` | 52 |
 
 ## Sources: the utilities' own statements
 
@@ -30,8 +30,22 @@
 
 **Recheck (2026-12-22):** all 24 quotes were matched by the script against the freshly fetched documents.
 
-## Still open (57 `needs check`)
+## Still open (52 `needs check`)
 
-- **Municipal utilities with no statement found in the time box:** Kópavogur, Garðabær, Hafnarfjörður (Kaldárbotnar), Árborg (Selfossveitur), Múlaþing (HEF veitur), Fjarðabyggð, Ísafjarðarbær, Skagafjörður, Norðurþing, Hornafjörður and the rural hreppar.
+- **Municipal utilities with no statement found in the time box:** Árborg (Selfossveitur), Múlaþing (HEF veitur), Fjarðabyggð, Ísafjarðarbær, Skagafjörður, Norðurþing, Hornafjörður and the rural hreppar.
 - **Vestmannaeyjar:** water piped from Syðsta-Mörk, but the source kind isn't stated.
 - **Partly served:** Eyjafjarðarsveit and Hörgársveit (Norðurorka serves them only in part), and Bláskógabyggð (Veitur at Úthlíð only). Left open.
+
+## Second pass (2026-12-22)
+
+5 more municipalities, all Groundwater:
+
+| Municipality | Conf. | Source |
+|---|---|---|
+| Kópavogur | medium | Capital-area water protection report 2020: own boreholes at Vatnsendakrikar |
+| Hafnarfjörður | medium | Same report: Vatnsveita Hafnarfjarðar at Kaldárbotnar |
+| Garðabær | low | Same report: "Neysluvatn á höfuðborgarsvæðinu er grunnvatn sem sótt er í lokaðar borholur". Region-level; Garðabær's own intake is not named |
+| Langanesbyggð | medium | Þórshöfn water plan 2013: two springs at Gunnólfsvíkurfjall |
+| Grindavík | low | HS Veitur: the other Suðurnes municipalities get their cold water from it; its main intake is the groundwater lens at Lágar |
+
+The script refetched every source and matched all quotes (2026-12-22).

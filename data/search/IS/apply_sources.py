@@ -70,6 +70,34 @@ ROWS = {
              [(HS, "Íbúar í sveitarfélaginu í Vogum fá sitt vatn úr borholu við Vogavík")], HS_NAME, HS, "borehole", ""),
 }
 
+# Second pass (2026-12-22)
+VV = ("https://fundur.reykjavik.is/sites/default/files/agenda-items/"
+      "vi._framkvaemdastjorn_um_vatnsvernd_arsskyrsla_2020_lokautg.pdf")
+VV_NAME = "Framkvæmdastjórn um vatnsvernd á höfuðborgarsvæðinu, ársskýrsla 2020"
+CAPITAL = "Neysluvatn á höfuðborgarsvæðinu er grunnvatn sem sótt er í lokaðar borholur."
+TH = "https://www.langanesbyggd.is/static/files/documents/thorshofn_vatnsv_valkostir_samsett_2013-05-30.pdf"
+TH_NAME = "Langanesbyggð, Vatnsveita Þórshafnar: valkostir um vatnsöflun (2013)"
+ROWS.update({
+    "1000": ("Groundwater", "medium", [(VV, "Vatnsvinnsla fer fram í Vatnsendakrikum á vegum Kópavogsbæjar og Veitna."),
+                                       (VV, CAPITAL)], VV_NAME, VV,
+             "Kópavogur's own boreholes at Vatnsendakrikar (192 L/s in 2019)", ""),
+    "1400": ("Groundwater", "medium", [(VV, "Vatnsvinnsla fer fram í Kaldárbotnum á vegum Vatnsveitu Hafnarfjarðar"),
+                                       (VV, CAPITAL)], VV_NAME, VV,
+             "Vatnsveita Hafnarfjarðar's intake at Kaldárbotnar (about 185 L/s)", ""),
+    "1300": ("Groundwater", "low", [(VV, CAPITAL)], VV_NAME, VV,
+             "region-level: the report covers the water protection areas of six capital-area municipalities including "
+             "Garðabær and states that capital-area drinking water is groundwater from closed boreholes; Garðabær's "
+             "own intake is not named", ""),
+    "6709": ("Groundwater", "medium", [(TH, "Vatnið er tekið úr tveimur lindum")], TH_NAME, TH,
+             "Þórshöfn: two springs at the foot of Gunnólfsvíkurfjall (2013); Bakkafjörður not covered", ""),
+    "2300": ("Groundwater", "low",
+             [(HS, "Önnur sveitarfélög á Suðurnesjum fá afhent kalt vatn frá okkur en reka sín eigin dreifikerfi."),
+              (HS, LAGAR)], HS_NAME, HS,
+             "utility-level: Grindavík runs its own network with cold water delivered by HS Veitur, whose main intake is "
+             "the groundwater lens at Lágar", ""),
+})
+YEAR = {"1000": "2020", "1400": "2020", "1300": "2020", "6709": "2013"}
+
 
 def fetch(url):
     raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=120).read()
@@ -99,7 +127,7 @@ for i, r in out.iterrows():
     if r.lau_id in ROWS:
         cat, conf, quotes, name, url, note, wb = ROWS[r.lau_id]
         out.loc[i, ["found_category", "confidence", "source_name", "source_url", "year", "status", "water_body"]] = [
-            cat, conf, name, url, "2025", "found", wb]
+            cat, conf, name, url, YEAR.get(r.lau_id, "2025"), "found", wb]
         out.at[i, "evidence"] = " / ".join(f'"{q}"' for _, q in quotes)
         out.at[i, "notes"] = note
 out[COLS].to_csv(SEARCH / "IS.csv", index=False)
