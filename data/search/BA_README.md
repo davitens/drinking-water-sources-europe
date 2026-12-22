@@ -185,3 +185,18 @@ Script: `python data/search/BA/apply_watsan.py [<saved opcine.php>]`. With the s
 - **Left untyped:**
   - Konjic: its "vodozahvat Ljuta" could be the spring or the river.
   - Stolac: no profile.
+
+## Follow-up, 2026-12-22: Republika Srpska, Vode Srpske river-basin plans 2017-2021
+
+Script: `python data/search/BA/apply_rs_plans.py [<sava.pdf> <trebisnjica.pdf>]`. It asserts the quotes against the PDFs and is idempotent.
+
+- **Sava plan, Table 58 (groundwater abstraction sites per municipality, from the RS water strategy):**
+  - Groundwater, `low`: Oštra Luka, Laktaši, Mrkonjić Grad, Šipovo, Kneževo, Trnovo (RS), Osmaci, Milići, Bratunac, Vlasenica, Han Pijesak, Rogatica, Višegrad, Čajniče, Rudo, Foča, Zvornik, Ugljevik and Derventa.
+  - Surface water, `low`: Srebrenica (Jadar, given as "surface water").
+  - Why `low`: the table lists groundwater sites only, so a surface intake elsewhere in a municipality would not appear.
+  - Zvornik: its label sits inside a group of rows, all of which are groundwater.
+  - Šekovići is skipped, because its row has the source and municipality columns swapped.
+- **Trebišnjica plan (each eastern-Herzegovina town's source):**
+  - Groundwater, `medium`: Ljubinje (Bregava spring), Bileća (Oko spring, with its intake in the spring) and Kalinovik (Vrhovine springs).
+  - Surface water, `medium`: Nevesinje (Alagovac reservoir).
+  - Istočni Mostar's "local source Zijemlja" is not typed.
