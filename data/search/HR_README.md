@@ -195,3 +195,10 @@ The 2024 OPUO elaborat on Brač water supply describes the island as part of the
 - Crikvenica, Novi Vinodolski and Vinodolska: Groundwater (Žrnovnica karst spring).
 - Rab and Lopar: Surface water (Lika/Gacka water from the HE Senj tunnel; island wells are used at peak season only).
 - All rows are medium. Krk and Gorski kotar remain open (see leads).
+
+## Follow-up, 2026-12-22: Gorski kotar and Krk
+
+- Groundwater (springs or wells) for all of these municipalities.
+- Medium: Delnice, Mrkopalj, Fužine, Čabar, Vrbovsko, Ravna Gora and Baška, from the named springs or wells in the NZZJZ PGŽ 2005 report.
+- Low: Lokve, Brod Moravice and Skrad (unnamed local springs).
+- Low: Krk, Punat, Vrbnik, Dobrinj, Malinska-Dubašnica and Omišalj. The main intake is Vela Fontana groundwater, recharged from the Ponikve reservoir, and mainland spring water is added.
