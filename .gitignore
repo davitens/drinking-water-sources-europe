@@ -23,3 +23,7 @@ manuscript/
 
 # agent worktrees (see CONTRIBUTING.md)
 .worktrees/
+
+# source documents archived by scripts/archive_sources.py (published as a separate Zenodo deposit)
+data/sources_archive/
+data/sources_archive.zip
