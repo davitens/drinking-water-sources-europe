@@ -7,7 +7,7 @@ the area within which all resources can be shared, so a zone's sources supply th
 comes from its company's Water Resources Management Plan 2024 (WRMP24) or related company documents, recorded in
 ZONES with the evidence and URL. Zones with no evidence yet stay blank (grey on the map).
 
-Output: data/places_gb_zones.gpkg (zone polygons with category, evidence, URL).
+Output: data/places_gb_zones.gpkg (zone polygons with category and URL; the statement wording is not released).
 """
 from pathlib import Path
 
@@ -218,7 +218,8 @@ def main():
     g = gpd.read_file(WRZ)
     g["RZCode"] = g["RZCode"].str.strip()
     g = g[~g["RZCode"].isin(NON_POTABLE)].to_crs(4326)
-    z = pd.DataFrame([{"RZCode": k, "category": v[0], "evidence": v[1], "source_url": v[2]}
+    # the zone statements may follow the companies' wording, which stays under their terms: not released
+    z = pd.DataFrame([{"RZCode": k, "category": v[0], "evidence": "", "source_url": v[2]}
                       for k, v in ZONES.items()])
     out = g[["RZCode", "COMPANY", "WRZ_NAME", "geometry"]].merge(z, on="RZCode", how="left")
     out["country"] = "GB"

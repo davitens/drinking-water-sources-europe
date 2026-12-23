@@ -3,7 +3,7 @@
 The main source of drinking water for each municipality or supply zone in Europe, with the official source behind every
 value. Where no source exists for a municipality, the value is a labelled national or regional average.
 
-<!-- area-done -->**Europe done: 91% of the surface** has a sourced value (96% of the population); the rest shows a labelled average or no data yet. Updated automatically after every merged region.<!-- /area-done -->
+<!-- area-done -->**Europe done: 89% of the surface** has a sourced value (95% of the population); the rest shows a labelled average or no data yet. Updated automatically after every merged region.<!-- /area-done -->
 
 ![Map](output/map_europe_lau.png)
 
@@ -24,8 +24,10 @@ Grey areas have no value yet. Paler shading marks an average, not a sourced valu
 
 ## Rules
 
-- **Every value has a source.** Each row carries the evidence it rests on (shares, intake counts or a quote) and the URL
-  of the official page, file or table it was taken from.
+- **Every value has a source.** Each row names the source it rests on and the URL of the official page, file or table
+  it was taken from; register, statistics and average rows also give the shares or intake counts. For values from a
+  search or a utility's statement the released `evidence` is empty: the statement itself is in the working search
+  tables under `data/search/`, which are not part of the released dataset (`data/LICENSE`).
 - **Originals first, averages only where labelled.** Every row has a `value_type`: `original` when it is a measurement
   for the municipality or zone, or `average` when a national or regional figure is applied to it. Averages fill only the
   municipalities with no original value, and each average row says in its `averaging` column how it was made. Averages
