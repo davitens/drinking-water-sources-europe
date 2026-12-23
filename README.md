@@ -187,6 +187,7 @@ All tables use GISCO LAU 2021 municipality codes (`country` + `lau_id`, joined a
 | `data/coverage.csv` | Municipalities and population with an original value, and with an average, per country |
 | `data/water_bodies.csv` | For surface-water, bank-filtration and mixed values: the river, lake or reservoir (`water_body`) or intake place (`intake`) named in that value's own evidence, keyed by municipality and source table; applied only when the map uses that table's value. Search files can carry the same in their own `water_body` columns, which take precedence |
 | `data/water_body_gaps.csv` | Surface-water, bank-filtration and mixed values with no water body named yet, largest population first (rewritten by `scripts/build_map.py`) |
+| `data/sources_manifest.csv` | Every cited source document with its retrieval date, HTTP status, SHA-256 and Wayback snapshot (see [Archived source documents](#archived-source-documents)) |
 | `output/map_europe_lau.png` | The map; averages are drawn in paler shades of their category colour |
 
 ### Boundaries
@@ -244,6 +245,44 @@ Shared inputs, also not in the repository:
 | `data/external/points_dk_jupiter.parquet` | Active waterworks with GW/SW water type from the [GEUS Jupiter](https://www.geus.dk/produkter-ydelser-og-faciliteter/data-og-kort/national-boringsdatabase-jupiter) WFS |
 | `data/raw/de_regionalstatistik/32211-01-02-4_2022.txt` | Transcribed from the Regionaldatenbank page above; the table download needs an account |
 | `data/raw/it_istat/Istat_Tavole_Censimento_acque_2020-21122022.xlsx` | [ISTAT Censimento delle acque per uso civile 2020](https://www.istat.it/tavole-di-dati/censimento-delle-acque-per-uso-civile-anno-2020/) |
+
+## Archived source documents
+
+Every document cited in a `source_url` field is archived with its SHA-256 fingerprint by `scripts/archive_sources.py`:
+
+```bash
+python scripts/archive_sources.py                 # fetch what is not archived yet, request Wayback snapshots
+python scripts/archive_sources.py --retry-failed  # try the failed URLs again
+python scripts/archive_sources.py --pack          # zip data/sources_archive/ for the Zenodo deposit
+```
+
+The script reads the search tables (rows with status `found`) and the register, statistics and average tables, and
+fetches each distinct URL once, one request at a time per host, at least two seconds apart, with a User-Agent that
+names this repository and honouring robots.txt. The Spanish values cite SINAC's search form, which answers only POST
+requests, so the pages behind them are taken from the cache of `scripts/build_es.py fetch`. For each URL the Wayback
+Machine is asked for a snapshot (a capture from the last year, else Save Page Now). A host that stops answering
+(some block an address after a few hundred requests) is left for the next run, and an interrupted run goes on where it
+stopped. Anonymous Save Page Now takes about half a minute per page, so the snapshots take a day or more; keys in
+`SPN_ACCESS_KEY` and `SPN_SECRET` allow more.
+
+`data/sources_manifest.csv` (in the repository) has one row per URL, and per cached SINAC page:
+
+| Column | Contents |
+|---|---|
+| `url` | The address as cited (for SINAC, with the municipality in brackets) |
+| `method` | `GET`, or `POST (cache)` for the SINAC pages |
+| `retrieved_utc` | Retrieval time, UTC (for cached pages, the time the page was saved) |
+| `result` | `archived`, `http_error`, `network_error`, `robots_disallowed`, `too_large`, or `pending` (not tried yet) |
+| `http_status`, `final_url`, `content_type`, `size_bytes` | Response status, address after redirects, media type, size of the body |
+| `sha256`, `file` | Fingerprint of the body and its file in the archive, `files/<sha256><ext>` |
+| `note` | Errors and remarks (e.g. a certificate that could not be verified) |
+| `wayback_url`, `wayback_note` | Wayback Machine snapshot, or why there is none |
+| `cited_in` | The data files that cite the URL |
+
+URLs that could not be retrieved stay in the manifest with their status. The documents themselves (`data/sources_archive/`,
+not in the repository: they are large and belong to their publishers) are published as a separate Zenodo deposit,
+*Drinking Water Sources of Europe: archived source documents* (DOI added here once deposited), with the zip made by
+`--pack`; check a file with `sha256sum`. They keep their publishers' terms; the dataset's CC BY 4.0 licence does not cover them.
 
 ## Adding a country, a city or an average
 
