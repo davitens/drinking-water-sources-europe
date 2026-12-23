@@ -6,10 +6,16 @@ Copyright (c) 2026 David Abert-Fernández, Pol Vidal Lamolla, Hèctor Monclús
 
 Please cite the dataset as given in CITATION.cff at the root of the repository.
 
-Third-party material:
-- Every row names the source it was taken from (source_name, source_url). The
-  licence above covers this compilation and the values derived from those
-  sources. Text quoted from a source in the evidence column remains under that
-  source's own terms, which are recorded in data/search/<CC>/reuse.csv.
-- Municipal boundaries: © EuroGeographics for the administrative boundaries
-  (GISCO, European Commission).
+Sources and third-party material:
+- Every row names the source it was taken from (source_name, source_url). Several
+  sources are themselves under licences that require attribution (Licence Ouverte
+  2.0, CC BY 4.0, Open Government Licence, NLOD); keep these source fields when you
+  reuse the values. The terms found for each source are recorded in
+  data/search/<CC>/reuse.csv.
+- Text quoted from a source in the evidence column is not covered by the licence
+  above and remains under that source's own terms. It is being replaced by the facts
+  stated in the authors' own words.
+- Municipal boundaries (LAU 2021, in places_communes.gpkg and the layers derived
+  from it) are not covered by the licence above: © EuroGeographics for the
+  administrative boundaries, used under the GISCO terms (non-commercial use only,
+  no redistribution right granted). They are being moved to a separate layer.

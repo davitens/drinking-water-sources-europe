@@ -195,4 +195,6 @@ Cite the dataset as given in [CITATION.cff](CITATION.cff) (GitHub's "Cite this r
 
 Each source keeps its own licence (Licence Ouverte 2.0 for France, CC BY 4.0 for the Danish supply areas, the
 statistical offices' terms for Germany, Poland and Norway, and so on); the terms found for each source are in
-`data/search/<CC>/reuse.csv`. Cite the original source given in `source_url` when you use a value.
+`data/search/<CC>/reuse.csv`. Cite the original source given in `source_url` when you use a value. The municipal
+boundaries (© EuroGeographics for the administrative boundaries) are not covered by CC BY 4.0: they are used under
+the GISCO terms, which allow non-commercial use only (see [data/LICENSE](data/LICENSE)).
