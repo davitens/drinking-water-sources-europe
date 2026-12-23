@@ -10,7 +10,7 @@ This is part of a Europe-wide dataset. Other agents are working on other countri
 
 Working directory: the repository root.
 
-Before starting, check `data/search/ASSIGNMENTS.md` (who owns which country) and follow the claim and pull-request steps in `CONTRIBUTING.md`, so two people never search the same country. Work on your own branch (in your own git worktree if other agents share the computer), never on `main`, and never force-push.
+Before starting, check `data/search/ASSIGNMENTS.md` (who owns which country) and follow the claim and pull-request steps in `CONTRIBUTING.md`, so two people never search the same country. Work on your own branch (in your own git worktree under `.worktrees/` if other agents share the computer; remove it as soon as its pull request is merged or closed), never on `main`, and never force-push.
 
 Read these before searching:
 
