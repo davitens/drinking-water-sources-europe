@@ -11,8 +11,8 @@ Second pass (2026-12-10): SGU's groundwater-dependence classes per kommun, and 5
 
 | Status | Count |
 |---|---|
-| found | 247 |
-| needs check | 43 (41 SGU class 3 "both", Skurup, Båstad) |
+| found | 253 |
+| needs check | 37 (35 SGU class 3 "both", Skurup, Båstad) |
 | no source found | 0 |
 
 Sourced population: **93%** (9.67 M of 10.38 M); sourced surface: **85%** of Sweden's area.
@@ -94,3 +94,37 @@ and municipal companies' pages. No `not allowed` source found.
 Borås, Göteborg, Örebro, Kalmar) re-opened on 2026-12-10, each quote found. Second pass: five random SGU rows (Vadstena,
 Norsjö, Strömsund, Bollnäs, Laxå) checked against figure 8 with the kommun outline drawn on it; each lies in one class,
 the one read.
+
+## Third pass (2026-12-22): SGU class-3 kommuner
+
+Six of the 41 class-3 kommuner now have their own statement:
+
+- Jokkmokk, Surface water: 63% of the people connected are on surface-water works (VA plan table).
+- Strängnäs, Surface water: Stockholm regional plan; bulk water from Mälaren.
+- Kumla and Hallsberg, Surface water: Tisaren via Blacksta vattenverk.
+- Mjölby, Groundwater: five grundvattenverk, with Högby recharged from Svartån (esker rule).
+- Eksjö, Surface water: the permitted artificial infiltration from Norra Vixen (40 l/s) exceeds natural recharge
+  (13 l/s).
+
+Every quote was checked by script against the documents as downloaded on 2026-12-22.
+
+Searched but left `needs check`:
+
+- Vetlanda: the town takes water from Emån/Grumlan, the smaller towns from groundwater; no connected numbers.
+- Hudiksvall: "en stor del grundvatten" plus Södra Dellen; no shares.
+- Falkenberg, Karlskoga, Ludvika, Sollefteå, Älmhult, Ronneby, Tranås and Kristinehamn: no statement on the kind,
+  or the plan returned 404.
+
+## Follow-up, 2026-12-22: five class-3 kommuner typed
+
+Rows added to `SINGLE` in `SE/build_se.py`:
+
+| Kommun | Type | Confidence | Basis |
+|---|---|---|---|
+| Årjäng | Surface water | high | VA-översikt waterworks table; surface works make about 1,620 of 1,640 m³/d |
+| Söderköping | Surface water | medium | Östergötland regional plan: Hällaån with artificial infiltration serves about 9,000 of 14,600 residents |
+| Gnesta | Groundwater | medium | vattentjänstplan; the existing groundwater works supplies the town until the Klämmingen works opens, planned for 2027 |
+| Surahammar | Groundwater | low | one esker works, partly from induced infiltration |
+| Ånge | Bank filtration | low | most intakes induce Ljungan water |
+
+Still open: Älmhult, Tingsryd and Lessebo. The Kronoberg plan, 2012, gives their main works as groundwater strengthened by artificial infiltration, with no shares. Kinda, Valdemarsvik and Boxholm get only part of their supply from the regional table.

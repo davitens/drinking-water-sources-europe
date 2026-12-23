@@ -140,3 +140,57 @@ are mostly rural communes:
    50.0 l/s", "Valea Alba - 10.0 l/s", "Tur - 15.0 l/s" confirmed.
 5. **Sălacea** (Bihor, Groundwater): DSP Bihor 2024 report — "Zap afectat: Sălacea - Otomani / Sursa de
    apă: adâncime" confirmed.
+
+## Follow-up, 2026-12-22: ANAR drinking-water protection zones
+
+88 `not searched (time box)` rows were typed (283,850 people): **80 Groundwater**, **8 Surface water**, all
+`low` confidence, notes starting `region-wide: ANAR drinking-water protection zones`. Script and rule:
+`python data/search/RO/apply_anar_intakes.py RO_RO11 <LAU_RG_01M_2021_4326.shp>`, described in `RO_RO12_README.md`
+(follow-up section) and `RO/leads.md`. In short: a unit is typed when every public drinking-water protection zone whose
+name contains the unit's name, and which lies in it, is of one kind (EU code GW = groundwater, RW/LW = surface); private,
+industrial and institutional intakes are dropped first. Agreement with the Romanian rows already typed from other sources
+is 92%; the misses are mostly suburban communes that also take a city's surface water.
+
+Largest typed: Oraş Săcueni, Oraş Valea Lui Mihai, Oraş Livada, Diosig (Groundwater); Gilău, Bixad, Ruscova, Călineşti (Surface water).
+Rechecked against the freshly downloaded layer (code and name): Oraş Săcueni (ROAB08GW000051), Oraş Valea Lui Mihai (ROAB08GW002631), Gilău (ROAB09LW00016), Bixad (ROAB09RW00059), Oraş Livada (ROAB09GW0010).
+
+After this pass: found 235 (2,243,780 people), needs check 2,
+no source found 209 (567,247 people), of which 207 still `not searched (time box)`.
+
+## Follow-up, 2026-12-22: Bistrița-Năsăud county master plan
+
+Source: Aquabis, *Actualizare Master Plan apă și apă uzată județul Bistrița-Năsăud* (2022), chapter 2
+"Analiza situației curente", inside https://www.aquabis.ro/wp-content/uploads/2023/03/master_plan.rar
+(29 MB; opened with 7-Zip). Section 2.9.1 names each zonal system's raw-water source and, subsystem by
+subsystem, which villages are connected to it. Script: `python data/search/RO_RO11/apply_bn_masterplan.py
+[<Cap 2 Situatia existenta_rev.pdf>]`. With the PDF path given it asserts every quote first. It runs after
+`build_csv.py` and `apply_anar_intakes.py`.
+
+- **Surface water (28):**
+  - Bistrița zonal system (Bistrița river, 1,300 l/s, plus the 28–30 l/s Cușma springs): Dumitra, Budacu
+    de Jos, Șintereag, Șieu-Măgheruș, Galații Bistriței, Teaca, Șieu-Odorhei, Nimigea, Nușeni, Lechința,
+    Matei, Cetate.
+  - Bârgău system (Colibița): Livezile, Prundu Bârgăului, Josenii Bârgăului, Tiha Bârgăului.
+  - Beclean (Someșul Mare): Braniștea, Uriu, Petru Rareș, Ciceu-Giurgești, Căianu Mic, Chiuza.
+  - Năsăud (Rebra): Rebrișoara, Feldru, Salva.
+  - Maieru-Rodna (Anieș): Maieru, Rodna.
+  - Lunca Ilvei: local stream intake.
+  - Budacu de Jos, Cetate and Livezile are `low`, because some of their villages are on the Cușma line.
+- **Groundwater (11):**
+  - Springs: Ilva Mare, Șieu, Coșbuc, Șieuț.
+  - Drains: Leșu, Rebra, Măgura Ilvei.
+  - Wells: Milaș, Micești de Câmpie, Sânmihaiu de Câmpie.
+  - Correction: **Oraș Sângeorz-Băi**, previously Surface water at utility level, is now Groundwater. Its
+    system uses 14 wells in the Someșul Mare terrace.
+- **Left open:**
+  - Budești and Mărișelu: listed in the zonal tables, but their connection is not described.
+  - Parva: a spring plus a stream intake, with no split given.
+  - Monor, Urmeniș and Silivașu: supplied by Aquaserv Mureș from the Craiești network; the source is not
+    stated.
+  - Spermezeu, Zagra and Chiochiș: no central system.
+  - Târlișua: only one village has a system.
+  - Telciu: not described.
+
+After this pass: found 273 (2,387,485 people, +38 units / +143,705 people), no source found 171 (423,542).
+
+Urmeniș and Silivașu de Câmpie: Surface water (low), supplied by the Târgu Mureș zonal system. See the Mureș follow-up in `RO_RO12_README.md`. After this pass: found 275 (2,390,215 people).

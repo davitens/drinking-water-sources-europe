@@ -136,3 +136,102 @@ Virovitica-Podravina 16, Split-Dalmatia 41, Zadar 32, Primorje-Gorski Kotar 23, 
 The fastest route for these is OCR (Croatian-trained tesseract) of the scanned Hrvatske vode county plans already
 listed above, or the county institutes of public health annual reports, which list each supply system with its
 intakes. The Osijek-Baranja, Šibenik-Knin and Koprivnica-Križevci results show what those documents yield.
+
+## Follow-up: Panonska Hrvatska (HR02), 2026-12-22
+
+21 municipalities typed from utility and project documents (`HR/assign/{bjelovarsko-bilogorska,sisacko-moslavacka,pozesko-slavonska,brodsko-posavska}.json`):
+
+- **Bjelovar, Kapela:** Delovi well field (three deep wells). Source: OPUO elaborat 2022.
+- **Grubišno Polje:** drilled wells. Source: elaborat 2025.
+- **Sisak, Martinska Ves:** Kupa river intake, so **Surface water**. Source: elaborat for the Petrinja-Sisak main, 2023.
+- **Petrinja:** its own Pecki source (`low`).
+- **Glina:** Prezdan wells.
+- **Požega system** (Požega, Pleternica, Kutjevo, Brestovac, Čaglin, Jakšić, Kaptol, Velika): Orljava alluvium and Papuk springs. Source: Radovi Zavoda … u Požegi, 2012. Utility-level.
+- **Slavonski Brod, Bebrina, Brodski Stupnik, Bukovlje, Oriovac, Sibinj:** the Jelas well field, named in 2018 news on its contamination. Utility-level, `low`.
+
+**Recheck (2026-12-22):** the quotes were matched against the freshly downloaded elaborati and the Požega paper, and the Dnevnik.hr page was refetched.
+
+**Still open in HR02:** Kutina, Novska, Popovača, Daruvar, Garešnica, Čazma, Nova Gradiška, Virovitica, Slatina and most of Virovitica-Podravina. More OPUO elaborati probably exist for these.
+
+## Follow-up: HR02 remainder and HR03, 2026-12-22
+
+22 more municipalities, all Groundwater:
+
+- **Virovitica-Podravina:** all 16 municipalities. The 2013 State Audit Office report says "Vodoopskrba Županije temelji se na korištenju podzemnih voda" and names the municipalities each of the four suppliers serves. Seats are `medium`; the other municipalities are `low` and utility-level.
+- **Kutina, Popovača, Velika Ludina:** Ravnik well field (elaborat 2017).
+- **Dubrovnik, Župa dubrovačka, Konavle:** the karst springs Ombla and Ljuta/Duboka Ljuta. Karst springs count as Groundwater, as for Rijeka and Split in the first pass.
+
+**Not used:** the Cetina system (Sinj, Trilj, Otok). Its Ruda intake sits in a hydropower access tunnel, so the kind of water is unclear.
+
+**Recheck (2026-12-22):** every quote was matched by script against the freshly downloaded PDFs.
+
+## Follow-up: remaining towns, 2026-12-22
+
+27 more municipalities, sourced from Ministry environmental-screening reports (elaborati zaštite okoliša) and one State Audit Office report. Every quote was checked against the downloaded PDF text before it was written to the assign files.
+
+| System | Municipalities | Kind | Conf. |
+|---|---|---|---|
+| Cetinska krajina (Ruda, Kosinac, Šilovka springs) | Sinj, Trilj, Otok (Split-Dalmatia), Dicmo, Hrvace | Groundwater | medium |
+| Imotski (Opačac spring) | Imotski (medium); Proložac, Podbablje, Zmijavci, Runovići (low) | Groundwater | |
+| Regionalni vodovod Makarskog primorja (Cetina at HE Kraljevac) | Makarska | Surface water | medium |
+| Daruvar (Pakra river intake) | Daruvar (medium), Sirač (low) | Surface water | |
+| Pakrac-Lipik (Šumetlica stream intake) | Pakrac, Lipik | Surface water | medium |
+| Garešnica well field | Garešnica | Groundwater | medium |
+| Vodovod Zapadne Slavonije (Bačica reservoir, Šumetlica, Davor wells) | Nova Gradiška and 10 municipalities | Mixed | low |
+
+Still open: Metković, Omiš, Novska, Crikvenica, Benkovac, Ploče and the islands (see `HR/leads.md`).
+
+## Follow-up, 2026-12-22: Brač and Omiš
+
+The 2024 OPUO elaborat on Brač water supply describes the island as part of the Omiš-Brač-Hvar-Šolta-Vis regional system, whose intake is in the HE Zakučac gate chamber on the Cetina river.
+
+- The 8 Brač municipalities are typed Surface water (`medium`).
+- Omiš is typed Surface water (`low`) because it is served by branches of the same system.
+- Hvar, Vis and the Zadar area were left open; see leads.
+
+## Follow-up, 2026-12-22: Cres-Lošinj, Vinodol and Rab
+
+- Cres and Mali Lošinj: Surface water (Lake Vrana is the only intake).
+- Crikvenica, Novi Vinodolski and Vinodolska: Groundwater (Žrnovnica karst spring).
+- Rab and Lopar: Surface water (Lika/Gacka water from the HE Senj tunnel; island wells are used at peak season only).
+- All rows are medium. Krk and Gorski kotar remain open (see leads).
+
+## Follow-up, 2026-12-22: Gorski kotar and Krk
+
+- Groundwater (springs or wells) for all of these municipalities.
+- Medium: Delnice, Mrkopalj, Fužine, Čabar, Vrbovsko, Ravna Gora and Baška, from the named springs or wells in the NZZJZ PGŽ 2005 report.
+- Low: Lokve, Brod Moravice and Skrad (unnamed local springs).
+- Low: Krk, Punat, Vrbnik, Dobrinj, Malinska-Dubašnica and Omišalj. The main intake is Vela Fontana groundwater, recharged from the Ponikve reservoir, and mainland spring water is added.
+
+## Follow-up, 2026-12-22: Neretva, Pelješac and Korčula
+
+- Groundwater for all of these municipalities.
+- High: Blato, Vela Luka and Smokvica (Blatsko polje wells, plus NPKLM in summer).
+- Medium: Korčula and Lumbarda (NPKLM from the Prud spring), Janjina, Orebić, Kula Norinska, and Metković (Doljani spring, BiH).
+- Low: Slivno (only some settlements are named).
+- Ploče remains open.
+
+## Follow-up, 2026-12-22: Zadar regional system
+
+Vodovod Zadar's 2014 annual report lists the municipalities it supplies. Its regional system takes water from wells and springs, and uses the Zrmanja river intake only in summer.
+
+- Groundwater, medium: 16 municipalities.
+- Groundwater, low: Obrovac and Sali.
+- The southern municipalities are served by other utilities and remain open.
+
+## Follow-up, 2026-12-22: Makarska riviera and Ploče
+
+- **Surface water**, from the Makarska regional system, which takes the Cetina at HE Kraljevac (treated at Zadvarje):
+  - Tučepi (medium).
+  - Podgora, Baška Voda and Brela (low): they appear only as member municipalities of Vodovod d.o.o. Makarska.
+- **Groundwater:**
+  - Ploče (medium): Klokun spring, plus Modro oko for Desne.
+  - Gradac (low): Gradac, Brist and Podaca are on the Ploče system, while Drvenik and Zaostrog are on the Cetina system.
+
+## Follow-up, 2026-12-22: Biograd area (Komunalac Biograd)
+
+The 2019 EIA study lists the sources: the springs of the Vrana polje (Kakma, Turanjsko jezero, Biba and Begovača).
+
+- Groundwater, medium: Biograd na Moru, Sveti Filip i Jakov and Pakoštane.
+- Groundwater, low: Pašman and Tkon. They are also linked to the Zadar and Šibenik systems.
+- Benkovac remains open, because only part of the Kakma water goes there.

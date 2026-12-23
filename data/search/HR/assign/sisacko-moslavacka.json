@@ -1,0 +1,72 @@
+{
+ "03913": {
+  "cat": "Surface water",
+  "conf": "high",
+  "ev": "„Usluge javne vodoopskrbe komunalnog poduzeća Sisački vodovod d.o.o. pružaju se na vodouslužnom području koje obuhvaća područja Grada Siska, Općine Martinska Ves i dijela Općine Sunja. Nakon zahvaćanja sirove vode iz rijeke Kupe …“",
+  "src": "Elaborat zaštite okoliša, Magistralni cjevovod Petrinja – Sisak (Sisački vodovod d.o.o., 2023)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2023/06_11_2023_Elaborat_magistralni_cjevovod_Petrinja-Sisak.pdf",
+  "year": "2023",
+  "status": "found",
+  "note": "Kupa river intake (Vodoopskrba Kupa d.o.o.)."
+ },
+ "02593": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Usluge javne vodoopskrbe komunalnog poduzeća Sisački vodovod d.o.o. pružaju se na vodouslužnom području koje obuhvaća područja Grada Siska, Općine Martinska Ves i dijela Općine Sunja. Nakon zahvaćanja sirove vode iz rijeke Kupe …“",
+  "src": "Elaborat zaštite okoliša, Magistralni cjevovod Petrinja – Sisak (Sisački vodovod d.o.o., 2023)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2023/06_11_2023_Elaborat_magistralni_cjevovod_Petrinja-Sisak.pdf",
+  "year": "2023",
+  "status": "found",
+  "note": "Kupa river intake; served by Sisački vodovod."
+ },
+ "03280": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Grad Petrinja posjeduje vlastito izvorište Pecki i iz VS Sveto Trojstvo preuzima sve manje količine vode.“",
+  "src": "Elaborat zaštite okoliša, Magistralni cjevovod Petrinja – Sisak (Sisački vodovod d.o.o., 2023)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2023/06_11_2023_Elaborat_magistralni_cjevovod_Petrinja-Sisak.pdf",
+  "year": "2023",
+  "status": "found",
+  "note": "Own Pecki source; decreasing share of Kupa water from the Sisak system, no figures."
+ },
+ "01210": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Sustav se temelji na izvorištu Prezdan u Taborištu instaliranog kapaciteta oko 40 l/s. Vodoopskrbni sustav funkcionira na način da se zahvaćena podzemna voda crpi bunarskim visokotlačnim crpkama“",
+  "src": "Elaborat zaštite okoliša, Vodoopskrba Glina (2023)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2023/31_10_2023_elaborat_vodoopskrba_glina.pdf",
+  "year": "2023",
+  "status": "found",
+  "note": "Prezdan wells; the Glina system covers the town and nearby settlements."
+ },
+ "02208": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav „Popovača - Kutina“ temelji se na vodocrpilištu i uređaju za kondicioniranje vode Ravnik kapaciteta 80-100 l/s.“ „Vodoopskrbni podsustav Popovača-Kutina funkcionira na način da se podzemna voda iz 10 bušenih zdenaca nakon uređaja za preradu vode sakuplja u prizemni vodospremnik“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Kutina (Moslavina d.o.o., 2017)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_337.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "Ravnik well field (Moslavina d.o.o.)."
+ },
+ "03476": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav „Popovača - Kutina“ temelji se na vodocrpilištu i uređaju za kondicioniranje vode Ravnik kapaciteta 80-100 l/s.“ „Vodoopskrbni podsustav Popovača-Kutina funkcionira na način da se podzemna voda iz 10 bušenih zdenaca nakon uređaja za preradu vode sakuplja u prizemni vodospremnik“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Kutina (Moslavina d.o.o., 2017)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_337.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "Ravnik well field (Moslavina d.o.o.)."
+ },
+ "04774": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodoopskrbni sustav „Popovača - Kutina“ temelji se na vodocrpilištu i uređaju za kondicioniranje vode Ravnik kapaciteta 80-100 l/s.“ „Vodoopskrbni podsustav Popovača-Kutina funkcionira na način da se podzemna voda iz 10 bušenih zdenaca nakon uređaja za preradu vode sakuplja u prizemni vodospremnik“ „Opskrba vodom zapadnog dijela vodoopskrbnog područja Kutine sve do naselja Velika Ludina, Vidrenjak i Okoli vezana je na opskrbno-transportni cjevovod“ ",
+  "src": "Elaborat zaštite okoliša, aglomeracija Kutina (Moslavina d.o.o., 2017)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_337.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "Ravnik well field (Moslavina d.o.o.). utility-level."
+ }
+}

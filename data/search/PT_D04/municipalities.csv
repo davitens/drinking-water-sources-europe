@@ -1,0 +1,227 @@
+country,lau_id,municipality,population
+PT,040102,Alfândega da Fé,2055.0
+PT,040103,Cerejais,202.0
+PT,040111,Sambade,475.0
+PT,040118,Vilar Chão,259.0
+PT,040119,Vilarelhos,275.0
+PT,040120,Vilares de Vilariça,216.0
+PT,040121,"União das freguesias de Agrobom, Saldonha e Vale Pereiro",265.0
+PT,040122,"União das freguesias de Eucisia, Gouveia e Valverde",357.0
+PT,040123,União das freguesias de Ferradosa e Sendim da Serra,251.0
+PT,040124,União das freguesias de Gebelim e Soeima,332.0
+PT,040125,União das freguesias de Parada e Sendim da Ribeira,216.0
+PT,040126,União das freguesias de Pombal e Vales,201.0
+PT,040201,Alfaião,173.0
+PT,040203,Babe,238.0
+PT,040204,Baçal,484.0
+PT,040206,Carragosa,190.0
+PT,040209,Castro de Avelãs,460.0
+PT,040210,Coelhoso,319.0
+PT,040212,Donai,446.0
+PT,040213,Espinhosela,244.0
+PT,040215,França,238.0
+PT,040216,Gimonde,341.0
+PT,040217,Gondesende,194.0
+PT,040218,Gostei,425.0
+PT,040219,Grijó de Parada,296.0
+PT,040221,Macedo do Mato,208.0
+PT,040224,Mós,178.0
+PT,040225,Nogueira,495.0
+PT,040226,Outeiro,301.0
+PT,040229,Parâmio,214.0
+PT,040230,Pinela,219.0
+PT,040232,Quintanilha,216.0
+PT,040233,Quintela de Lampaças,215.0
+PT,040234,Rabal,171.0
+PT,040236,Rebordãos,546.0
+PT,040239,Salsas,389.0
+PT,040240,Samil,1246.0
+PT,040241,Santa Comba de Rossas,304.0
+PT,040244,São Pedro de Sarracenos,366.0
+PT,040246,Sendas,183.0
+PT,040247,Serapicos,208.0
+PT,040248,Sortes,296.0
+PT,040249,Zoio,189.0
+PT,040250,União das freguesias de Aveleda e Rio de Onor,272.0
+PT,040251,União das freguesias de Castrelos e Carrazedo,241.0
+PT,040252,"União das freguesias de Izeda, Calvelhe e Paradinha Nova",1212.0
+PT,040253,União das freguesias de Parada e Faílde,657.0
+PT,040254,União das freguesias de Rebordainhos e Pombares,187.0
+PT,040255,União das freguesias de Rio Frio e Milhão,364.0
+PT,040256,União das freguesias de São Julião de Palácios e Deilão,400.0
+PT,040257,"União das freguesias de Sé, Santa Maria e Meixedo",22016.0
+PT,040304,Carrazeda de Ansiães,1701.0
+PT,040306,Fonte Longa,301.0
+PT,040308,Linhares,421.0
+PT,040309,Marzagão,315.0
+PT,040311,Parambos,247.0
+PT,040312,Pereiros,235.0
+PT,040313,Pinhal do Norte,263.0
+PT,040314,Pombal,324.0
+PT,040316,Seixo de Ansiães,290.0
+PT,040318,Vilarinho da Castanheira,415.0
+PT,040320,União das freguesias de Amedo e Zedes,462.0
+PT,040321,União das freguesias de Belver e Mogo de Malta,433.0
+PT,040322,União das freguesias de Castanheiro do Norte e Ribalonga,519.0
+PT,040323,"União das freguesias de Lavandeira, Beira Grande e Selores",447.0
+PT,040404,Ligares,397.0
+PT,040406,Poiares,411.0
+PT,040407,União das freguesias de Freixo de Espada à Cinta e Mazouco,2355.0
+PT,040408,União das freguesias de Lagoaça e Fornos,617.0
+PT,040502,Amendoeira,427.0
+PT,040503,Arcas,262.0
+PT,040507,Carrapatas,197.0
+PT,040509,Chacim,265.0
+PT,040510,Cortiços,296.0
+PT,040511,Corujas,168.0
+PT,040514,Ferreira,194.0
+PT,040515,Grijó,371.0
+PT,040516,Lagoa,312.0
+PT,040517,Lamalonga,402.0
+PT,040518,Lamas,278.0
+PT,040519,Lombo,346.0
+PT,040520,Macedo de Cavaleiros,6257.0
+PT,040521,Morais,644.0
+PT,040523,Olmos,208.0
+PT,040524,Peredo,258.0
+PT,040526,Salselas,386.0
+PT,040528,Sezulfe,263.0
+PT,040530,Talhas,316.0
+PT,040532,Vale Benfeito,181.0
+PT,040533,Vale da Porca,286.0
+PT,040534,Vale de Prados,431.0
+PT,040536,Vilarinho de Agrochão,235.0
+PT,040538,Vinhas,236.0
+PT,040539,União das freguesias de Ala e Vilarinho do Monte,484.0
+PT,040540,União das freguesias de Bornes e Burga,443.0
+PT,040541,União das freguesias de Castelãos e Vilar do Monte,547.0
+PT,040542,"União das freguesias de Espadanedo, Edroso, Murçós e Soutelo Mourisco",448.0
+PT,040543,União das freguesias de Podence e Santa Combinha,306.0
+PT,040544,União das freguesias de Talhinhas e Bagueixe,329.0
+PT,040604,Duas Igrejas,599.0
+PT,040605,Genísio,186.0
+PT,040607,Malhadas,344.0
+PT,040608,Miranda do Douro,2254.0
+PT,040609,Palaçoulo,554.0
+PT,040611,Picote,301.0
+PT,040612,Póvoa,208.0
+PT,040613,São Martinho de Angueira,307.0
+PT,040616,Vila Chã de Braciosa,327.0
+PT,040618,União das freguesias de Constantim e Cicouro,204.0
+PT,040619,União das freguesias de Ifanes e Paradela,311.0
+PT,040620,União das freguesias de Sendim e Atenor,1487.0
+PT,040621,União das freguesias de Silva e Águas Vivas,400.0
+PT,040701,Abambres,347.0
+PT,040702,Abreiro,257.0
+PT,040703,Aguieiras,289.0
+PT,040704,Alvites,237.0
+PT,040708,Bouça,261.0
+PT,040709,Cabanelas,386.0
+PT,040710,Caravelas,214.0
+PT,040711,Carvalhais,1299.0
+PT,040712,Cedães,338.0
+PT,040713,Cobro,205.0
+PT,040714,Fradizela,234.0
+PT,040716,Frechas,929.0
+PT,040718,Lamas de Orelhão,394.0
+PT,040720,Mascarenhas,550.0
+PT,040721,Mirandela,11852.0
+PT,040722,Múrias,281.0
+PT,040724,Passos,423.0
+PT,040727,São Pedro Velho,329.0
+PT,040728,São Salvador,223.0
+PT,040729,Suçães,574.0
+PT,040730,Torre de Dona Chama,1105.0
+PT,040731,Vale de Asnes,271.0
+PT,040732,Vale de Gouvinhas,319.0
+PT,040733,Vale de Salgueiro,424.0
+PT,040734,Vale de Telhas,283.0
+PT,040738,União das freguesias de Avantos e Romeu,376.0
+PT,040739,"União das freguesias de Avidagos, Navalho e Pereira",531.0
+PT,040740,"União das freguesias de Barcel, Marmelos e Valverde da Gestosa",415.0
+PT,040741,União das freguesias de Franco e Vila Boa,334.0
+PT,040742,União das freguesias de Freixeda e Vila Verde,170.0
+PT,040801,Azinhoso,307.0
+PT,040802,Bemposta,602.0
+PT,040803,Bruçó,211.0
+PT,040804,Brunhoso,216.0
+PT,040807,Castelo Branco,449.0
+PT,040808,Castro Vicente,337.0
+PT,040809,Meirinhos,287.0
+PT,040811,Paradela,156.0
+PT,040812,Penas Roias,382.0
+PT,040813,Peredo da Bemposta,188.0
+PT,040815,Saldanha,165.0
+PT,040817,São Martinho do Peso,355.0
+PT,040819,Tó,154.0
+PT,040820,Travanca,172.0
+PT,040821,Urrós,318.0
+PT,040822,Vale da Madre,156.0
+PT,040826,Vila de Ala,234.0
+PT,040829,"União das freguesias de Brunhozinho, Castanheira e Sanhoane",289.0
+PT,040830,"União das freguesias de Mogadouro, Valverde, Vale de Porco e Vilar de Rei",3887.0
+PT,040831,União das freguesias de Remondes e Soutelo,341.0
+PT,040832,União das freguesias de Vilarinho dos Galegos e Ventozelo,336.0
+PT,040901,Açoreira,524.0
+PT,040903,Cabeça Boa,428.0
+PT,040905,Carviçais,757.0
+PT,040906,Castedo,236.0
+PT,040909,Horta da Vilariça,310.0
+PT,040910,Larinho,365.0
+PT,040911,Lousa,358.0
+PT,040913,Mós,246.0
+PT,040916,Torre de Moncorvo,2891.0
+PT,040918,União das freguesias de Adeganha e Cardanha,574.0
+PT,040919,União das freguesias de Felgar e Souto da Velha,1047.0
+PT,040920,União das freguesias de Felgueiras e Maçores,460.0
+PT,040921,União das freguesias de Urros e Peredo dos Castelhanos,376.0
+PT,041002,Benlhevai,234.0
+PT,041005,Freixiel,640.0
+PT,041009,Roios,150.0
+PT,041010,Samões,338.0
+PT,041011,Sampaio,159.0
+PT,041012,Santa Comba de Vilariça,407.0
+PT,041013,Seixo de Manhoses,469.0
+PT,041014,Trindade,162.0
+PT,041015,Vale Frechoso,189.0
+PT,041020,União das freguesias de Assares e Lodões,241.0
+PT,041021,União das freguesias de Candoso e Carvalho de Egas,272.0
+PT,041022,União das freguesias de Valtorno e Mourão,364.0
+PT,041023,União das freguesias de Vila Flor e Nabo,2413.0
+PT,041024,União das freguesias de Vilas Boas e Vilarinho das Azenhas,659.0
+PT,041103,Argozelo,701.0
+PT,041107,Carção,419.0
+PT,041108,Matela,228.0
+PT,041109,Pinelo,222.0
+PT,041110,Santulhão,423.0
+PT,041113,Vilar Seco,181.0
+PT,041114,Vimioso,1285.0
+PT,041115,"União das freguesias de Algoso, Campo de Víboras e Uva",567.0
+PT,041116,União das freguesias de Caçarelhos e Angueira,335.0
+PT,041117,União das freguesias de Vale de Frades e Avelanoso,308.0
+PT,041201,Agrochão,280.0
+PT,041203,Candedo,331.0
+PT,041204,Celas,269.0
+PT,041206,Edral,198.0
+PT,041207,Edrosa,151.0
+PT,041208,Ervedosa,376.0
+PT,041215,Paçó,191.0
+PT,041216,Penhas Juntas,255.0
+PT,041219,Rebordelo,618.0
+PT,041221,Santalha,254.0
+PT,041226,Tuizelo,387.0
+PT,041227,Vale das Fontes,347.0
+PT,041229,Vila Boa de Ousilhão,184.0
+PT,041230,Vila Verde,186.0
+PT,041232,Vilar de Ossos,269.0
+PT,041233,Vilar de Peregrinos,155.0
+PT,041234,Vilar Seco de Lomba,235.0
+PT,041235,Vinhais,2245.0
+PT,041236,União das freguesias de Curopos e Vale de Janeiro,313.0
+PT,041237,União das freguesias de Moimenta e Montouto,278.0
+PT,041238,União das freguesias de Nunes e Ousilhão,257.0
+PT,041239,União das freguesias de Quirás e Pinheiro Novo,286.0
+PT,041240,União das freguesias de Sobreiro de Baixo e Alvaredos,369.0
+PT,041241,"União das freguesias de Soeira, Fresulfe e Mofreita",224.0
+PT,041242,União das freguesias de Travanca e Santa Cruz,171.0
+PT,041243,União das freguesias de Vilar de Lomba e São Jomil,237.0

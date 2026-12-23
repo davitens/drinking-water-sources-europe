@@ -291,7 +291,8 @@ def main():
             print("not found:", cntr, city)
         for _, h in hit.iterrows():
             rows.append({"country": "GR" if cntr == "EL" else cntr, "lau_id": h["LAU_ID"], "name": h["LAU_NAME"],
-                         "city": city, "category": cat, "evidence": words, "year": 2026,
+                         # `words` may quote the statement, which stays under its source's terms: not released
+                         "city": city, "category": cat, "evidence": "", "year": 2026,
                          "basis": "City utility or city statement, found by web search", "source_url": url})
         print(f"{cntr} {city}: {len(hit)} LAU, {int(hit['POP_2021'].sum()):,} people -> {cat}")
     pd.DataFrame(rows).to_csv(ROOT / "data" / "places_cities_communes.csv", index=False)

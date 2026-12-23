@@ -92,9 +92,9 @@ Rathlin Island (Causeway Coast and Glens) — serve 2,313 and 144 people. That i
 1. **`lau_id` is not a GISCO LAU_ID.** GB has no LAU units in `lau_2021_list.csv`, so `lau_id` holds the **ONS GSS
    district code** (`N09000001`–`N09000011`), as used by ONS and NISRA. Codes and names come from the ONS Open Geography
    layer `LAD_APR_2025_UK_NC_v2` (queried for `CTRY = 'N'`) and match NISRA's LGD codes exactly, so a boundary file keyed
-   on the GSS code joins without a lookup. The maintainer must add the boundary/zone entry to `BOUNDS` in
-   `scripts/build_search.py`; this file does not touch it.
-2. **Population is filled** (unlike `GB_SCT.csv`), from NISRA's MYE 2024 `Flat` sheet, `type = Unrounded`. It sums to
+   on the GSS code joins without a lookup. The map joins it to `GB/ons_lad_dec2025_buc_sct_ni.geojson` (ONS Local
+   Authority Districts December 2025, ultra generalised) through `BOUNDS["GB"]` in `scripts/build_search.py` (2026-12-21).
+2. **Population is filled**, from NISRA's MYE 2024 `Flat` sheet, `type = Unrounded`. It sums to
    1,927,855, against NI Water's 1,928,880 domestic customers for 2025 — a 0.05% difference, from different years.
 3. **Every row is `Surface water`.** As in Scotland, that is what the sources say. The value of this file is the water
    bodies (Lough Neagh, Silent Valley, Lough Erne, the Faughan, the Banagher/Glenedra system) and the fact that the

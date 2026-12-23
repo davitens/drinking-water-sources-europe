@@ -26,9 +26,11 @@ of municipalities, towns and communes of the six counties (e.g. Alba 78 = 4 muni
 
 | Status | Rows | Population |
 |---|---|---|
-| found | 149 | 1,638,629 (63%) |
+| found | 221 | 1,973,676 (75%) |
 | needs check | 13 | 103,626 |
-| no source found | 252 | 877,791 |
+| no source found | 180 | 541,744 |
+
+(After the December 2026 follow-up, below. First pass: 149 found, 252 no source found.)
 
 Category (found rows): **Surface water 124**, **Groundwater 25**, Mixed 0.
 Confidence: low 49, medium 100, high 1.
@@ -174,3 +176,111 @@ of them:
 - `data/search/RO_RO12/make_csv.py` — writes the CSV from the parsed sources and the decision tables
 
 Downloaded PDFs are not committed (git-ignored); their URLs are above.
+
+## Follow-up, 2026-12-22: ANAR drinking-water protection zones
+
+72 of the 239 `not searched (time box)` rows were typed (335,047 people): **62 Groundwater, 10 Surface water**,
+all `low` confidence, notes starting `region-wide: ANAR drinking-water protection zones`. Script:
+`python data/search/RO/apply_anar_intakes.py RO_RO12 <LAU_RG_01M_2021_4326.shp>` (shared by all Romanian regions).
+
+- **Source:** ANAR, "Captări de apă destinate potabilizării" (data.gov.ro, CC BY 4.0), the 3,577 sanitary
+  protection zones of drinking-water intakes. The zone's EU code gives the water body kind (GW groundwater,
+  RW river, LW lake); its name usually says whose supply it is, e.g. "Alimentare Cu Apa Zarnesti Izvoare
+  Gura Raului" (ROAB03GW00046), "Sc Compania Aquaserv Sa Tg Mures Suc Ludus Iernut Mures" (ROAB07RW00016).
+- **Rule:** a LAU is typed when every zone whose name contains the LAU's name, and which lies in that LAU, is of
+  one kind. The location only separates communes with the same name; a zone is never assigned by location
+  alone (CONTRIBUTING: protected areas are "wrong level" when matched by location only).
+- **Dropped first:** zones named as farms, factories, bottlers, hospitals, hotels, army units, and companies
+  (SC, SRL, SA) that are not water or communal-services utilities; reservoirs named "Acumulare …", which feed
+  cities.
+- **Accuracy:** the script compares the rule with every Romanian row already typed from other sources:
+  1,040 rows, 92% agree. The misses are mostly suburban communes with their own wells that also take a city's
+  surface water (Ilfov, around Brașov and Timișoara), so a typed commune near a city may be `Mixed` in reality.
+
+Largest typed: Zărnești, Râșnov, Tălmaciu, Cristian (Groundwater); Gheorgheni, Toplița, Cristuru Secuiesc,
+Sovata, Iernut (Surface water). Rechecked against the freshly downloaded layer: Zărnești (ROAB03GW00046),
+Gheorgheni (ROAB07RW00001), Toplița (ROAB07RW00002_3), Iernut (ROAB07RW00016), Dumbrăveni (ROAB07GW00022).
+
+Still `no source found`: 167 unsearched rows with no public zone named after them, or zones of both kinds,
+plus the 13 Alba communes with no supply zone. Făgăraș (37,886) is among them: its only named zone is a
+decommissioned factory well.
+
+## Follow-up (2026-12-22)
+
+8 more units, added as `ONE_OFF` rows in `make_csv.py`:
+
+- **7 in Covasna**, from the regional operator's service specification (annex to HCL 348/2023).
+  - Groundwater: Întorsura Buzăului, Sita Buzăului and Barcani (Întorsura Buzăului system); Ilieni and Chichiș
+    (Sfântu Gheorghe system); Sânzieni (Târgu Secuiesc system).
+  - Surface water: Brateș (Covasna system, which takes stream water).
+- **Feldioara**: Groundwater, low. In the Brașov master plan (2013), its base option is the Hărman-Sânpetru wells.
+
+The rows were patched into the committed CSV rather than regenerated, because a full rerun needs the
+ANAR step (`RO/apply_anar_intakes.py`) and the GISCO LAU shapefile. A rerun of `make_csv.py` with
+`apply_anar_intakes.py` reproduces them.
+
+All 12 quoted strings were matched against the downloaded PDFs.
+
+Not typed: Făgăraș, Victoria, Șelimbăr, Aiud, Bălan, Zlatna and Câmpeni. Their sources were not found, or the page
+refused scripted fetches. See `RO/leads.md`.
+
+
+## Follow-up, 2026-12-22: Mureș, ADI Aqua Invest Mureș strategy 2024-2030
+
+Source: https://www.primariaungheni.ro/wp-content/uploads/2024/11/Strategia-servicii-apa-canal-ADI-Aquainvest-Mures-NOI.pdf.
+For each Aquaserv zonal system, the strategy lists the UATs that "apa tratata se distribuie catre": operated by
+Aquaserv or sold at the property limit. It names the raw water of the Reghin plant (Gurghiu river), the Luduș plant
+(Mureș river) and the Sighișoara plant (Târnava Mare).
+
+Script: `python data/search/RO_RO12/apply_mures_strategy.py [<strategy.pdf>]`. With the PDF path given it asserts
+every quote first.
+
+- **Reghin system, Surface water `medium`:** Suseni, Ideciu de Jos, Beica de Jos, Voivodeni, Băla, Batoș, Breaza.
+  Lunca and Gurghiu are `low`: only one village of Lunca has a network, and Gurghiu only buys water at the boundary.
+- **Luduș system, Surface water `medium`:** Sânger, Grebenișu de Câmpie, Șăulia, Mihesu de Câmpie, Bogata, Ațintiș,
+  Bichiș, Chețani.
+- **Sighișoara system, Surface water `medium`:** Albești, where the Târnava Mare intake and the plant are.
+- **Târgu Mureș system, Surface water `low`:** Sărmașu, Band, Râciu, Sânpetru de Câmpie, Pogăceaua, Șincai,
+  Crăiești, Mădăraș. Urmeniș and Silivașu de Câmpie are in Bistrița-Năsăud and so in `RO_RO11.csv`. The strategy
+  does not name the Târgu Mureș plant's raw water, so the rows also cite the operator's company-wide statement
+  (aquaserv.ro/apa, re-read 2026-12-22).
+- **Târnăveni system, Surface water `low`:** Adămuș, Băgaciu. Same reason as Târgu Mureș.
+- **Corrected to `no source found` (documented negative):** Mica, Bahnea, Coroisânmărtin. They were Surface water
+  from the company-level statement, but the strategy says "Localitatile apartinatoare UAT-urilor Mica, Bahnea,
+  Zagar (Seleus), Coroisanmartin, nu dispun de sisteme centralizate de alimentare cu apa". Zagăr is kept as is,
+  because only its village Seleuș lacks a network.
+- **Not used:** the Iernut, Deda and Valea Nirajului extensions, Gănești and Cuci. These are POIM zones under
+  construction, not current supply.
+
+After this pass, RO_RO12 has 254 found units (2,078,151 people): +28 typed, −3 corrected, +69,123 people net.
+
+
+## Follow-up, 2026-12-22: Brașov, Master Plan 2013 second pass
+
+Script: `python data/search/RO_RO12/apply_brasov_masterplan.py [<Cap 2 pdf>]`. The quotes are asserted against the PDF.
+
+- Groundwater: Moieciu, Bunești and Budila (`medium`), and Bran (`low`: springs, but the plan also mentions unquantified surface intakes).
+- Surface water (`medium`): Predeal. The Azuga stream intake gives 100 l/s and the Glăjerie springs give 20 l/s.
+- Cața is now `no source found` (documented negative): "Nu exista infrastructura".
+
+All rows describe the 2013 situation. After this pass: found 259.
+
+
+## Follow-up, 2026-12-22: Covasna, ADI AQUACOV strategy 2023-2030
+
+Script: `python data/search/RO_RO12/apply_covasna_strategy.py [<hcl-348-anexa.pdf>]`. The quotes are asserted against the PDF.
+
+- **Groundwater:**
+  - Arcuș (`high`): it is connected to the Sfântu Gheorghe wells.
+  - Comandău (`high`): springs and boreholes.
+  - Brăduț (`medium`): the Cormoș drains.
+  - Dalnic, Ojdula and Bixad (`medium`).
+  - Moacșa (`low`): only Pădureni has borehole F10.
+- **Surface water:**
+  - Cernat (`medium`): a bank intake on the Mărcușa.
+  - Bățani (`low`): stream intakes, but only for two of its villages.
+- **Left untyped:**
+  - Vâlcele, Zăbala, Boroșneu Mare, Poian, Estelnic and Valea Mare: the strategy says they have no centralised system.
+  - Dobârlău: "surse proprii", with no type given.
+
+All rows describe the 2023 situation. After this pass: found 268.

@@ -46,6 +46,15 @@ ORADESIBIU_URL = ("https://www.oradesibiu.ro/2024/06/28/explicatia-directorului-
 ABAOLT_URL = ("https://olt.rowater.ro/abaolt/wp-content/uploads/2021/10/"
               "Anexa-9.2-Masuri-de-baza-apa-potabila_ABA-Olt.pdf")
 
+# Covasna regional operator (Gospodărie Comunală S.A.), service specification annexed to HCL 348/2023 of
+# Sfântu Gheorghe: Tabelul 1 lists the localities of each zonal supply system, Centralizator nr. 2 each
+# system's intake and its kind.
+CV_CAIET = "https://www.sfantugheorgheinfo.ro/uploads/4-anexa2-aa-caiet-de-sarcini-1697006905.pdf"
+CV_NAME = ("Gospodărie Comunală S.A. (operator regional Covasna), Caiet de sarcini al serviciului de alimentare "
+           "cu apă și de canalizare (anexa HCL 348/2023)")
+BRASOV_MP = ("https://www.apabrasov.ro/documente/pdfs/poim/"
+             "02.Cap%202%20Analiza%20situatiei%20existente%20revi1.pdf")
+
 # ------------------------------------------------------------------ Alba (DSP Alba)
 # supply zone -> (kind, what the county report calls the source)
 ALBA_ZAP = {
@@ -324,6 +333,48 @@ ONE_OFF = [
      "surface source\" [se utilizează apă brută – sursă naturală de suprafață].",
      "utility-level: the branch is named by the operator; the source statement is for the whole company",
      AQUASERV_URL, "Compania AQUASERV S.A., \"Apa\" / \"Compania\" (operator pages)", 2015),
+    ("RO123", "Întorsura Buzăului", "Groundwater", "medium",
+     "The Covasna regional operator's service specification lists the town with the villages Brădet and Floroaia among the localities of the "
+     "Întorsura Buzăului zonal supply system [Tabelul 1, SZAA Întorsura Buzăului], and gives that system's intake as "
+     "\"the groundwater intake front of the Întorsura Buzăului regional system\" [Frontul de captare subteran al sistemului regional de apă Înt. Buzăului], on both banks of the Buzău river.",
+     "utility-level: zonal supply system; the table names the villages served", CV_CAIET, CV_NAME, 2023),
+    ("RO123", "Sita Buzăului", "Groundwater", "low",
+     "The Covasna regional operator's service specification lists com. Sita Buzăului (sat Sita Buzăului) among the localities of the "
+     "Întorsura Buzăului zonal supply system [Tabelul 1, SZAA Întorsura Buzăului], and gives that system's intake as "
+     "\"the groundwater intake front of the Întorsura Buzăului regional system\" [Frontul de captare subteran al sistemului regional de apă Înt. Buzăului], on both banks of the Buzău river.",
+     "utility-level: zonal supply system; the table names the villages served", CV_CAIET, CV_NAME, 2023),
+    ("RO123", "Barcani", "Groundwater", "medium",
+     "The Covasna regional operator's service specification lists com. Barcani (villages Barcani, Sărămaș, Lădăuți) among the localities of the "
+     "Întorsura Buzăului zonal supply system [Tabelul 1, SZAA Întorsura Buzăului], and gives that system's intake as "
+     "\"the groundwater intake front of the Întorsura Buzăului regional system\" [Frontul de captare subteran al sistemului regional de apă Înt. Buzăului], on both banks of the Buzău river.",
+     "utility-level: zonal supply system; the table names the villages served", CV_CAIET, CV_NAME, 2023),
+    ("RO123", "Ilieni", "Groundwater", "medium",
+     "The Covasna regional operator's service specification lists com. Ilieni (villages Sâncrai, Ilieni, Dobolii de Jos) among the localities of the "
+     "Sfântu Gheorghe zonal supply system [Tabelul 1, SZAA Sfântu Gheorghe], and gives that system's intake as "
+     "\"the groundwater intake front of the Sfântu Gheorghe regional system\" [Frontul de captare subteran al sistemului regional de apă Sfântu Gheorghe], on both banks of the Olt.",
+     "utility-level: zonal supply system; the table names the villages served", CV_CAIET, CV_NAME, 2023),
+    ("RO123", "Chichiș", "Groundwater", "low",
+     "The Covasna regional operator's service specification lists com. Chichiș (sat Chichiș) among the localities of the "
+     "Sfântu Gheorghe zonal supply system [Tabelul 1, SZAA Sfântu Gheorghe], and gives that system's intake as "
+     "\"the groundwater intake front of the Sfântu Gheorghe regional system\" [Frontul de captare subteran al sistemului regional de apă Sfântu Gheorghe], on both banks of the Olt.",
+     "utility-level: zonal supply system; the table names the villages served", CV_CAIET, CV_NAME, 2023),
+    ("RO123", "Sânzieni", "Groundwater", "low",
+     "The Covasna regional operator's service specification lists com. Sânzieni (sat Sânzieni) among the localities of the "
+     "Târgu Secuiesc zonal supply system [Tabelul 1, SZAA Târgu Secuiesc], and gives that system's intake as "
+     "\"the groundwater intake front of the Târgu Secuiesc regional system\" [Frontul de captare subteran al sistemului regional de apă Târgu Secuiesc].",
+     "utility-level: zonal supply system; the table names the villages served", CV_CAIET, CV_NAME, 2023),
+    ("RO123", "Brateș", "Surface water", "medium",
+     "The Covasna regional operator's service specification lists com. Brateș (villages Brateș, Telechia, Pachia) among the localities of the "
+     "Covasna zonal supply system [Tabelul 1, SZAA Covasna], and gives that system's intake as "
+     "surface intakes on the Bâsca Mare and Covasna streams [Captare de suprafață din pârâul Bâsca Mare / din pârâul Covasna din care se alimentează parțial sistemul regional de apă Covasna].",
+     "utility-level: zonal supply system; the table names the villages served", CV_CAIET, CV_NAME, 2023),
+    ("RO122", "Feldioara", "Groundwater", "low",
+     "The Brașov county water master plan (2013) says that the commune's former stream intake was replaced "
+     "by supply from Brașov's sources, and that of three supply options the base one is the Hărman-Sânpetru "
+     "groundwater source [cea de baza, din sursa de subteran Harman – Sanpetru, prin rezervoare \"Dealul lui "
+     "Lupan\"]; the alternatives are the Târlung reservoir and reserve wells.",
+     "utility-level: base option of three named in the master plan (2013); no shares", BRASOV_MP,
+     "Compania Apa Brașov, Master Plan judetul Brasov 2013, cap. 2 Analiza situatiei existente", 2013),
 ]
 
 

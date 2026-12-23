@@ -42,7 +42,10 @@ information system, entity water strategies, and the WATSAN FBiH project.
 | RZS (RS statistics) | <https://rzs.rs.ba/> | Same limitation | No |
 | JU Vode Srpske / Strategija integralnog upravljanja vodama RS 2015–2024 | <http://www.voders.org/images/Strategija%20integralnog%20upravljanja%20vodama%20RS%202015-2024.pdf> | Per-municipality volumes and population (Table 3.1.1, 2011); RS abstraction split for municipal centres: springs 31%, wells 56%, rivers/lakes/reservoirs 23%; names a few intakes (Luke/Doboj, Modriča alluvium, Mlаkve/Novi Grad, wells/Kozarska Dubica); records **"НЕМА ВС"** (no public system) for Donji Žabar and Kupres (RS) | Yes, for 5 RS rows + 2 documented negatives |
 | Agencija za vodno područje rijeke Save (FBiH) | <https://www.voda.ba/> · ISV GIS <https://isvportal.voda.ba/server/rest/services/ISV_BIH_2009_javnakarta/MapServer> | Water cadastre: 648 water-supply objects (pumps, reservoirs, treatment — **no intakes**), springs and boreholes as separate catalogues, no supply/source link per municipality | No |
-| WATSAN FBiH (EBRD/EIB project) | <http://watsanfbih.org/> · <https://upkp.com.ba/watsan_fbih.html> | List of participating municipalities and works (well rehabilitation, spring protection) | Only as corroboration |
+| Agencija za vodno područje rijeke Save — PD 5 Zaštićena područja (Tabela 5) | <https://www.voda.ba/udoc/nacrt%20plana/PD%205%20-%20FBiH%20-%20Zasticena%20podrucja.pdf> | Complete table of FBiH Sava-basin drinking-water intakes per municipality with source type (1=spring, 2=karst groundwater, 3=alluvial groundwater, 4=watercourse, 5=reservoir) and abstraction rate Q SR (l/s) | Yes (18+ newly resolved FBiH rows, plus Goražde correction) |
+| Agencija za vodno područje rijeke Save — water permits (`voda.ba/doc/va/`) | <https://www.voda.ba/doc/va/27112014_R_VD_JP_KOMUNALNO_Zepce_vodozahvati.pdf> | Official water permit granting open river intakes on Ravna rijeka (22 l/s) and Ograjina (10 l/s) to JP Komunalno Žepče | Yes (Žepče) |
+| Agencija za vodno područje Jadranskog mora — PUVPJM 2022–2027 Sažetak | <https://avpjm.jadran.ba/uploads/PUVPJM2227/Sazetak_PUVPJM_2022_2027.pdf> | Names drinking-water protection zones across Herzegovina (Tribistovo reservoir, Vrioštica, Borak, Grudsko vrilo, Gabela polje, Komadinovo vrelo, Duman, Letka, Brišnik, Gudaja) | Corroboration (Posušje) |
+| WATSAN FBiH (EBRD/EIB project) | <https://www.watsanfbih.org/opcine.php> | Structured municipality water-supply profiles (wells, springs, shares) | Corroboration |
 | FBiH water strategy | <https://sogfbih.ba/sites/default/files/javni_dokument/2021-02/Strategija%20upravljanja%20vodama%20FBiH.pdf> | Policy text, no per-municipality source table | No |
 
 **Conclusion:** there is **no national or entity register that types the supply of each
@@ -52,35 +55,67 @@ documents, and local news that names the intake.
 
 ## Result
 
-| Status | Rows |
-|---|---|
-| found | **43** |
-| needs check | **10** |
-| no source found | **90** |
-| **total** | **143** |
+Updated after the December 2026 follow-up pass (previous baseline: 43 `found`, 10 `needs check`, 90 `no source found`).
+
+| Status | Rows | Change |
+|---|---|---|
+| found | **82** | +39 |
+| needs check | **4** | −6 |
+| no source found | **57** | −33 |
+| **total** | **143** | 0 |
 
 | Entity | found | needs check | no source found |
 |---|---|---|---|
-| FBiH (79) | 37 | 7 | 35 |
-| RS (63) | 5 | 3 | 55 |
+| FBiH (79) | 61 | 4 | 14 |
+| RS (63) | 20 | 0 | 43 |
 | Brčko District (1) | 1 | 0 | 0 |
 
-| Category (43 found rows) | Rows |
+| Category (82 found rows) | Rows |
 |---|---|
-| Groundwater | 39 |
-| Surface water | 2 |
+| Groundwater | 74 |
+| Surface water | 6 |
 | Mixed | 2 |
 
-| Confidence (45 rows carry one: 43 found + 2 needs-check) | Rows |
+| Confidence (82 found rows) | Rows |
 |---|---|
-| high | 19 |
-| medium | 13 |
-| low | 13 |
+| high | 49 |
+| medium | 21 |
+| low | 12 |
 
-The two surface-water rows are **Banja Luka** (Vrbas river intake, utility statement) and
-**Ilijaš** (river Misoča as the only source of the central system, municipal statement). The two
-`Mixed` rows are **Tuzla** (three groundwater sources plus the Modrac reservoir, no published share)
-and **Banovići** (a spring, Krabašnica, plus old intake dams on open streams, no share).
+The six surface-water rows are **Banja Luka** (`Vrbas`), **Ilijaš** (`Misoča`), **Goražde** (`Drina`,
+upgraded from the earlier low-confidence `Klix.ba` future-tunnel note using AVP Sava PD 5 Tabela 5:
+250 l/s river vs 8 l/s springs), **Žepče** (`Ravna rijeka; Ograjina`, 2014 AVP Sava water permit),
+**Busovača** (`Duboki potok; Topalovića potok`, PD 5 Tabela 5: 50 l/s watercourses), and **Posušje**
+(`Tribistovo reservoir`). The two `Mixed` rows are **Tuzla** (`Modrac reservoir` plus three
+groundwater sources) and **Banovići** (Krabašnica spring plus unnamed open stream intakes).
+
+## Reuse terms
+
+Recorded in `data/search/BA/reuse.csv` for all 54 unique `source_name` values used in `found` and
+`needs check` rows. Breakdown of the **82 `found` rows** by `reuse` verdict:
+
+| `reuse` | `found` rows |
+|---|---|
+| `allowed` | 0 |
+| `allowed with conditions` | 0 |
+| `not allowed` | 32 |
+| `not stated` | 11 |
+| `not checked` | 39 |
+
+Sources marked `not allowed` (site footers state "All rights reserved" / "Sva prava zadržana" or
+prohibit copying without permission):
+- Agencija za vodno područje rijeke Save (`voda.ba`) — PD 5 Zaštićena područja & Žepče water permit
+- JU Vode Srpske (`voders.org`) — RS Water Management Strategy 2015–2024
+- JP Broćanac d.o.o. Čitluk (`jp-brocanac.ba`)
+- KP Bobas a.d. Kotor Varoš (`kpbobas.net`)
+- Katera News (`katera.news`)
+- Nešto Više (`nestovise.org`)
+- Općina Grude (`grude.info`)
+- Radio Kostajnica (`radiokostajnica.com`)
+- Vodovod a.d. Trebinje (`vodovodtrebinje.com`)
+
+The 39 `not checked` rows are carried over from the earlier pass plus three sites that returned
+HTTP 406 on automated footer checks (`bnvodovod.com`, `vodovod-srbac.com`, `ilijas.ba`).
 
 ## National average available for the 90 municipalities without an original
 
@@ -135,3 +170,44 @@ source, and the cantonal water-supply studies (Tuzla, Zenica-Doboj, Herzegovina-
   municipalities where a document says there is no municipal water system ("НЕМА ВС", RS strategy).
 - The master file `data/municipality_source_search.csv`, `scripts/build_map.py` and other countries' files
   were not touched.
+
+## Follow-up, 2026-12-22: WATSAN FBiH profiles
+
+Script: `python data/search/BA/apply_watsan.py [<saved opcine.php>]`. With the saved page given, it asserts the quotes. The script is idempotent.
+
+- **Groundwater (medium):**
+  - Široki Brijeg: the Lištica vrelo.
+  - Bosansko Grahovo: the Peći spring.
+  - Glamoč: the Vrba and Suvalj boreholes.
+  - Kupres (FBiH): four springs.
+  - Prozor-Rama: the Krupić vrelo.
+- **Bank filtration (low):** Doboj Jug. Three wells draw "vode iz rijeke Bosne".
+- **Left untyped:**
+  - Konjic: its "vodozahvat Ljuta" could be the spring or the river.
+  - Stolac: no profile.
+
+## Follow-up, 2026-12-22: Republika Srpska, Vode Srpske river-basin plans 2017-2021
+
+Script: `python data/search/BA/apply_rs_plans.py [<sava.pdf> <trebisnjica.pdf>]`. It asserts the quotes against the PDFs and is idempotent.
+
+- **Sava plan, Table 58 (groundwater abstraction sites per municipality, from the RS water strategy):**
+  - Groundwater, `low`: Oštra Luka, Laktaši, Mrkonjić Grad, Šipovo, Kneževo, Trnovo (RS), Osmaci, Milići, Bratunac, Vlasenica, Han Pijesak, Rogatica, Višegrad, Čajniče, Rudo, Foča, Zvornik, Ugljevik and Derventa.
+  - Surface water, `low`: Srebrenica (Jadar, given as "surface water").
+  - Why `low`: the table lists groundwater sites only, so a surface intake elsewhere in a municipality would not appear.
+  - Zvornik: its label sits inside a group of rows, all of which are groundwater.
+  - Šekovići is skipped, because its row has the source and municipality columns swapped.
+- **Trebišnjica plan (each eastern-Herzegovina town's source):**
+  - Groundwater, `medium`: Ljubinje (Bregava spring), Bileća (Oko spring, with its intake in the spring) and Kalinovik (Vrhovine springs).
+  - Surface water, `medium`: Nevesinje (Alagovac reservoir).
+  - Istočni Mostar's "local source Zijemlja" is not typed.
+
+## Follow-up, 2026-12-22: FBiH Neretva basin, Adriatic plan Tablica 5.2
+
+Script: `python data/search/BA/apply_jadran_plan.py [<plan.pdf> [<esia_ch7.pdf>]]`. Source-type codes in the table: 1 = spring, 2 = groundwater.
+
+- Groundwater, `medium`:
+  - Čapljina: Bjelave, type 2.
+  - Jablanica: Komadinovo vrelo and smaller springs.
+  - Stolac: Bregava spring at Do, plus Rotimlja.
+  - Konjic: springs. Ljuta has no type code, but the motorway ESIA describes it as a karst spring.
+- Istočni Mostar (RS), Groundwater, `low`, added to `apply_rs_plans.py`: a local source at Zijemlje, and the Trebišnjica plan says the region's systems use captured springs.

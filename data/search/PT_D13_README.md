@@ -12,6 +12,12 @@ The earlier `Mixed` values are replaced: using both rivers and groundwater is no
 Lever (main source the Douro, about 85% of all water captured), Vale do Sousa (rivers only), Baixo Tâmega (Ovil river).
 Marco: 24147 of 29337 people (82%) on the Torrão reservoir, from the operator's zone figures.
 
+**Follow-up (2026-12-21): Vila do Conde and Póvoa de Varzim found, Surface water, low (`PT_D13/apply_ersar_2024.py`).
+Now 16 found, 224 of 243 parishes, 94% of the population; 2 needs check (Santo Tirso, Trofa: one own well plus bought
+water).** ERSAR's 2024 sheets (Ind. VConde, CM PVarzim) show no own intakes and Águas do Norte as the only supplier; a 1998
+Águas do Cávado paper (https://www.aprh.pt/congressoagua98/files/com/119.pdf) lists both in the Areias de Vilar system,
+whose intake is on the Cávado. Póvoa's operator is the municipality (ERSAR).
+
 ## Opened sources
 - AdDP clients list, 2025 volumes: https://www.addp.pt/clientes/os-clientes/ . Lists 13 Porto-district concelhos as clients.
   Recheck of five entries (Gondomar, Paredes, Amarante, Penafiel, Matosinhos) passed.

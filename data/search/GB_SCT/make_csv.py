@@ -3,8 +3,7 @@
 
 Every row is written here with the source it rests on; run
 `python data/search/GB_SCT/check_sources.py` afterwards to re-open every URL and confirm the quoted
-words are on the page. Population is left blank: no citable per-council population table was opened in
-this session, so the 32 areas are ordered by size from the 2022 census in the README instead.
+words are on the page. Population comes from municipalities.csv (ONS mid-year estimates, Nomis NM_31_1).
 """
 import csv
 from pathlib import Path
@@ -104,8 +103,8 @@ ROWS = [
     ("S12000005", "Clackmannanshire", "Surface water", "low",
      "\"control of the coagulation process at Glendevon WTW serving Fife, Clackmannanshire and Kinross-shire was lost for over ten hours\" - the regulator names the works that supplies the council area.",
      DWQR24, "2024",
-     "utility-level: the works' raw water source is not named in the sources opened, so the category rests on Scottish Water's statement that \"surface water supplies most of our customers\" (https://www.scottishwater.co.uk/your-home/your-water/water-quality); no water body named.",
-     ""),
+     "utility-level: the regulator names one of the works' sources, \"one of the Glendevon sources (Castlehill reservoir)\" (DWQR incident assessment, Glendevon WTW, October 2024: https://dwqr.scot/media/uzjp0avd/dwqr-incident-assessment-glendevon-wtw-15075-october-2024.pdf); the other sources are not named, so the category also rests on Scottish Water's statement that \"surface water supplies most of our customers\" (https://www.scottishwater.co.uk/your-home/your-water/water-quality).",
+     "Castlehill reservoir"),
     ("S12000006", "Dumfries and Galloway", "Surface water", "medium",
      "\"Black Esk Reservoir supplies over 40,000 homes and businesses with nearly 22 million litres of water each day\", and the works \"will be supplied by raw water from Black Esk reservoir\"; Black Esk WTW supplies \"Lockerbie, Annan, Dumfries, and surrounding areas\".",
      BLACK_ESK, "2024",
@@ -243,10 +242,12 @@ ROWS = [
      "Loch Katrine"),
 ]
 
+POP = {r["lau_id"]: r["population"] for r in csv.DictReader(open(Path(__file__).with_name("municipalities.csv"),
+                                                                encoding="utf-8"))}
 out = Path(__file__).resolve().parents[1] / "GB_SCT.csv"
 with out.open("w", newline="", encoding="utf-8") as f:
     w = csv.writer(f, quoting=csv.QUOTE_MINIMAL)
     w.writerow(COLS)
     for lau, name, cat, conf, ev, (sname, surl), year, notes, wb in ROWS:
-        w.writerow(["GB", lau, name, "", "", "", cat, conf, ev, sname, surl, year, "found", notes, wb, "", ""])
+        w.writerow(["GB", lau, name, POP[lau], "", "", cat, conf, ev, sname, surl, year, "found", notes, wb, "", ""])
 print(f"{len(ROWS)} rows -> {out}")

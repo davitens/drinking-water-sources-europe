@@ -176,3 +176,19 @@ All five URLs returned HTTP 200 when re-opened on 2026-12-10.
 - `data/search/RO_RO42/build_csv.py` — writes the CSV from the per-system and per-zone decision tables
 
 Downloaded PDFs and the DOCX are not committed (git-ignored); their URLs are above.
+
+## Follow-up, 2026-12-22: ANAR drinking-water protection zones
+
+90 `not searched (time box)` rows were typed (248,409 people): **84 Groundwater**, **6 Surface water**, all
+`low` confidence, notes starting `region-wide: ANAR drinking-water protection zones`. Script and rule:
+`python data/search/RO/apply_anar_intakes.py RO_RO42 <LAU_RG_01M_2021_4326.shp>`, described in `RO_RO12_README.md`
+(follow-up section) and `RO/leads.md`. In short: a unit is typed when every public drinking-water protection zone whose
+name contains the unit's name, and which lies in it, is of one kind (EU code GW = groundwater, RW/LW = surface); private,
+industrial and institutional intakes are dropped first. Agreement with the Romanian rows already typed from other sources
+is 92%; the misses are mostly suburban communes that also take a city's surface water.
+
+Largest typed: Oraş Bocşa, Oraş Oraviţa, Ghiroda, Sânandrei (Groundwater); Râu de Mori, Lupac, Baia de Criş, Luncaviţa (Surface water).
+Rechecked against the freshly downloaded layer (code and name): Oraş Bocşa (ROAB01GW00119), Oraş Oraviţa (ROAB01GW00185), Ghiroda (ROAB01GW00061), Sânandrei (ROAB01GW00031), Variaş (ROAB01GW00012).
+
+After this pass: found 262 (1,850,953 people), needs check 1,
+no source found 60 (132,653 people), of which 59 still `not searched (time box)`.
