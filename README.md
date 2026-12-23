@@ -133,14 +133,30 @@ All tables use GISCO LAU 2021 municipality codes (`country` + `lau_id`, joined a
 | `data/places_*_communes.csv` | One row per municipality: `country, lau_id, name, category, evidence, year, basis, source_url, value_type, averaging` |
 | `data/places_it_average_communes.csv` | Italy by region, `value_type = average` |
 | `data/places_national_average_communes.csv` | National or regional averages for the countries in the table above, `value_type = average` |
-| `data/places_*_zones.gpkg` | Supply-zone polygons (GB, DK, NL) with the same fields |
+| `data/places_communes.csv.gz` | The value the map uses for every typed LAU unit, keyed by `GISCO_ID`, after the order of precedence below: the same fields plus, where known, the water body (`water_body`, `intake`, `water_body_lat`, `water_body_lon`). No geometry (see [Boundaries](#boundaries)); rewritten by `scripts/build_map.py` |
+| `data/places_*_zones.gpkg` | Supply-zone polygons (GB, DK, NL) with the same fields, and the source and licence of the polygons (`boundary_source`, `boundary_licence`) |
+| `data/places_{ba,gb}_search_zones.gpkg`, `data/places_{me,xk}_search_zones.csv` | Municipalities of the searches in countries without LAU units (Bosnia and Herzegovina, Scotland and Northern Ireland, Montenegro, Kosovo); the Montenegrin and Kosovar ones without geometry, keyed by the geoBoundaries ID (`lau_id`) |
 | `data/coverage.csv` | Municipalities and population with an original value, and with an average, per country |
 | `data/water_bodies.csv` | For surface-water, bank-filtration and mixed values: the river, lake or reservoir (`water_body`) or intake place (`intake`) named in that value's own evidence, keyed by municipality and source table; applied only when the map uses that table's value. Search files can carry the same in their own `water_body` columns, which take precedence |
 | `data/water_body_gaps.csv` | Surface-water, bank-filtration and mixed values with no water body named yet, largest population first (rewritten by `scripts/build_map.py`) |
 | `output/map_europe_lau.png` | The map; averages are drawn in paler shades of their category colour |
 
-`scripts/build_map.py` also writes `data/places_communes.gpkg`, every typed municipality with its polygon, source and, where known, water body. It is not
-in the repository because of its size.
+### Boundaries
+
+The dataset holds no municipal boundaries. The GISCO LAU 2021 polygons may be used for non-commercial purposes under
+the GISCO terms but not passed on, and the geoBoundaries layers used for Montenegro (ODbL 1.0) and Kosovo
+(CC BY-SA 2.0) are share-alike, so neither can be part of a CC BY 4.0 dataset. To get the municipalities as polygons,
+run
+
+```bash
+python scripts/attach_boundaries.py
+```
+
+It downloads the boundaries from GISCO and geoBoundaries, prints their terms and attribution, and writes
+`data/places_communes.gpkg` (layer `communes`, with GISCO's `LAU_NAME` and `POP_2021`) and
+`data/places_{me,xk}_search_zones.gpkg`. These files are for your own use under the boundaries' terms and are not
+covered by the dataset's licence. The polygons of the other zone layers come from openly licensed sources and are in
+the repository; each layer names its source and licence.
 
 ## Reproducing
 
@@ -166,13 +182,14 @@ python scripts/build_cities.py
 python scripts/build_it_average.py
 python scripts/build_national_average.py
 python scripts/build_map.py
+python scripts/attach_boundaries.py          # optional: the tables joined to their boundaries, for local use
 ```
 
 Shared inputs, also not in the repository:
 
 | Path | Source |
 |---|---|
-| `data/raw/gisco_lau/LAU_RG_01M_2021_4326.shp` (downloaded by `scripts/build_map.py` when missing) | [Eurostat GISCO, Local Administrative Units 2021](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units) |
+| `data/raw/gisco_lau/LAU_RG_01M_2021_4326.shp` (downloaded by `scripts/build_map.py` and `scripts/attach_boundaries.py` when missing, not redistributed) | [Eurostat GISCO, Local Administrative Units 2021](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units) |
 | `data/inputs/ne_admin1_europe.gpkg` (in the repository, European countries only) | [Natural Earth 1:10m admin 1](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/), used for the land mask and borders |
 | `data/inputs/ghs_pop_2020_europe.tif` (in the repository, cut to the map extent, float32) | [JRC GHS-POP R2023A, 2020, 30 arc-seconds](https://human-settlement.emergency.copernicus.eu/download.php?ds=pop) |
 | `data/inputs/ghs_pop_2020_{iceland,azores,madeira,canaries,cyprus_east}.tif` (in the repository, float32 rounded to 0.1 person) | The same product, `GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif`, read from the JRC's own copy on AWS Open Data (`s3://jrc-ghsl/ghs-pop/r2023a/4326/30asec/2020/`, [registry](https://registry.opendata.aws/ghs-pop/)) and cut to the extents in `OUTER_REGIONS` of `scripts/build_map.py`: the parts of the scope outside the map extent, counted in the statistics but not drawn |
@@ -198,5 +215,6 @@ Cite the dataset as given in [CITATION.cff](CITATION.cff) (GitHub's "Cite this r
 Each source keeps its own licence (Licence Ouverte 2.0 for France, CC BY 4.0 for the Danish supply areas, the
 statistical offices' terms for Germany, Poland and Norway, and so on); the terms found for each source are in
 `data/search/<CC>/reuse.csv`. Cite the original source given in `source_url` when you use a value. The municipal
-boundaries (© EuroGeographics for the administrative boundaries) are not covered by CC BY 4.0: they are used under
-the GISCO terms, which allow non-commercial use only (see [data/LICENSE](data/LICENSE)).
+boundaries (© EuroGeographics for the administrative boundaries) are not part of the dataset: the GISCO terms allow
+non-commercial use only and no redistribution, so `scripts/attach_boundaries.py` joins them on your side (see
+[Boundaries](#boundaries) and [data/LICENSE](data/LICENSE)).

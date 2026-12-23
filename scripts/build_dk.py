@@ -43,7 +43,10 @@ def main():
     wsa["basis"] = "Schullehner 2022 supply areas; category from the water type of the linked Jupiter waterworks"
     wsa["source_url"] = DOI
     wsa["country"] = "DK"
-    out = wsa[["WSAID", "category", "evidence", "basis", "source_url", "country", "geometry"]]
+    wsa["boundary_source"] = "Schullehner (2022), Danish Water Supply Areas, GEUS Dataverse, " + DOI
+    wsa["boundary_licence"] = "CC BY 4.0"
+    out = wsa[["WSAID", "category", "evidence", "basis", "source_url", "country", "boundary_source", "boundary_licence",
+               "geometry"]]
     out.to_file(ROOT / "data" / "places_dk_zones.gpkg", layer="zones", driver="GPKG")
     print("supply areas active 2019:", len(out), "| with category:", out["category"].notna().sum())
     print(out["category"].value_counts(dropna=False).to_string())
