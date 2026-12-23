@@ -224,6 +224,11 @@ def main():
     out["country"] = "GB"
     out["basis"] = "WRMP24 / company documents, qualitative or share; not yet verified against page text"
     out["zones_url"] = WRZ_URL
+    # the polygons themselves: passed on under the Open Government Licence, which asks for this statement
+    out["boundary_source"] = ("Environment Agency, Water Resource Zones. Contains Environment Agency information "
+                              "© Environment Agency and/or database rights. Some information used in this dataset is "
+                              "© water companies")
+    out["boundary_licence"] = "Open Government Licence v3.0"
     out.to_file(ROOT / "data" / "places_gb_zones.gpkg", layer="zones", driver="GPKG")
     print("zones:", len(out), "| with category:", out["category"].notna().sum())
     missing = set(ZONES) - set(g["RZCode"])
