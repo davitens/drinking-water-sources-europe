@@ -23,6 +23,8 @@ Kosovo is **not** in the GISCO LAU 2021 file, so the list was built separately:
 
 Drawn on the map from `XK/gb_xkx_adm2_simplified.geojson` (geoBoundaries gbOpen XKX ADM2, simplified geometry,
 CC BY-SA 2.0), listed in `BOUNDS` in `scripts/build_search.py` and joined on `lau_id` = `shapeID` (all 38 match).
+The licence is share-alike, so the file is not kept in the repository: `scripts/build_search.py` downloads it from
+geoBoundaries when missing, and the dataset has the zones without geometry (`data/places_xk_search_zones.csv`).
 
 ## Result
 
