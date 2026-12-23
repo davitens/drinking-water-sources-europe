@@ -12,9 +12,15 @@ Sources and third-party material:
   2.0, CC BY 4.0, Open Government Licence, NLOD); keep these source fields when you
   reuse the values. The terms found for each source are recorded in
   data/search/<CC>/reuse.csv.
-- Text quoted from a source in the evidence column is not covered by the licence
-  above and remains under that source's own terms. It is being replaced by the facts
-  stated in the authors' own words.
+- The evidence field of the released tables and layers contains no text from the
+  sources: it is empty for values taken from a search or a city or utility statement,
+  which name their source in basis and source_url, and holds only the authors' own
+  description of the figures for register, statistics and average values. The basis
+  field names the source (operator, plan, document, intake) without quoting it.
+- The working search tables (data/municipality_source_search.csv, the evidence and
+  notes of data/search/*.csv and the files under data/search/) may contain excerpts
+  from the cited documents. These excerpts are not covered by the licence above,
+  remain under their sources' own terms and are not part of the released dataset.
 - Municipal boundaries (Eurostat GISCO LAU 2021) are not distributed. The
   municipality tables (places_communes.csv.gz and places_*_communes.csv) carry no
   geometry and are keyed by the official GISCO identifier (country code and LAU

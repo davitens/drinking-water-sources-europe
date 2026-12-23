@@ -2842,12 +2842,13 @@ def parse():
                 CHG_SYSTEM_MEMBERS[f"{int(muni):05d}"][1][0] in supplied_kinds:
             system, rule = CHG_SYSTEM_MEMBERS[f"{int(muni):05d}"]
             cat, rules["CH Guadalquivir PES 2025 - anexo 1"] = rule[0], rule
+            # the statement's wording (rule[2]) stays in this script: the released basis names the source only
             basis = ("region-wide: CH Guadalquivir, Plan Especial de Sequía 2025, anexo 1 — the ficha of the supply system '"
-                     + system + "' lists this municipality among its 'Municipio / Núcleos atendidos' and gives the "
-                     "system's origin by volume: " + rule[2] + " (" + CHG_PES + ", 2025)")
+                     + system + "' lists this municipality among the places it serves and gives the system's origin "
+                     "by volume (" + CHG_PES + ", 2025)")
         elif rules:
             basis += "; networks with several kinds resolved by the operator's statement: " + " | ".join(
-                f"{r[2]} ({r[3]}, {r[1]})" for r in rules.values())
+                f"{k} ({r[3]}, {r[1]})" for k, r in rules.items())   # names only: r[2] may quote the statement
         rows.append({"country": "ES", "lau_id": f"{int(muni):05d}", "category": cat,
                      "population_by_category": "; ".join(f"{k}: {v}" for k, v in sorted(weights.items())),
                      "intakes": "; ".join(labels[:30]), "operator": "; ".join(sorted(g for g in gestores if g))[:300],

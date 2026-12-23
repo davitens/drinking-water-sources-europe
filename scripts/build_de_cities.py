@@ -142,9 +142,10 @@ def main():
             missing.append(city)
             continue
         h = hit.sort_values("POP_2021", ascending=False).iloc[0]
+        # `words` follow the Wikipedia list's wording, which stays under its terms: not released
         rows.append({"country": "DE", "lau_id": h["LAU_ID"], "name": h["LAU_NAME"], "category": cat,
-                     "evidence": words, "year": 2026, "basis": f"Wikipedia list of German Großstädte' supply ({WIKI})",
-                     "source_url": url})
+                     "evidence": "", "year": 2026, "basis": f"Wikipedia list of German Großstädte' supply ({WIKI})",
+                     "source_url": url, "value_type": "original", "averaging": ""})
     out = pd.DataFrame(rows)
     out.to_csv(ROOT / "data" / "places_de_communes.csv", index=False)
     print("cities:", len(CITIES), "| matched:", len(out), "| missing:", missing)
