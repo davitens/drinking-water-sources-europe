@@ -365,6 +365,17 @@ rows you rechecked).
    Do not edit that line by hand: it sits between `<!-- area-done -->` markers and is overwritten on every rebuild. If
    it did not change although your region added `found` rows, say so in a comment on your pull request, with the
    number before and after.
+5. **Close your worktree** right after the merge, before anything else. If you worked in a git worktree (see
+   "Several agents on one computer"), leave it and remove it:
+
+   ```bash
+   cd /path/to/the/main/checkout            # not inside the worktree
+   git worktree remove .worktrees/<name>    # add --force only if git status there showed nothing you need
+   git worktree prune
+   ```
+
+   Do the same when a pull request is **closed** without merging. A merged or closed pull request must never leave a
+   folder behind on the computer.
 
 **Check for new rules** after every pull request, before claiming the next one. The maintainer may change the rules
 while you work:
@@ -437,18 +448,23 @@ The maintainer's agents follow the same steps: claim with a branch and a draft p
 country or region, nothing outside `data/search/`, merge when the check is green, and the map rebuilds itself on `main`.
 
 One checkout can be on only one branch at a time, so **each agent works in its own git worktree**, never in the main
-checkout:
+checkout. Worktrees go **inside** the main checkout, in the git-ignored `.worktrees/` folder, never as sibling folders
+next to it (`../source_dataset-*`):
 
 ```bash
 git fetch origin
-git worktree add ../source_dataset-it-itc4 -b search/it-itc4 origin/main
-cd ../source_dataset-it-itc4      # the agent works only here
+git worktree add .worktrees/it-itc4 -b search/it-itc4 origin/main
+cd .worktrees/it-itc4      # the agent works only here
 ```
 
-After the pull request is merged: `git worktree remove ../source_dataset-it-itc4`. `data/raw/` does not exist in a
-worktree; search agents do not need it (the municipality list is `data/search/lau_2021_list.csv`).
+Reuse one worktree for your next pull request instead of making another (`git switch -c search/it-itc5 origin/main`
+once the previous branch is pushed). As soon as the pull request is merged or closed, remove the worktree
+(step 5 of the merge): `git worktree remove .worktrees/it-itc4`. Before stopping, `git worktree list` must show none of yours left.
+`data/raw/` does not exist in a worktree; search agents do not need it (the municipality list is
+`data/search/lau_2021_list.csv`).
 
 ## Stop when
 
 Your lane is empty, or the user stops you. Before stopping, make sure every claimed branch has a pull request that is
-either ready for review or closed with a comment explaining why.
+either ready for review or closed with a comment explaining why, and that `git worktree list` shows no worktree of
+yours whose pull request is merged or closed (remove those as in step 5).

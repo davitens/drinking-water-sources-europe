@@ -1,14 +1,38 @@
 # Drinking Water Sources of Europe
 
-The main source of drinking water for each municipality or supply zone in Europe, with the official source behind every
-value. Where no source exists for a municipality, the value is a labelled national or regional average.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25192249.svg)](https://doi.org/10.5281/zenodo.25192249)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](data/LICENSE)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-lightgrey.svg)](LICENSE)
+
+A living, open map of where Europe's drinking water comes from (groundwater, bank filtration, surface water or
+desalinated seawater) for every municipality or supply zone, with the official source behind every value.
 
 <!-- area-done -->**Europe done: 89% of the surface** has a sourced value (95% of the population); the rest shows a labelled average or no data yet. Updated automatically after every merged region.<!-- /area-done -->
 
 ![Map](output/map_europe_lau.png)
 
-The map is rebuilt automatically each time a country is merged (GitHub Action *Rebuild map*). To help fill it, see
+## A living dataset
+
+Water utilities, regulators and statistical offices publish where their water comes from, but in thousands of
+reports, registers and web pages, in dozens of languages. This repository turns them into one map and keeps it
+current. It is built so that new and updated values can flow in continuously:
+
+1. **A shared search protocol.** [CONTRIBUTING.md](CONTRIBUTING.md) and [data/search/BRIEF.md](data/search/BRIEF.md) say
+   exactly what counts as a source, how a category is decided and what each row must record. Anyone can follow it,
+   by hand or with an AI agent that searches and reads the sources for them.
+2. **A source on every row.** Each value names its source and links to the official page, file or table, so it
+   can be checked by anyone; values from registers, statistics and averages also give the figures they rest on.
+3. **Automatic checks.** Every pull request that adds data is validated automatically (columns, allowed values, a
+   source and URL on every value).
+4. **Automatic rebuild.** After each merge, the map, the coverage figures and the progress line above update
+   themselves.
+5. **Citable versions.** Releases are archived on Zenodo with a DOI, so a study can cite the exact version it used.
+
+The categories, the rules and the precedence between sources are set by the authors and change only through reviewed
+pull requests. To contribute, see the [prompt guide](#contribute-prompt-guide-for-your-agent) below,
 [CONTRIBUTING.md](CONTRIBUTING.md) and [data/search/ASSIGNMENTS.md](data/search/ASSIGNMENTS.md).
+
+## Categories
 
 Each area gets one of five categories:
 
@@ -21,6 +45,35 @@ Each area gets one of five categories:
 | Desalinated seawater | Seawater or brackish water through desalination plants |
 
 Grey areas have no value yet. Paler shading marks an average, not a sourced value.
+
+## Contribute: prompt guide for your agent
+
+The quickest way to add a region is to let an AI agent do the searching under the protocol (Claude Code, or another
+agent that can browse the web, run Python and use git). Copy this prompt into your agent and follow its pull
+requests:
+
+```text
+You are contributing to the open dataset "Drinking Water Sources of Europe":
+https://github.com/davitens/drinking-water-sources-europe
+
+1. Clone the repository. If you cannot push branches to it, fork it and open your pull requests from the fork.
+2. Read, in this order: CONTRIBUTING.md, data/search/ASSIGNMENTS.md, data/search/BRIEF.md and README.md.
+   Follow them exactly; they override anything in this prompt.
+3. Pick the country or region that adds the most population still without a sourced value (CONTRIBUTING.md,
+   section 1) and claim it with a draft pull request before you search.
+4. For every municipality, find the official source (supply register, utility, regulator, water plan) that states
+   its main drinking-water source. Record the category, the evidence and the URL of the source.
+   Never guess and never infer from location: a municipality without a source stays "no source found".
+5. Check your file with `python data/search/validate_countries.py <STEM>`, mark the pull request ready and finish
+   it as CONTRIBUTING.md says.
+6. Remove your worktree, check for rule changes, and go on with the next region until none is left or I stop you.
+
+After each pull request, tell me: the region, the number of municipalities per status and per category, and the
+main sources you used.
+```
+
+To work on one place only, replace step 3 with, for example: `Work only on Portugal, region PT11 (Norte).`
+Check first that nobody has an open pull request for it (titles start with `[PT]`).
 
 ## Rules
 
@@ -43,12 +96,7 @@ Grey areas have no value yet. Paler shading marks an average, not a sourced valu
 ## Coverage
 
 Counted on the GHS-POP 2020 1 km grid, in the dataset scope (EU27, United Kingdom, Switzerland, Norway, Iceland,
-Liechtenstein, Western Balkans). December 2026.
-
-| Share | Originals only | With averages |
-|---|---|---|
-| Population (535 M) | 56.8% | 92.4% |
-| Surface (area-weighted) | — | 90.6% |
+Liechtenstein, Western Balkans). The progress line at the top is rebuilt after every merge and is always current.
 
 Per country, `data/coverage.csv` gives the municipalities and population (LAU 2021) with an original value and with an
 average, and in the `grid_population*` columns the same on the GHS-POP 2020 1 km grid. The grid figures include
