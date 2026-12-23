@@ -1,6 +1,6 @@
-The data in this folder and in output/ are licensed under the Creative Commons
-Attribution 4.0 International licence (CC BY 4.0):
-https://creativecommons.org/licenses/by/4.0/
+The data in this folder and in output/ are dedicated to the public domain under the
+Creative Commons CC0 1.0 Universal dedication (CC0 1.0):
+https://creativecommons.org/publicdomain/zero/1.0/
 
 Copyright (c) 2026 David Abert-Fernández, Pol Vidal Lamolla, Hèctor Monclús
 
@@ -8,7 +8,7 @@ Please cite the dataset as given in CITATION.cff at the root of the repository.
 
 Third-party material:
 - Every row names the source it was taken from (source_name, source_url). The
-  licence above covers this compilation and the values derived from those
+  dedication above covers this compilation and the values derived from those
   sources. Text quoted from a source in the evidence column remains under that
   source's own terms, which are recorded in data/search/<CC>/reuse.csv.
 - Municipal boundaries: © EuroGeographics for the administrative boundaries
