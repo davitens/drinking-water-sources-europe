@@ -10,7 +10,10 @@ Where nothing at all is known, the Eurostat national figure (build_eurostat_aver
 The statistics also count OUTER_REGIONS, the parts of the dataset scope outside the map's box (Iceland, the Azores,
 Madeira, the Canary Islands and eastern Cyprus), each on its own 1 km grid; the map itself does not draw them.
 
-Outputs: output/map_europe_lau.png, data/places_communes.gpkg (polygons with source and URL), data/coverage.csv.
+Outputs: output/map_europe_lau.png, data/places_communes.csv.gz (every typed LAU unit with source and URL, keyed by
+GISCO_ID, without geometry), data/coverage.csv. The LAU polygons are used here only to draw the map and count the
+statistics: the GISCO terms do not allow passing them on, so the polygons are joined to the table on the user's side
+by scripts/attach_boundaries.py.
 """
 import re
 from pathlib import Path
@@ -96,6 +99,17 @@ def add_water_bodies(keep):
     gaps[["GISCO_ID", "CNTR_CODE", "lau_id", "LAU_NAME", "POP_2021", "category", "table", "intake", "source_url"]].to_csv(
         ROOT / "data" / "water_body_gaps.csv", index=False)   # the to-do list for naming water bodies, largest first
     return keep
+
+
+def write_table(keep):
+    """The dataset's municipality table: the value the map uses for each LAU unit, without the GISCO polygon, name or
+    population (scripts/attach_boundaries.py adds those from GISCO)."""
+    out = keep.assign(country=keep["CNTR_CODE"].replace({"EL": "GR"}), lau_id=keep["GISCO_ID"].str[3:])
+    out = out[["GISCO_ID", "country", "lau_id", "name", "category", "evidence", "value_type", "averaging", "year",
+               "basis", "source_url", "water_body", "intake", "water_body_lat", "water_body_lon"]]
+    # gzip with a fixed timestamp, so that a rebuild with the same values writes the same file
+    out.sort_values("GISCO_ID").to_csv(ROOT / "data" / "places_communes.csv.gz", index=False,
+                                       compression={"method": "gzip", "mtime": 0})
 
 
 def load_zones():
@@ -220,8 +234,7 @@ def main():
           cc[gap].value_counts().to_dict())
 
     keep = add_water_bodies(g[g["category"].notna()].copy())
-    keep[["GISCO_ID", "CNTR_CODE", "LAU_NAME", "POP_2021", "category", "evidence", "value_type", "averaging", "year",
-          "basis", "source_url", "water_body", "intake", "water_body_lat", "water_body_lon", "geometry"]].to_file(ROOT / "data" / "places_communes.gpkg", layer="communes", driver="GPKG")
+    write_table(keep)
 
     orig = g["value_type"].eq("original") & g["category"].notna()
     avg = g["value_type"].eq("average") & g["category"].notna()
