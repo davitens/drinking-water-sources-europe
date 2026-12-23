@@ -15,6 +15,12 @@ the same page says the Episkopi and Vassilikos plants satisfy "a great part" of 
 (2026) says the city is supplied mainly from the Kouris and Germasogeia dams.
 The Cyprus Mail quotes are checked against freshly fetched pages; the script stops if one is missing. gov.cy answers
 scripts with 403, so the WDD quotes were checked by hand in a browser (2026-12-22) and are not refetched here.
+Third part (2026-12-23): Tseri and Anthoupoli are named by EOA Nicosia (via Cyprus Mail, 28 Aug 2025) among the
+areas whose supply comes from "Nicosia reservoirs" filled by the WDD pipeline, so the WDD Nicosia statement is applied
+to them as to the other Nicosia water-board municipalities (district-level, low). Notes only, status unchanged:
+the EOA Lemesos service area (its own list of municipalities and communities) and the western Nicosia communities
+that EOA Nicosia says "still depend on boreholes and small reservoirs" ("small reservoirs" may be the Klirou and
+Tamassos dams, so the kind is not clear).
 Run from the repository root: python data/search/CY/apply_sources.py
 """
 import html
@@ -95,6 +101,45 @@ for k, (conf, qs, note) in DESAL.items():
     out.loc[i, ["found_category", "confidence", "source_name", "source_url", "year", "status", "notes"]] = [
         "Desalinated seawater", conf, WDD_NAME, WDD, "2026", "found", note]
     out.loc[i, "evidence"] = " / ".join(f'"{q}"' for q in qs)
+
+# Third part (2026-12-23)
+NIC = "https://cyprus-mail.com/2025/08/28/nicosia-water-supply-network-restored-after-cuts"
+N1 = "The water supply interruption due to a damaged pipeline affected various areas in Lakatamia, Tseri, Anthoupoli and Ergates."
+N2 = "the availability of water supply in Nicosia reservoirs serving the affected areas has been exhausted"
+WEST = "https://cyprus-mail.com/2025/11/03/western-nicosia-still-relying-on-boreholes-says-eoa"
+B1 = "communities in the western Nicosia district still depend on boreholes and small reservoirs for their water supply"
+B2 = ("water supply to communities such as Agrokipia, Anayia, Astromeritis, Denia, Ergates, Mammari, Orounta and Solea "
+      "would not be adequate until the area joined the desalination water pipeline")
+EOAL = "https://eoalemesos.org.cy/en/water-supply-service"
+L1 = "Water Supply Areas Municipalities: Limassol Kato Polemidia Amathus"
+for u, qs in [(NIC, [N1, N2]), (WEST, [B1, B2]), (EOAL, [L1])]:
+    t = fetch(u)
+    for q in qs:
+        assert q in t, q
+for k in ["1225", "1022"]:  # Tseri, Anthoupoli
+    i = out.index[out.lau_id == k]
+    assert len(i) == 1, k
+    out.loc[i, ["found_category", "confidence", "source_name", "source_url", "year", "status", "notes"]] = [
+        "Desalinated seawater", "low", WDD_NAME, WDD, "2026", "found",
+        f"district-level: Larnaca and Dhekelia desalination cover 'a great part' of Nicosia district needs; the rest "
+        f"is treated dam water (Tersefanou, Kornos). Served by EOA Nicosia reservoirs fed by the WDD pipeline: "
+        f"'{N1}' / '{N2}' ({NIC})"]
+    out.loc[i, "evidence"] = f'"{W_NL}" / "{W_LAR}"'
+for k in ["1212", "1231", "1362", "1242", "1230", "1244", "1327"]:  # western Nicosia communities named by EOA Nicosia
+    i = out.index[out.lau_id == k]
+    assert len(i) == 1, k
+    out.loc[i, "notes"] = (f"EOA Nicosia (Cyprus Mail, 3 Nov 2025, {WEST}): '{B1}'; '{B2}'. No share; 'small "
+                           "reservoirs' may be small dams (Klirou, Tamassos rapid filtration), so the kind is unclear")
+# EOA Lemesos service area: only the municipalities, districts and communities its page names
+LIM = ["5000", "5022", "5020", "5100", "5103", "5120", "5121", "5122", "5123", "5124", "5125",
+       "5128", "5129", "5200", "5201", "5202", "5203", "5210", "5211", "5212", "5214"]
+for k in LIM:
+    i = out.index[(out.lau_id == k) & (out.status != "found")]
+    assert len(i) == 1, k
+    out.loc[i, "notes"] = (f"named in the EOA Lemesos water supply areas ({EOAL}). Kind unresolved: WDD says Episkopi and Vassilikos "
+                           "desalination 'satisfy a great part' of Limassol district needs, EOA Lemesos's president "
+                           "(Filenews via talanews, 9 Mar 2026) says the city is supplied 'mainly from the two dams of "
+                           "Kourris and Germasogeia' while listing 55,000 m3/day of desalination against 80,000 supplied")
 out[COLS].to_csv(SEARCH / "CY.csv", index=False)
 out[["country", "lau_id", "municipality", "population"]].to_csv(HERE / "municipalities.csv", index=False)
 f = out.status == "found"
