@@ -15,7 +15,7 @@ authors:
     affiliation: "LEQUIA, Institute of the Environment, University of Girona, Girona, Catalonia 17004, Spain"
 abstract: "The main source of drinking water (groundwater, bank filtration, surface water, mixed or desalinated seawater) for each municipality or supply zone in Europe, with the official source behind every value."
 repository-code: "https://github.com/davitens/drinking-water-sources-europe"
-license: CC-BY-4.0
+license: CC0-1.0
 keywords:
   - drinking water
   - groundwater

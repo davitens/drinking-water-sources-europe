@@ -190,7 +190,7 @@ Shared inputs, also not in the repository:
 
 ## Licence and citation
 
-The data (`data/`, `output/`) are licensed under [CC BY 4.0](data/LICENSE) and the code under the [MIT licence](LICENSE).
+The data (`data/`, `output/`) are dedicated to the public domain under [CC0 1.0](data/LICENSE) and the code under the [MIT licence](LICENSE).
 Cite the dataset as given in [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button).
 
 Each source keeps its own licence (Licence Ouverte 2.0 for France, CC BY 4.0 for the Danish supply areas, the
