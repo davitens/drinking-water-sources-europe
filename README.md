@@ -48,7 +48,9 @@ Liechtenstein, Western Balkans). December 2026.
 | Population (535 M) | 56.8% | 92.4% |
 | Surface (area-weighted) | — | 90.6% |
 
-Per country, `data/coverage.csv` gives the municipalities and population with an original value and with an average.
+Per country, `data/coverage.csv` gives the municipalities and population (LAU 2021) with an original value and with an
+average, and in the `grid_population*` columns the same on the GHS-POP 2020 1 km grid. The grid figures include
+Iceland, the Azores, Madeira, the Canary Islands and the part of Cyprus east of 33° E, which lie outside the map extent.
 
 ## Sources of original values
 
@@ -171,6 +173,7 @@ Shared inputs, also not in the repository:
 | `data/raw/gisco_lau/LAU_RG_01M_2021_4326.shp` (downloaded by `scripts/build_map.py` when missing) | [Eurostat GISCO, Local Administrative Units 2021](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units) |
 | `data/inputs/ne_admin1_europe.gpkg` (in the repository, European countries only) | [Natural Earth 1:10m admin 1](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/), used for the land mask and borders |
 | `data/inputs/ghs_pop_2020_europe.tif` (in the repository, cut to the map extent, float32) | [JRC GHS-POP R2023A, 2020, 30 arc-seconds](https://human-settlement.emergency.copernicus.eu/download.php?ds=pop) |
+| `data/inputs/ghs_pop_2020_{iceland,azores,madeira,canaries,cyprus_east}.tif` (in the repository, float32 rounded to 0.1 person) | The same product, `GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif`, read from the JRC's own copy on AWS Open Data (`s3://jrc-ghsl/ghs-pop/r2023a/4326/30asec/2020/`, [registry](https://registry.opendata.aws/ghs-pop/)) and cut to the extents in `OUTER_REGIONS` of `scripts/build_map.py`: the parts of the scope outside the map extent, counted in the statistics but not drawn |
 | `data/external/points_dk_jupiter.parquet` | Active waterworks with GW/SW water type from the [GEUS Jupiter](https://www.geus.dk/produkter-ydelser-og-faciliteter/data-og-kort/national-boringsdatabase-jupiter) WFS |
 | `data/raw/de_regionalstatistik/32211-01-02-4_2022.txt` | Transcribed from the Regionaldatenbank page above; the table download needs an account |
 | `data/raw/it_istat/Istat_Tavole_Censimento_acque_2020-21122022.xlsx` | [ISTAT Censimento delle acque per uso civile 2020](https://www.istat.it/tavole-di-dati/censimento-delle-acque-per-uso-civile-anno-2020/) |
