@@ -20,8 +20,8 @@ current. It is built so that new and updated values can flow in continuously:
 1. **A shared search protocol.** [CONTRIBUTING.md](CONTRIBUTING.md) and [data/search/BRIEF.md](data/search/BRIEF.md) say
    exactly what counts as a source, how a category is decided and what each row must record. Anyone can follow it,
    by hand or with an AI agent that searches and reads the sources for them.
-2. **Evidence on every row.** Each value names its source, quotes or summarises the evidence, and links to the
-   official page, file or table, so it can be checked by anyone.
+2. **A source on every row.** Each value names its source and links to the official page, file or table, so it
+   can be checked by anyone; values from registers, statistics and averages also give the figures they rest on.
 3. **Automatic checks.** Every pull request that adds data is validated automatically (columns, allowed values, a
    source and URL on every value).
 4. **Automatic rebuild.** After each merge, the map, the coverage figures and the progress line above update
@@ -96,12 +96,7 @@ Check first that nobody has an open pull request for it (titles start with `[PT]
 ## Coverage
 
 Counted on the GHS-POP 2020 1 km grid, in the dataset scope (EU27, United Kingdom, Switzerland, Norway, Iceland,
-Liechtenstein, Western Balkans), at release v1.0 (December 2026). The progress line at the top is always current.
-
-| Share | Sourced values only | With labelled averages |
-|---|---|---|
-| Population (538 M) | 89.9% | 99.7% |
-| Surface (area-weighted) | 77.9% | 99.8% |
+Liechtenstein, Western Balkans). The progress line at the top is rebuilt after every merge and is always current.
 
 Per country, `data/coverage.csv` gives the municipalities and population (LAU 2021) with an original value and with an
 average, and in the `grid_population*` columns the same on the GHS-POP 2020 1 km grid. The grid figures include
