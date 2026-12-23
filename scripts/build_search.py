@@ -7,8 +7,10 @@ What the searches cover: all 61 Albanian bashki and the largest Spanish cities (
 and Montenegro (country files). Sources are utility and regulator reports, supply-area tables (VMM Flanders, SPW
 distribution zones Wallonia), the Bulgarian ViK holding report, the Montenegrin long-term water-supply study, municipal
 pages and local news. A row is kept only if its status is "found" with a category and a URL; "needs check" and "no
-source found" rows are left out. Confidence and notes go into the evidence column (many rows are utility-level, see
-the country READMEs).
+source found" rows are left out. The released tables leave `evidence` empty: the search files' evidence may hold
+excerpts from the cited documents, which stay under their sources' terms (data/LICENSE); source_name and source_url
+point to the statement, and confidence and notes stay in the search files (many rows are utility-level, see the
+country READMEs).
 
 Countries with GISCO LAU units join on LAU_ID. Countries without (Montenegro, Bosnia and Herzegovina, the UK's Scotland
 and Northern Ireland council areas) are written as polygons from the
@@ -41,8 +43,7 @@ BOUNDS = {
 def rows(t):
     return pd.DataFrame({
         "country": t["country"], "lau_id": t["lau_id"], "name": t["municipality"], "category": t["found_category"],
-        "evidence": t["evidence"] + " (search confidence: " + t["confidence"].fillna("not given") + ")"
-                    + t["notes"].fillna("").map(lambda n: f" Note: {n}" if n else ""),
+        "evidence": "",   # excerpts from the source stay in data/search (docstring)
         "year": t["year"].where(t["year"] != "undated", ""), "basis": t["source_name"],
         "source_url": t["source_url"], "value_type": "original", "averaging": "",
         "water_body": t["water_body"], "water_body_lat": t["water_body_lat"], "water_body_lon": t["water_body_lon"],
