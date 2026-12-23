@@ -1,8 +1,13 @@
 # raw downloads and large external inputs (see README)
 data/raw/
 data/external/
-# generated, too large for the repository
+# boundaries that may not be passed on in the CC BY 4.0 dataset (GISCO LAU terms; share-alike geoBoundaries layers
+# for Montenegro and Kosovo): downloaded when missing, joined locally by scripts/attach_boundaries.py
 data/places_communes.gpkg
+data/places_me_search_zones.gpkg
+data/places_xk_search_zones.gpkg
+data/search/ME/gb_mne_adm1.geojson
+data/search/XK/gb_xkx_adm2_simplified.geojson
 __pycache__/
 *.pyc
 # search agents: downloaded documents and crawled pages stay local (URLs go in the READMEs)
