@@ -1,0 +1,156 @@
+country,lau_id,municipality,population
+PT,060102,Arganil,4002.0
+PT,060104,Benfeita,394.0
+PT,060105,Celavisa,182.0
+PT,060109,Folques,356.0
+PT,060111,Piódão,178.0
+PT,060112,Pomares,513.0
+PT,060113,Pombeiro da Beira,1010.0
+PT,060114,São Martinho da Cortiça,1319.0
+PT,060115,Sarzedo,685.0
+PT,060116,Secarias,430.0
+PT,060119,União das freguesias de Cepos e Teixeira,270.0
+PT,060120,União das freguesias de Cerdeira e Moura da Serra,439.0
+PT,060121,União das freguesias de Côja e Barril de Alva,1708.0
+PT,060122,União das freguesias de Vila Cova de Alva e Anseriz,659.0
+PT,060201,Ançã,2625.0
+PT,060203,Cadima,2963.0
+PT,060205,Cordinhã,1034.0
+PT,060207,Febres,3352.0
+PT,060208,Murtede,1431.0
+PT,060209,Ourentã,1208.0
+PT,060214,Tocha,3992.0
+PT,060215,São Caetano,801.0
+PT,060218,Sanguinheira,1901.0
+PT,060220,União das freguesias de Cantanhede e Pocariça,8839.0
+PT,060221,União das freguesias de Covões e Camarneira,2979.0
+PT,060222,União das freguesias de Portunhos e Outil,2045.0
+PT,060223,União das freguesias de Sepins e Bolho,1924.0
+PT,060224,União das freguesias de Vilamar e Corticeiro de Cima,1501.0
+PT,060301,Almalaguês,3111.0
+PT,060309,Brasfemes,1969.0
+PT,060311,Ceira,3701.0
+PT,060312,Cernache,4048.0
+PT,060318,Santo António dos Olivais,38936.0
+PT,060320,São João do Campo,2073.0
+PT,060324,São Silvestre,3122.0
+PT,060329,Torres do Mondego,2402.0
+PT,060332,União das freguesias de Antuzede e Vil de Matos,3146.0
+PT,060333,União das freguesias de Assafarge e Antanhol,5302.0
+PT,060334,"União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)",13971.0
+PT,060335,União das freguesias de Eiras e São Paulo de Frades,17921.0
+PT,060336,União das freguesias de Santa Clara e Castelo Viegas,11624.0
+PT,060337,União das freguesias de São Martinho de Árvore e Lamarosa,3102.0
+PT,060338,União das freguesias de São Martinho do Bispo e Ribeira de Frades,16049.0
+PT,060339,União das freguesias de Souselas e Botão,4680.0
+PT,060340,"União das freguesias de Taveiro, Ameal e Arzila",4285.0
+PT,060341,União das freguesias de Trouxemil e Torre de Vilela,3954.0
+PT,060401,Anobra,1316.0
+PT,060406,Ega,2835.0
+PT,060407,Furadouro,206.0
+PT,060410,Zambujal,402.0
+PT,060411,União das freguesias de Condeixa-a-Velha e Condeixa-a-Nova,8608.0
+PT,060412,União das freguesias de Sebal e Belide,2723.0
+PT,060413,União das freguesias de Vila Seca e Bem da Fé,988.0
+PT,060502,Alqueidão,1752.0
+PT,060507,Maiorca,2703.0
+PT,060508,Marinha das Ondas,3179.0
+PT,060512,Tavarede,9441.0
+PT,060513,Vila Verde,2898.0
+PT,060514,São Pedro,2910.0
+PT,060515,Bom Sucesso,2133.0
+PT,060518,Moinhos da Gândara,1265.0
+PT,060519,Alhadas,4757.0
+PT,060520,Buarcos e São Julião,18454.0
+PT,060521,Ferreira-a-Nova,2477.0
+PT,060522,Lavos,3999.0
+PT,060523,Paião,3115.0
+PT,060524,Quiaios,3042.0
+PT,060601,Alvares,812.0
+PT,060604,Góis,2171.0
+PT,060605,Vila Nova do Ceira,929.0
+PT,060606,União das freguesias de Cadafaz e Colmeal,348.0
+PT,060704,Serpins,1802.0
+PT,060706,Gândaras,1308.0
+PT,060707,União das freguesias de Foz de Arouce e Casal de Ermio,1438.0
+PT,060708,União das freguesias de Lousã e Vilarinho,13056.0
+PT,060801,Mira,7367.0
+PT,060802,Seixo,1234.0
+PT,060803,Carapelhos,717.0
+PT,060804,Praia de Mira,3147.0
+PT,060901,Lamas,838.0
+PT,060902,Miranda do Corvo,7614.0
+PT,060905,Vila Nova,970.0
+PT,060906,União das freguesias de Semide e Rio Vide,3676.0
+PT,061002,Arazede,5508.0
+PT,061003,Carapinheira,2898.0
+PT,061005,Liceia,1254.0
+PT,061006,Meãs do Campo,1853.0
+PT,061008,Pereira,3265.0
+PT,061009,Santo Varão,1969.0
+PT,061010,Seixo de Gatões,1449.0
+PT,061011,Tentúgal,2141.0
+PT,061014,Ereira,649.0
+PT,061015,"União das freguesias de Abrunheira, Verride e Vila Nova da Barca",1515.0
+PT,061016,União das freguesias de Montemor-o-Velho e Gatões,3670.0
+PT,061101,Aldeia das Dez,531.0
+PT,061102,Alvoco das Várzeas,320.0
+PT,061103,Avô,595.0
+PT,061104,Bobadela,759.0
+PT,061106,Lagares,1398.0
+PT,061109,Lourosa,555.0
+PT,061110,Meruge,555.0
+PT,061111,Nogueira do Cravo,2309.0
+PT,061115,São Gião,425.0
+PT,061118,Seixo da Beira,1600.0
+PT,061119,Travanca de Lagos,1296.0
+PT,061122,União das freguesias de Ervedal e Vila Franca da Beira,1394.0
+PT,061123,União das freguesias de Lagos da Beira e Lajeosa,1335.0
+PT,061124,União das freguesias de Oliveira do Hospital e São Paio de Gramaços,5708.0
+PT,061125,União das freguesias de Penalva de Alva e São Sebastião da Feira,1123.0
+PT,061126,União das freguesias de Santa Ovaia e Vila Pouca da Beira,952.0
+PT,061201,Cabril,231.0
+PT,061202,Dornelas do Zêzere,682.0
+PT,061204,Janeiro de Baixo,669.0
+PT,061206,Pampilhosa da Serra,1389.0
+PT,061207,Pessegueiro,228.0
+PT,061209,Unhais-o-Velho,458.0
+PT,061211,Fajão-Vidual,317.0
+PT,061212,Portela do Fojo-Machio,507.0
+PT,061301,Carvalho,846.0
+PT,061302,Figueira de Lorvão,2737.0
+PT,061304,Lorvão,3898.0
+PT,061307,Penacova,3254.0
+PT,061310,Sazes do Lorvão,749.0
+PT,061312,União das freguesias de Friúmes e Paradela,870.0
+PT,061313,União das freguesias de Oliveira do Mondego e Travanca do Mondego,1079.0
+PT,061314,União das freguesias de São Pedro de Alva e São Paio de Mondego,1818.0
+PT,061401,Cumeeira,1072.0
+PT,061402,Espinhal,775.0
+PT,061403,Podentes,485.0
+PT,061407,"União das freguesias de São Miguel, Santa Eufémia e Rabaçal",3651.0
+PT,061501,Alfarelos,1439.0
+PT,061504,Figueiró do Campo,1507.0
+PT,061506,Granja do Ulmeiro,1866.0
+PT,061508,Samuel,1254.0
+PT,061509,Soure,7917.0
+PT,061510,Tapéus,338.0
+PT,061511,Vila Nova de Anços,1113.0
+PT,061512,Vinha da Rainha,1397.0
+PT,061513,União das freguesias de Degracias e Pombalinho,1260.0
+PT,061514,União das freguesias de Gesteira e Brunhós,1154.0
+PT,061602,Candosa,689.0
+PT,061603,Carapinha,402.0
+PT,061608,Midões,1725.0
+PT,061609,Mouronho,840.0
+PT,061611,Póvoa de Midões,582.0
+PT,061612,São João da Boa Vista,453.0
+PT,061614,Tábua,3542.0
+PT,061616,União das freguesias de Ázere e Covelo,933.0
+PT,061617,União das freguesias de Covas e Vila Nova de Oliveirinha,1378.0
+PT,061618,União das freguesias de Espariz e Sinde,1006.0
+PT,061619,União das freguesias de Pinheiro de Coja e Meda de Mouros,521.0
+PT,061701,Arrifana,1440.0
+PT,061702,Lavegadas,204.0
+PT,061703,Poiares (Santo André),4306.0
+PT,061704,São Miguel de Poiares,1331.0

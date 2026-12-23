@@ -128,5 +128,235 @@
   "year": "undated",
   "status": "found",
   "note": "Utility-level: all KD VIK sources are karst springs and spring-fed wells; no per-municipality share."
+ },
+ "00523": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Okosnicu vodoopskrbnoga sustava otoka čini vodocrpilište na Vranskom jezeru kao trenutno jedino vodocrpilište za otoke Cres i Lošinj.“",
+  "src": "Hrčak paper: lokalni plavi vodni otisak turizma na otocima Cresu i Lošinju",
+  "url": "https://hrcak.srce.hr/file/283417",
+  "year": "2017",
+  "status": "found",
+  "note": "Lake Vrana (freshwater lake) is the islands' only public intake; some hamlets are unconnected."
+ },
+ "02526": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Okosnicu vodoopskrbnoga sustava otoka čini vodocrpilište na Vranskom jezeru kao trenutno jedino vodocrpilište za otoke Cres i Lošinj.“",
+  "src": "Hrčak paper: lokalni plavi vodni otisak turizma na otocima Cresu i Lošinju",
+  "url": "https://hrcak.srce.hr/file/283417",
+  "year": "2017",
+  "status": "found",
+  "note": "Lake Vrana on Cres supplies Lošinj by pipeline."
+ },
+ "00531": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba na području Gradova Crikvenice i Novog Vinodolskog i Općine Vinodolske povjerena je KTD Vodovod Žrnovnica d.o.o.“; „…gotovo čitavo područje opskrbljuje iz jednog izvorišta“ (the Žrnovnica spring).",
+  "src": "Ježić, Resursi vode u crpilištu Žrnovnica (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/481265",
+  "year": "undated",
+  "status": "found",
+  "note": "Karst spring Žrnovnica near Novi Vinodolski; springs count as groundwater."
+ },
+ "02909": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba na području Gradova Crikvenice i Novog Vinodolskog i Općine Vinodolske povjerena je KTD Vodovod Žrnovnica d.o.o.“; „…gotovo čitavo područje opskrbljuje iz jednog izvorišta“ (the Žrnovnica spring).",
+  "src": "Ježić, Resursi vode u crpilištu Žrnovnica (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/481265",
+  "year": "undated",
+  "status": "found",
+  "note": "Karst spring Žrnovnica; springs count as groundwater."
+ },
+ "04880": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba na području Gradova Crikvenice i Novog Vinodolskog i Općine Vinodolske povjerena je KTD Vodovod Žrnovnica d.o.o.“; „…gotovo čitavo područje opskrbljuje iz jednog izvorišta“ (the Žrnovnica spring).",
+  "src": "Ježić, Resursi vode u crpilištu Žrnovnica (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/481265",
+  "year": "undated",
+  "status": "found",
+  "note": "Karst spring Žrnovnica; springs count as groundwater."
+ },
+ "03638": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Zahvat vode vodovoda Hrvatsko primorje - južni ogranak nalazi se u tlačnom tunelu Gusić polje-HE Senj gdje dotječu vode rijeka Like i Gacke.“ „Voda bunara koristi se u pravilu samo u vrhuncu turističke sezone, kada količine vode s kopna nisu dostatne za vodoopskrbu“.",
+  "src": "Vrelo d.o.o. Rab, brošura Sačuvajmo zdravu i pitku vodu (NZZJZ PGŽ, 2024)",
+  "url": "https://zzjzpgz.hr/wp-content/uploads/2024/03/Vrelo-d.o.o.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Mainland water from the Gusić polje–HE Senj tunnel (Lika and Gacka rivers), treated at Hrmotine; island wells (about 50 l/s) are used only at the summer peak."
+ },
+ "06246": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Zahvat vode vodovoda Hrvatsko primorje - južni ogranak nalazi se u tlačnom tunelu Gusić polje-HE Senj gdje dotječu vode rijeka Like i Gacke.“ „Voda bunara koristi se u pravilu samo u vrhuncu turističke sezone, kada količine vode s kopna nisu dostatne za vodoopskrbu“.",
+  "src": "Vrelo d.o.o. Rab, brošura Sačuvajmo zdravu i pitku vodu (NZZJZ PGŽ, 2024)",
+  "url": "https://zzjzpgz.hr/wp-content/uploads/2024/03/Vrelo-d.o.o.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Lopar is on Rab, served by the same Vrelo system."
+ },
+ "00698": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Za vodoopskrbu Delnica i Mrkoplja vodovod Delnice koristi vodu izvora Kupice.“",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Kupica spring with coagulation and filtration. Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "02755": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Za vodoopskrbu Delnica i Mrkoplja vodovod Delnice koristi vodu izvora Kupice.“",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Served by the Delnice waterworks (Kupica spring). Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "01171": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Za vodovod Fužine – Lič koristi se voda izvora Ličanke u Fužinama“",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Ličanka spring. Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "00558": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Za vodopskrbu Grada Čabra koristi se lijevo izvorište Čabranke“",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Čabranka spring, plus small local spring waterworks in Prezid, Gerovo and elsewhere. Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "05096": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Gorski Kotar od izdašnijih izvora za vodopskrbu koristi izvore: Kupica za vodovod Delnice, Ličanka za vodovod Fužine, Čabranka za vodovod Čabar i Ribnjak za vodovod Vrbovsko.“ „Kakvoća sirove vode izvora Ribnjak“",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Ribnjak spring; local waterworks Ljubošina and Gomirje. Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "03697": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Voda u vodovodu Ravna Gora ima povremeno nešto niži pH, što je prirodna karakteristika izvora Jazbina.“",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Jazbina spring. Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "02372": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodovodi Lokve i Brod Moravice uglavnom su ispravni“ … „kad su se izvori jače zamutili“.",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Local spring-fed waterworks (Lokve-Crni Lug); the spring is not named, hence low. Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "00388": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodovodi Lokve i Brod Moravice uglavnom su ispravni“ … „kad su se izvori jače zamutili“.",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Local spring-fed waterworks; one third of the water from the Moravice springs (2013 audit). Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "03930": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Ostali izvori koji se koriste za vodoopskrbu na područjima Delnica Vrbovskog i Čabra male su izdašnosti“",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Local Skrad waterworks fed by small springs; the spring is not named, hence low. Karst springs count as groundwater. Situation as reported for 2005."
+ },
+ "00086": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Otok Krk snabdijeva se vodom iz tri vodopskrbna sustava: vodovod Jezero opskrbljuje vodom sjeverni dio otoka, vodovod Ponikve središnji dio otoka, a vodovod Baška naselja u Bašćanskoj dolini.“ „Voda bunara u bašćanskoj dolini vrlo je čista pa se primjenjuje samo dezinfekcija vode.“",
+  "src": "NZZJZ PGŽ, Zdravstvena ispravnost vode za piće na području Primorsko-goranske županije u 2005. godini (Hrčak)",
+  "url": "https://hrcak.srce.hr/file/431138",
+  "year": "2005",
+  "status": "found",
+  "note": "Baška valley wells. Situation as reported for 2005."
+ },
+ "02151": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodozahvat Vela Fontana danas je glavni vodozahvat za opskrbu otoka Krka pitkom vodom.“ The groundwater intake is recharged from the Ponikve reservoir: „…prihranjivanje podzemnoga vodozahvata iz akumulacijskoga jezera Ponikve“.",
+  "src": "Elaborat zaštite okoliša, poboljšanje vodnokomunalne infrastrukture Ponikve voda d.o.o. (2024)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_10_2024_Elaborat_vodoopskrba_Krk_Podsustav_Ponikve.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Krk's main intake is the Vela Fontana groundwater gallery and wells. The island also gets mainland water from KD ViK Rijeka (karst springs) and uses Jezero near Njivice in summer. Per-municipality shares are not given, hence low."
+ },
+ "03603": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodozahvat Vela Fontana danas je glavni vodozahvat za opskrbu otoka Krka pitkom vodom.“ The groundwater intake is recharged from the Ponikve reservoir: „…prihranjivanje podzemnoga vodozahvata iz akumulacijskoga jezera Ponikve“.",
+  "src": "Elaborat zaštite okoliša, poboljšanje vodnokomunalne infrastrukture Ponikve voda d.o.o. (2024)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_10_2024_Elaborat_vodoopskrba_Krk_Podsustav_Ponikve.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Krk's main intake is the Vela Fontana groundwater gallery and wells. The island also gets mainland water from KD ViK Rijeka (karst springs) and uses Jezero near Njivice in summer. Per-municipality shares are not given, hence low."
+ },
+ "05070": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodozahvat Vela Fontana danas je glavni vodozahvat za opskrbu otoka Krka pitkom vodom.“ The groundwater intake is recharged from the Ponikve reservoir: „…prihranjivanje podzemnoga vodozahvata iz akumulacijskoga jezera Ponikve“.",
+  "src": "Elaborat zaštite okoliša, poboljšanje vodnokomunalne infrastrukture Ponikve voda d.o.o. (2024)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_10_2024_Elaborat_vodoopskrba_Krk_Podsustav_Ponikve.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Krk's main intake is the Vela Fontana groundwater gallery and wells. The island also gets mainland water from KD ViK Rijeka (karst springs) and uses Jezero near Njivice in summer. Per-municipality shares are not given, hence low."
+ },
+ "00744": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodozahvat Vela Fontana danas je glavni vodozahvat za opskrbu otoka Krka pitkom vodom.“ The groundwater intake is recharged from the Ponikve reservoir: „…prihranjivanje podzemnoga vodozahvata iz akumulacijskoga jezera Ponikve“.",
+  "src": "Elaborat zaštite okoliša, poboljšanje vodnokomunalne infrastrukture Ponikve voda d.o.o. (2024)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_10_2024_Elaborat_vodoopskrba_Krk_Podsustav_Ponikve.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Krk's main intake is the Vela Fontana groundwater gallery and wells. The island also gets mainland water from KD ViK Rijeka (karst springs) and uses Jezero near Njivice in summer. Per-municipality shares are not given, hence low."
+ },
+ "02534": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodozahvat Vela Fontana danas je glavni vodozahvat za opskrbu otoka Krka pitkom vodom.“ The groundwater intake is recharged from the Ponikve reservoir: „…prihranjivanje podzemnoga vodozahvata iz akumulacijskoga jezera Ponikve“.",
+  "src": "Elaborat zaštite okoliša, poboljšanje vodnokomunalne infrastrukture Ponikve voda d.o.o. (2024)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_10_2024_Elaborat_vodoopskrba_Krk_Podsustav_Ponikve.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Krk's main intake is the Vela Fontana groundwater gallery and wells. The island also gets mainland water from KD ViK Rijeka (karst springs) and uses Jezero near Njivice in summer. Per-municipality shares are not given, hence low."
+ },
+ "03018": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Vodozahvat Vela Fontana danas je glavni vodozahvat za opskrbu otoka Krka pitkom vodom.“ The groundwater intake is recharged from the Ponikve reservoir: „…prihranjivanje podzemnoga vodozahvata iz akumulacijskoga jezera Ponikve“.",
+  "src": "Elaborat zaštite okoliša, poboljšanje vodnokomunalne infrastrukture Ponikve voda d.o.o. (2024)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_10_2024_Elaborat_vodoopskrba_Krk_Podsustav_Ponikve.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Krk's main intake is the Vela Fontana groundwater gallery and wells. The island also gets mainland water from KD ViK Rijeka (karst springs) and uses Jezero near Njivice in summer. Per-municipality shares are not given, hence low."
  }
 }

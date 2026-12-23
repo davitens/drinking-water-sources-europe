@@ -1,0 +1,62 @@
+{
+ "00248": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Korisnici će primati vodu iz vodocrpilišta „Delovi“ … Crpilište čine tri aktivna duboka zdenca svaki kapaciteta od 60 l/s“ … „ide prema potrošačima grada Bjelovara i Općine Kapela“",
+  "src": "Elaborat zaštite okoliša, Sustav vodoopskrbe i odvodnje Bjelovar (Vodne usluge d.o.o., 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/03_11_2022_Elaborat_Sustav_vodoopskrbe_odvodnje_Bjelovar.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Delovi well field (Koprivnica-Križevci County)."
+ },
+ "01767": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Korisnici će primati vodu iz vodocrpilišta „Delovi“ … Crpilište čine tri aktivna duboka zdenca svaki kapaciteta od 60 l/s“ … „ide prema potrošačima grada Bjelovara i Općine Kapela“",
+  "src": "Elaborat zaštite okoliša, Sustav vodoopskrbe i odvodnje Bjelovar (Vodne usluge d.o.o., 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/03_11_2022_Elaborat_Sustav_vodoopskrbe_odvodnje_Bjelovar.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Delovi well field, via VS Rudnik/Kupinovac."
+ },
+ "01392": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrba u obuhvatu ovog distribucijskog područja temelji se na vodocrpilištima Grubišno Polje (4 bušena zdenca …), Mali Zdenci (2 bušena zdenca …) i Veliki Zdenci (2 bušena zdenca …)“",
+  "src": "Elaborat zaštite okoliša, Vodoopskrbni sustav Grubišno Polje (Vodovod Grubišno Polje d.o.o., 2025)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2025/18_03_2025_Elaborat_Vodoopskrbni_sustav_Grubisno_Polje.pdf",
+  "year": "2025",
+  "status": "found",
+  "note": "Drilled wells; about 68% of residents of the distribution area connected."
+ },
+ "00671": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Glavni vodni zahvat na rijeci Pakri Sloboština Q = 57 l/s“",
+  "src": "Elaborat zaštite okoliša: Vodoopskrbni sustav Daruvar (Darkom, 2016)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2016/elaborat_zastite_okolisa_559.pdf",
+  "year": "2016",
+  "status": "found",
+  "note": "Pakra river intake at Sloboština, treated by settling and filtration (Darkom)."
+ },
+ "03905": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Glavni vodni zahvat na rijeci Pakri Sloboština Q = 57 l/s“; „Vodosprema Sirač V=400 m3“",
+  "src": "Elaborat zaštite okoliša: Vodoopskrbni sustav Daruvar (Darkom, 2016)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2016/elaborat_zastite_okolisa_559.pdf",
+  "year": "2016",
+  "status": "found",
+  "note": "utility-level: Sirač reservoir is part of the Daruvar system fed from the Pakra river intake."
+ },
+ "01198": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Korisnici će primati vodu iz vodocrpilišta „Garešnica“. Crpilište čine tri aktivna duboka zdenca“",
+  "src": "Elaborat zaštite okoliša: Rekonstrukcija i dogradnja sustava vodoopskrbe, Grad Garešnica (2023)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2023/EZO%20Rekonstrukcija%20i%20dogradnja%20sustava%20vodoopskrbe,%20Grad%20Gare%C5%A1nica,%20Bjelovarsko-bilogorska%20%C5%BEupanija.pdf",
+  "year": "2023",
+  "status": "found",
+  "note": "Garešnica well field, three deep wells."
+ }
+}

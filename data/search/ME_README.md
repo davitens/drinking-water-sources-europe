@@ -74,7 +74,8 @@ Utility / municipal sources used as the primary URL on individual rows:
 - VIK Ulcinj, Vodovodni sistem: https://vik-ulcinj.me/vodovodni-sistem/
 - Prijestonica Cetinje, Lokalni energetski plan 2024–2033: https://www.cetinje.me/cetinje/cms/public/image/dokumenta/cf2f25a75cc7bed11386b40f38074b4b.pdf
 
-Helper files in `data/search/ME/`: `gb_mne_adm1.geojson` (downloaded boundary list),
+Helper files in `data/search/ME/`: `gb_mne_adm1.geojson` (downloaded boundary list; ODbL 1.0, so not kept in the
+repository: `scripts/build_search.py` downloads it from geoBoundaries when missing),
 `odluka_izvorista.pdf` (source register), `projekcija_2016.pdf` + `projekcija_2016.txt`
 (601-page study and its text extract), `scripts/build_me_csv.py` (writes `ME.csv`).
 

@@ -1,0 +1,348 @@
+country,lau_id,municipality,population
+PT,030102,Barreiros,760.0
+PT,030104,Bico,777.0
+PT,030105,Caires,868.0
+PT,030107,Carrazedo,732.0
+PT,030108,Dornelas,508.0
+PT,030111,Fiscal,718.0
+PT,030112,Goães,557.0
+PT,030113,Lago,1910.0
+PT,030118,Rendufe,1124.0
+PT,030119,Bouro (Santa Maria),760.0
+PT,030120,Bouro (Santa Marta),490.0
+PT,030125,União das freguesias de Amares e Figueiredo,2654.0
+PT,030126,"União das freguesias de Caldelas, Sequeiros e Paranhos",1187.0
+PT,030127,"União das freguesias de Ferreiros, Prozelo e Besteiros",4573.0
+PT,030128,União das freguesias de Torre e Portela,626.0
+PT,030129,"União das freguesias de Vilela, Seramil e Paredes Secas",645.0
+PT,030201,Abade de Neiva,2024.0
+PT,030202,Aborim,891.0
+PT,030203,Adães,790.0
+PT,030205,Airó,913.0
+PT,030206,Aldreu,904.0
+PT,030208,Alvelos,2145.0
+PT,030209,Arcozelo,12840.0
+PT,030210,Areias,1014.0
+PT,030212,Balugães,841.0
+PT,030213,Barcelinhos,1781.0
+PT,030215,Barqueiros,1957.0
+PT,030216,Cambeses,1300.0
+PT,030218,Carapeços,2277.0
+PT,030220,Carvalhal,1391.0
+PT,030221,Carvalhas,691.0
+PT,030224,Cossourado,825.0
+PT,030228,Cristelo,1875.0
+PT,030234,Fornelos,803.0
+PT,030235,Fragoso,2193.0
+PT,030237,Gilmonde,1516.0
+PT,030242,Lama,1271.0
+PT,030243,Lijó,2306.0
+PT,030244,Macieira de Rates,2083.0
+PT,030245,Manhente,1703.0
+PT,030247,Martim,2375.0
+PT,030252,Moure,925.0
+PT,030254,Oliveira,1004.0
+PT,030255,Palme,1073.0
+PT,030256,Panque,680.0
+PT,030257,Paradela,850.0
+PT,030259,Pereira,1318.0
+PT,030260,Perelhal,1749.0
+PT,030261,Pousa,2272.0
+PT,030263,Remelhe,1309.0
+PT,030264,Roriz,2152.0
+PT,030265,Rio Covo (Santa Eugénia),1483.0
+PT,030268,Galegos (Santa Maria),2987.0
+PT,030272,Galegos (São Martinho),1930.0
+PT,030277,Tamel (São Veríssimo),3025.0
+PT,030279,Silva,913.0
+PT,030282,Ucha,1420.0
+PT,030283,Várzea,1904.0
+PT,030287,Vila Seca,1197.0
+PT,030290,União das freguesias de Alheira e Igreja Nova,1456.0
+PT,030291,União das freguesias de Alvito (São Pedro e São Martinho) e Couto,1438.0
+PT,030292,União das freguesias de Areias de Vilar e Encourados,1879.0
+PT,030293,"União das freguesias de Barcelos, Vila Boa e Vila Frescainha (São Martinho e São Pedro)",11108.0
+PT,030294,União das freguesias de Campo e Tamel (São Pedro Fins),1521.0
+PT,030295,União das freguesias de Carreira e Fonte Coberta,2033.0
+PT,030296,"União das freguesias de Chorente, Góios, Courel, Pedra Furada e Gueral",2568.0
+PT,030297,União das freguesias de Creixomil e Mariz,1208.0
+PT,030298,União das freguesias de Durrães e Tregosa,1409.0
+PT,030299,União das freguesias de Gamil e Midões,1386.0
+PT,0302FA,"União das freguesias de Milhazes, Vilar de Figos e Faria",2066.0
+PT,0302FB,União das freguesias de Negreiros e Chavão,2364.0
+PT,0302FC,União das freguesias de Quintiães e Aguiar,1190.0
+PT,0302FD,União das freguesias de Sequeade e Bastuço (São João e Santo Estevão),1916.0
+PT,0302FE,União das freguesias de Silveiros e Rio Covo (Santa Eulália),2151.0
+PT,0302FF,União das freguesias de Tamel (Santa Leocádia) e Vilar do Monte,1420.0
+PT,0302FG,"União das freguesias de Viatodos, Grimancelos, Minhotães e Monte de Fralães",3814.0
+PT,0302FH,União das freguesias de Vila Cova e Feitos,2564.0
+PT,030301,Adaúfe,3711.0
+PT,030312,Espinho,1181.0
+PT,030313,Esporões,1709.0
+PT,030315,Figueiredo,1198.0
+PT,030319,Gualtar,5286.0
+PT,030322,Lamas,842.0
+PT,030325,Mire de Tibães,2437.0
+PT,030330,Padim da Graça,1521.0
+PT,030331,Palmeira,5468.0
+PT,030334,Pedralva,1110.0
+PT,030336,Priscos,1341.0
+PT,030338,Ruilhe,1142.0
+PT,030349,Braga (São Vicente),13236.0
+PT,030351,Braga (São Vítor),29642.0
+PT,030354,Sequeira,1811.0
+PT,030355,Sobreposta,1301.0
+PT,030356,Tadim,1143.0
+PT,030357,Tebosa,1129.0
+PT,030363,União das freguesias de Arentim e Cunha,1530.0
+PT,030364,"União das freguesias de Braga (Maximinos, Sé e Cividade)",14572.0
+PT,030365,União das freguesias de Braga (São José de São Lázaro e São João do Souto),14301.0
+PT,030366,União das freguesias de Cabreiros e Passos (São Julião),2165.0
+PT,030367,"União das freguesias de Celeirós, Aveleda e Vimieiro",6671.0
+PT,030368,União das freguesias de Crespos e Pousada,1347.0
+PT,030369,União das freguesias de Escudeiros e Penso (Santo Estêvão e São Vicente),1864.0
+PT,030370,União das freguesias de Este (São Pedro e São Mamede),3837.0
+PT,030371,União das freguesias de Ferreiros e Gondizalves,9148.0
+PT,030372,União das freguesias de Guisande e Oliveira (São Pedro),1053.0
+PT,030373,União das freguesias de Lomar e Arcos,6805.0
+PT,030374,"União das freguesias de Merelim (São Paio), Panoias e Parada de Tibães",5363.0
+PT,030375,União das freguesias de Merelim (São Pedro) e Frossos,3726.0
+PT,030376,União das freguesias de Morreira e Trandeiras,1447.0
+PT,030377,"União das freguesias de Nogueira, Fraião e Lamaçães",13054.0
+PT,030378,União das freguesias de Nogueiró e Tenões,5129.0
+PT,030379,"União das freguesias de Real, Dume e Semelhe",11700.0
+PT,030380,União das freguesias de Santa Lucrécia de Algeriz e Navarra,994.0
+PT,030381,União das freguesias de Vilaça e Fradelos,1580.0
+PT,030401,Abadim,571.0
+PT,030404,Basto,938.0
+PT,030405,Bucos,554.0
+PT,030406,Cabeceiras de Basto,711.0
+PT,030407,Cavez,1268.0
+PT,030408,Faia,558.0
+PT,030413,Pedraça,760.0
+PT,030415,Rio Douro,942.0
+PT,030418,União das freguesias de Alvite e Passos,1184.0
+PT,030419,União das freguesias de Arco de Baúlhe e Vila Nune,2048.0
+PT,030420,União das freguesias de Gondiães e Vilar de Cunhas,421.0
+PT,030421,"União das freguesias de Refojos de Basto, Outeiro e Painzela",6755.0
+PT,030501,Agilde,1227.0
+PT,030502,Arnóia,1702.0
+PT,030503,Borba de Montanha,1294.0
+PT,030508,Codeçoso,444.0
+PT,030510,Fervença,1445.0
+PT,030515,Moreira do Castelo,627.0
+PT,030517,Rego,1241.0
+PT,030518,Ribas,1068.0
+PT,030520,Basto (São Clemente),1524.0
+PT,030521,Vale de Bouro,813.0
+PT,030523,"União das freguesias de Britelo, Gémeos e Ourilhe",3670.0
+PT,030524,União das freguesias de Caçarilhe e Infesta,758.0
+PT,030525,União das freguesias de Canedo de Basto e Corgo,1321.0
+PT,030526,União das freguesias de Carvalho e Basto (Santa Tecla),1001.0
+PT,030527,"União das freguesias de Veade, Gagos e Molares",1963.0
+PT,030601,Antas,2221.0
+PT,030608,Forjães,2767.0
+PT,030610,Gemeses,1078.0
+PT,030615,Vila Chã,1419.0
+PT,030616,União das freguesias de Apúlia e Fão,7301.0
+PT,030617,União das freguesias de Belinho e Mar,3199.0
+PT,030618,"União das freguesias de Esposende, Marinhas e Gandra",11111.0
+PT,030619,União das freguesias de Fonte Boa e Rio Tinto,1944.0
+PT,030620,União das freguesias de Palmeira de Faro e Curvos,3214.0
+PT,030705,Armil,735.0
+PT,030708,Estorãos,1508.0
+PT,030709,Fafe,15703.0
+PT,030712,Fornelos,1374.0
+PT,030714,Golães,2135.0
+PT,030716,Medelo,1602.0
+PT,030719,Paços,1076.0
+PT,030722,Quinchães,2278.0
+PT,030723,Regadas,1661.0
+PT,030724,Revelhe,849.0
+PT,030725,Ribeiros,640.0
+PT,030726,Arões (Santa Cristina),1538.0
+PT,030728,São Gens,1703.0
+PT,030729,Silvares (São Martinho),1325.0
+PT,030730,Arões (São Romão),3295.0
+PT,030733,Travassós,1539.0
+PT,030736,Vinhós,642.0
+PT,030737,"União de freguesias de Aboim, Felgueiras, Gontim e Pedraído",918.0
+PT,030738,União de freguesias de Agrela e Serafão,1180.0
+PT,030739,União de freguesias de Antime e Silvares (São Clemente),2046.0
+PT,030740,"União de freguesias de Ardegão, Arnozela e Seidões",1083.0
+PT,030741,União de freguesias de Cepães e Fareja,2265.0
+PT,030742,União de freguesias de Freitas e Vila Cova,804.0
+PT,030743,União de freguesias de Monte e Queimadela,801.0
+PT,030744,União de freguesias de Moreira do Rei e Várzea Cova,1933.0
+PT,030801,Aldão,1293.0
+PT,030804,Azurém,8348.0
+PT,030806,Barco,1510.0
+PT,030807,Brito,4939.0
+PT,030808,Caldelas,5723.0
+PT,030812,Costa,5155.0
+PT,030813,Creixomil,9641.0
+PT,030815,Fermentões,5707.0
+PT,030820,Gonça,1051.0
+PT,030821,Gondar,2837.0
+PT,030823,Guardizela,2474.0
+PT,030824,Infantas,1764.0
+PT,030827,Longos,1372.0
+PT,030828,Lordelo,4290.0
+PT,030830,Mesão Frio,4173.0
+PT,030831,Moreira de Cónegos,4853.0
+PT,030832,Nespereira,2578.0
+PT,030835,Pencelo,1258.0
+PT,030836,Pinheiro,1234.0
+PT,030837,Polvoreira,3495.0
+PT,030838,Ponte,6610.0
+PT,030840,Ronfe,4462.0
+PT,030842,Prazins (Santa Eufémia),1221.0
+PT,030850,Selho (São Cristóvão),2357.0
+PT,030854,Selho (São Jorge),5729.0
+PT,030857,Candoso (São Martinho),1340.0
+PT,030858,Sande (São Martinho),2533.0
+PT,030865,São Torcato,3373.0
+PT,030866,Serzedelo,3630.0
+PT,030868,Silvares,2282.0
+PT,030871,Urgezes,5259.0
+PT,030875,União das freguesias de Abação e Gémeos,2694.0
+PT,030876,"União das freguesias de Airão Santa Maria, Airão São João e Vermil",3657.0
+PT,030877,União das freguesias de Arosa e Castelões,809.0
+PT,030878,União das freguesias de Atães e Rendufe,2630.0
+PT,030879,União das freguesias de Briteiros Santo Estêvão e Donim,2089.0
+PT,030880,União das freguesias de Briteiros São Salvador e Briteiros Santa Leocádia,1799.0
+PT,030881,União das freguesias de Candoso São Tiago e Mascotelos,3794.0
+PT,030882,União das freguesias de Conde e Gandarela,2452.0
+PT,030883,"União das freguesias de Leitões, Oleiros e Figueiredo",1466.0
+PT,030884,"União das freguesias de Oliveira, São Paio e São Sebastião",8137.0
+PT,030885,União das freguesias de Prazins Santo Tirso e Corvite,1876.0
+PT,030886,União das freguesias de Sande São Lourenço e Balazar,1537.0
+PT,030887,União das freguesias de Sande Vila Nova e Sande São Clemente,3434.0
+PT,030888,União das freguesias de Selho São Lourenço e Gominhães,2293.0
+PT,030889,União das freguesias de Serzedo e Calvos,2284.0
+PT,030890,"União das freguesias de Souto Santa Maria, Souto São Salvador e Gondomar",2096.0
+PT,030891,União das freguesias de Tabuadelo e São Faustino,2553.0
+PT,030906,Covelas,416.0
+PT,030908,Ferreiros,416.0
+PT,030912,Galegos,543.0
+PT,030913,Garfe,1000.0
+PT,030914,Geraz do Minho,546.0
+PT,030915,Lanhoso,720.0
+PT,030917,Monsul,770.0
+PT,030919,Póvoa de Lanhoso (Nossa Senhora do Amparo),5048.0
+PT,030921,Rendufinho,736.0
+PT,030922,Santo Emilião,926.0
+PT,030923,São João de Rei,401.0
+PT,030924,Serzedelo,719.0
+PT,030925,Sobradelo da Goma,794.0
+PT,030926,Taíde,1613.0
+PT,030927,Travassos,698.0
+PT,030929,Vilela,615.0
+PT,030930,União das freguesias de Águas Santas e Moure,659.0
+PT,030931,União das freguesias de Calvos e Frades,753.0
+PT,030932,União das freguesias de Campos e Louredo,1485.0
+PT,030933,União das freguesias de Esperança e Brunhais,652.0
+PT,030934,União das freguesias de Fonte Arcada e Oliveira,1672.0
+PT,030935,"União das freguesias de Verim, Friande e Ajude",736.0
+PT,031001,Balança,341.0
+PT,031003,Campo do Gerês,162.0
+PT,031004,Carvalheira,386.0
+PT,031008,Covide,343.0
+PT,031009,Gondoriz,295.0
+PT,031010,Moimenta,741.0
+PT,031012,Ribeira,242.0
+PT,031013,Rio Caldo,892.0
+PT,031014,Souto,494.0
+PT,031015,Valdosende,630.0
+PT,031017,Vilar da Veiga,1286.0
+PT,031018,União das freguesias de Chamoim e Vilar,440.0
+PT,031019,União das freguesias de Chorense e Monte,580.0
+PT,031020,União das freguesias de Cibões e Brufe,421.0
+PT,031105,Cantelães,828.0
+PT,031107,Eira Vedra,702.0
+PT,031108,Guilhofrei,961.0
+PT,031109,Louredo,436.0
+PT,031110,Mosteiro,774.0
+PT,031111,Parada de Bouro,469.0
+PT,031112,Pinheiro,447.0
+PT,031113,Rossas,1673.0
+PT,031115,Salamonde,387.0
+PT,031118,Tabuaças,919.0
+PT,031120,Vieira do Minho,2239.0
+PT,031122,União das freguesias de Anissó e Soutelo,392.0
+PT,031123,União das freguesias de Anjos e Vilar do Chão,589.0
+PT,031124,União das freguesias de Caniçada e Soengas,603.0
+PT,031125,União das freguesias de Ruivães e Campos,923.0
+PT,031126,União das freguesias de Ventosa e Cova,659.0
+PT,031204,Bairro,3588.0
+PT,031206,Brufe,2231.0
+PT,031210,Castelões,2021.0
+PT,031212,Cruz,1738.0
+PT,031213,Delães,4080.0
+PT,031215,Fradelos,3914.0
+PT,031216,Gavião,3747.0
+PT,031219,Joane,8089.0
+PT,031221,Landim,2834.0
+PT,031223,Louro,2250.0
+PT,031224,Lousado,4046.0
+PT,031225,Mogege,1943.0
+PT,031227,Nine,2974.0
+PT,031230,Pedome,2120.0
+PT,031232,Pousada de Saramagos,2234.0
+PT,031233,Requião,3376.0
+PT,031234,Riba de Ave,3425.0
+PT,031235,Ribeirão,8839.0
+PT,031239,Oliveira (Santa Maria),3420.0
+PT,031241,Vale (São Martinho),2081.0
+PT,031242,Oliveira (São Mateus),2561.0
+PT,031247,Vermoim,2930.0
+PT,031249,Vilarinho das Cambas,1366.0
+PT,031250,União das freguesias de Antas e Abade de Vermoim,7362.0
+PT,031251,União das freguesias de Arnoso (Santa Maria e Santa Eulália) e Sezures,3543.0
+PT,031252,União das freguesias de Avidos e Lagoa,2653.0
+PT,031253,União das freguesias de Carreira e Bente,2576.0
+PT,031254,União das freguesias de Esmeriz e Cabeçudos,3684.0
+PT,031255,"União das freguesias de Gondifelos, Cavalões e Outiz",4890.0
+PT,031256,"União das freguesias de Lemenhe, Mouquim e Jesufrei",3217.0
+PT,031257,União das freguesias de Ruivães e Novais,3012.0
+PT,031258,União das freguesias de Seide,1542.0
+PT,031259,"União das freguesias de Vale (São Cosme), Telhado e Portela",5401.0
+PT,031260,União das freguesias de Vila Nova de Famalicão e Calendário,20145.0
+PT,031304,Atiães,520.0
+PT,031308,Cabanelas,2102.0
+PT,031309,Cervães,1981.0
+PT,031311,Coucieiro,531.0
+PT,031313,Dossãos,500.0
+PT,031316,Freiriz,1099.0
+PT,031317,Gême,551.0
+PT,031323,Lage,2895.0
+PT,031324,Lanhas,581.0
+PT,031325,Loureira,1152.0
+PT,031328,Moure,1421.0
+PT,031330,Oleiros,1169.0
+PT,031331,Parada de Gatim,793.0
+PT,031335,Pico,610.0
+PT,031337,Ponte,483.0
+PT,031340,Sabariz,443.0
+PT,031342,Vila de Prado,4472.0
+PT,031350,Prado (São Miguel),717.0
+PT,031352,Soutelo,2102.0
+PT,031354,Turiz,1746.0
+PT,031355,Valdreu,516.0
+PT,031359,Aboim da Nóbrega e Gondomar,1058.0
+PT,031360,União das freguesias da Ribeira do Neiva,3807.0
+PT,031361,União das freguesias de Carreiras (São Miguel) e Carreiras (Santiago),930.0
+PT,031362,União das freguesias de Escariz (São Mamede) e Escariz (São Martinho),749.0
+PT,031363,"União das freguesias de Esqueiros, Nevogilde e Travassós",1035.0
+PT,031364,União das freguesias de Marrancos e Arcozelo,909.0
+PT,031365,União das freguesias de Oriz (Santa Marinha) e Oriz (São Miguel),571.0
+PT,031366,"União das freguesias de Pico de Regalados, Gondiães e Mós",1515.0
+PT,031367,"União das freguesias de Sande, Vilarinho, Barros e Gomide",1564.0
+PT,031368,"União das freguesias de Valbom (São Pedro), Passô e Valbom (São Martinho)",642.0
+PT,031369,União das freguesias do Vade,1677.0
+PT,031370,Vila Verde e Barbudo,7047.0
+PT,031401,Santa Eulália,5619.0
+PT,031404,Infias,1840.0
+PT,031406,Vizela (Santo Adrião),2280.0
+PT,031408,União das freguesias de Caldas de Vizela (São Miguel e São João),10633.0
+PT,031409,União das freguesias de Tagilde e Vizela (São Paio),3364.0

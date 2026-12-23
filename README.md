@@ -7,7 +7,7 @@
 A living, open map of where Europe's drinking water comes from (groundwater, bank filtration, surface water or
 desalinated seawater) for every municipality or supply zone, with the official source behind every value.
 
-<!-- area-done -->**Europe done: 78% of the surface** has a sourced value (90% of the population); the rest shows a labelled average or no data yet. Updated automatically after every merged region.<!-- /area-done -->
+<!-- area-done -->**Europe done: 89% of the surface** has a sourced value (95% of the population); the rest shows a labelled average or no data yet. Updated automatically after every merged region.<!-- /area-done -->
 
 ![Map](output/map_europe_lau.png)
 
@@ -77,8 +77,10 @@ Check first that nobody has an open pull request for it (titles start with `[PT]
 
 ## Rules
 
-- **Every value has a source.** Each row carries the evidence it rests on (shares, intake counts or a quote) and the URL
-  of the official page, file or table it was taken from.
+- **Every value has a source.** Each row names the source it rests on and the URL of the official page, file or table
+  it was taken from; register, statistics and average rows also give the shares or intake counts. For values from a
+  search or a utility's statement the released `evidence` is empty: the statement itself is in the working search
+  tables under `data/search/`, which are not part of the released dataset (`data/LICENSE`).
 - **Originals first, averages only where labelled.** Every row has a `value_type`: `original` when it is a measurement
   for the municipality or zone, or `average` when a national or regional figure is applied to it. Averages fill only the
   municipalities with no original value, and each average row says in its `averaging` column how it was made. Averages
@@ -101,7 +103,9 @@ Liechtenstein, Western Balkans), at release v1.0 (December 2026). The progress l
 | Population (538 M) | 89.9% | 99.7% |
 | Surface (area-weighted) | 77.9% | 99.8% |
 
-Per country, `data/coverage.csv` gives the municipalities and population with an original value and with an average.
+Per country, `data/coverage.csv` gives the municipalities and population (LAU 2021) with an original value and with an
+average, and in the `grid_population*` columns the same on the GHS-POP 2020 1 km grid. The grid figures include
+Iceland, the Azores, Madeira, the Canary Islands and the part of Cyprus east of 33° E, which lie outside the map extent.
 
 ## Sources of original values
 
@@ -182,14 +186,30 @@ All tables use GISCO LAU 2021 municipality codes (`country` + `lau_id`, joined a
 | `data/places_*_communes.csv` | One row per municipality: `country, lau_id, name, category, evidence, year, basis, source_url, value_type, averaging` |
 | `data/places_it_average_communes.csv` | Italy by region, `value_type = average` |
 | `data/places_national_average_communes.csv` | National or regional averages for the countries in the table above, `value_type = average` |
-| `data/places_*_zones.gpkg` | Supply-zone polygons (GB, DK, NL) with the same fields |
+| `data/places_communes.csv.gz` | The value the map uses for every typed LAU unit, keyed by `GISCO_ID`, after the order of precedence below: the same fields plus, where known, the water body (`water_body`, `intake`, `water_body_lat`, `water_body_lon`). No geometry (see [Boundaries](#boundaries)); rewritten by `scripts/build_map.py` |
+| `data/places_*_zones.gpkg` | Supply-zone polygons (GB, DK, NL) with the same fields, and the source and licence of the polygons (`boundary_source`, `boundary_licence`) |
+| `data/places_{ba,gb}_search_zones.gpkg`, `data/places_{me,xk}_search_zones.csv` | Municipalities of the searches in countries without LAU units (Bosnia and Herzegovina, Scotland and Northern Ireland, Montenegro, Kosovo); the Montenegrin and Kosovar ones without geometry, keyed by the geoBoundaries ID (`lau_id`) |
 | `data/coverage.csv` | Municipalities and population with an original value, and with an average, per country |
 | `data/water_bodies.csv` | For surface-water, bank-filtration and mixed values: the river, lake or reservoir (`water_body`) or intake place (`intake`) named in that value's own evidence, keyed by municipality and source table; applied only when the map uses that table's value. Search files can carry the same in their own `water_body` columns, which take precedence |
 | `data/water_body_gaps.csv` | Surface-water, bank-filtration and mixed values with no water body named yet, largest population first (rewritten by `scripts/build_map.py`) |
 | `output/map_europe_lau.png` | The map; averages are drawn in paler shades of their category colour |
 
-`scripts/build_map.py` also writes `data/places_communes.gpkg`, every typed municipality with its polygon, source and, where known, water body. It is not
-in the repository because of its size.
+### Boundaries
+
+The dataset holds no municipal boundaries. The GISCO LAU 2021 polygons may be used for non-commercial purposes under
+the GISCO terms but not passed on, and the geoBoundaries layers used for Montenegro (ODbL 1.0) and Kosovo
+(CC BY-SA 2.0) are share-alike, so neither can be part of a CC BY 4.0 dataset. To get the municipalities as polygons,
+run
+
+```bash
+python scripts/attach_boundaries.py
+```
+
+It downloads the boundaries from GISCO and geoBoundaries, prints their terms and attribution, and writes
+`data/places_communes.gpkg` (layer `communes`, with GISCO's `LAU_NAME` and `POP_2021`) and
+`data/places_{me,xk}_search_zones.gpkg`. These files are for your own use under the boundaries' terms and are not
+covered by the dataset's licence. The polygons of the other zone layers come from openly licensed sources and are in
+the repository; each layer names its source and licence.
 
 ## Reproducing
 
@@ -215,15 +235,17 @@ python scripts/build_cities.py
 python scripts/build_it_average.py
 python scripts/build_national_average.py
 python scripts/build_map.py
+python scripts/attach_boundaries.py          # optional: the tables joined to their boundaries, for local use
 ```
 
 Shared inputs, also not in the repository:
 
 | Path | Source |
 |---|---|
-| `data/raw/gisco_lau/LAU_RG_01M_2021_4326.shp` (downloaded by `scripts/build_map.py` when missing) | [Eurostat GISCO, Local Administrative Units 2021](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units) |
+| `data/raw/gisco_lau/LAU_RG_01M_2021_4326.shp` (downloaded by `scripts/build_map.py` and `scripts/attach_boundaries.py` when missing, not redistributed) | [Eurostat GISCO, Local Administrative Units 2021](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/local-administrative-units) |
 | `data/inputs/ne_admin1_europe.gpkg` (in the repository, European countries only) | [Natural Earth 1:10m admin 1](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/), used for the land mask and borders |
 | `data/inputs/ghs_pop_2020_europe.tif` (in the repository, cut to the map extent, float32) | [JRC GHS-POP R2023A, 2020, 30 arc-seconds](https://human-settlement.emergency.copernicus.eu/download.php?ds=pop) |
+| `data/inputs/ghs_pop_2020_{iceland,azores,madeira,canaries,cyprus_east}.tif` (in the repository, float32 rounded to 0.1 person) | The same product, `GHS_POP_E2020_GLOBE_R2023A_4326_30ss_V1_0.tif`, read from the JRC's own copy on AWS Open Data (`s3://jrc-ghsl/ghs-pop/r2023a/4326/30asec/2020/`, [registry](https://registry.opendata.aws/ghs-pop/)) and cut to the extents in `OUTER_REGIONS` of `scripts/build_map.py`: the parts of the scope outside the map extent, counted in the statistics but not drawn |
 | `data/external/points_dk_jupiter.parquet` | Active waterworks with GW/SW water type from the [GEUS Jupiter](https://www.geus.dk/produkter-ydelser-og-faciliteter/data-og-kort/national-boringsdatabase-jupiter) WFS |
 | `data/raw/de_regionalstatistik/32211-01-02-4_2022.txt` | Transcribed from the Regionaldatenbank page above; the table download needs an account |
 | `data/raw/it_istat/Istat_Tavole_Censimento_acque_2020-21122022.xlsx` | [ISTAT Censimento delle acque per uso civile 2020](https://www.istat.it/tavole-di-dati/censimento-delle-acque-per-uso-civile-anno-2020/) |
@@ -245,4 +267,7 @@ Cite the dataset as given in [CITATION.cff](CITATION.cff) (GitHub's "Cite this r
 
 Each source keeps its own licence (Licence Ouverte 2.0 for France, CC BY 4.0 for the Danish supply areas, the
 statistical offices' terms for Germany, Poland and Norway, and so on); the terms found for each source are in
-`data/search/<CC>/reuse.csv`. Cite the original source given in `source_url` when you use a value.
+`data/search/<CC>/reuse.csv`. Cite the original source given in `source_url` when you use a value. The municipal
+boundaries (© EuroGeographics for the administrative boundaries) are not part of the dataset: the GISCO terms allow
+non-commercial use only and no redistribution, so `scripts/attach_boundaries.py` joins them on your side (see
+[Boundaries](#boundaries) and [data/LICENSE](data/LICENSE)).

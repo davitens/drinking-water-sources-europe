@@ -1,0 +1,243 @@
+country,lau_id,municipality,population
+PT,090102,Carapito,442.0
+PT,090103,Cortiçada,341.0
+PT,090105,Dornelas,690.0
+PT,090106,Eirado,230.0
+PT,090107,Forninhos,222.0
+PT,090109,Pena Verde,813.0
+PT,090110,Pinheiro,232.0
+PT,090114,União das freguesias de Aguiar da Beira e Coruche,1631.0
+PT,090115,União das freguesias de Sequeiros e Gradiz,421.0
+PT,090116,União das freguesias de Souto de Aguiar da Beira e Valverde,451.0
+PT,090203,Almeida,1314.0
+PT,090207,Castelo Bom,216.0
+PT,090209,Freineda,238.0
+PT,090210,Freixo,182.0
+PT,090213,Malhada Sorda,334.0
+PT,090219,Nave de Haver,358.0
+PT,090224,São Pedro de Rio Seco,181.0
+PT,090227,Vale da Mula,182.0
+PT,090229,Vilar Formoso,2219.0
+PT,090230,"União das freguesias de Amoreira, Parada e Cabreira",383.0
+PT,090231,"União das freguesias de Azinhal, Peva e Valverde",326.0
+PT,090232,"União das freguesias de Castelo Mendo, Ade, Monteperobolso e Mesquitela",266.0
+PT,090233,União das freguesias de Junça e Naves,192.0
+PT,090234,"União das freguesias de Leomil, Mido, Senouras e Aldeia Nova",221.0
+PT,090235,União das freguesias de Malpartida e Vale de Coelha,215.0
+PT,090236,União das freguesias de Miuzela e Porto de Ovelha,415.0
+PT,090302,Baraçal,227.0
+PT,090304,Carrapichana,216.0
+PT,090306,Forno Telheiro,735.0
+PT,090307,Lajeosa do Mondego,698.0
+PT,090308,Linhares,259.0
+PT,090309,Maçal do Chão,160.0
+PT,090310,Mesquitela,238.0
+PT,090311,Minhocal,175.0
+PT,090312,Prados,180.0
+PT,090314,Ratoeira,303.0
+PT,090318,Vale de Azares,400.0
+PT,090322,Casas do Soeiro,499.0
+PT,090323,União das freguesias de Açores e Velosa,466.0
+PT,090324,União das freguesias de Celorico (São Pedro e Santa Maria) e Vila Boa do Mondego,2385.0
+PT,090325,"União das freguesias de Cortiçô da Serra, Vide entre Vinhas e Salgueirais",450.0
+PT,090326,União das freguesias de Rapa e Cadafaz,302.0
+PT,090403,Castelo Rodrigo,517.0
+PT,090406,Escalhão,770.0
+PT,090408,Figueira de Castelo Rodrigo,2211.0
+PT,090410,Mata de Lobos,383.0
+PT,090415,Vermiosa,394.0
+PT,090418,"União das freguesias de Algodres, Vale de Afonsinho e Vilar de Amargo",535.0
+PT,090419,União das freguesias de Almofala e Escarigo,280.0
+PT,090420,União das freguesias de Cinco Vilas e Reigada,397.0
+PT,090421,"União das freguesias de Freixeda do Torrão, Quintã de Pêro Martins e Penha de Águia",518.0
+PT,090422,União das freguesias do Colmeal e Vilar Torpim,255.0
+PT,090501,Algodres,349.0
+PT,090502,Casal Vasco,227.0
+PT,090504,Figueiró da Granja,414.0
+PT,090505,Fornos de Algodres,1627.0
+PT,090507,Infias,242.0
+PT,090509,Maceira,229.0
+PT,090510,Matança,243.0
+PT,090511,Muxagata,241.0
+PT,090512,Queiriz,260.0
+PT,090517,União das freguesias de Cortiçô e Vila Chã,226.0
+PT,090518,"União das freguesias de Juncais, Vila Ruiva e Vila Soeiro do Chão",631.0
+PT,090519,União das freguesias de Sobral Pichorro e Fuinhas,300.0
+PT,090602,Arcozelo,717.0
+PT,090603,Cativelos,724.0
+PT,090605,Folgosinho,499.0
+PT,090612,Nespereira,758.0
+PT,090613,Paços da Serra,601.0
+PT,090614,Ribamondego,317.0
+PT,090617,São Paio,828.0
+PT,090619,Vila Cortês da Serra,267.0
+PT,090620,Vila Franca da Serra,262.0
+PT,090621,Vila Nova de Tazem,1708.0
+PT,090623,União das freguesias de Aldeias e Mangualde da Serra,492.0
+PT,090624,União das freguesias de Figueiró da Serra e Freixo da Serra,362.0
+PT,090625,Gouveia,3472.0
+PT,090626,União das freguesias de Melo e Nabais,903.0
+PT,090627,União das freguesias de Moimenta da Serra e Vinhó,1230.0
+PT,090628,União das freguesias de Rio Torto e Lagarinhos,906.0
+PT,090703,Aldeia do Bispo,220.0
+PT,090704,Aldeia Viçosa,341.0
+PT,090705,Alvendre,210.0
+PT,090706,Arrifana,661.0
+PT,090708,Avelãs da Ribeira,196.0
+PT,090709,Benespera,297.0
+PT,090711,Casal de Cinza,561.0
+PT,090712,Castanheira,345.0
+PT,090713,Cavadoude,324.0
+PT,090714,Codesseiro,205.0
+PT,090716,Faia,227.0
+PT,090717,Famalicão,615.0
+PT,090718,Fernão Joanes,269.0
+PT,090721,Gonçalo Bocas,227.0
+PT,090722,João Antão,160.0
+PT,090723,Maçainhas,1081.0
+PT,090724,Marmeleiro,361.0
+PT,090725,Meios,197.0
+PT,090728,Panoias de Cima,608.0
+PT,090729,Pega,161.0
+PT,090730,Pêra do Moço,831.0
+PT,090732,Porto da Carne,385.0
+PT,090734,Ramela,218.0
+PT,090738,Santana da Azinha,459.0
+PT,090744,Sobral da Serra,242.0
+PT,090746,Vale de Estrela,394.0
+PT,090747,Valhelhas,396.0
+PT,090748,Vela,490.0
+PT,090749,Videmonte,478.0
+PT,090750,Vila Cortês do Mondego,298.0
+PT,090751,Vila Fernando,491.0
+PT,090752,Vila Franca do Deão,153.0
+PT,090753,Vila Garcia,320.0
+PT,090757,Gonçalo,1167.0
+PT,090758,Guarda,26565.0
+PT,090759,Jarmelo São Miguel,295.0
+PT,090760,Jarmelo São Pedro,311.0
+PT,090761,União de freguesias de Avelãs de Ambom e Rocamondo,158.0
+PT,090762,União de freguesias de Corujeira e Trinta,524.0
+PT,090763,"União de freguesias de Mizarela, Pêro Soares e Vila Soeiro",246.0
+PT,090764,União de freguesias de Pousade e Albardo,270.0
+PT,090765,União de freguesias de Rochoso e Monte Margarida,300.0
+PT,090766,Adão,284.0
+PT,090801,Sameiro,343.0
+PT,090802,Manteigas (Santa Maria),1418.0
+PT,090803,Manteigas (São Pedro),1446.0
+PT,090804,Vale de Amoreira,223.0
+PT,090901,Aveloso,207.0
+PT,090902,Barreira,177.0
+PT,090905,Coriscada,208.0
+PT,090907,Longroiva,286.0
+PT,090908,Marialva,255.0
+PT,090912,Poço do Canto,443.0
+PT,090914,Rabaçal,278.0
+PT,090915,Ranhados,252.0
+PT,090917,"Mêda, Outeiro de Gatos e Fonte Longa",2464.0
+PT,090918,Prova e Casteição,306.0
+PT,090919,"União das freguesias de Vale Flor, Carvalhal e Pai Penela",326.0
+PT,091009,Ervedosa,190.0
+PT,091010,Freixedas,905.0
+PT,091012,Lamegal,253.0
+PT,091013,Lameiras,290.0
+PT,091014,Manigoto,186.0
+PT,091015,Pala,543.0
+PT,091017,Pinhel,3518.0
+PT,091018,Pínzio,453.0
+PT,091024,Souro Pires,588.0
+PT,091027,Vascoveiro,186.0
+PT,091028,Agregação das freguesias Sul de Pinhel,434.0
+PT,091029,Alverca da Beira/Bouça Cova,567.0
+PT,091030,Terras de Massueime,274.0
+PT,091031,Valbom/Bogalhal,251.0
+PT,091032,Alto do Palurdo,242.0
+PT,091033,Vale do Côa,235.0
+PT,091034,Vale do Massueime,305.0
+PT,091035,União das freguesias de Atalaia e Safurdão,207.0
+PT,091101,Águas Belas,175.0
+PT,091102,Aldeia do Bispo,286.0
+PT,091103,Aldeia da Ponte,317.0
+PT,091106,Aldeia Velha,431.0
+PT,091107,Alfaiates,331.0
+PT,091109,Baraçal,190.0
+PT,091110,Bendada,580.0
+PT,091111,Bismula,193.0
+PT,091112,Casteleiro,365.0
+PT,091113,Cerdeira,229.0
+PT,091114,Fóios,362.0
+PT,091118,Malcata,332.0
+PT,091120,Nave,230.0
+PT,091123,Quadrazais,457.0
+PT,091124,Quintas de São Bartolomeu,180.0
+PT,091125,Rapoula do Côa,195.0
+PT,091126,Rebolosa,222.0
+PT,091127,Rendo,278.0
+PT,091133,Sortelha,444.0
+PT,091134,Souto,1224.0
+PT,091136,Vale de Espinho,393.0
+PT,091138,Vila Boa,243.0
+PT,091139,Vila do Touro,183.0
+PT,091141,"União das freguesias de Aldeia da Ribeira, Vilar Maior e Badamalos",347.0
+PT,091142,União das freguesias de Lajeosa e Forcalhos,289.0
+PT,091143,"União das freguesias de Pousafoles do Bispo, Pena Lobo e Lomba",475.0
+PT,091144,"União das freguesias de Ruvina, Ruivós e Vale das Éguas",221.0
+PT,091145,União das freguesias do Sabugal e Aldeia de Santo António,2741.0
+PT,091146,União das freguesias de Santo Estêvão e Moita,413.0
+PT,091147,União das freguesias de Seixo do Côa e Vale Longo,218.0
+PT,091201,Alvoco da Serra,466.0
+PT,091205,Girabolhos,317.0
+PT,091207,Loriga,1053.0
+PT,091208,Paranhos,1503.0
+PT,091209,Pinhanços,716.0
+PT,091210,Sabugueiro,478.0
+PT,091212,Sandomil,917.0
+PT,091213,Santa Comba,834.0
+PT,091216,Santiago,1205.0
+PT,091219,Sazes da Beira,283.0
+PT,091221,Teixeira,187.0
+PT,091224,Travancinha,472.0
+PT,091225,Valezim,310.0
+PT,091228,Vila Cova à Coelheira,404.0
+PT,091230,União das freguesias de Carragozela e Várzea de Meruge,629.0
+PT,091231,União das freguesias de Sameice e Santa Eulália,638.0
+PT,091232,União das freguesias de Santa Marinha e São Martinho,1629.0
+PT,091233,"União das freguesias de Seia, São Romão e Lapa dos Dinheiros",9379.0
+PT,091234,União das freguesias de Torrozelo e Folhadosa,808.0
+PT,091235,União das freguesias de Tourais e Lajes,1713.0
+PT,091236,União das freguesias de Vide e Cabeça,761.0
+PT,091301,Aldeia Nova,332.0
+PT,091303,Castanheira,194.0
+PT,091304,Cogula,195.0
+PT,091305,Cótimos,220.0
+PT,091307,Fiães,273.0
+PT,091309,Granja,151.0
+PT,091310,Guilheiro,184.0
+PT,091311,Moimentinha,229.0
+PT,091312,Moreira de Rei,508.0
+PT,091313,Palhais,196.0
+PT,091314,Póvoa do Concelho,276.0
+PT,091315,Reboleiro,324.0
+PT,091316,Rio de Mel,323.0
+PT,091321,Tamanhos,250.0
+PT,091325,Valdujo,185.0
+PT,091330,União das freguesias de Freches e Torres,593.0
+PT,091331,"União das freguesias de Torre do Terrenho, Sebadelhe da Serra e Terrenho",401.0
+PT,091332,União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior,3420.0
+PT,091333,União das freguesias de Vale do Seixo e Vila Garcia,245.0
+PT,091334,União das freguesias de Vila Franca das Naves e Feital,1030.0
+PT,091335,União das freguesias de Vilares e Carnicães,349.0
+PT,091401,Almendra,386.0
+PT,091402,Castelo Melhor,228.0
+PT,091403,Cedovim,338.0
+PT,091404,Chãs,278.0
+PT,091405,Custóias,202.0
+PT,091407,Horta,242.0
+PT,091410,Muxagata,309.0
+PT,091411,Numão,240.0
+PT,091412,Santa Comba,208.0
+PT,091414,Sebadelhe,265.0
+PT,091415,Seixas,335.0
+PT,091416,Touça,235.0
+PT,091418,Freixo de Numão,609.0
+PT,091419,Vila Nova de Foz Côa,3437.0

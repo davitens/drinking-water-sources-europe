@@ -138,5 +138,255 @@
   "year": "undated",
   "status": "found",
   "note": "System-level; not named individually."
+ },
+ "03891": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“; „na području: ▪ Grada Sinja (98% priključenosti) i Grada Trilja (94% priključenosti) ▪ općina Otok (92% priključenosti), Dicmo (94% priključenosti) i Hrvace (97% priključenosti)“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Karst springs Ruda, Kosinac and Šilovka (Vodovod i odvodnja Cetinske krajine)."
+ },
+ "04600": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“; „na području: ▪ Grada Sinja (98% priključenosti) i Grada Trilja (94% priključenosti) ▪ općina Otok (92% priključenosti), Dicmo (94% priključenosti) i Hrvace (97% priključenosti)“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Karst springs Ruda, Kosinac and Šilovka (Vodovod i odvodnja Cetinske krajine)."
+ },
+ "03140": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“; „na području: ▪ Grada Sinja (98% priključenosti) i Grada Trilja (94% priključenosti) ▪ općina Otok (92% priključenosti), Dicmo (94% priključenosti) i Hrvace (97% priključenosti)“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Karst springs Ruda, Kosinac and Šilovka (Vodovod i odvodnja Cetinske krajine)."
+ },
+ "00728": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“; „na području: ▪ Grada Sinja (98% priključenosti) i Grada Trilja (94% priključenosti) ▪ općina Otok (92% priključenosti), Dicmo (94% priključenosti) i Hrvace (97% priključenosti)“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Karst springs Ruda, Kosinac and Šilovka (Vodovod i odvodnja Cetinske krajine)."
+ },
+ "01481": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Općina Hrvace opskrbljuje se vodom dijelom iz podsustava Kosinac (južni niži dio Općine) i dijelom iz podsustava Šilovka“; „Vodoopskrbni sustav Cetinske krajine sastoji se od tri podsustava: Ruda, Šilovka i Kosinac koji se opskrbljuju iz tri istoimena izvorišta“",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg sustava vodoopskrbe Općine Hrvace (Vodovod i odvodnja Cetinske krajine, 2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/5_7_2022_elaborat_vodoopskrba_hrvace.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Kosinac and Šilovka springs; Šilovka to be abandoned for Kosinac."
+ },
+ "01554": {
+  "cat": "Groundwater",
+  "conf": "medium",
+  "ev": "„Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“; „smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "Opačac karst spring (Vodovod Imotske krajine); edge areas fed from Bosnia-Herzegovina."
+ },
+ "00884": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“; „Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "utility-level: Opačac karst spring supplies the larger part of the Imotski agglomeration (Vodovod Imotske krajine)."
+ },
+ "03379": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“; „Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "utility-level: Opačac karst spring supplies the larger part of the Imotski agglomeration (Vodovod Imotske krajine)."
+ },
+ "05282": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“; „Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "utility-level: Opačac karst spring supplies the larger part of the Imotski agglomeration (Vodovod Imotske krajine)."
+ },
+ "05916": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„smješten je unutar administrativnih granica Grada Imotskog i Općina Proložac, Podbablje, Zmijavci i Runovići.“; „Glavni vodozahvat sustava, s kojeg se vodom opskrbljuje veći dio gore navedenog područja, je na izvorištu Opačac, oko 5 km jugozapadno od Imotskog.“",
+  "src": "Elaborat zaštite okoliša, aglomeracija Imotski (Vodovod Imotske krajine, 2017)",
+  "url": "https://mingo.gov.hr/UserDocsImages//ARHIVA%20DOKUMENATA/ARHIVA%20---%20OPUO/2017/elaborat_zastite_okolisa_254.pdf",
+  "year": "2017",
+  "status": "found",
+  "note": "utility-level: Opačac karst spring supplies the larger part of the Imotski agglomeration (Vodovod Imotske krajine)."
+ },
+ "02496": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav grada Makarske dio je Regionalnog vodovoda Makarskog primorja.“; „Regionalni vodovod Makarskog primorja zahvaća vodu na rijeci Cetini, u vodnoj komori HE „Kraljevac““",
+  "src": "Elaborat zaštite okoliša: Izmjena sustava vodoopskrbe i odvodnje aglomeracije Makarska (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/09_09_2022_Elaborat_Izmjena_Aglomeracija_Makarska.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Cetina river at HE Kraljevac, treated at UKPV Zadvarje (Regionalni vodovod Makarskog primorja)."
+ },
+ "00272": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; from the central VS Brač, water is distributed east (to Sumartin), west (to Milna) and south (to Bol).",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Island-wide regional system fed from the Cetina river (HE Zakučac intake, Zagrad treatment plant); the elaborat names no local island source."
+ },
+ "02674": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; from the central VS Brač, water is distributed east (to Sumartin), west (to Milna) and south (to Bol).",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Island-wide regional system fed from the Cetina river (HE Zakučac intake, Zagrad treatment plant); the elaborat names no local island source."
+ },
+ "02801": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; from the central VS Brač, water is distributed east (to Sumartin), west (to Milna) and south (to Bol).",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Island-wide regional system fed from the Cetina river (HE Zakučac intake, Zagrad treatment plant); the elaborat names no local island source."
+ },
+ "03506": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; from the central VS Brač, water is distributed east (to Sumartin), west (to Milna) and south (to Bol).",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Island-wide regional system fed from the Cetina river (HE Zakučac intake, Zagrad treatment plant); the elaborat names no local island source."
+ },
+ "03581": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; from the central VS Brač, water is distributed east (to Sumartin), west (to Milna) and south (to Bol).",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Island-wide regional system fed from the Cetina river (HE Zakučac intake, Zagrad treatment plant); the elaborat names no local island source."
+ },
+ "03832": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; from the central VS Brač, water is distributed east (to Sumartin), west (to Milna) and south (to Bol).",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Island-wide regional system fed from the Cetina river (HE Zakučac intake, Zagrad treatment plant); the elaborat names no local island source."
+ },
+ "04278": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; from the central VS Brač, water is distributed east (to Sumartin), west (to Milna) and south (to Bol).",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Island-wide regional system fed from the Cetina river (HE Zakučac intake, Zagrad treatment plant); the elaborat names no local island source."
+ },
+ "05924": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; from the central VS Brač, water is distributed east (to Sumartin), west (to Milna) and south (to Bol).",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Island-wide regional system fed from the Cetina river (HE Zakučac intake, Zagrad treatment plant); the elaborat names no local island source."
+ },
+ "03000": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Vodoopskrbni sustav otoka Brača dio je Regionalnog vodoopskrbnog sustava Omiš-Brač- Hvar-Šolta-Vis. Zahvat vode nalazi se u zasunskoj komori Hidroelektrane Zakučac na rijeci Cetini“; the county plan cited in the elaborat lists „Vodoopskrbni sustav Omiš-Brač-Hvar-Vis-Šolta (odvojci: Omiš-istok, Omiš-zapad, Omiška zagora)“.",
+  "src": "Elaborat zaštite okoliša, dogradnja i rekonstrukcija vodoopskrbnog sustava Bol, Nerežišća i Postira (2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/15_02_2024_Elaborat_vodoopskrba_Brac.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Omiš is served by branches of the Cetina-fed regional system; local supply shares are not given, hence low."
+ },
+ "05932": {
+  "cat": "Surface water",
+  "conf": "medium",
+  "ev": "„Vodovod d.o.o. Makarska opskrbljuje pitkom vodom općinu Tučepi (s izuzetkom gornje zone- Tučepskih zaseoka) putem Regionalnog vodovoda Makarskog primorja.“; „Regionalni sustav Makarskog primorja vodu zahvaća u vodnoj komori HE Kraljevac iz rijeke Cetine“",
+  "src": "Elaborat zaštite okoliša: Izmjena zahvata aglomeracije u naselju Tučepi (Vodovod d.o.o. Makarska, 2024)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2024/27_03_2024_Elaborat_aglomeracija_Tucepi.pdf",
+  "year": "2024",
+  "status": "found",
+  "note": "Cetina river at HE Kraljevac, treated at Zadvarje; the hamlets above Tučepi use the local Orašje spring."
+ },
+ "03395": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Regionalni vodovod Makarskog primorja zahvaća vodu na rijeci Cetini, u vodnoj komori HE „Kraljevac““; „OPĆINA PODGORA“; „Opskrba pitkom vodom; Odvodnja i pročišćavanje otpadnih voda.“",
+  "src": "Elaborat zaštite okoliša: Izmjena sustava vodoopskrbe i odvodnje otpadnih voda aglomeracije Makarska (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/09_09_2022_Elaborat_Izmjena_Aglomeracija_Makarska.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Podgora is a member of Vodovod d.o.o. Makarska (court-register extract in the elaborat; activity: drinking-water supply), whose regional system takes Cetina water; no per-settlement statement, hence low."
+ },
+ "00094": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Regionalni vodovod Makarskog primorja zahvaća vodu na rijeci Cetini, u vodnoj komori HE „Kraljevac““; „OPĆINA BAŠKA VODA“; „Opskrba pitkom vodom; Odvodnja i pročišćavanje otpadnih voda.“",
+  "src": "Elaborat zaštite okoliša: Izmjena sustava vodoopskrbe i odvodnje otpadnih voda aglomeracije Makarska (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/09_09_2022_Elaborat_Izmjena_Aglomeracija_Makarska.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Baška Voda is a member of Vodovod d.o.o. Makarska (court-register extract in the elaborat; activity: drinking-water supply), whose regional system takes Cetina water; no per-settlement statement, hence low."
+ },
+ "00779": {
+  "cat": "Surface water",
+  "conf": "low",
+  "ev": "„Regionalni vodovod Makarskog primorja zahvaća vodu na rijeci Cetini, u vodnoj komori HE „Kraljevac““; „OPĆINA BRELA“; „Opskrba pitkom vodom; Odvodnja i pročišćavanje otpadnih voda.“",
+  "src": "Elaborat zaštite okoliša: Izmjena sustava vodoopskrbe i odvodnje otpadnih voda aglomeracije Makarska (2022)",
+  "url": "https://mingo.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/09_09_2022_Elaborat_Izmjena_Aglomeracija_Makarska.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Brela is a member of Vodovod d.o.o. Makarska (court-register extract in the elaborat; activity: drinking-water supply), whose regional system takes Cetina water; no per-settlement statement, hence low."
+ },
+ "01341": {
+  "cat": "Groundwater",
+  "conf": "low",
+  "ev": "„Općina Gradac snabdijeva se pitkom vodom iz dva vodoopskrbna sustava: - regionalnog vodovoda makarskog primorja za naselja Drvenik i Zaostrog i, - vodoopskrbnog sustava Ploče - za naselja Podaca, Brist i Gradac“; „Vodoopskrbi sustav Ploče se zasniva na kaptaži s izvorišta „Klokun““",
+  "src": "Elaborat zaštite okoliša: Dogradnja postojećeg vodoopskrbnog sustava naselja Zaostrog, Općina Gradac (Vodovod d.o.o. Makarska, 2022)",
+  "url": "https://mzozt.gov.hr/UserDocsImages/UPRAVA-ZA-PROCJENU-UTJECAJA-NA-OKOLIS-ODRZIVO-GOSPODARENJE-OTPADOM/Opuo/OPUO_2022/04_03_2022_Elaborat_Vodoopskrba_Zaostrog.pdf",
+  "year": "2022",
+  "status": "found",
+  "note": "Split: Gradac, Brist and Podaca on the Ploče system (Klokun spring), Drvenik and Zaostrog on the Cetina regional system; typed by the larger part, hence low."
  }
 }

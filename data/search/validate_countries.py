@@ -169,7 +169,7 @@ def check_leads(cc):
     if not rows or [c.lower() for c in rows[0][:5]] != ["lead", "url", "checked", "verdict", "what it gives"]:
         bad("leads table header must be: | Lead | URL | Checked | Verdict | What it gives |")
         return
-    rows = rows[1:]
+    rows = [r for r in rows[1:] if [c.lower() for c in r[:5]] != [c.lower() for c in rows[0][:5]]]  # repeated headers
     for r in rows:
         if len(r) < 5:
             bad(f"leads row with fewer than 5 columns: {r}")

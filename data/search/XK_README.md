@@ -21,8 +21,10 @@ Kosovo is **not** in the GISCO LAU 2021 file, so the list was built separately:
   Mitrovica e Veriut 2,326) largely boycotted the census: ASK estimates about 9,500 / 3,400 / 2,900 and roughly
   17,000 respectively, so these four are understated here (noted in their rows).
 
-**The maintainer must add Kosovo to `BOUNDS` in `scripts/build_search.py`** with the geoBoundaries XKX ADM2 file (keyed on
-`lau_id` = `shapeID`). Nothing outside `data/search/` was touched here.
+Drawn on the map from `XK/gb_xkx_adm2_simplified.geojson` (geoBoundaries gbOpen XKX ADM2, simplified geometry,
+CC BY-SA 2.0), listed in `BOUNDS` in `scripts/build_search.py` and joined on `lau_id` = `shapeID` (all 38 match).
+The licence is share-alike, so the file is not kept in the repository: `scripts/build_search.py` downloads it from
+geoBoundaries when missing, and the dataset has the zones without geometry (`data/places_xk_search_zones.csv`).
 
 ## Result
 

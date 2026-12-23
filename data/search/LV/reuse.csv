@@ -1,0 +1,8 @@
+source_name,terms_url,reuse,licence,quote,checked,notes
+Official Statistics Portal of Latvia (CSB/OSP) DRU010,https://stat.gov.lv/lv/par-portalu,allowed,Open data / free reuse with citation,"Public data reuse; available free of charge in machine-readable formats (CSV, JSON) and via API [dati ir pieejami lietotājiem bez maksas, bez ielogošanās; publisko datu atkalizmantošanas pieaugumu]",2026-12-21,official statistics portal open data; attribution requested
+SIA Rīgas ūdens,https://www.rigasudens.lv/,not stated,,"© 2026 RĪGAS ŪDENS",2026-12-21,copyright line only in footer; no explicit reuse terms found
+SIA Daugavpils ūdens,https://daugavpils.udens.lv/udens-piegades-sistema/,not allowed,,"All rights reserved [© SIA ""Daugavpils ūdens"" 2003-2025 All rights reserved]",2026-12-21,explicit all rights reserved in footer
+SIA Liepājas ūdens,https://www.liepajas-udens.lv/par-mums/udensapgade/,not stated,,"© SIA ""Liepājas ūdens"" 2024",2026-12-21,copyright line only in footer; no explicit reuse terms found
+SIA Jūrmalas ūdens,https://jurmalasudens.lv/lietosanas-noteikumi/,not stated,,"Content on the website is for informational purposes only [Mājaslapā esošajam saturam ir tikai informatīvs raksturs]",2026-12-21,terms page states informational nature and copyright notice in footer without explicit reuse licence
+PSIA Ūdeka (Ventspils),https://www.udeka.lv/lv/udens-apgade,not allowed,,"All rights reserved [© 2026. Visas autortiesības aizsargātas]",2026-12-21,explicit all rights reserved in footer
+VVD water resource use permits (aqu.csv),https://data.gov.lv/dati/dataset/izsniegtas-atlaujas-un-licences,allowed,CC0-1.0,"Creative Commons Zero v1.0 Universal (CC0 1.0)",2026-12-21,data.gov.lv CKAN license_id=CC0-1.0
