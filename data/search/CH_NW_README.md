@@ -53,7 +53,7 @@ opendata.swiss: the catalogue has no Nidwalden organisation at all.
   re-researched; the commune's water-quality online service carries no origin line.
 - The cantonal register (Amt für Umwelt und Energie) could not be opened; if it holds a
   *Wasserversorgungsplanung* with per-commune intakes, it would be the way to type Wolfenschiessen. **Needs a
-  human** ([email removed], Amt für Umwelt und Energie, Stans).
+  human** (Amt für Umwelt und Energie, Stans).
 
 ## Merge warnings
 

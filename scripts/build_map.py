@@ -326,6 +326,10 @@ def main():
                          label="Paler: average, not measured"))
     ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=3, frameon=False, fontsize=15,
               handlelength=1.4, handleheight=1.1, columnspacing=1.5)
+    # the GISCO terms ask for this notice wherever the boundaries are shown
+    ax.text(0.5, -0.155, "Administrative boundaries: \u00a9 EuroGeographics (Eurostat GISCO LAU 2021); "
+            "country outlines: Natural Earth", transform=ax.transAxes, ha="center", va="top", fontsize=9,
+            color="#555555")
     out = ROOT / "output" / "map_europe_lau.png"
     fig.savefig(out, dpi=300, bbox_inches="tight")
     print(cov.loc[cov["with_source"] > 0].to_string())

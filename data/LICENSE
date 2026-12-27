@@ -19,8 +19,12 @@ Sources and third-party material:
   field names the source (operator, plan, document, intake) without quoting it.
 - The working search tables (data/municipality_source_search.csv, the evidence and
   notes of data/search/*.csv and the files under data/search/) may contain excerpts
-  from the cited documents. These excerpts are not covered by the licence above,
-  remain under their sources' own terms and are not part of the released dataset.
+  from the cited documents. These are short passages, each quoted with its source
+  named, only to document the value it supports (quotation for the purpose of
+  scientific documentation). They are not covered by the licence above, remain
+  under their sources' own terms and are not part of the released dataset. Whole
+  source documents are not kept in the repository; data/sources_manifest.csv lists
+  them with their address, retrieval date and SHA-256 fingerprint.
 - Municipal boundaries (Eurostat GISCO LAU 2021) are not distributed. The
   municipality tables (places_communes.csv.gz and places_*_communes.csv) carry no
   geometry and are keyed by the official GISCO identifier (country code and LAU
